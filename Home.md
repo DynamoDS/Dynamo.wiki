@@ -14,6 +14,8 @@
 ### Sample Files
 
 ## How to Install (a relatively) Stable Version
+### Revit 2012
+### Vasari 2.5
 
 ## How to Live on the Edge and Build the Source
 
