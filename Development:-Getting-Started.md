@@ -43,7 +43,7 @@ Assuming you're now building correctly, we're ready to write a node! Make a new 
 
 First, you want to tweak the auto-generated code. Your class *MyFirstNode* has to extend *dynElement* in order to be a Node. You will also want to add a few *using* statements:
 
-```c#
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -68,7 +68,7 @@ In this example, we will be creating a node that takes the maximum of two given 
 
 First, we need to add some Attributes to the class defintion:
 
-```c#
+```csharp
 [ElementName("Max")]
 [ElementCategory(BuiltinElementCategories.MATH)]
 [ElementDescription("Returns the maximum of two given numbers.")]
@@ -87,7 +87,7 @@ While these aren't the only attributes you can use for a node, these are the one
 
 We define our inputs and output in the constructor like so:
 
-```c#
+```csharp
 public MyFirstNode()
 {
    InPortData.Add(new PortData("num1", "A number to compare", typeof(double)));
@@ -113,7 +113,7 @@ The Node's logic is the code that will be called when the node is ready to be ev
 
 The logic is contained in an overridden method inherited from *dynElement* called *Evaluate*. Add the following to your node definition underneath the constructor:
 
-```C#
+```csharp
 public override Expression Evaluate(FSharpList<Expression> args)
 {
    //logic goes here
@@ -134,20 +134,20 @@ To access the contents of an Expression, you must first cast the Expression to t
 
 For example, if I want to get a number or a string out of an expression:
 
-```c#
+```csharp
 double a = ((Expression.Number)numberExpression).Item;
 string s = ((Expression.String)stringExpression).Item;
 ```
 
 Objects work a little differently: *Item* for Expression.Container will return an *object*, so that must be cast to the specific type you want.
 
-```c#
+```csharp
 XYZ location = (XYZ)((Expression.Container)objExpression).Item;
 ```
 
 Lists require a bit more explanation. *Item* for Expression.List will return a FSharpList<Expression>. Each element in the list is another expression, which then must be converted using the same rules as above.
 
-```c#
+```csharp
 //A quick way to convert a list using LINQ
 var xyzSequence = ((Expression.List)listExpr).Item.Select(
    xyzExpr =>
@@ -165,7 +165,7 @@ In the Evaluate method, any Exceptions that are thrown are automatically caught 
 
 However, there are situations where you may be expecting inputs of one type or another. In this case, you can use the *Expression.Is[Type]* fields. For example:
 
-```c#
+```csharp
 if (expr.IsNumber)
 {
    //Treat expr as a number
@@ -181,7 +181,7 @@ else if (expr.IsString)
 
 We first have to get our desired inputs from the argument list, like so:
 
-```c#
+```csharp
 double a = ((Expression.Number)args[0]).Item;
 double b = ((Expression.Number)args[1]).Item;
 ```
@@ -192,13 +192,13 @@ Since we are expecting two inputs, bother numbers, we simply fetch the first two
 
 Now that we have the numbers, we can calculate the max:
 
-```c#
+```csharp
 double result = Math.Max(a, b);
 ```
 
 And finally, we return the result in a new Expression.Number:
 
-```c#
+```csharp
 return Expression.NewNumber(result);
 ```
 
@@ -208,7 +208,7 @@ Note that we don't use the *new* keyword to construct a new Expression. All Expr
 
 Here is a look at our new, finished node:
 
-```c#
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -238,11 +238,11 @@ namespace Dynamo.Elements
    public override Expression Evaluate(FSharpList<Expression> args)
    {
       double a = ((Expression.Number)args[0]).Item;
-	  double b = ((Expression.Number)args[1]).Item;
+      double b = ((Expression.Number)args[1]).Item;
+  
+      double result = Math.Max(a, b);
 	  
-	  double result = Math.Max(a, b);
-	  
-	  return Expression.NewNumber(result);
+      return Expression.NewNumber(result);
    }
 }
 ```
@@ -255,7 +255,7 @@ To demonstrate the proper way to write Revit nodes in Dynamo, we will look at a 
 
 Here is how one might design it naively:
 
-```c#
+```csharp
 [ElementName("My Reference Point")]
 [ElementCategory(BuiltinElementCategories.REVIT)]
 [ElementDescription("An element which creates a reference point.")]
@@ -291,7 +291,7 @@ All nodes inherit a special list from *dynElement* called *Elements*. When an El
 
 Using Elements, we re-write the Evaluate method to look like this:
 
-```c#
+```csharp
 public override Expression Evaluate(FSharpList<Expression> args)
 {
 	XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
@@ -320,7 +320,7 @@ So now, we check to see if we've made anything by checking if we've put anything
 
 Now let's fill in the code for when we've already stored one.
 
-```c#
+```csharp
 ...
 //If we've made any elements previously...
 if (this.Elements.Any())
@@ -349,7 +349,7 @@ So if it's successful, we just cast the element to a ReferencePoint, and then se
 
 Here is the completed Node:
 
-```c#
+```csharp
 [ElementName("My Reference Point")]
 [ElementCategory(BuiltinElementCategories.REVIT)]
 [ElementDescription("An element which creates a reference point.")]
