@@ -155,7 +155,7 @@ var xyzSequence = ((Expression.List)listExpr).Item.Select(
 );
 foreach (XYZ loc in xyzSequence)
 {
-	//process each XYZ
+    //process each XYZ
 }
 ```
 
@@ -230,7 +230,7 @@ namespace Dynamo.Elements
          InPortData.Add(new PortData("num1", "A number to compare", typeof(double)));
          InPortData.Add(new PortData("num2", "A number to compare", typeof(double)));
          OutPortData = new PortData("max", "The greater of the two inputs", typeof(double));
-	   
+       
          base.RegisterInputsAndOutputs();
       }
    }
@@ -241,7 +241,7 @@ namespace Dynamo.Elements
       double b = ((Expression.Number)args[1]).Item;
   
       double result = Math.Max(a, b);
-	  
+      
       return Expression.NewNumber(result);
    }
 }
@@ -294,25 +294,25 @@ Using Elements, we re-write the Evaluate method to look like this:
 ```csharp
 public override Expression Evaluate(FSharpList<Expression> args)
 {
-	XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
+    XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
 
-	ReferencePoint pt;
+    ReferencePoint pt;
 
-	//If we've made any elements previously...
-	if (this.Elements.Any())
-	{
-	   //Move existing...
-	}
-	//...otherwise...
-	else
-	{
-	   //...just make a point and store it.
-	   pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
-	   this.Elements.Add(pt.Id);
-	}
+    //If we've made any elements previously...
+    if (this.Elements.Any())
+    {
+       //Move existing...
+    }
+    //...otherwise...
+    else
+    {
+       //...just make a point and store it.
+       pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+       this.Elements.Add(pt.Id);
+    }
 
-	//Fin
-	return Expression.NewContainer(pt);
+    //Fin
+    return Expression.NewContainer(pt);
 }
 ```
 
@@ -329,15 +329,15 @@ if (this.Elements.Any())
    //...try to get the first one...
    if (dynUtils.TryGetElement(this.Elements[0], out e))
    {
-	  //..and if we do, update it's position.
-	  pt = e as ReferencePoint;
-	  pt.Position = xyz;
+      //..and if we do, update it's position.
+      pt = e as ReferencePoint;
+      pt.Position = xyz;
    }
    else
    {
-	  //...otherwise, just make a new one and replace it in the list.
-	  pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
-	  this.Elements[0] = pt.Id;
+      //...otherwise, just make a new one and replace it in the list.
+      pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+      this.Elements[0] = pt.Id;
    }
 }
 ...
@@ -366,39 +366,39 @@ public class MyReferencePoint : dynElement
 
    public override Expression Evaluate(FSharpList<Expression> args)
    {
-		XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
+        XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
 
-		ReferencePoint pt;
+        ReferencePoint pt;
 
-		//If we've made any elements previously...
-		if (this.Elements.Any())
-		{
-			Element e;
-			//...try to get the first one...
-			if (dynUtils.TryGetElement(this.Elements[0], out e))
-			{
-			  //..and if we do, update it's position.
-			  pt = e as ReferencePoint;
-			  pt.Position = xyz;
-			}
-			else
-			{
-			  //...otherwise, just make a new one and replace it in the list.
-			  pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
-			  this.Elements[0] = pt.Id;
-			}
-		}
-		//...otherwise...
-		else
-		{
-		   //...just make a point and store it.
-		   pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
-		   this.Elements.Add(pt.Id);
-		}
+        //If we've made any elements previously...
+        if (this.Elements.Any())
+        {
+            Element e;
+            //...try to get the first one...
+            if (dynUtils.TryGetElement(this.Elements[0], out e))
+            {
+                //..and if we do, update it's position.
+                pt = e as ReferencePoint;
+                pt.Position = xyz;
+            }
+            else
+            {
+                //...otherwise, just make a new one and replace it in the list.
+                pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+                this.Elements[0] = pt.Id;
+            }
+        }
+        //...otherwise...
+        else
+        {
+           //...just make a point and store it.
+           pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+           this.Elements.Add(pt.Id);
+        }
 
-		//Fin
-		return Expression.NewContainer(pt);
-	}
+        //Fin
+        return Expression.NewContainer(pt);
+    }
 }
 ```
 
