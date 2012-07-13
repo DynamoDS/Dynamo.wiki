@@ -9,6 +9,8 @@
 
 ### Tutorials
 
+[Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
+
 ### Documentation
 
 ### Sample Files
@@ -18,4 +20,3 @@
 ### Vasari 2.5
 
 ## How to Live on the Edge and Build the Source
-
