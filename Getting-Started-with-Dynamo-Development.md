@@ -151,7 +151,7 @@ Lists require a bit more explanation. *Item* for Expression.List will return a F
 //A quick way to convert a list using LINQ
 var xyzSequence = ((Expression.List)listExpr).Item.Select(
    xyzExpr =>
-      ((Expression.Container)xyzExpr).Item
+      (XYZ)((Expression.Container)xyzExpr).Item
 );
 foreach (XYZ loc in xyzSequence)
 {
