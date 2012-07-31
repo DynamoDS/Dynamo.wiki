@@ -4,6 +4,7 @@ Applies arguments to a function
 
 ###Inputs
   * **func** (*object*) - Procedure
+
 ###Output
   * **result** (*object*) - Result
 
@@ -11,6 +12,8 @@ Applies arguments to a function
 ##Arduino
 ###Description
 An element which allows you to read from an Arduino microcontroller.
+
+
 
 ###Output
   * **output** (*double*) - Serial output
@@ -22,6 +25,7 @@ Halts execution until user clicks button.
 
 ###Inputs
   * **** (*object*) - Object to inspect
+
 ###Output
   * **** (*object*) - Object inspected
 
@@ -32,6 +36,7 @@ Identity function
 
 ###Inputs
   * **x** (*bool*) - in
+
 ###Output
   * **x** (*object*) - out
 
@@ -39,6 +44,8 @@ Identity function
 ##Perform All
 ###Description
 Executes expressions in a sequence
+
+
 
 ###Output
   * **last** (*object*) - Result of final expression
@@ -50,6 +57,7 @@ Runs an embedded IronPython script
 
 ###Inputs
   * **IN** (*object*) - Input
+
 ###Output
   * **OUT** (*object*) - Result of the python script
 
@@ -60,6 +68,7 @@ Create an element for reading and watching data in a file on disk.
 
 ###Inputs
   * **path** (*string*) - Path to the file
+
 ###Output
   * **contents** (*string*) - File contents
 
@@ -67,6 +76,8 @@ Create an element for reading and watching data in a file on disk.
 ##Reset File Watcher
 ###Description
 Resets state of FileWatcher so that it watches again.
+
+
 
 ###Output
   * **fw** (*FileWatcher*) - Updated watcher.
@@ -76,6 +87,8 @@ Resets state of FileWatcher so that it watches again.
 ###Description
 Waits for the specified watched file to change.
 
+
+
 ###Output
   * **changed?** (*bool*) - True: File was changed. False: Timed out.
 
@@ -83,6 +96,8 @@ Waits for the specified watched file to change.
 ##Watch
 ###Description
 Visualize the output of node.
+
+
 
 ###Output
   * **** (*string*) - Watch contents.
@@ -92,6 +107,8 @@ Visualize the output of node.
 ###Description
 Create an element for reading and watching data in a file on disk.
 
+
+
 ###Output
   * **fw** (*FileWatcher*) - Instance of a FileWatcher.
 
@@ -100,6 +117,8 @@ Create an element for reading and watching data in a file on disk.
 ###Description
 Checks if the file watched by the given FileWatcher has changed.
 
+
+
 ###Output
   * **changed?** (*bool*) - Whether or not the file has been changed.
 
@@ -107,6 +126,8 @@ Checks if the file watched by the given FileWatcher has changed.
 ##Web Request
 ###Description
 An element which gathers data from the web using a URL.
+
+
 
 ###Output
   * None

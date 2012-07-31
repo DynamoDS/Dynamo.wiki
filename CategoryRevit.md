@@ -2,6 +2,8 @@
 ###Description
 An element which allows you to select an analysis result object from the document and reference it in Dynamo.
 
+
+
 ###Output
   * **ar** (*Element*) - Analysis Results referenced by this operation.
 
@@ -12,6 +14,7 @@ doc.FamilyCreate.NewCurveByPoints
 
 ###Inputs
   * **refPts** (*object*) - List of reference points
+
 ###Output
   * **curve** (*object*) - Curve from ref points
 
@@ -22,6 +25,7 @@ CurveyPoints.GeometryCurve.Reference
 
 ###Inputs
   * **curve** (*object*) - CurveByPoints
+
 ###Output
   * **curveRef** (*object*) - Reference
 
@@ -32,6 +36,7 @@ Create an element for extracting and computing the average solar radiation value
 
 ###Inputs
   * **raw** (*string*) - The solar radiation data file
+
 ###Output
   * **data** (*double*) - The solar radiation computed data
 
@@ -42,6 +47,7 @@ An element which allows you to create family instances.
 
 ###Inputs
   * **xyz** (*object*) - xyz
+
 ###Output
   * **fi** (*FamilyInstance*) - Family instances created by this operation.
 
@@ -49,6 +55,8 @@ An element which allows you to create family instances.
 ##Family Instance Parameter Evaluation
 ###Description
 An element which allows you to modify parameters on family instances.
+
+
 
 ###Output
   * None
@@ -60,6 +68,7 @@ Given a family instance, allows the user to select a paramter as a string.
 
 ###Inputs
   * **f** (*Element*) - Family Symbol or Instance
+
 ###Output
   * **** (*string*) - Parameter Name
 
@@ -67,6 +76,8 @@ Given a family instance, allows the user to select a paramter as a string.
 ##Family Instance by Selection
 ###Description
 An element which allows you to select a family instance from the document and reference it in Dynamo.
+
+
 
 ###Output
   * **XYZ** (*XYZ*) - XYZ
@@ -76,6 +87,8 @@ An element which allows you to select a family instance from the document and re
 ###Description
 An element which allows you to select a Family Type from a drop down list.
 
+
+
 ###Output
   * **** (*FamilySymbol*) - Family type
 
@@ -84,6 +97,8 @@ An element which allows you to select a Family Type from a drop down list.
 ###Description
 Fetches the value of a parameter of a Family Instance.
 
+
+
 ###Output
   * **val** (*object*) - Parameter value.
 
@@ -91,6 +106,8 @@ Fetches the value of a parameter of a Family Instance.
 ##Instance Parameter Mapper
 ###Description
 An element which maps the parameters of a Family Type.
+
+
 
 ###Output
   * None
@@ -103,6 +120,7 @@ An element which creates a geometric line.
 ###Inputs
   * **start** (*XYZ*) - Start XYZ
   * **end** (*XYZ*) - End XYZ
+
 ###Output
   * **line** (*Line*) - Line
 
@@ -110,6 +128,8 @@ An element which creates a geometric line.
 ##Line Vector 
 ###Description
 An element which returns a line in the direction of an XYZ normal.
+
+
 
 ###Output
   * **C** (*CurveElement*) - Curve
@@ -121,6 +141,7 @@ Creates a new loft form <doc.FamilyCreate.NewLoftForm>
 
 ###Inputs
   * **refListList** (*object*) - ReferenceArrayArray
+
 ###Output
   * **form** (*object*) - Loft Form
 
@@ -128,6 +149,8 @@ Creates a new loft form <doc.FamilyCreate.NewLoftForm>
 ##Model Curve
 ###Description
 An element which creates a model curve.
+
+
 
 ###Output
   * **mc** (*ModelCurve*) - ModelCurve
@@ -139,6 +162,7 @@ Node to create a planar model curve.
 
 ###Inputs
   * **pts** (*object*) - The points from which to create the curve
+
 ###Output
   * **cv** (*ModelNurbSpline*) - The curve(s) by points created by this operation.
 
@@ -146,6 +170,8 @@ Node to create a planar model curve.
 ##Plane
 ###Description
 An element which creates a geometric plane.
+
+
 
 ###Output
   * **P** (*Plane*) - Plane
@@ -155,6 +181,8 @@ An element which creates a geometric plane.
 ###Description
 An element which creates a reference point.
 
+
+
 ###Output
   * **pt** (*ReferencePoint*) - The Reference Point(s) created from this operation.
 
@@ -162,6 +190,8 @@ An element which creates a reference point.
 ##Reference Point Distance
 ###Description
 An element which measures a distance between point(s).
+
+
 
 ###Output
   * **dist** (*double*) - Distance between points.
@@ -173,6 +203,7 @@ Create an element which owns a reference point on a selected edge.
 
 ###Inputs
   * **curve** (*Element*) - ModelCurve
+
 ###Output
   * **pt** (*ReferencePoint*) - PointOnEdge
 
@@ -183,6 +214,7 @@ Create an element which owns a reference point on a selected face.
 
 ###Inputs
   * **face** (*Reference*) - ModelFace
+
 ###Output
   * **pt** (*ReferencePoint*) - PointOnFace
 
@@ -190,6 +222,8 @@ Create an element which owns a reference point on a selected face.
 ##Set Instance Parameter
 ###Description
 An element which allows you to modify parameters on family instances.
+
+
 
 ###Output
   * **fi** (*object*) - Modified family instance.
@@ -199,6 +233,8 @@ An element which allows you to modify parameters on family instances.
 ###Description
 An element which creates a geometric sketch plane.
 
+
+
 ###Output
   * **SP** (*dynSketchPlane*) - SketchPlane
 
@@ -206,6 +242,8 @@ An element which creates a geometric sketch plane.
 ##Transaction
 ###Description
 Executes Expression inside of a Revit API transaction
+
+
 
 ###Output
   * **result** (*object*) - Result of the expression.
@@ -218,6 +256,7 @@ An element which creates a UV from two double values.
 ###Inputs
   * **U** (*double*) - U
   * **V** (*double*) - V
+
 ###Output
   * **uv** (*UV*) - UV
 
@@ -230,6 +269,7 @@ An element which creates an XYZ from three double values.
   * **X** (*double*) - X
   * **Y** (*double*) - Y
   * **Z** (*double*) - Z
+
 ###Output
   * **xyz** (*XYZ*) - XYZ
 
@@ -242,6 +282,7 @@ An element which creates an array of XYZs along a curve.
   * **curve** (*CurveElement*) - Curve
   * **count** (*double*) - Number
   * **x0** (*double*) - Starting Coordinate
+
 ###Output
   * **XYZs** (*XYZ*) - List of XYZs in the array
 
@@ -254,5 +295,6 @@ An element which creates a grid of reference points.
   * **x0** (*double*) - Starting X Coordinate
   * **y0** (*double*) - Starting Y Coordinate
   * **z0** (*double*) - Starting Z Coordinate
+
 ###Output
   * **XYZs** (*XYZ*) - List of XYZs in the grid

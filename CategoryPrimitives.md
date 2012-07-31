@@ -2,6 +2,8 @@
 ###Description
 An element which allows selection between a true and false.
 
+
+
 ###Output
   * None
 
@@ -9,6 +11,8 @@ An element which allows selection between a true and false.
 ##Filename
 ###Description
 Allows you to select a file on the system to get its filename.
+
+
 
 ###Output
   * None
@@ -18,6 +22,8 @@ Allows you to select a file on the system to get its filename.
 ###Description
 An element which creates an unsigned floating point number.
 
+
+
 ###Output
   * None
 
@@ -25,6 +31,8 @@ An element which creates an unsigned floating point number.
 ##Number Slider
 ###Description
 An element which creates an unsigned floating point number, but using SLIDERS!.
+
+
 
 ###Output
   * None
@@ -34,6 +42,8 @@ An element which creates an unsigned floating point number, but using SLIDERS!.
 ###Description
 An element which creates a string value.
 
+
+
 ###Output
   * None
 
@@ -41,6 +51,8 @@ An element which creates a string value.
 ##Variable
 ###Description
 A function variable
+
+
 
 ###Output
   * **** (*object*) - Symbol

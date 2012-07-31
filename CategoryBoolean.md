@@ -6,6 +6,7 @@ Conditional statement
   * **test** (*bool*) - Test block
   * **true** (*object*) - True block
   * **false** (*object*) - False block
+
 ###Output
   * **result** (*object*) - Result
 
@@ -16,6 +17,7 @@ Boolean NOT.
 
 ###Inputs
   * **a** (*bool*) - operand
+
 ###Output
   * **!a** (*bool*) - result
 
@@ -27,6 +29,7 @@ Boolean OR.
 ###Inputs
   * **a** (*bool*) - operand
   * **b** (*bool*) - operand
+
 ###Output
   * **a∨b** (*bool*) - result
 
@@ -38,5 +41,6 @@ Boolean XOR.
 ###Inputs
   * **a** (*bool*) - operand
   * **b** (*bool*) - operand
+
 ###Output
   * **a⊻b** (*bool*) - result
