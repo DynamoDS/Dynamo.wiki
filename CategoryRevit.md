@@ -1,6 +1,6 @@
 ##Analysis Results by Selection
 ###Description
-An element which allows you to select an analysis result object from the document and reference it in Dynamo.
+Select an analysis result object from the document.
 
 
 
@@ -19,20 +19,78 @@ doc.FamilyCreate.NewCurveByPoints
   * **curve** (*object*) - Curve from ref points
 
 
-##CurveElement Reference
+##Curve Element Reference
 ###Description
-CurveyPoints.GeometryCurve.Reference
+Takes in a Model Curve or Geometry Curve, returns a Curve References
 
 ###Inputs
-  * **curve** (*object*) - CurveByPoints
+  * **curve** (*object*) - Model Curve Element
 
 ###Output
-  * **curveRef** (*object*) - Reference
+  * **curveRef** (*object*) - Curve Reference
+
+
+##Curves from Family
+###Description
+An element which allows you to extract curves from family instances.
+
+###Inputs
+  * **fi** (*object*) - family instance
+
+###Output
+  * **curves** (*Curve*) - Curves extracted by this operation.
+
+
+##Divided Path
+###Description
+Divides curves or edges and makes a DividedPath.
+
+###Inputs
+  * **refs** (*CurveElement*) - Ref
+  * **count** (*double*) - Number
+  * **x0** (*double*) - Starting Coordinate
+
+###Output
+  * **dc ** (*DividedPath*) - the divided path element
+
+
+##Divided Surface
+###Description
+An element which divides surfaces into patterns and faces
+
+###Inputs
+  * **face** (*Reference*) - Ref
+  * **V** (*double*) - Spacing on face in U direction
+
+###Output
+  * **ds ** (*DividedPath*) - the divided surface element
+
+
+##Domain
+###Description
+An element which returns the domain for a surface.
+
+###Inputs
+  * **face** (*double*) - Face
+
+###Output
+  * **dom** (*UV*) - Domain
+
+
+##Element ID
+###Description
+Returns the ID of the given Element.
+
+###Inputs
+  * **e** (*Element*) - A Revit Element
+
+###Output
+  * **id** (*double*) - Element ID
 
 
 ##Extract Solar Radiation Value
 ###Description
-Create an element for extracting and computing the average solar radiation value based on a csv file.
+Extracts and computs the average solar radiation value based on a CSV file.
 
 ###Inputs
   * **raw** (*string*) - The solar radiation data file
@@ -41,7 +99,7 @@ Create an element for extracting and computing the average solar radiation value
   * **data** (*double*) - The solar radiation computed data
 
 
-##Family Instance Creator
+##Family Instance By Level Creator
 ###Description
 An element which allows you to create family instances.
 
@@ -52,9 +110,20 @@ An element which allows you to create family instances.
   * **fi** (*FamilyInstance*) - Family instances created by this operation.
 
 
+##Family Instance Creator
+###Description
+Creates family instances at a given XYZ location.
+
+###Inputs
+  * **xyz** (*object*) - xyz
+
+###Output
+  * **fi** (*FamilyInstance*) - Family instances created by this operation.
+
+
 ##Family Instance Parameter Evaluation
 ###Description
-An element which allows you to modify parameters on family instances.
+Modifies parameters on family instances.
 
 
 
@@ -62,9 +131,19 @@ An element which allows you to modify parameters on family instances.
   * None
 
 
-##Family Instance Parameter Selector
+##Family Instance by Selection
 ###Description
-Given a family instance, allows the user to select a paramter as a string.
+Select a family instance from the document.
+
+
+
+###Output
+  * **XYZ** (*XYZ*) - XYZ
+
+
+##Family Parameter Selector
+###Description
+Given a Family Instance or Symbol, allows the user to select a paramter as a string.
 
 ###Inputs
   * **f** (*Element*) - Family Symbol or Instance
@@ -73,19 +152,9 @@ Given a family instance, allows the user to select a paramter as a string.
   * **** (*string*) - Parameter Name
 
 
-##Family Instance by Selection
-###Description
-An element which allows you to select a family instance from the document and reference it in Dynamo.
-
-
-
-###Output
-  * **XYZ** (*XYZ*) - XYZ
-
-
 ##Family Type Selector
 ###Description
-An element which allows you to select a Family Type from a drop down list.
+Select a Family Type from a drop down list.
 
 
 
@@ -103,9 +172,19 @@ Fetches the value of a parameter of a Family Instance.
   * **val** (*object*) - Parameter value.
 
 
+##Get Type Parameter
+###Description
+Fetches the value of a parameter of a Family Type.
+
+
+
+###Output
+  * **val** (*object*) - Parameter value.
+
+
 ##Instance Parameter Mapper
 ###Description
-An element which maps the parameters of a Family Type.
+Maps the parameters of a Family Type.
 
 
 
@@ -113,9 +192,19 @@ An element which maps the parameters of a Family Type.
   * None
 
 
+##Level
+###Description
+Creates a level datum.
+
+
+
+###Output
+  * **l** (*Level*) - Level
+
+
 ##Line
 ###Description
-An element which creates a geometric line.
+Creates a geometric line.
 
 ###Inputs
   * **start** (*XYZ*) - Start XYZ
@@ -127,7 +216,7 @@ An element which creates a geometric line.
 
 ##Line Vector 
 ###Description
-An element which returns a line in the direction of an XYZ normal.
+Creates a line in the direction of an XYZ normal.
 
 
 
@@ -141,6 +230,7 @@ Creates a new loft form <doc.FamilyCreate.NewLoftForm>
 
 ###Inputs
   * **refListList** (*object*) - ReferenceArrayArray
+  * **surface?** (*object*) - Create a single surface or an extrusion if one loop
 
 ###Output
   * **form** (*object*) - Loft Form
@@ -148,28 +238,28 @@ Creates a new loft form <doc.FamilyCreate.NewLoftForm>
 
 ##Model Curve
 ###Description
-An element which creates a model curve.
+Creates a model curve.
 
 
 
 ###Output
-  * **mc** (*ModelCurve*) - ModelCurve
+  * **mc** (*ModelCurve*) - Model Curve
 
 
-##Planar Curve By Points
+##Planar Nurb Spline
 ###Description
 Node to create a planar model curve.
 
 ###Inputs
-  * **pts** (*object*) - The points from which to create the curve
+  * **pts** (*object*) - The points from which to create the nurbes curve
 
 ###Output
-  * **cv** (*ModelNurbSpline*) - The curve(s) by points created by this operation.
+  * **cv** (*ModelNurbSpline*) - The nurbs spline model curve created by this operation.
 
 
 ##Plane
 ###Description
-An element which creates a geometric plane.
+Creates a geometric plane.
 
 
 
@@ -177,9 +267,20 @@ An element which creates a geometric plane.
   * **P** (*Plane*) - Plane
 
 
+##Plane from Reference Point
+###Description
+Extracts one of the primary Reference Planes from a Reference Point.
+
+###Inputs
+  * **pt** (*object*) - The point to extract the plane from
+
+###Output
+  * **pl** (*Plane*) - Plane
+
+
 ##Reference Point
 ###Description
-An element which creates a reference point.
+Creates a reference point.
 
 
 
@@ -187,9 +288,22 @@ An element which creates a reference point.
   * **pt** (*ReferencePoint*) - The Reference Point(s) created from this operation.
 
 
+##Reference Point By Normal
+###Description
+Creates an element which owns a reference point which is projected from a point by normal and distance.
+
+###Inputs
+  * **pt** (*object*) - The point to reference
+  * **norm** (*object*) - The normal
+  * **d** (*object*) - The offset distance
+
+###Output
+  * **pt** (*ReferencePoint*) - Point
+
+
 ##Reference Point Distance
 ###Description
-An element which measures a distance between point(s).
+Measures a distance between point(s).
 
 
 
@@ -199,7 +313,7 @@ An element which measures a distance between point(s).
 
 ##Reference Point On Edge
 ###Description
-Create an element which owns a reference point on a selected edge.
+Creates an element which owns a reference point on a selected edge.
 
 ###Inputs
   * **curve** (*Element*) - ModelCurve
@@ -210,7 +324,7 @@ Create an element which owns a reference point on a selected edge.
 
 ##Reference Point On Face
 ###Description
-Create an element which owns a reference point on a selected face.
+Creates an element which owns a reference point on a selected face.
 
 ###Inputs
   * **face** (*Reference*) - ModelFace
@@ -221,7 +335,7 @@ Create an element which owns a reference point on a selected face.
 
 ##Set Instance Parameter
 ###Description
-An element which allows you to modify parameters on family instances.
+Modifies a parameter on a family instance.
 
 
 
@@ -229,9 +343,19 @@ An element which allows you to modify parameters on family instances.
   * **fi** (*object*) - Modified family instance.
 
 
+##Set Type Parameter
+###Description
+Modifies a parameter on a family type.
+
+
+
+###Output
+  * **ft** (*object*) - Modified family type.
+
+
 ##Sketch Plane
 ###Description
-An element which creates a geometric sketch plane.
+Creates a geometric sketch plane.
 
 
 
@@ -251,7 +375,7 @@ Executes Expression inside of a Revit API transaction
 
 ##UV
 ###Description
-An element which creates a UV from two double values.
+Creates a UV from two double values.
 
 ###Inputs
   * **U** (*double*) - U
@@ -263,7 +387,7 @@ An element which creates a UV from two double values.
 
 ##XYZ
 ###Description
-An element which creates an XYZ from three double values.
+Creates an XYZ from three numbers.
 
 ###Inputs
   * **X** (*double*) - X
@@ -274,9 +398,54 @@ An element which creates an XYZ from three double values.
   * **xyz** (*XYZ*) - XYZ
 
 
+##XYZ -> X
+###Description
+Fetches the X value of the given XYZ
+
+###Inputs
+  * **xyz** (*XYZ*) - An XYZ
+
+###Output
+  * **X** (*double*) - X value of given XYZ
+
+
+##XYZ -> Y
+###Description
+Fetches the Y value of the given XYZ
+
+###Inputs
+  * **xyz** (*XYZ*) - An XYZ
+
+###Output
+  * **Y** (*double*) - Y value of given XYZ
+
+
+##XYZ -> Z
+###Description
+Fetches the Z value of the given XYZ
+
+###Inputs
+  * **xyz** (*XYZ*) - An XYZ
+
+###Output
+  * **Z** (*double*) - Z value of given XYZ
+
+
+##XYZ Add
+###Description
+Adds the components of two XYZs.
+
+###Inputs
+  * **XYZa** (*XYZ*) - XYZ a
+  * **XYZb** (*XYZ*) - XYZ b
+
+###Output
+  * **xyz** (*XYZ*) - XYZ
+
+
 ##XYZ Array Along Curve
 ###Description
-An element which creates an array of XYZs along a curve.
+Creates a list of XYZs along a curve.
 
 ###Inputs
   * **curve** (*CurveElement*) - Curve
@@ -289,7 +458,7 @@ An element which creates an array of XYZs along a curve.
 
 ##XYZ Grid
 ###Description
-An element which creates a grid of reference points.
+Creates a grid of XYZs.
 
 ###Inputs
   * **x0** (*double*) - Starting X Coordinate
@@ -298,3 +467,14 @@ An element which creates a grid of reference points.
 
 ###Output
   * **XYZs** (*XYZ*) - List of XYZs in the grid
+
+
+##XYZ Scale
+###Description
+Multiplies each component of an XYZ by a number.
+
+###Inputs
+  * **XYZ** (*XYZ*) - XYZ
+
+###Output
+  * **xyz** (*XYZ*) - XYZ

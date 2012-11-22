@@ -10,19 +10,6 @@ Appends two list
   * **A+B** (*object*) - A appended onto B
 
 
-##Build Sequence
-###Description
-Creates a sequence of numbers
-
-###Inputs
-  * **start** (*double*) - Number to start the sequence at
-  * **end** (*double*) - Number to end the sequence at
-  * **step** (*double*) - Space between numbers
-
-###Output
-  * **seq** (*object*) - New sequence
-
-
 ##Cartesian Product
 ###Description
 Applies a combinator to each pair in the cartesian product of two sequences
@@ -159,6 +146,19 @@ Maps a sequence
 
 ###Output
   * **mapped** (*object*) - Mapped sequence
+
+
+##Number Sequence
+###Description
+Creates a sequence of numbers
+
+###Inputs
+  * **start** (*double*) - Number to start the sequence at
+  * **end** (*double*) - Number to end the sequence at
+  * **step** (*double*) - Space between numbers
+
+###Output
+  * **seq** (*object*) - New sequence
 
 
 ##Reduce

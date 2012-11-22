@@ -1,6 +1,6 @@
 ##Boolean
 ###Description
-An element which allows selection between a true and false.
+Selection between a true and false.
 
 
 
@@ -20,7 +20,7 @@ Allows you to select a file on the system to get its filename.
 
 ##Number
 ###Description
-An element which creates an unsigned floating point number.
+Creates a number.
 
 
 
@@ -30,7 +30,7 @@ An element which creates an unsigned floating point number.
 
 ##Number Slider
 ###Description
-An element which creates an unsigned floating point number, but using SLIDERS!.
+Creates a number, but using SLIDERS!.
 
 
 
@@ -40,7 +40,7 @@ An element which creates an unsigned floating point number, but using SLIDERS!.
 
 ##String
 ###Description
-An element which creates a string value.
+Creates a string.
 
 
 

@@ -45,7 +45,7 @@ Rounds a number to the nearest smaller integer.
 
 ##Incrementer
 ###Description
-An element which watches one input then if that changes, increments the output integer until it hits a max value.
+Watches one input then if that changes, increments the output integer until it hits a max value.
 
 ###Inputs
   * **m** (*double*) - Max Iterations
@@ -57,7 +57,7 @@ An element which watches one input then if that changes, increments the output i
 
 ##Optimizer
 ###Description
-An element which evaluates one inpute against another and passes out the larger of the two values.
+Evaluates one input against another and passes out the larger of the two values.
 
 ###Inputs
   * **N** (*double*) - New Value
