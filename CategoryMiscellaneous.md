@@ -3,10 +3,10 @@
 Applies arguments to a function
 
 ###Inputs
-  * **func** (*object*) - Procedure
+  * **func** *(object)* - Procedure
 
 ###Output
-  * **result** (*object*) - Result
+  * **result** *(object)* - Result
 
 
 ##Arduino
@@ -14,10 +14,10 @@ Applies arguments to a function
 Reads values from an Arduino microcontroller.
 
 ###Inputs
-  * **exec** (*object*) - Execution Interval
+  * **exec** *(object)* - Execution Interval
 
 ###Output
-  * **output** (*double*) - Serial output
+  * **output** *(double)* - Serial output
 
 
 ##Concatenate Strings
@@ -25,11 +25,11 @@ Reads values from an Arduino microcontroller.
 Concatenates two or more strings
 
 ###Inputs
-  * **s1** (*object*) - First string
-  * **s2** (*object*) - Second string
+  * **s1** *(object)* - First string
+  * **s2** *(object)* - Second string
 
 ###Output
-  * **combined** (*object*) - Combined lists
+  * **combined** *(object)* - Combined lists
 
 
 ##Create Particle System
@@ -39,7 +39,7 @@ A node which allows you to drive the position of elmenets via a particle system 
 
 
 ###Output
-  * **ps** (*ParticleSystem*) - Particle System
+  * **ps** *(ParticleSystem)* - Particle System
 
 
 ##Debug Breakpoint
@@ -47,10 +47,10 @@ A node which allows you to drive the position of elmenets via a particle system 
 Halts execution until user clicks button.
 
 ###Inputs
-  * **** (*object*) - Object to inspect
+  * **** *(object)* - Object to inspect
 
 ###Output
-  * **** (*object*) - Object inspected
+  * **** *(object)* - Object inspected
 
 
 ##Dynamic Relaxation Step
@@ -58,10 +58,10 @@ Halts execution until user clicks button.
 Performs a step in the dynamic relaxation simulation for a particle system.
 
 ###Inputs
-  * **ps** (*ParticleSystem*) - Particle System to simulate
+  * **ps** *(ParticleSystem)* - Particle System to simulate
 
 ###Output
-  * **** (*bool*) - Success?
+  * **** *(bool)* - Success?
 
 
 ##Evaluate Normal
@@ -71,7 +71,7 @@ Evaluate a point on a face to find the normal.
 
 
 ###Output
-  * **XYZ** (*string*) - The normal.
+  * **XYZ** *(string)* - The normal.
 
 
 ##Evaluate XYZ
@@ -81,7 +81,7 @@ Evaluate a point on a face to find the XYZ location.
 
 
 ###Output
-  * **XYZ** (*string*) - The location.
+  * **XYZ** *(string)* - The location.
 
 
 ##Execution Interval
@@ -89,10 +89,10 @@ Evaluate a point on a face to find the XYZ location.
 Forces an Execution after every interval
 
 ###Inputs
-  * **ms** (*double*) - Delay in milliseconds
+  * **ms** *(double)* - Delay in milliseconds
 
 ###Output
-  * **** (*bool*) - Success?
+  * **** *(bool)* - Success?
 
 
 ##Identity
@@ -100,10 +100,10 @@ Forces an Execution after every interval
 Identity function
 
 ###Inputs
-  * **x** (*bool*) - in
+  * **x** *(bool)* - in
 
 ###Output
-  * **x** (*object*) - out
+  * **x** *(object)* - out
 
 
 ##Join Strings
@@ -111,10 +111,10 @@ Identity function
 Joins the given list of strings around the given delimiter.
 
 ###Inputs
-  * **del** (*string*) - Delimier
+  * **del** *(string)* - Delimier
 
 ###Output
-  * **str** (*string*) - Joined string
+  * **str** *(string)* - Joined string
 
 
 ##Number -> String
@@ -122,10 +122,10 @@ Joins the given list of strings around the given delimiter.
 Converts a number to a string
 
 ###Inputs
-  * **n** (*double*) - A number
+  * **n** *(double)* - A number
 
 ###Output
-  * **s** (*string*) - A string
+  * **s** *(string)* - A string
 
 
 ##Pause
@@ -133,10 +133,10 @@ Converts a number to a string
 Pauses execution for a given amount of time.
 
 ###Inputs
-  * **ms** (*double*) - Delay in milliseconds
+  * **ms** *(double)* - Delay in milliseconds
 
 ###Output
-  * **** (*bool*) - Success
+  * **** *(bool)* - Success
 
 
 ##Perform All
@@ -146,7 +146,7 @@ Executes expressions in a sequence
 
 
 ###Output
-  * **last** (*object*) - Result of final expression
+  * **last** *(object)* - Result of final expression
 
 
 ##Python Script
@@ -154,10 +154,10 @@ Executes expressions in a sequence
 Runs an embedded IronPython script
 
 ###Inputs
-  * **IN** (*object*) - Input
+  * **IN** *(object)* - Input
 
 ###Output
-  * **OUT** (*object*) - Result of the python script
+  * **OUT** *(object)* - Result of the python script
 
 
 ##Python Script From String
@@ -165,11 +165,11 @@ Runs an embedded IronPython script
 Runs a IronPython script from a string
 
 ###Inputs
-  * **script** (*string*) - Script to run
-  * **IN** (*object*) - Input
+  * **script** *(string)* - Script to run
+  * **IN** *(object)* - Input
 
 ###Output
-  * **OUT** (*object*) - Result of the python script
+  * **OUT** *(object)* - Result of the python script
 
 
 ##Read File
@@ -177,10 +177,10 @@ Runs a IronPython script from a string
 Reads data from a file.
 
 ###Inputs
-  * **path** (*string*) - Path to the file
+  * **path** *(string)* - Path to the file
 
 ###Output
-  * **contents** (*string*) - File contents
+  * **contents** *(string)* - File contents
 
 
 ##Reset File Watcher
@@ -190,7 +190,7 @@ Resets state of FileWatcher so that it watches again.
 
 
 ###Output
-  * **fw** (*FileWatcher*) - Updated watcher.
+  * **fw** *(FileWatcher)* - Updated watcher.
 
 
 ##Split String
@@ -198,8 +198,8 @@ Resets state of FileWatcher so that it watches again.
 Splits given string around given delimiter into a list of sub strings.
 
 ###Inputs
-  * **str** (*string*) - String to split
-  * **del** (*string*) - Delimiter
+  * **str** *(string)* - String to split
+  * **del** *(string)* - Delimiter
 
 ###Output
   * None
@@ -210,10 +210,10 @@ Splits given string around given delimiter into a list of sub strings.
 Converts a string to a number
 
 ###Inputs
-  * **s** (*string*) - A string
+  * **s** *(string)* - A string
 
 ###Output
-  * **n** (*double*) - A number
+  * **n** *(double)* - A number
 
 
 ##String Case
@@ -221,10 +221,10 @@ Converts a string to a number
 Converts a string to uppercase or lowercase
 
 ###Inputs
-  * **str** (*string*) - String to convert
+  * **str** *(string)* - String to convert
 
 ###Output
-  * **s** (*string*) - Converted string
+  * **s** *(string)* - Converted string
 
 
 ##Substring
@@ -232,12 +232,12 @@ Converts a string to uppercase or lowercase
 Gets a substring of a given string
 
 ###Inputs
-  * **str** (*string*) - String to take substring from
-  * **start** (*double*) - Starting index of substring
-  * **length** (*double*) - Length of substring
+  * **str** *(string)* - String to take substring from
+  * **start** *(double)* - Starting index of substring
+  * **length** *(double)* - Length of substring
 
 ###Output
-  * **sub** (*string*) - Substring
+  * **sub** *(string)* - Substring
 
 
 ##Timer
@@ -245,10 +245,10 @@ Gets a substring of a given string
 A node which represents a stopwatch.
 
 ###Inputs
-  * **i/o** (*dynBool*) - Turn the timer on or off
+  * **i/o** *(dynBool)* - Turn the timer on or off
 
 ###Output
-  * **tim** (*int*) - The timer, counting in milliseconds.
+  * **tim** *(int)* - The timer, counting in milliseconds.
 
 
 ##Wait for Change
@@ -258,7 +258,7 @@ Waits for the specified watched file to change.
 
 
 ###Output
-  * **changed?** (*bool*) - True: File was changed. False: Timed out.
+  * **changed?** *(bool)* - True: File was changed. False: Timed out.
 
 
 ##Watch
@@ -268,7 +268,7 @@ Visualize the output of node.
 
 
 ###Output
-  * **** (*string*) - Watch contents.
+  * **** *(string)* - Watch contents.
 
 
 ##Watch File
@@ -278,7 +278,7 @@ Creates a FileWatcher for watching changes in a file.
 
 
 ###Output
-  * **fw** (*FileWatcher*) - Instance of a FileWatcher.
+  * **fw** *(FileWatcher)* - Instance of a FileWatcher.
 
 
 ##Watched File Changed?
@@ -288,7 +288,7 @@ Checks if the file watched by the given FileWatcher has changed.
 
 
 ###Output
-  * **changed?** (*bool*) - Whether or not the file has been changed.
+  * **changed?** *(bool)* - Whether or not the file has been changed.
 
 
 ##Web Request
@@ -306,10 +306,10 @@ Fetches data from the web using a URL.
 Writes a list of lists into a file using a comma-separated values format. Outer list represents rows, inner lists represent column.
 
 ###Inputs
-  * **path** (*string*) - Filename to write to
+  * **path** *(string)* - Filename to write to
 
 ###Output
-  * **success?** (*bool*) - Whether or not the file writing was successful
+  * **success?** *(bool)* - Whether or not the file writing was successful
 
 
 ##Write File
@@ -317,8 +317,8 @@ Writes a list of lists into a file using a comma-separated values format. Outer 
 Writes the given string to the given file. Creates the file if it doesn't exist.
 
 ###Inputs
-  * **path** (*string*) - Path to the file
-  * **text** (*string*) - Text to be written
+  * **path** *(string)* - Path to the file
+  * **text** *(string)* - Text to be written
 
 ###Output
-  * **success?** (*bool*) - Whether or not the operation was successful.
+  * **success?** *(bool)* - Whether or not the operation was successful.

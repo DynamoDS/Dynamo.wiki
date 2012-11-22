@@ -3,8 +3,8 @@
 Compares two numbers.
 
 ###Inputs
-  * **a** (*double*) - operand
-  * **b** (*double*) - operand
+  * **a** *(double)* - operand
+  * **b** *(double)* - operand
 
 ###Output
-  * **a∧b** (*double*) - result
+  * **a∧b** *(double)* - result

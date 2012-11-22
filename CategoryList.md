@@ -3,11 +3,11 @@
 Appends two list
 
 ###Inputs
-  * **listA** (*object*) - First list
-  * **listB** (*object*) - Second list
+  * **listA** *(object)* - First list
+  * **listB** *(object)* - Second list
 
 ###Output
-  * **A+B** (*object*) - A appended onto B
+  * **A+B** *(object)* - A appended onto B
 
 
 ##Cartesian Product
@@ -15,12 +15,12 @@ Appends two list
 Applies a combinator to each pair in the cartesian product of two sequences
 
 ###Inputs
-  * **comb** (*object*) - Combinator
-  * **list1** (*object*) - First list
-  * **list2** (*object*) - Second list
+  * **comb** *(object)* - Combinator
+  * **list1** *(object)* - First list
+  * **list2** *(object)* - Second list
 
 ###Output
-  * **combined** (*object*) - Combined lists
+  * **combined** *(object)* - Combined lists
 
 
 ##Combine
@@ -28,12 +28,12 @@ Applies a combinator to each pair in the cartesian product of two sequences
 Applies a combinator to each element in two sequences
 
 ###Inputs
-  * **comb** (*object*) - Combinator
-  * **list1** (*object*) - First list
-  * **list2** (*object*) - Second list
+  * **comb** *(object)* - Combinator
+  * **list1** *(object)* - First list
+  * **list2** *(object)* - Second list
 
 ###Output
-  * **combined** (*object*) - Combined lists
+  * **combined** *(object)* - Combined lists
 
 
 ##Cons
@@ -41,11 +41,11 @@ Applies a combinator to each element in two sequences
 Creates a pair
 
 ###Inputs
-  * **first** (*object*) - The new Head of the list
-  * **rest** (*object*) - The new Tail of the list
+  * **first** *(object)* - The new Head of the list
+  * **rest** *(object)* - The new Tail of the list
 
 ###Output
-  * **list** (*object*) - Result List
+  * **list** *(object)* - Result List
 
 
 ##Count
@@ -53,10 +53,10 @@ Creates a pair
 Gets the length of a list
 
 ###Inputs
-  * **list** (*object*) - A list
+  * **list** *(object)* - A list
 
 ###Output
-  * **length** (*object*) - Length of the list
+  * **length** *(object)* - Length of the list
 
 
 ##Drop
@@ -64,11 +64,11 @@ Gets the length of a list
 Drops elements from a list
 
 ###Inputs
-  * **amt** (*object*) - Amount of elements to drop
-  * **list** (*object*) - The list to drop elements from
+  * **amt** *(object)* - Amount of elements to drop
+  * **list** *(object)* - The list to drop elements from
 
 ###Output
-  * **elements** (*object*) - List of remaining elements
+  * **elements** *(object)* - List of remaining elements
 
 
 ##Empty
@@ -78,7 +78,7 @@ An empty list
 
 
 ###Output
-  * **empty** (*object*) - An empty list
+  * **empty** *(object)* - An empty list
 
 
 ##Filter
@@ -86,11 +86,11 @@ An empty list
 Filters a sequence by a given predicate
 
 ###Inputs
-  * **p(x)** (*object*) - Predicate
-  * **seq** (*object*) - Sequence to filter
+  * **p(x)** *(object)* - Predicate
+  * **seq** *(object)* - Sequence to filter
 
 ###Output
-  * **filtered** (*object*) - Filtered Sequence
+  * **filtered** *(object)* - Filtered Sequence
 
 
 ##First
@@ -98,10 +98,10 @@ Filters a sequence by a given predicate
 Gets the first element of a list
 
 ###Inputs
-  * **list** (*object*) - A list
+  * **list** *(object)* - A list
 
 ###Output
-  * **first** (*object*) - First element in the list
+  * **first** *(object)* - First element in the list
 
 
 ##Get
@@ -109,11 +109,11 @@ Gets the first element of a list
 Gets an element from a list at a specified index.
 
 ###Inputs
-  * **index** (*object*) - Index of the element to extract
-  * **list** (*object*) - The list to extract elements from
+  * **index** *(object)* - Index of the element to extract
+  * **list** *(object)* - The list to extract elements from
 
 ###Output
-  * **element** (*object*) - Extracted element
+  * **element** *(object)* - Extracted element
 
 
 ##Is Empty?
@@ -121,10 +121,10 @@ Gets an element from a list at a specified index.
 Checks to see if the given list is empty.
 
 ###Inputs
-  * **list** (*object*) - A list
+  * **list** *(object)* - A list
 
 ###Output
-  * **empty?** (*bool*) - Is the given list empty?
+  * **empty?** *(bool)* - Is the given list empty?
 
 
 ##List
@@ -134,7 +134,7 @@ Makes a new list out of the given inputs
 
 
 ###Output
-  * **list** (*object*) - A list
+  * **list** *(object)* - A list
 
 
 ##Map
@@ -142,10 +142,10 @@ Makes a new list out of the given inputs
 Maps a sequence
 
 ###Inputs
-  * **f(x)** (*object*) - The procedure used to map elements
+  * **f(x)** *(object)* - The procedure used to map elements
 
 ###Output
-  * **mapped** (*object*) - Mapped sequence
+  * **mapped** *(object)* - Mapped sequence
 
 
 ##Number Sequence
@@ -153,12 +153,12 @@ Maps a sequence
 Creates a sequence of numbers
 
 ###Inputs
-  * **start** (*double*) - Number to start the sequence at
-  * **end** (*double*) - Number to end the sequence at
-  * **step** (*double*) - Space between numbers
+  * **start** *(double)* - Number to start the sequence at
+  * **end** *(double)* - Number to end the sequence at
+  * **step** *(double)* - Space between numbers
 
 ###Output
-  * **seq** (*object*) - New sequence
+  * **seq** *(object)* - New sequence
 
 
 ##Reduce
@@ -166,12 +166,12 @@ Creates a sequence of numbers
 Reduces a sequence.
 
 ###Inputs
-  * **f(x, a)** (*object*) - Reductor Funtion
-  * **a** (*object*) - Seed
-  * **seq** (*object*) - Sequence
+  * **f(x, a)** *(object)* - Reductor Funtion
+  * **a** *(object)* - Seed
+  * **seq** *(object)* - Sequence
 
 ###Output
-  * **out** (*object*) - Result
+  * **out** *(object)* - Result
 
 
 ##Rest
@@ -179,10 +179,10 @@ Reduces a sequence.
 Gets the list with the first element removed.
 
 ###Inputs
-  * **list** (*object*) - A list
+  * **list** *(object)* - A list
 
 ###Output
-  * **rest** (*object*) - List without the first element.
+  * **rest** *(object)* - List without the first element.
 
 
 ##Reverse
@@ -190,10 +190,10 @@ Gets the list with the first element removed.
 Reverses a list
 
 ###Inputs
-  * **list** (*object*) - List to sort
+  * **list** *(object)* - List to sort
 
 ###Output
-  * **rev** (*object*) - Reversed list
+  * **rev** *(object)* - Reversed list
 
 
 ##Sort
@@ -201,10 +201,10 @@ Reverses a list
 Returns a sorted list of numbers or strings.
 
 ###Inputs
-  * **list** (*object*) - List of numbers or strings to sort
+  * **list** *(object)* - List of numbers or strings to sort
 
 ###Output
-  * **sorted** (*object*) - Sorted list
+  * **sorted** *(object)* - Sorted list
 
 
 ##Sort-By
@@ -212,11 +212,11 @@ Returns a sorted list of numbers or strings.
 Returns a sorted list, using the given key mapper.
 
 ###Inputs
-  * **list** (*object*) - List to sort
-  * **c(x)** (*object*) - Key Mapper
+  * **list** *(object)* - List to sort
+  * **c(x)** *(object)* - Key Mapper
 
 ###Output
-  * **sorted** (*object*) - Sorted list
+  * **sorted** *(object)* - Sorted list
 
 
 ##Sort-With
@@ -224,11 +224,11 @@ Returns a sorted list, using the given key mapper.
 Returns a sorted list, using the given comparitor.
 
 ###Inputs
-  * **list** (*object*) - List to sort
-  * **c(x, y)** (*object*) - Comparitor
+  * **list** *(object)* - List to sort
+  * **c(x, y)** *(object)* - Comparitor
 
 ###Output
-  * **sorted** (*object*) - Sorted list
+  * **sorted** *(object)* - Sorted list
 
 
 ##Take
@@ -236,8 +236,8 @@ Returns a sorted list, using the given comparitor.
 Takes elements from a list
 
 ###Inputs
-  * **amt** (*object*) - Amount of elements to extract
-  * **list** (*object*) - The list to extract elements from
+  * **amt** *(object)* - Amount of elements to extract
+  * **list** *(object)* - The list to extract elements from
 
 ###Output
-  * **elements** (*object*) - List of extraced elements
+  * **elements** *(object)* - List of extraced elements

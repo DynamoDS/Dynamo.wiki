@@ -5,7 +5,7 @@ Select an analysis result object from the document.
 
 
 ###Output
-  * **ar** (*Element*) - Analysis Results referenced by this operation.
+  * **ar** *(Element)* - Analysis Results referenced by this operation.
 
 
 ##Curve By Points
@@ -13,10 +13,10 @@ Select an analysis result object from the document.
 doc.FamilyCreate.NewCurveByPoints
 
 ###Inputs
-  * **refPts** (*object*) - List of reference points
+  * **refPts** *(object)* - List of reference points
 
 ###Output
-  * **curve** (*object*) - Curve from ref points
+  * **curve** *(object)* - Curve from ref points
 
 
 ##Curve Element Reference
@@ -24,10 +24,10 @@ doc.FamilyCreate.NewCurveByPoints
 Takes in a Model Curve or Geometry Curve, returns a Curve References
 
 ###Inputs
-  * **curve** (*object*) - Model Curve Element
+  * **curve** *(object)* - Model Curve Element
 
 ###Output
-  * **curveRef** (*object*) - Curve Reference
+  * **curveRef** *(object)* - Curve Reference
 
 
 ##Curves from Family
@@ -35,10 +35,10 @@ Takes in a Model Curve or Geometry Curve, returns a Curve References
 An element which allows you to extract curves from family instances.
 
 ###Inputs
-  * **fi** (*object*) - family instance
+  * **fi** *(object)* - family instance
 
 ###Output
-  * **curves** (*Curve*) - Curves extracted by this operation.
+  * **curves** *(Curve)* - Curves extracted by this operation.
 
 
 ##Divided Path
@@ -46,12 +46,12 @@ An element which allows you to extract curves from family instances.
 Divides curves or edges and makes a DividedPath.
 
 ###Inputs
-  * **refs** (*CurveElement*) - Ref
-  * **count** (*double*) - Number
-  * **x0** (*double*) - Starting Coordinate
+  * **refs** *(CurveElement)* - Ref
+  * **count** *(double)* - Number
+  * **x0** *(double)* - Starting Coordinate
 
 ###Output
-  * **dc ** (*DividedPath*) - the divided path element
+  * **dc ** *(DividedPath)* - the divided path element
 
 
 ##Divided Surface
@@ -59,11 +59,11 @@ Divides curves or edges and makes a DividedPath.
 An element which divides surfaces into patterns and faces
 
 ###Inputs
-  * **face** (*Reference*) - Ref
-  * **V** (*double*) - Spacing on face in U direction
+  * **face** *(Reference)* - Ref
+  * **V** *(double)* - Spacing on face in U direction
 
 ###Output
-  * **ds ** (*DividedPath*) - the divided surface element
+  * **ds ** *(DividedPath)* - the divided surface element
 
 
 ##Domain
@@ -71,10 +71,10 @@ An element which divides surfaces into patterns and faces
 An element which returns the domain for a surface.
 
 ###Inputs
-  * **face** (*double*) - Face
+  * **face** *(double)* - Face
 
 ###Output
-  * **dom** (*UV*) - Domain
+  * **dom** *(UV)* - Domain
 
 
 ##Element ID
@@ -82,10 +82,10 @@ An element which returns the domain for a surface.
 Returns the ID of the given Element.
 
 ###Inputs
-  * **e** (*Element*) - A Revit Element
+  * **e** *(Element)* - A Revit Element
 
 ###Output
-  * **id** (*double*) - Element ID
+  * **id** *(double)* - Element ID
 
 
 ##Extract Solar Radiation Value
@@ -93,10 +93,10 @@ Returns the ID of the given Element.
 Extracts and computs the average solar radiation value based on a CSV file.
 
 ###Inputs
-  * **raw** (*string*) - The solar radiation data file
+  * **raw** *(string)* - The solar radiation data file
 
 ###Output
-  * **data** (*double*) - The solar radiation computed data
+  * **data** *(double)* - The solar radiation computed data
 
 
 ##Family Instance By Level Creator
@@ -104,10 +104,10 @@ Extracts and computs the average solar radiation value based on a CSV file.
 An element which allows you to create family instances.
 
 ###Inputs
-  * **xyz** (*object*) - xyz
+  * **xyz** *(object)* - xyz
 
 ###Output
-  * **fi** (*FamilyInstance*) - Family instances created by this operation.
+  * **fi** *(FamilyInstance)* - Family instances created by this operation.
 
 
 ##Family Instance Creator
@@ -115,10 +115,10 @@ An element which allows you to create family instances.
 Creates family instances at a given XYZ location.
 
 ###Inputs
-  * **xyz** (*object*) - xyz
+  * **xyz** *(object)* - xyz
 
 ###Output
-  * **fi** (*FamilyInstance*) - Family instances created by this operation.
+  * **fi** *(FamilyInstance)* - Family instances created by this operation.
 
 
 ##Family Instance Parameter Evaluation
@@ -138,7 +138,7 @@ Select a family instance from the document.
 
 
 ###Output
-  * **XYZ** (*XYZ*) - XYZ
+  * **XYZ** *(XYZ)* - XYZ
 
 
 ##Family Parameter Selector
@@ -146,10 +146,10 @@ Select a family instance from the document.
 Given a Family Instance or Symbol, allows the user to select a paramter as a string.
 
 ###Inputs
-  * **f** (*Element*) - Family Symbol or Instance
+  * **f** *(Element)* - Family Symbol or Instance
 
 ###Output
-  * **** (*string*) - Parameter Name
+  * **** *(string)* - Parameter Name
 
 
 ##Family Type Selector
@@ -159,7 +159,7 @@ Select a Family Type from a drop down list.
 
 
 ###Output
-  * **** (*FamilySymbol*) - Family type
+  * **** *(FamilySymbol)* - Family type
 
 
 ##Get Instance Parameter
@@ -169,7 +169,7 @@ Fetches the value of a parameter of a Family Instance.
 
 
 ###Output
-  * **val** (*object*) - Parameter value.
+  * **val** *(object)* - Parameter value.
 
 
 ##Get Type Parameter
@@ -179,7 +179,7 @@ Fetches the value of a parameter of a Family Type.
 
 
 ###Output
-  * **val** (*object*) - Parameter value.
+  * **val** *(object)* - Parameter value.
 
 
 ##Instance Parameter Mapper
@@ -199,7 +199,7 @@ Creates a level datum.
 
 
 ###Output
-  * **l** (*Level*) - Level
+  * **l** *(Level)* - Level
 
 
 ##Line
@@ -207,11 +207,11 @@ Creates a level datum.
 Creates a geometric line.
 
 ###Inputs
-  * **start** (*XYZ*) - Start XYZ
-  * **end** (*XYZ*) - End XYZ
+  * **start** *(XYZ)* - Start XYZ
+  * **end** *(XYZ)* - End XYZ
 
 ###Output
-  * **line** (*Line*) - Line
+  * **line** *(Line)* - Line
 
 
 ##Line Vector 
@@ -221,7 +221,7 @@ Creates a line in the direction of an XYZ normal.
 
 
 ###Output
-  * **C** (*CurveElement*) - Curve
+  * **C** *(CurveElement)* - Curve
 
 
 ##Loft Form
@@ -229,11 +229,11 @@ Creates a line in the direction of an XYZ normal.
 Creates a new loft form <doc.FamilyCreate.NewLoftForm>
 
 ###Inputs
-  * **refListList** (*object*) - ReferenceArrayArray
-  * **surface?** (*object*) - Create a single surface or an extrusion if one loop
+  * **refListList** *(object)* - ReferenceArrayArray
+  * **surface?** *(object)* - Create a single surface or an extrusion if one loop
 
 ###Output
-  * **form** (*object*) - Loft Form
+  * **form** *(object)* - Loft Form
 
 
 ##Model Curve
@@ -243,7 +243,7 @@ Creates a model curve.
 
 
 ###Output
-  * **mc** (*ModelCurve*) - Model Curve
+  * **mc** *(ModelCurve)* - Model Curve
 
 
 ##Planar Nurb Spline
@@ -251,10 +251,10 @@ Creates a model curve.
 Node to create a planar model curve.
 
 ###Inputs
-  * **pts** (*object*) - The points from which to create the nurbes curve
+  * **pts** *(object)* - The points from which to create the nurbes curve
 
 ###Output
-  * **cv** (*ModelNurbSpline*) - The nurbs spline model curve created by this operation.
+  * **cv** *(ModelNurbSpline)* - The nurbs spline model curve created by this operation.
 
 
 ##Plane
@@ -264,7 +264,7 @@ Creates a geometric plane.
 
 
 ###Output
-  * **P** (*Plane*) - Plane
+  * **P** *(Plane)* - Plane
 
 
 ##Plane from Reference Point
@@ -272,10 +272,10 @@ Creates a geometric plane.
 Extracts one of the primary Reference Planes from a Reference Point.
 
 ###Inputs
-  * **pt** (*object*) - The point to extract the plane from
+  * **pt** *(object)* - The point to extract the plane from
 
 ###Output
-  * **pl** (*Plane*) - Plane
+  * **pl** *(Plane)* - Plane
 
 
 ##Reference Point
@@ -285,7 +285,7 @@ Creates a reference point.
 
 
 ###Output
-  * **pt** (*ReferencePoint*) - The Reference Point(s) created from this operation.
+  * **pt** *(ReferencePoint)* - The Reference Point(s) created from this operation.
 
 
 ##Reference Point By Normal
@@ -293,12 +293,12 @@ Creates a reference point.
 Creates an element which owns a reference point which is projected from a point by normal and distance.
 
 ###Inputs
-  * **pt** (*object*) - The point to reference
-  * **norm** (*object*) - The normal
-  * **d** (*object*) - The offset distance
+  * **pt** *(object)* - The point to reference
+  * **norm** *(object)* - The normal
+  * **d** *(object)* - The offset distance
 
 ###Output
-  * **pt** (*ReferencePoint*) - Point
+  * **pt** *(ReferencePoint)* - Point
 
 
 ##Reference Point Distance
@@ -308,7 +308,7 @@ Measures a distance between point(s).
 
 
 ###Output
-  * **dist** (*double*) - Distance between points.
+  * **dist** *(double)* - Distance between points.
 
 
 ##Reference Point On Edge
@@ -316,10 +316,10 @@ Measures a distance between point(s).
 Creates an element which owns a reference point on a selected edge.
 
 ###Inputs
-  * **curve** (*Element*) - ModelCurve
+  * **curve** *(Element)* - ModelCurve
 
 ###Output
-  * **pt** (*ReferencePoint*) - PointOnEdge
+  * **pt** *(ReferencePoint)* - PointOnEdge
 
 
 ##Reference Point On Face
@@ -327,10 +327,10 @@ Creates an element which owns a reference point on a selected edge.
 Creates an element which owns a reference point on a selected face.
 
 ###Inputs
-  * **face** (*Reference*) - ModelFace
+  * **face** *(Reference)* - ModelFace
 
 ###Output
-  * **pt** (*ReferencePoint*) - PointOnFace
+  * **pt** *(ReferencePoint)* - PointOnFace
 
 
 ##Set Instance Parameter
@@ -340,7 +340,7 @@ Modifies a parameter on a family instance.
 
 
 ###Output
-  * **fi** (*object*) - Modified family instance.
+  * **fi** *(object)* - Modified family instance.
 
 
 ##Set Type Parameter
@@ -350,7 +350,7 @@ Modifies a parameter on a family type.
 
 
 ###Output
-  * **ft** (*object*) - Modified family type.
+  * **ft** *(object)* - Modified family type.
 
 
 ##Sketch Plane
@@ -360,7 +360,7 @@ Creates a geometric sketch plane.
 
 
 ###Output
-  * **SP** (*dynSketchPlane*) - SketchPlane
+  * **SP** *(dynSketchPlane)* - SketchPlane
 
 
 ##Transaction
@@ -370,7 +370,7 @@ Executes Expression inside of a Revit API transaction
 
 
 ###Output
-  * **result** (*object*) - Result of the expression.
+  * **result** *(object)* - Result of the expression.
 
 
 ##UV
@@ -378,11 +378,11 @@ Executes Expression inside of a Revit API transaction
 Creates a UV from two double values.
 
 ###Inputs
-  * **U** (*double*) - U
-  * **V** (*double*) - V
+  * **U** *(double)* - U
+  * **V** *(double)* - V
 
 ###Output
-  * **uv** (*UV*) - UV
+  * **uv** *(UV)* - UV
 
 
 ##XYZ
@@ -390,12 +390,12 @@ Creates a UV from two double values.
 Creates an XYZ from three numbers.
 
 ###Inputs
-  * **X** (*double*) - X
-  * **Y** (*double*) - Y
-  * **Z** (*double*) - Z
+  * **X** *(double)* - X
+  * **Y** *(double)* - Y
+  * **Z** *(double)* - Z
 
 ###Output
-  * **xyz** (*XYZ*) - XYZ
+  * **xyz** *(XYZ)* - XYZ
 
 
 ##XYZ -> X
@@ -403,10 +403,10 @@ Creates an XYZ from three numbers.
 Fetches the X value of the given XYZ
 
 ###Inputs
-  * **xyz** (*XYZ*) - An XYZ
+  * **xyz** *(XYZ)* - An XYZ
 
 ###Output
-  * **X** (*double*) - X value of given XYZ
+  * **X** *(double)* - X value of given XYZ
 
 
 ##XYZ -> Y
@@ -414,10 +414,10 @@ Fetches the X value of the given XYZ
 Fetches the Y value of the given XYZ
 
 ###Inputs
-  * **xyz** (*XYZ*) - An XYZ
+  * **xyz** *(XYZ)* - An XYZ
 
 ###Output
-  * **Y** (*double*) - Y value of given XYZ
+  * **Y** *(double)* - Y value of given XYZ
 
 
 ##XYZ -> Z
@@ -425,10 +425,10 @@ Fetches the Y value of the given XYZ
 Fetches the Z value of the given XYZ
 
 ###Inputs
-  * **xyz** (*XYZ*) - An XYZ
+  * **xyz** *(XYZ)* - An XYZ
 
 ###Output
-  * **Z** (*double*) - Z value of given XYZ
+  * **Z** *(double)* - Z value of given XYZ
 
 
 ##XYZ Add
@@ -436,11 +436,11 @@ Fetches the Z value of the given XYZ
 Adds the components of two XYZs.
 
 ###Inputs
-  * **XYZa** (*XYZ*) - XYZ a
-  * **XYZb** (*XYZ*) - XYZ b
+  * **XYZa** *(XYZ)* - XYZ a
+  * **XYZb** *(XYZ)* - XYZ b
 
 ###Output
-  * **xyz** (*XYZ*) - XYZ
+  * **xyz** *(XYZ)* - XYZ
 
 
 ##XYZ Array Along Curve
@@ -448,12 +448,12 @@ Adds the components of two XYZs.
 Creates a list of XYZs along a curve.
 
 ###Inputs
-  * **curve** (*CurveElement*) - Curve
-  * **count** (*double*) - Number
-  * **x0** (*double*) - Starting Coordinate
+  * **curve** *(CurveElement)* - Curve
+  * **count** *(double)* - Number
+  * **x0** *(double)* - Starting Coordinate
 
 ###Output
-  * **XYZs** (*XYZ*) - List of XYZs in the array
+  * **XYZs** *(XYZ)* - List of XYZs in the array
 
 
 ##XYZ Grid
@@ -461,12 +461,12 @@ Creates a list of XYZs along a curve.
 Creates a grid of XYZs.
 
 ###Inputs
-  * **x0** (*double*) - Starting X Coordinate
-  * **y0** (*double*) - Starting Y Coordinate
-  * **z0** (*double*) - Starting Z Coordinate
+  * **x0** *(double)* - Starting X Coordinate
+  * **y0** *(double)* - Starting Y Coordinate
+  * **z0** *(double)* - Starting Z Coordinate
 
 ###Output
-  * **XYZs** (*XYZ*) - List of XYZs in the grid
+  * **XYZs** *(XYZ)* - List of XYZs in the grid
 
 
 ##XYZ Scale
@@ -474,7 +474,7 @@ Creates a grid of XYZs.
 Multiplies each component of an XYZ by a number.
 
 ###Inputs
-  * **XYZ** (*XYZ*) - XYZ
+  * **XYZ** *(XYZ)* - XYZ
 
 ###Output
-  * **xyz** (*XYZ*) - XYZ
+  * **xyz** *(XYZ)* - XYZ

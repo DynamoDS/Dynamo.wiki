@@ -55,4 +55,4 @@ A function variable
 
 
 ###Output
-  * **** (*object*) - Symbol
+  * **** *(object)* - Symbol

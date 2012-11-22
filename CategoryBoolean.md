@@ -3,12 +3,12 @@
 Conditional statement
 
 ###Inputs
-  * **test** (*bool*) - Test block
-  * **true** (*object*) - True block
-  * **false** (*object*) - False block
+  * **test** *(bool)* - Test block
+  * **true** *(object)* - True block
+  * **false** *(object)* - False block
 
 ###Output
-  * **result** (*object*) - Result
+  * **result** *(object)* - Result
 
 
 ##Not
@@ -16,10 +16,10 @@ Conditional statement
 Boolean NOT.
 
 ###Inputs
-  * **a** (*bool*) - operand
+  * **a** *(bool)* - operand
 
 ###Output
-  * **!a** (*bool*) - result
+  * **!a** *(bool)* - result
 
 
 ##Or
@@ -27,11 +27,11 @@ Boolean NOT.
 Boolean OR.
 
 ###Inputs
-  * **a** (*bool*) - operand
-  * **b** (*bool*) - operand
+  * **a** *(bool)* - operand
+  * **b** *(bool)* - operand
 
 ###Output
-  * **a∨b** (*bool*) - result
+  * **a∨b** *(bool)* - result
 
 
 ##Xor
@@ -39,8 +39,8 @@ Boolean OR.
 Boolean XOR.
 
 ###Inputs
-  * **a** (*bool*) - operand
-  * **b** (*bool*) - operand
+  * **a** *(bool)* - operand
+  * **b** *(bool)* - operand
 
 ###Output
-  * **a⊻b** (*bool*) - result
+  * **a⊻b** *(bool)* - result
