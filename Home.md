@@ -13,6 +13,15 @@
 
 ### Documentation
 
+* [Analysis Nodes](CategoryAnalysis)
+* [Boolean Nodes](CategoryBoolean)
+* [List Nodes](CategoryList)
+* [Logic Nodes](CategoryLogic)
+* [Miscellaneous Nodes](CategoryMiscellaneous)
+* [Measurement Nodes](CategoryMeasurement)
+* [Primitives Nodes](CategoryPrimitives)
+* [Revit Nodes](CategoryRevit)
+
 ### Sample Files
 
 ## How to Install (a relatively) Stable Version
