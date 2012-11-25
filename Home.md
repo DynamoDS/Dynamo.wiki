@@ -13,14 +13,14 @@
 
 ### Documentation
 
-* [Analysis Nodes](CategoryAnalysis)
-* [Boolean Nodes](CategoryBoolean)
-* [List Nodes](CategoryList)
-* [Logic Nodes](CategoryLogic)
-* [Miscellaneous Nodes](CategoryMiscellaneous)
-* [Measurement Nodes](CategoryMeasurement)
-* [Primitives Nodes](CategoryPrimitives)
-* [Revit Nodes](CategoryRevit)
+* [Analysis Nodes](wiki/CategoryAnalysis)
+* [Boolean Nodes](wiki/CategoryBoolean)
+* [List Nodes](wiki/CategoryList)
+* [Logic Nodes](wiki/CategoryLogic)
+* [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
+* [Measurement Nodes](wiki/CategoryMeasurement)
+* [Primitives Nodes](wiki/CategoryPrimitives)
+* [Revit Nodes](wiki/CategoryRevit)
 
 ### Sample Files
 
