@@ -11,7 +11,7 @@
 
 [Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
 
-### Documentation
+### Node Documentation
 
 * [Analysis Nodes](wiki/CategoryAnalysis)
 * [Boolean Nodes](wiki/CategoryBoolean)
