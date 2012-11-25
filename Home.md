@@ -19,7 +19,7 @@
 * [Logic Nodes](wiki/CategoryLogic)
 * [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
 * [Measurement Nodes](wiki/CategoryMeasurement)
-* [Primitives Nodes](wiki/CategoryPrimitives)
+* [Primitive Nodes](wiki/CategoryPrimitives)
 * [Revit Nodes](wiki/CategoryRevit)
 
 ### Sample Files
