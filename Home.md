@@ -29,3 +29,4 @@
 ### Vasari 2.5
 
 ## How to Live on the Edge and Build the Source
+### [Building with SharpDevelop](https://github.com/ikeough/Dynamo/wiki/Building-Dynamo-with-SharpDevelop)
