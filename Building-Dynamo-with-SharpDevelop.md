@@ -13,12 +13,9 @@
 7.Click Build again in the SharpDevelop, after copied those missed files to the directory. It should compile the code without error but still having some warnings, ignore those warnings)  
  
 8. Pick up those files in Dynamo\bin\Debug and those file in DynamoRevit\bin\Debug together into a folder named as Dynamo(My directory is C:\VasariWIP\Revit_2013\Dynamo). 
- 
-
 ![file list](http://api.ning.com/files/PAEnmAhjOZxuTYzNHSLPVQyyNzWHWkq6PX1aCK7xrI9gI2J2dxx0vuSBRM8fwYbx*NdVl9b5MMtViK8Rs7y8OSxDoauB2gdz/ListofFiles.JPG)
 
 9. Ensure the .addin file points to the directory of the Dynamo folder, you can find the .addin file in C:\ProgramData\Autodesk\REVIT\Addins\2013. The content of the .addin file should look like this:
- 
 ![addin](http://api.ning.com/files/PAEnmAhjOZwyCBy-iRGnSFAVtg7-gNeDQw-jtazLD1MZjz5iJpd1008HAdxrmAG9Wi8HFcI-X4BWxo*LsUXKo4jnDztg3Qjh/ContentinAddinfile.JPG)
 
 you can use NotePad to edit and change the file extension to .addin later on after save.
