@@ -6,9 +6,9 @@
 
 4.Copy these three files to Dynamo\bin\Debug: in \packages dir: helix3d, kinect and miconvexhull
  
-5. Ensure all the necessarily references are correct, e.g. RevitAPI.dll, RevitAPIUI.dll, IronPython.dll and Microsoft.Scripting.dll.
+5.Ensure all the necessarily references are correct, e.g. RevitAPI.dll, RevitAPIUI.dll, IronPython.dll and Microsoft.Scripting.dll.
 
-6. Build the solution in SharpDevelop. There might be error while the 1st build, read the error massage to see any file is missing. My message was some files couldn't be copied, so I manually copy those file to the directory mentioned in the error massage. (you can find those file in the Package Folder)
+6.Build the solution in SharpDevelop. There might be error while the 1st build, read the error massage to see any file is missing. My message was some files couldn't be copied, so I manually copy those file to the directory mentioned in the error massage. (you can find those file in the Package Folder)
 
 7.Click Build again in the SharpDevelop, after copied those missed files to the directory. It should compile the code without error but still having some warnings, ignore those warnings)
   
