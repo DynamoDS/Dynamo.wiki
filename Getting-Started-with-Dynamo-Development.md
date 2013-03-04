@@ -19,17 +19,14 @@ The _DragCanvas_ project contains a WPF component based on the Canvas class, whi
 _DynamoElements_ is the main Dynamo project, and is (probably) the one you will be spending most of your time in. _DynamoElements_ contains the entire Dynamo UI, all Node defintions, and the program logic.
 ####Notable Files:
 * dynBench.xaml/dynBench.xaml.cs - Contains the UI and logic behind it.
-* dynElement.xaml/dynElement.xaml.cs - Contains the UI and logic for Nodes.
-* dynBaseTypes - Contains most of the basic nodes.
+* dynNode.xaml/dynNode.xaml.cs - Contains the UI and logic for Nodes.
+* dynBaseTypes.cs - Contains most of the basic nodes.
 
 ###DynamoRevit
-_DynamoRevit_ contains the plugin code for Revit and Project Vasari. It is where the Ribbon button is setup and where initialization takes place for the UI and the Dynamic Model Updater.
-
-###DynamoTestTypes
-_DynamoTestTypes_ is supposed to serve as an example of a new node. However, it is not up to date and currently maintained, due to issues with loading external DLLs and using reflection to load new node definitions. You can safely ignore this project.
+_DynamoRevit_ contains the plugin code for Revit and Vasari. It is where the Ribbon button is setup and where initialization takes place for the UI and the Dynamic Model Updater.
 
 ###FScheme
-The _FScheme_ project serves as the foundation for running Dynamo scripts. It's what handles the order of execution and passing arguments to nodes as inputs. In reality, _FScheme_ is a programming language based on an existing language called _Scheme_. _FScheme_ is written in F# due to a close relationship with the language (both FSharp and FScheme are functional programming languages), and because F# has Tail Call Optimizations built into the compiler, which allows for the construction of recusive calls of unlimited depth without worrying about Stack Overflows.
+The _FScheme_ project serves as the foundation for running Dynamo scripts. It's what handles the order of execution and passing arguments to nodes as inputs. In reality, _FScheme_ is a programming language based on an existing language called _Scheme_. _FScheme_ is written in F# due to a close relationship with the language (both FSharp and FScheme are functional programming languages), and because F# has Tail Call Optimizations built into the compiler, which allows for the construction of recursive calls of unlimited depth without worrying about stack overflows.
 
 ###FSchemeInterop
 _FSchemeInterop_ contains wrappers which are used to quickly convert C# code to code blocks executable from _FScheme_. Odds are, you will be using some utility functions contained in this project when writing new nodes.
@@ -41,7 +38,7 @@ First thing's first: make sure that Dynamo is building properly _before_ you sta
 
 Assuming you're now building correctly, we're ready to write a node! Make a new file called *MyFirstNode.cs* in the _DynamoElements_ project (since that's where Nodes go).
 
-First, you want to tweak the auto-generated code. Your class *MyFirstNode* has to extend *dynElement* in order to be a Node. You will also want to add a few *using* statements:
+First, you'll want to tweak the auto-generated code. Your class *MyFirstNode* has to extend *dynNode* in order to be a Node. You will also want to add a few *using* statements:
 
 ```csharp
 using System;
@@ -50,11 +47,11 @@ using System.Linq;
 using System.Text;
 
 using Microsoft.FSharp.Collections;
-using Expression = Dynamo.FScheme.Expression;
+using Value = Dynamo.FScheme.Value;
 
 namespace Dynamo.Elements
 {
-   class MyFirstNode : dynElement
+   class MyFirstNode : dynNode
    {
    }
 }
@@ -66,14 +63,14 @@ The two extra *using* statements are necessary for proper code-style in the Dyna
 
 In this example, we will be creating a node that takes the maximum of two given numbers. So this node will take in two numbers as inputs, and return one number as a result. In Dynamo, it's not necessary for any node to take in input, but ALL nodes must have one and only one output.
 
-First, we need to add some Attributes to the class defintion:
+First, we need to add some Attributes to the class definition:
 
 ```csharp
 [ElementName("Max")]
 [ElementCategory(BuiltinElementCategories.MATH)]
 [ElementDescription("Returns the maximum of two given numbers.")]
 [RequiresTransaction(false)]
-class MyFirstNode : dynElement
+class MyFirstNode : dynNode
 {
 }
 ```
@@ -111,10 +108,10 @@ Finally, ```base.RegisterInputsAndOutputs();``` tells the UI to update it's layo
 
 The Node's logic is the code that will be called when the node is ready to be evaluated. You will have access to the inputs given to the node, and can use them to calculate the desired output.
 
-The logic is contained in an overridden method inherited from *dynElement* called *Evaluate*. Add the following to your node definition underneath the constructor:
+The logic is contained in an overridden method inherited from *dynNode* called *Evaluate*. Add the following to your node definition underneath the constructor:
 
 ```csharp
-public override Expression Evaluate(FSharpList<Expression> args)
+public override Value Evaluate(FSharpList<Value> args)
 {
    //logic goes here
 }
@@ -122,36 +119,36 @@ public override Expression Evaluate(FSharpList<Expression> args)
 
 From the method signature, you can see that the logic takes in a List of Expression objects, and returns an Expression object. 
 
-####About Expressions
+####About Values
 
-In Dynamo, all arguments and return values are objects of type *Expression*. An Expression is a container that is used to differentiate between datatypes under the hood in Dynamo's _FScheme_ internals. Expressions come in a few flavors, here are the ones you need to know about:
-* Expression.Number
-* Expression.String
-* Expression.List
-* Expression.Container - Contains any other object.
+In Dynamo, all arguments and return values are objects of type *Value*. A Value is a container that is used to differentiate between datatypes under the hood in Dynamo's _FScheme_ internals. Values come in a few flavors, here are the ones you need to know about:
+* Value.Number
+* Value.String
+* Value.List
+* Value.Container - Contains any other object.
 
-To access the contents of an Expression, you must first cast the Expression to the appropriate Expression type, and then get it's contents by using the *Item* field.
+To access the contents of an Value, you must first cast the Value to the appropriate Value type, and then get it's contents by using the *Item* field.
 
-For example, if I want to get a number or a string out of an expression:
-
-```csharp
-double a = ((Expression.Number)numberExpression).Item;
-string s = ((Expression.String)stringExpression).Item;
-```
-
-Objects work a little differently: *Item* for Expression.Container will return an *object*, so that must be cast to the specific type you want.
+For example, if I want to get a number or a string out of a Value:
 
 ```csharp
-XYZ location = (XYZ)((Expression.Container)objExpression).Item;
+double a = ((Value.Number)numberValue).Item;
+string s = ((Value.String)stringValue).Item;
 ```
 
-Lists require a bit more explanation. *Item* for Expression.List will return a FSharpList<Expression>. Each element in the list is another expression, which then must be converted using the same rules as above.
+Objects work a little differently: *Item* for Value.Container will return an *object*, so that must be cast to the specific type you want.
+
+```csharp
+XYZ location = (XYZ)((Value.Container)objValue).Item;
+```
+
+Lists require a bit more explanation. *Item* for Value.List will return a FSharpList<Value>. Each element in the list is another expression, which then must be converted using the same rules as above.
 
 ```csharp
 //A quick way to convert a list using LINQ
-var xyzSequence = ((Expression.List)listExpr).Item.Select(
+var xyzSequence = ((Value.List)listValue).Item.Select(
    xyzExpr =>
-      (XYZ)((Expression.Container)xyzExpr).Item
+      (XYZ)((Value.Container)xyzValue).Item
 );
 foreach (XYZ loc in xyzSequence)
 {
@@ -159,20 +156,20 @@ foreach (XYZ loc in xyzSequence)
 }
 ```
 
-#####How do I know what the type of an Expression is?
+#####How do I know what the type of a Value is?
 
-In the Evaluate method, any Exceptions that are thrown are automatically caught by Dynamo and notified to the user. So it's usually common practice to simply cast to what you need and assume it works. Any failures will be announced to the user, and that means they haven't followed the input requirements for your node and will have to adjust their inputs.
+In the Evaluate method, any exceptions that are thrown are automatically caught by Dynamo and notified to the user. So it's usually common practice to simply cast to what you need and assume it works. Any failures will be announced to the user, and that means they haven't followed the input requirements for your node and will have to adjust their inputs.
 
-However, there are situations where you may be expecting inputs of one type or another. In this case, you can use the *Expression.Is[Type]* fields. For example:
+However, there are situations where you may be expecting inputs of one type or another. In this case, you can use the *Value.Is[Type]* fields. For example:
 
 ```csharp
-if (expr.IsNumber)
+if (value.IsNumber)
 {
-   //Treat expr as a number
+   //Treat value as a number
 }
-else if (expr.IsString)
+else if (value.IsString)
 {
-   //Treat expr as a string
+   //Treat value as a string
 }
 //...
 ```
@@ -182,11 +179,11 @@ else if (expr.IsString)
 We first have to get our desired inputs from the argument list, like so:
 
 ```csharp
-double a = ((Expression.Number)args[0]).Item;
-double b = ((Expression.Number)args[1]).Item;
+double a = ((Value.Number)args[0]).Item;
+double b = ((Value.Number)args[1]).Item;
 ```
 
-Since we are expecting two inputs, bother numbers, we simply fetch the first two elements from the input list (args), cast them to Expression.Number, and then pull the number using .Item.
+Since we are expecting two inputs, bother numbers, we simply fetch the first two elements from the input list (args), cast them to Value.Number, and then pull the number using .Item.
 
 ####Generate the output
 
@@ -196,13 +193,13 @@ Now that we have the numbers, we can calculate the max:
 double result = Math.Max(a, b);
 ```
 
-And finally, we return the result in a new Expression.Number:
+And finally, we return the result in a new Value.Number:
 
 ```csharp
-return Expression.NewNumber(result);
+return Value.NewNumber(result);
 ```
 
-Note that we don't use the *new* keyword to construct a new Expression. All Expressions are constructed using the *Expression.New[Type]* factory methods.
+Note that we don't use the *new* keyword to construct a new Expression. All Expressions are constructed using the *Value.New[Type]* factory methods.
 
 ###And we're done
 
@@ -215,7 +212,7 @@ using System.Linq;
 using System.Text;
 
 using Microsoft.FSharp.Collections;
-using Expression = Dynamo.FScheme.Expression;
+using Value = Dynamo.FScheme.Value;
 
 namespace Dynamo.Elements
 {
@@ -235,14 +232,14 @@ namespace Dynamo.Elements
       }
    }
    
-   public override Expression Evaluate(FSharpList<Expression> args)
+   public override Value Evaluate(FSharpList<Value> args)
    {
-      double a = ((Expression.Number)args[0]).Item;
-      double b = ((Expression.Number)args[1]).Item;
+      double a = ((Value.Number)args[0]).Item;
+      double b = ((Value.Number)args[1]).Item;
   
       double result = Math.Max(a, b);
       
-      return Expression.NewNumber(result);
+      return Value.NewNumber(result);
    }
 }
 ```
@@ -260,9 +257,9 @@ Here is how one might design it naively:
 [ElementCategory(BuiltinElementCategories.REVIT)]
 [ElementDescription("An element which creates a reference point.")]
 [RequiresTransaction(true)]
-public class MyReferencePoint : dynElement
+public class MyReferencePoint : dynNode
 {
-   public dynReferencePointByXYZ()
+   public MyReferencePoint()
    {
       InPortData.Add(new PortData("xyz", "The point(s) from which to create reference points.", typeof(XYZ)));
       OutPortData = new PortData("pt", "The Reference Point(s) created from this operation.", typeof(ReferencePoint));
@@ -270,11 +267,11 @@ public class MyReferencePoint : dynElement
       base.RegisterInputsAndOutputs();
    }
 
-   public override Expression Evaluate(FSharpList<Expression> args)
+   public override Value Evaluate(FSharpList<Value> args)
    {
-      XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
+      XYZ loc = (XYZ)((Value.Container)args[0]).Item;
       
-      return Expression.NewContainer(
+      return Value.NewContainer(
          this.UIDocument.Document.FamilyCreate.NewReferencePoint(loc)
       );
    }
@@ -292,9 +289,9 @@ All nodes inherit a special list from *dynElement* called *Elements*. When an El
 Using Elements, we re-write the Evaluate method to look like this:
 
 ```csharp
-public override Expression Evaluate(FSharpList<Expression> args)
+public override Value Evaluate(FSharpList<Value> args)
 {
-    XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
+    XYZ loc = (XYZ)((Value.Container)args[0]).Item;
 
     ReferencePoint pt;
 
@@ -312,7 +309,7 @@ public override Expression Evaluate(FSharpList<Expression> args)
     }
 
     //Fin
-    return Expression.NewContainer(pt);
+    return Value.NewContainer(pt);
 }
 ```
 
@@ -354,9 +351,9 @@ Here is the completed Node:
 [ElementCategory(BuiltinElementCategories.REVIT)]
 [ElementDescription("An element which creates a reference point.")]
 [RequiresTransaction(true)]
-public class MyReferencePoint : dynElement
+public class MyReferencePoint : dynNode
 {
-   public dynReferencePointByXYZ()
+   public MyReferencePoint()
    {
       InPortData.Add(new PortData("xyz", "The point(s) from which to create reference points.", typeof(XYZ)));
       OutPortData = new PortData("pt", "The Reference Point(s) created from this operation.", typeof(ReferencePoint));
@@ -364,7 +361,7 @@ public class MyReferencePoint : dynElement
       base.RegisterInputsAndOutputs();
    }
 
-   public override Expression Evaluate(FSharpList<Expression> args)
+   public override Value Evaluate(FSharpList<Value> args)
    {
         XYZ loc = (XYZ)((Expression.Container)args[0]).Item;
 
@@ -397,7 +394,7 @@ public class MyReferencePoint : dynElement
         }
 
         //Fin
-        return Expression.NewContainer(pt);
+        return Value.NewContainer(pt);
     }
 }
 ```
