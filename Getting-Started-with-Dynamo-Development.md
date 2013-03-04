@@ -47,6 +47,7 @@ using System.Linq;
 using System.Text;
 
 using Microsoft.FSharp.Collections;
+using Dynamo.Connectors;
 using Value = Dynamo.FScheme.Value;
 
 namespace Dynamo.Elements
@@ -212,6 +213,7 @@ using System.Linq;
 using System.Text;
 
 using Microsoft.FSharp.Collections;
+using Dynamo.Connectors;
 using Value = Dynamo.FScheme.Value;
 
 namespace Dynamo.Elements
@@ -304,7 +306,7 @@ public override Value Evaluate(FSharpList<Value> args)
     else
     {
        //...just make a point and store it.
-       pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+       pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(loc);
        this.Elements.Add(pt.Id);
     }
 
@@ -328,12 +330,12 @@ if (this.Elements.Any())
    {
       //..and if we do, update it's position.
       pt = e as ReferencePoint;
-      pt.Position = xyz;
+      pt.Position = loc;
    }
    else
    {
       //...otherwise, just make a new one and replace it in the list.
-      pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+      pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(loc);
       this.Elements[0] = pt.Id;
    }
 }
@@ -376,12 +378,12 @@ public class MyReferencePoint : dynNode
             {
                 //..and if we do, update it's position.
                 pt = e as ReferencePoint;
-                pt.Position = xyz;
+                pt.Position = loc;
             }
             else
             {
                 //...otherwise, just make a new one and replace it in the list.
-                pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+                pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(loc);
                 this.Elements[0] = pt.Id;
             }
         }
@@ -389,7 +391,7 @@ public class MyReferencePoint : dynNode
         else
         {
            //...just make a point and store it.
-           pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(xyz);
+           pt = this.UIDocument.Document.FamilyCreate.NewReferencePoint(loc);
            this.Elements.Add(pt.Id);
         }
 
