@@ -25,8 +25,26 @@
 ### Sample Files
 
 ## How to Install (a relatively) Stable Version
-### Revit 2012
-### Vasari 2.5
 
-## How to Live on the Edge and Build the Source
+###Manually###
+
+Upon building the solution, all binaries are copied to {reporoot}/bin.  These binaries will work for Vasari Beta 2 or Revit 2013.  You can put these wherever you'd like, just remember where you've put them.  
+
+Like all Revit or Vasari plug-ins, a .addin must be provided to the application such that it can find the plug-in .dll at startup.  A template for such a .addin file is found at {reporoot}/src/DynamoRevit/DynamoForRevit.addin.  You can edit this document to match where you've placed your binaries (including DynamoRevit.dll).
+
+Finally, place your .addin file where Revit or Vasari can find it.  For Revit, place the .addin file in:
+
+C:\Users\%username%\AppData\Roaming\Autodesk\Revit\Addins\2013
+
+For Vasari, place the .addin file in:
+
+C:\Users\%username%\AppData\Roaming\Autodesk\Vasari\2013
+
+###By Auto-generating an Installer###
+
+If you're feeling adventurous, you can also auto-generate an installer.  This is done by first building the source (Release or Debug) version.  This will copy all of the binaries (and pdbs, etc) into {reporoot}/bin.  Upon doing this, navigate to {reporoot}/scripts/install.  Inside, you will find .bat files that will generate the installers for you.  
+
+You will find the installers inside of {reporoot}/scripts/install/Installers.
+
+## Building with SharpDevelop
 ### [Building with SharpDevelop](https://github.com/ikeough/Dynamo/wiki/Building-Dynamo-with-SharpDevelop)
