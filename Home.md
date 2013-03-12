@@ -34,11 +34,11 @@ Like all Revit or Vasari plug-ins, a .addin must be provided to the application 
 
 Finally, place your .addin file where Revit or Vasari can find it.  For Revit, place the .addin file in:
 
-C:\Users\%username%\AppData\Roaming\Autodesk\Revit\Addins\2013
+    C:\Users\%username%\AppData\Roaming\Autodesk\Revit\Addins\2013
 
 For Vasari, place the .addin file in:
 
-C:\Users\%username%\AppData\Roaming\Autodesk\Vasari\2013
+    C:\Users\%username%\AppData\Roaming\Autodesk\Vasari\2013
 
 ###By Auto-generating an Installer###
 
