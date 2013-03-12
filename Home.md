@@ -42,9 +42,11 @@ For Vasari, place the .addin file in:
 
 ###By Auto-generating an Installer###
 
-If you're feeling adventurous, you can also auto-generate an installer.  This is done by first building the source (Release or Debug) version.  This will copy all of the binaries (and pdbs, etc) into {reporoot}/bin.  Upon doing this, navigate to {reporoot}/scripts/install.  Inside, you will find .bat files that will generate the installers for you.  
+If you're feeling adventurous, you can also auto-generate an installer.  This is done by first building the source (Release or Debug) version using Visual Studio.  This will copy all of the binaries (and pdbs, etc) into {reporoot}/bin.  Upon doing this, navigate to {reporoot}/scripts/install.  Inside, you will find .bat files that will generate the installers for you.  
 
-You will find the installers inside of {reporoot}/scripts/install/Installers.
+You will find the installers in:
+
+    {reporoot}/scripts/install/Installers.
 
 ## Building with SharpDevelop
 ### [Building with SharpDevelop](https://github.com/ikeough/Dynamo/wiki/Building-Dynamo-with-SharpDevelop)
