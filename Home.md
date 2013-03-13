@@ -13,6 +13,7 @@
 
 ### Node Documentation
 
+* [All Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes)
 * [Analysis Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryAnalysis.md)
 * [Boolean Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryBoolean.md)
 * [List Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryList.md)
@@ -20,7 +21,7 @@
 * [Miscellaneous Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryMiscellaneous.md)
 * [Measurement Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryMeasurement.md)
 * [Primitive Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryPrimitives.md)
-* [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md.md)
+* [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
 
 ### Sample Files
 
