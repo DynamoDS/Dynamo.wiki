@@ -2,7 +2,9 @@
 
 ## Goal of this Project
 
+The goal of Dynamo is to provide a powerful visual programming environment for Revit and Vasari.  These tools are already parametric as such, but the aim of the project is to make work with that parametricism while also providing the kind of constructs and data manipulation capabilities seen in tools like Autodesk Maya or McNeel's Grasshopper.  
 
+Further, this project aims to be as open as possible - allowing active developers to become involved in improving or extending the tool.
 
 ## How to Get Started
 
