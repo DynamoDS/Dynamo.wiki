@@ -6,6 +6,16 @@ Because Dynamo is open-source on GitHub, anyone can make a copy of the code and 
 
 Users can contribute by simply writing nodes which they feel should be included out of the box. At this time, a very small subset of the Revit API has been exposed in Dynamo, so we hope that users familiar with the Revit API can contribute in order to expand that domain as well.
 
+##Pre-requisites
+
+###Revit Architecture 2013
+
+In order to work on the parts of Dynamo that use Revit, you will need to have Revit Architecture 2013.  It's expensive, but it you're a student you can download it for free [here](http://students.autodesk.com/).  
+
+###IronPython
+
+In order to work with the parts of Dynamo that use IronPython, you will need to install IronPython, which you can download [here](http://ironpython.net/).  
+
 <!--- ##Forking the Repository through GitHub --->
 
 ##The Dynamo Visual Studio Solution
