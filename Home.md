@@ -20,7 +20,7 @@
 * [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
 * [Measurement Nodes](wiki/CategoryMeasurement)
 * [Primitive Nodes](wiki/CategoryPrimitives)
-* [Revit Nodes](doc/distrib/nodes/CategoryRevit.md)
+* [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
 
 ### Sample Files
 
