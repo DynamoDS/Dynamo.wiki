@@ -20,7 +20,7 @@
 * [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
 * [Measurement Nodes](wiki/CategoryMeasurement)
 * [Primitive Nodes](wiki/CategoryPrimitives)
-* [Revit Nodes](docs/distrib/nodes/CategoryRevit.md)
+* [Revit Nodes](doc/distrib/nodes/CategoryRevit.md)
 
 ### Sample Files
 
