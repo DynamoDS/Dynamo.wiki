@@ -23,8 +23,6 @@
 * [Primitive Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryPrimitives.md)
 * [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
 
-### Sample Files
-
 ## How to Install a (relatively) Stable Version From Source
 
 ###Manually###
