@@ -2,8 +2,7 @@
 
 ## Goal of this Project
 
-### Definitions
-### Terminology
+
 
 ## How to Get Started
 
