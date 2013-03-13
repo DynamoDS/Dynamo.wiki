@@ -13,14 +13,14 @@
 
 ### Node Documentation
 
-* [Analysis Nodes](wiki/CategoryAnalysis)
-* [Boolean Nodes](wiki/CategoryBoolean)
-* [List Nodes](wiki/CategoryList)
-* [Logic Nodes](wiki/CategoryLogic)
-* [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
-* [Measurement Nodes](wiki/CategoryMeasurement)
-* [Primitive Nodes](wiki/CategoryPrimitives)
-* [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
+* [Analysis Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryAnalysis.md)
+* [Boolean Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryBoolean.md)
+* [List Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryList.md)
+* [Logic Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryLogic.md)
+* [Miscellaneous Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryMiscellaneous.md)
+* [Measurement Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryMeasurement.md)
+* [Primitive Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryPrimitives.md)
+* [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md.md)
 
 ### Sample Files
 
