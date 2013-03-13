@@ -20,11 +20,11 @@
 * [Miscellaneous Nodes](wiki/CategoryMiscellaneous)
 * [Measurement Nodes](wiki/CategoryMeasurement)
 * [Primitive Nodes](wiki/CategoryPrimitives)
-* [Revit Nodes](wiki/CategoryRevit)
+* [Revit Nodes](https://github.com/ikeough/Dynamo/master/docs/distrib/CategoryRevit.md)
 
 ### Sample Files
 
-## How to Install (a relatively) Stable Version
+## How to Install a (relatively) Stable Version From Source
 
 ###Manually###
 
@@ -44,9 +44,9 @@ For Vasari, place the .addin file in:
 
 If you're feeling adventurous, you can also auto-generate an installer.  This is done by first building the source (Release or Debug) version using Visual Studio.  This will copy all of the binaries (and pdbs, etc) into {reporoot}/bin.  Upon doing this, navigate to {reporoot}/scripts/install.  Inside, you will find .bat files that will generate the installers for you.  
 
-You will find the installers in:
+If the script has succeeded, you will find the installers in:
 
-    {reporoot}/scripts/install/Installers.
+    {reporoot}/scripts/install/Installers
 
-## Building with SharpDevelop
+## Building Dynamo with SharpDevelop
 ### [Building with SharpDevelop](https://github.com/ikeough/Dynamo/wiki/Building-Dynamo-with-SharpDevelop)
