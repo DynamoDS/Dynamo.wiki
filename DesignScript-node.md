@@ -17,13 +17,15 @@ height = IN[2];
 ![Dynamo Inputs](http://designscript.org/dynamo/inputs.png)
 
 The node outputs a list of objects specified in the script. To output objects, the following must appear in your script:
-`include("DynamoOutput.dll");`
+`import("DynamoOutput.dll");`
 
 DesignScript objects are outputted with the the `OUT.ADD(...)` syntax, eg:
 
 ```C
+import("DynamoOutput.dll");
+// ... 
+// ...
 my_number = 1.235;
 OUT.Add(my_number);
 ```
-
 
