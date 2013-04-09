@@ -15,5 +15,7 @@ length = IN[1];
 height = IN[2];
 ```
 
-In order to output objects, the following must appear in your document:
+In order to output objects, the following must appear in your script:
 `include("DynamoOutput.dll");`
+
+
