@@ -1,4 +1,4 @@
-1. After checking out the designscript-node branch, copy the contents of extern/DesignScript/Release into bin/Release/
+1. After checking out the designscript-node branch, copy the contents of {DynamoRoot}/extern/DesignScript/Release into {DynamoRoot}/bin/Release/
 
 2. The DesignScript node project requires Revit 2014 installed. Install this if you haven't already.
 
