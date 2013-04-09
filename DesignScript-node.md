@@ -3,7 +3,7 @@ Availability of a DesignScript node in Dynamo requires building off of the desig
 
 This node allows the execution of DesignScript scripts inside of Dynamo. The DesignScript website, [designscript.org](http://designscript.org), contains both [introductory manuals](http://designscript.org/manual) and [tutorial videos](http://designscript.org/videos) on the language. 
 
-The node accepts either a single object or a list of objects in the "IN" parameter. These objects are available in the script via the `IN` variable, eg:
+The node accepts either a single object or a list of objects in the IN input parameter. These objects are available in the script via the `IN` global variable, eg:
 
 `value = IN;`
 
