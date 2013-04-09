@@ -15,7 +15,14 @@ length = IN[1];
 height = IN[2];
 ```
 
-In order to output objects, the following must appear in your script:
+The node outputs a list of objects specified in the script. To output objects, the following must appear in your script:
 `include("DynamoOutput.dll");`
+
+DesignScript objects are outputted with the the `OUT.ADD(...)` syntax, eg:
+
+```C
+my_number = 1.235;
+OUT.Add(my_number);
+```
 
 
