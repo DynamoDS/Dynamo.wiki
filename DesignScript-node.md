@@ -5,14 +5,14 @@ This node allows the execution of DesignScript scripts inside of Dynamo. The Des
 
 The node accepts either a single object or a list of objects in the "IN" parameter. These objects are available in the script via the `IN` variable, eg:
 
-```value = IN;```
+`value = IN;`
 
 or
 
-```
+`
 x_val = IN[0];
 y_val = IN[1];
 z_val = IN[2];
-```
+`
 
 
