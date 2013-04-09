@@ -19,7 +19,7 @@ height = IN[2];
 The node outputs a list of objects specified in the script. To output objects, the following must appear in your script:
 `import("DynamoOutput.dll");`
 
-DesignScript objects are outputted with the the `OUT.ADD(...)` syntax, eg:
+DesignScript objects are outputted with the the `OUT.Add(...)` syntax, eg:
 
 ```C
 import("ProtoGeometry.dll");
