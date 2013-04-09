@@ -23,6 +23,7 @@ Further, this project aims to be as open as possible - allowing active developer
 * [Measurement Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryMeasurement.md)
 * [Primitive Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryPrimitives.md)
 * [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
+* [DesignScript Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryDesignScript.md)
 
 ## How to Install a (relatively) Stable Version
 
