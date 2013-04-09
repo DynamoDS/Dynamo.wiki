@@ -9,10 +9,10 @@ The node accepts either a single object or a list of objects in the "IN" paramet
 
 or
 
-`
+```C
 x_val = IN[0];
 y_val = IN[1];
 z_val = IN[2];
-`
+```
 
 
