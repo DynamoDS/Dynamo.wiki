@@ -22,10 +22,10 @@ The node outputs a list of objects specified in the script. To output objects, t
 DesignScript objects are outputted with the the `OUT.ADD(...)` syntax, eg:
 
 ```C
+import("ProtoGeometry.dll");
 import("DynamoOutput.dll");
 // ... 
 // ...
 my_number = 1.235;
 OUT.Add(my_number);
 ```
-
