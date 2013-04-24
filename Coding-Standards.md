@@ -1,8 +1,7 @@
-
 Coding Standards
 =========
 
-**Beyond correctness, there is nothing more important to our codebase than MAINTAINABILITY.**  There are two issues (often overlooked by the Dynamo developer) that can aid in keeping the code base maintainable:
+Beyond correctness, there is nothing more important to our codebase than MAINTAINABILITY.  These two practices can keep our code maintainable:
 
 - Testing
 - Comments
@@ -10,7 +9,7 @@ Coding Standards
 Testing
 -----------
 
-**For all new pieces of functionality, provide unit tests.  **
+For all new pieces of functionality, provide unit tests. 
 
 ###Framework
 
