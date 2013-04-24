@@ -46,7 +46,7 @@ For each method, provide the following:
 
 Here's an example
 
-```C#
+```csharp
 /// <summary>
 ///     Manages instantiation of custom nodes.  All custom nodes known to Dynamo should be stored
 ///     with this type.  This object implements late initialization of custom nodes by providing a 
@@ -66,7 +66,7 @@ For properties, provide the following:
 
 Here's an example:
 
-```C#
+```csharp
 /// <summary>
 /// NodeNames property
 /// </summary>
@@ -89,7 +89,7 @@ For each method, provide the following:
 
 Here's an example
 
-```C#
+```csharp
 /// <summary>
 ///     Get a guid from a specific path, internally this first calls GetDefinitionFromPath
 /// </summary>
@@ -100,6 +100,5 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 ...
 }
 ```
-
 
 
