@@ -12,6 +12,10 @@ Further, this project aims to be as open as possible - allowing active developer
 
 [Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
 
+### Coding standards
+
+[Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
+
 ### Node Documentation
 
 * [All Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes)
