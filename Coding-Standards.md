@@ -6,6 +6,8 @@ Beyond correctness, there is nothing more important to our codebase than MAINTAI
 - Testing
 - Comments
 
+This document aims to outline basic expectations for working on the Dynamo codebase with respect to commenting and testing.
+
 Testing
 -----------
 
