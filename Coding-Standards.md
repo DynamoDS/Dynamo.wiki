@@ -1,7 +1,7 @@
 Coding Standards
 =========
 
-Beyond correctness, there is nothing more important to our codebase than _maintainability_.  These two practices can keep our code maintainable:
+Beyond correctness, there is nothing more important to our codebase than _maintainability_ and _scalability_.  These two practices can keep our code maintainable and scalable:
 
 - Testing
 - Comments
