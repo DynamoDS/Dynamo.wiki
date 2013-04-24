@@ -97,7 +97,7 @@ Here's an example
 /// <param name="guid">A reference to the guid (OUT) Guid.Empty if function returns false. </param>
 /// <param name="name">A reference to the node name (OUT) Empty string if function returns false </param>
 /// <param name="category">A reference to the category name (OUT) Empty string if function returns false </param>
-/// <returns>Whether we successfully obtained the guid or not.  </returns>
+/// <returns>Whether we successfully obtained the header or not.  </returns>
 public static bool GetHeaderFromPath(string path, out Guid guid, out string name, out string category ) {
 ...
 }
