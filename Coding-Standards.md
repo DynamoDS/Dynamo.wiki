@@ -91,7 +91,8 @@ Here's an example
 
 ```csharp
 /// <summary>
-///     Get a guid from a specific path, internally this first calls GetDefinitionFromPath
+///     Get a node header (guid, name, category) from a given path.  This path points
+///     usually to a .dyf file.
 /// </summary>
 /// <param name="path">The path from which to get the guid</param>
 /// <param name="guid">A reference to the guid (OUT) Guid.Empty if function returns false. </param>
