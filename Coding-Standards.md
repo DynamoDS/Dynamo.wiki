@@ -31,7 +31,7 @@ Comments
 
 Beyond correctness, there is nothing more important to our codebase than MAINTAINABILITY.  If another developer can't understand your code and it's not commented, it could very well get ripped out for no good reason.  Let's prevent that from happening by writing good comments.
 
-So, all developers are expected to comment their code.  Note, in Visual Studio typing "///" on the line above a method will make Visual Studio automatically outline your comments.
+So, all developers are expected to comment their code. _ Note, in Visual Studio typing "///" on the line above a method will make Visual Studio automatically outline your comments._
 
 ###Inline Comments
 
