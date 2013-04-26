@@ -102,7 +102,7 @@ public MyFirstNode()
    InPortData.Add(new PortData("num2", "A number to compare", typeof(double)));
    OutPortData = new PortData("max", "The greater of the two inputs", typeof(double));
    
-   base.RegisterInputsAndOutputs();
+   NodeUI.RegisterAllPorts();
 }
 ```
 
@@ -113,7 +113,7 @@ The arguments to *PortData* in order are:
 * string top - Description of the port. This will appear as a ToolTip when the user overs over the port.
 * Type portType - Type of object the port produces/accepts. Right now this functionality is not implemented into Dynamo, but eventually this will be used to enforce Type-checking automatically, so that the user cannot connect two nodes without matching types.
 
-Finally, ```base.RegisterInputsAndOutputs();``` tells the UI to update it's layout so that it can display all of the Ports that have just been defined. This should always be called in the constructor *after* all of the ports have been defined.
+Finally, ```NodeUI.RegisterAllPorts();``` tells the UI to update it's layout so that it can display all of the Ports that have just been defined. This should always be called in the constructor *after* all of the ports have been defined.
 
 ###Writing the logic
 
@@ -240,7 +240,7 @@ namespace Dynamo.Elements
          InPortData.Add(new PortData("num2", "A number to compare", typeof(double)));
          OutPortData = new PortData("max", "The greater of the two inputs", typeof(double));
        
-         base.RegisterInputsAndOutputs();
+         NodeUI.RegisterAllPorts();
       }
    }
    
@@ -276,7 +276,7 @@ public class MyReferencePoint : dynNode
       InPortData.Add(new PortData("xyz", "The point(s) from which to create reference points.", typeof(XYZ)));
       OutPortData = new PortData("pt", "The Reference Point(s) created from this operation.", typeof(ReferencePoint));
 
-      base.RegisterInputsAndOutputs();
+      NodeUI.RegisterAllPorts();
    }
 
    public override Value Evaluate(FSharpList<Value> args)
@@ -370,7 +370,7 @@ public class MyReferencePoint : dynNode
       InPortData.Add(new PortData("xyz", "The point(s) from which to create reference points.", typeof(XYZ)));
       OutPortData = new PortData("pt", "The Reference Point(s) created from this operation.", typeof(ReferencePoint));
 
-      base.RegisterInputsAndOutputs();
+      NodeUI.RegisterAllPorts();
    }
 
    public override Value Evaluate(FSharpList<Value> args)
