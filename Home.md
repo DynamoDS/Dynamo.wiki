@@ -2,7 +2,7 @@
 
 ## Goal of this Project
 
-Dynamo is a visual programming environment for Building Information Modeling.  While Revit and Vasari are already parametric, Dynamo extends and enhances the capabilities of BIM with the abstracted data and logic environment of a graphical algorithm editor.
+Dynamo is a visual programming environment for Building Information Modeling.  While Revit and Vasari are already parametric, Dynamo extends and enhances the capabilities of these BIM tools with the abstracted data and logic environment of a graphical algorithm editor.
 
 Dynamo is an open source project - allowing developers and designers to become actively involved in improving or extending the tools.  
 
