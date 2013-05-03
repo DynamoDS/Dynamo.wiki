@@ -76,40 +76,28 @@ We have provided some example workflows which you can find below.  Please keep i
 
 #### [Dynamo User Interface](https://github.com/ikeough/Dynamo/wiki/Dynamo-User-Interface)
 
-#### [Concepts, Definitions and Terminology]( https://github.com/ikeough/Dynamo/wiki/Concepts%2c_Definitions_and_Terminology "Concepts, Definitions and Terminology")
-</div><div id="section_12"><span id="Example_1.3a_Create_Point"></span>
-https://github.com/ikeough/Dynamo/wiki/Example-01:-Create-Point
-#### [Example 1: Create Point]( https://github.com/ikeough/Dynamo/wiki/ Example-01:-Create-Point "Example 01:  Create Point")
-</div><div id="section_13"><span id="Example_2.3a_Create_XYZ_Grid"></span>
+#### [Concepts, Definitions and Terminology](https://github.com/ikeough/Dynamo/wiki/Concepts,-Definitions-and-Terminology)
 
-#### [Example 2: Create XYZ Grid](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_02:_Reference_Grid_Sliders "Example 02: Reference Grid Sliders")
-</div><div id="section_14"><span id="Example_3.3a_Divide_Selected_Curve"></span>
+#### [Example 1: Create Point](https://github.com/ikeough/Dynamo/wiki/Example-01:-Create-Point)
 
-#### [Example 3: Divide Selected Curve](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_03:_Divide_Selected_Curve "Example 03: Divide Selected Curve")
-</div><div id="section_15"><span id="Example_4.3a_Form_From_Curve_Selection"></span>
+#### [Example 2: Create XYZ Grid](https://github.com/ikeough/Dynamo/wiki/Example-02:--Reference-Grid-Sliders)
 
-#### [Example 4: Form From Curve Selection](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_04:_Form_From_Curve_Selection "Example 04: Form From Curve Selection")
-</div><div id="section_16"><span id="Example_5.3a_Creating_Nodes_-_Graph_Function_and_Connect_Points"></span>
+#### [Example 3: Divide Selected Curve](https://github.com/ikeough/Dynamo/wiki/Example-03:--Divide-Selected-Curve)
 
-#### [Example 5: Creating Nodes - Graph Function and Connect Points](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_05:_Creating_Nodes_-_Graph_Function_and_Connect_Points "Example 05: Creating Nodes - Graph Function and Connect Points") 
-</div><div id="section_17"><span id="Example_6a.3a_Using_Python_-_Create_Sine_Wave_From_Selected_Elements"></span>
+#### [Example 4: Form From Curve Selection](https://github.com/ikeough/Dynamo/wiki/Example-04:--Form-from-Curve-Selection)
 
-#### [Example 6a: Using Python - Create Sine Wave From Selected Elements](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_06a:_Using_Python_-_Create_Sine_Wave_From_Selected_Elements "Example 06a: Using Python - Create Sine Wave From Selected Elements")
-</div><div id="section_18"><span id="Example_6b.3a_Connect_Two_Point_Arrays_with_Python"></span>
+#### [Example 5: Creating Nodes - Graph Function and Connect Points](https://github.com/ikeough/Dynamo/wiki/Example-05:--Creating-Nodes---Graph-Function-and-Connect-Points)
 
-#### [Example 6b: Connect Two Point Arrays with Python](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_06b:_Connect_Two_Point_Arrays_with_Python "Example 06b: Connect Two Point Arrays with Python")
-</div><div id="section_19"><span id="Example_7.3a_Using_Solar_Radiation_Analysis_to_Drive_the_Model"></span>
+#### [Example 6a: Using Python - Create Sine Wave From Selected Elements](https://github.com/ikeough/Dynamo/wiki/Example-06a--Using-Python---Create-Sine-Wave-From-Selected-Elements)
 
-#### [Example 7: Using Solar Radiation Analysis to Drive the Model](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_07:_Using_Solar_Radiation_Analysis_to_Drive_the_Model "Example 07: Using Solar Radiation Analysis to Drive the Model")
-</div><div id="section_20"><span id="Example_8.3a_Get_Set_Family_Params"></span>
+#### [Example 6b: Connect Two Point Arrays with Python](https://github.com/ikeough/Dynamo/wiki/Example-06b:-Connect-Two-Point-Arrays-with-Python)
 
-#### [Example 8: Get Set Family Params]( https://github.com/ikeough/Dynamo/wiki/Example_08%3a_Get_Set_Family_Parameters "Example 08: Get Set Family Parameters")
-</div><div id="section_21"><span id="Example_9.3a_Dynamic_Python_Editing"></span>
+#### [Example 7: Using Solar Radiation Analysis to Drive the Model](https://github.com/ikeough/Dynamo/wiki/Example-07:--Using-Solar-Radiation-Analysis-to-Drive-the-Model)
 
-#### [Example 9: Dynamic Python Editing]( https://github.com/ikeough/Dynamo/wiki/Example_09%3a_Dynamic_Python_Editing "Example 09: Dynamic Python Editing")
-</div><div id="section_22"><span id="Example_10.3a_Parametric_Tower"></span>
+#### [Example 8: Get Set Family Params](https://github.com/ikeough/Dynamo/wiki/Example-08:--Get-Set-Family-Parameters)
 
-#### [Example 10: Parametric Tower]( https://github.com/ikeough/Dynamo/wiki/Example_10%3a_Parametric_Tower "Example 10: Parametric Tower")
-</div><div id="section_23"><span id="Example_11.3a_Indexed_Family_Instances"></span>
+#### [Example 9: Dynamic Python Editing](https://github.com/ikeough/Dynamo/wiki/Example-09:--Dynamic-Python-Editing)
 
-#### [Example 11: Indexed Family Instances]( https://github.com/ikeough/Dynamo/wiki/Example_11%3a_Indexed_Family_Instances "Example 11: Indexed Family Instances")
+#### [Example 10: Parametric Tower](https://github.com/ikeough/Dynamo/wiki/Example-10:--Parametric-Tower)
+
+#### [Example 11: Indexed Family Instances](https://github.com/ikeough/Dynamo/wiki/Example-11:--Indexed-Family-Instances)
