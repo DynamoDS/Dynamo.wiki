@@ -1,4 +1,4 @@
-Installation for Autodesk Revit 2013 and Vasari Beta 2 and 3
+###Installation for Autodesk Revit 2013 and Vasari Beta 2 and 3
 
 You must download and run Revit or Vasari at least once before running this installer. This is the same add-in program, just installed to a different path and with a different add-in file to make the add-in appear in Revit or Vasari. All the functionality and samples covered in this session will work in both procucts with the exception of the Solar Radiation example, as this analysis add-in is only available for Vasari currently.
 
