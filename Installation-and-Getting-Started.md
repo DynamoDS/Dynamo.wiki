@@ -1,6 +1,6 @@
-#### Installation for Autodesk Vasari Beta 1 or 2
+#### Installation for Autodesk Vasari
 
-You must download and run Autodesk Vasari Beta 1 or 2 at least once before running this installer.
+You must download and run Autodesk Vasari at least once before running this installer.
 
 1.  Download the[ ](http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In.exe "http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In.exe")[installation file](http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In.exe "http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In.exe")[.](http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In_20121130.exe "http://labs-download.autodesk.com/us/labs/stream_worldwide/sandbox/beta/Vasari_Beta1-0_WIP_Dynamo_Add-In_20121130.exe ")
 2.  Run Vasari_Beta1-0_WIP_Dynamo_Add-In.exe
