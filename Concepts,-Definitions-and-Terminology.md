@@ -1,15 +1,16 @@
-1.  **Workspace**
+**Workspace**
 
-        1.  The active **Workspace** is the area where you interact with the elements of your visual program. When you start Dynamo you are in a blank **Home Workspace**. You start creating your visual program here by placing **Nodes** and connecting with **Wires**.
-    2.  You can save the Workspace as a **.dyn**, or Dynamo file for later reuse.  Dynamo files can be opened from the File menu or the **Samples** menu. Opening a Dynamo file clears the previous workspace and opens the file as the new active Workspace.
-    3.  A Workspace is executed when you press the Run button.
-2.  **Nodes**
+1. The active **Workspace** is the area where you interact with the elements of your visual program. When you start Dynamo you are in a blank **Home Workspace**. You start creating your visual program here by placing **Nodes** and connecting with **Wires**.
+2.  You can save the Workspace as a **.dyn**, or Dynamo file for later reuse.  Dynamo files can be opened from the File menu or the **Samples** menu. Opening a Dynamo file clears the previous workspace and opens the file as the new active Workspace.
+3.  A Workspace is executed when you press the Run button.
 
-        1.  **Nodes** are the objects you place and connect together with **Wires** to form a visual program.
-    2.  Nodes can represent Revit Elements like Model Lines or Reference Points.
-    3.  Nodes can also represent operations like Math Functions.
-    4.  Nodes have inputs and outputs.
-    5.  The colors of Nodes change to indicate state.
+**Nodes**
+
+1.  **Nodes** are the objects you place and connect together with **Wires** to form a visual program.
+2.  Nodes can represent Revit Elements like Model Lines or Reference Points.
+3.  Nodes can also represent operations like Math Functions.
+4.  Nodes have inputs and outputs.
+5.  The colors of Nodes change to indicate state.
             1.  Orange Nodes are well-connected and have all of their inputs successfully connected. They are part of the active Program Flow.
         2.  Grey Nodes are inactive and need to be connected with Wires to be part of the Program Flow in the active Workspace.3.  Red Nodes are in an Error state. You can see what the error is by hovering your mouse over the node and reading the tooltip.
         4.  Currently selected Nodes are Green. You can drag selected nodes around the workspace or right-click to see their properties.
