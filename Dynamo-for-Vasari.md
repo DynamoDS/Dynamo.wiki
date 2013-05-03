@@ -72,8 +72,7 @@ Dynamo is a visual programming environment for Building Information Modeling.  W
 We have provided some example workflows which you can find below.  Please keep in mind that these examples are very early stage proof of concepts and are subject to the fragility and limited range of Alpha level software. 
 </div></div></div><div id="section_9"><span id="Installation_and_Getting_Started"></span>
 
-#### [Installation and Getting Started](Installation_and_Getting_Started.html "Installation and Getting Started")
-</div><div id="section_10"><span id="Dynamo_User_Interface"></span>
+#### [Installation and Getting Started](https://github.com/ikeough/Dynamo/wiki/Installation-and-Getting-Started)
 
 #### [Dynamo User Interface](Dynamo_User_Interface.html "Dynamo User Interface")
 </div><div id="section_11"><span id="Concepts.2c_Definitions_and_Terminology"></span>
