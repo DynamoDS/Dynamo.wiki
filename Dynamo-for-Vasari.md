@@ -1,4 +1,4 @@
-[![2013-04-04_1456.png](http://buildz.info/downloads/wikiHelp/)](http://buildz.info/downloads/wikiHelp/ "2013-04-04_1456.png")
+![Splash](http://buildz.info/downloads/wikiHelp/2013-04-04_1456.png)
 
 Dynamo is a visual programming environment for Building Information Modeling.  While Revit and Vasari are already parametric, Dynamo extends and enhances the capabilities of these BIM tools with the abstracted data and logic environment of a graphical algorithm editor, and allows users to share their work with others less inclined to write code themselves.
 <div>Dynamo is an open-source project and anyone with a programming background can download the source, build, extend and contribute back to the community. To learn more about the code, download the latest source, or contribute back, visit the [Dynamo site on gitHub](https://github.com/ikeough/dynamo "https://github.com/ikeough/dynamo"). The current version runs on top of Revit 2013 and Vasari Beta 2 and 3.</div><div><div id="section_1"><span id="Download_Current_Build.3a_.c2.a0ver_0.3.0.2c_released_4.2f29.2f13"></span>
