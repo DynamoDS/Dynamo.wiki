@@ -74,8 +74,7 @@ We have provided some example workflows which you can find below.  Please keep i
 
 #### [Installation and Getting Started](https://github.com/ikeough/Dynamo/wiki/Installation-and-Getting-Started)
 
-#### [Dynamo User Interface](Dynamo_User_Interface.html "Dynamo User Interface")
-</div><div id="section_11"><span id="Concepts.2c_Definitions_and_Terminology"></span>
+#### [Dynamo User Interface](https://github.com/ikeough/Dynamo/wiki/Dynamo-User-Interface)
 
 #### [Concepts, Definitions and Terminology]( https://github.com/ikeough/Dynamo/wiki/Concepts%2c_Definitions_and_Terminology "Concepts, Definitions and Terminology")
 </div><div id="section_12"><span id="Example_1.3a_Create_Point"></span>
