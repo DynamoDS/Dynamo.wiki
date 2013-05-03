@@ -1,5 +1,3 @@
-**Note**: you must have Python installed to use the Python script node.  See[ Installation and Getting Started.](Installation_and_Getting_Started.html "http://wikihelp.autodesk.com/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Installation_and_Getting_Started")
-
 **Goal:** Learn about Python scripting and the Python Script node. Learn how to pass information into that node, have the python script create some elements and then pass execution back to Dynamo.
 
 This example covers how to user the Python Script Node in Dynamo. Don’t worry if you are not a programmer! Learning how to program in Python is the basis for another class, we will just be covering the highlights here. The Python Scripting Node requires IronPython to be installed on the machine.
