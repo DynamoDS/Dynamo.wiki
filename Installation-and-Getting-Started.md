@@ -15,13 +15,6 @@ You must download and run Autodesk Revit 2013 at least once before running this 
 2.  Run Revit_2013_WIP_Dynamo_Add-In.exe
 3.  Launch Revit 2013<div id="section_3"><span id="Installing_Optional_IronPython_Dependency"></span>
 
-#### Installing Optional IronPython Dependency
-
-Dynamo comes with an integrated Python Scripting node, enabling quick extensions to Dynamo through Python scripts. The Python Scripting node requires IronPython in order to appear in Dynamo.
-
-1.  Download IronPython from the [IronPython homepage](http://ironpython.net/ "http://ironpython.net/").
-2.  Run the installer.
-3.  Launch Dynamo, you will see the Python Script node in the Miscellaneous section.</div></div></div></div></div></div></div></div><div id="section_4"><span id="Getting_Started"></span>
 
 #### Getting Started
 <div>
