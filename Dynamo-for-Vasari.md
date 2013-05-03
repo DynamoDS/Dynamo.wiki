@@ -58,19 +58,19 @@ Dynamo is a visual programming environment for Building Information Modeling.  W
 *   Arduino
 *   CSV driving point creation
 *   Tesselation
-*   Transforms<div><div id="section_7"><span id="Known_Issues"></span>
+*   Transforms
 
 #### Known Issues
 
 *   Dynamo cannot start with Revit Python Shell Installed.
 *   Dynamo continues regenerating revit elements after closing when "Run Automatically" is checked
 *   Face selection of loaded families move origin to Revit 0,0,0
-*   Solar Radiation Optimization Sample may lock CSV file and stop running<div id="section_8"><span id="Learning_Dynamo"></span>
+*   Solar Radiation Optimization Sample may lock CSV file and stop running
 
 ### Learning Dynamo
 
 We have provided some example workflows which you can find below.  Please keep in mind that these examples are very early stage proof of concepts and are subject to the fragility and limited range of Alpha level software. 
-</div></div></div><div id="section_9"><span id="Installation_and_Getting_Started"></span>
+
 
 #### [Installation and Getting Started](https://github.com/ikeough/Dynamo/wiki/Installation-and-Getting-Started)
 
