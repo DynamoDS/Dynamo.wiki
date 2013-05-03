@@ -1,4 +1,3 @@
-
 ![Splash](http://buildz.info/downloads/wikiHelp/2013-04-04_1456.png)
 Dynamo is a visual programming environment for Building Information Modeling.  While Revit and Vasari are already parametric, Dynamo extends and enhances the capabilities of these BIM tools with the abstracted data and logic environment of a graphical algorithm editor, and allows users to share their work with others less inclined to write code themselves.
 <div>Dynamo is an open-source project and anyone with a programming background can download the source, build, extend and contribute back to the community. To learn more about the code, download the latest source, or contribute back, visit the [Dynamo site on gitHub](https://github.com/ikeough/dynamo "https://github.com/ikeough/dynamo"). The current version runs on top of Revit 2013 and Vasari Beta 2 and 3.</div><div><div id="section_1"><span id="Download_Current_Build.3a_.c2.a0ver_0.3.0.2c_released_4.2f29.2f13"></span>
@@ -79,10 +78,10 @@ We have provided some example workflows which you can find below.  Please keep i
 #### [Dynamo User Interface](Dynamo_User_Interface.html "Dynamo User Interface")
 </div><div id="section_11"><span id="Concepts.2c_Definitions_and_Terminology"></span>
 
-#### [Concepts, Definitions and Terminology](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Concepts%2c_Definitions_and_Terminology "Concepts, Definitions and Terminology")
+#### [Concepts, Definitions and Terminology]( https://github.com/ikeough/Dynamo/wiki/Concepts%2c_Definitions_and_Terminology "Concepts, Definitions and Terminology")
 </div><div id="section_12"><span id="Example_1.3a_Create_Point"></span>
-
-#### [Example 1: Create Point](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_01%3a__Create_Point "Example 01:  Create Point")
+https://github.com/ikeough/Dynamo/wiki/Example-01:-Create-Point
+#### [Example 1: Create Point]( https://github.com/ikeough/Dynamo/wiki/ Example-01:-Create-Point "Example 01:  Create Point")
 </div><div id="section_13"><span id="Example_2.3a_Create_XYZ_Grid"></span>
 
 #### [Example 2: Create XYZ Grid](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_02:_Reference_Grid_Sliders "Example 02: Reference Grid Sliders")
@@ -94,7 +93,7 @@ We have provided some example workflows which you can find below.  Please keep i
 #### [Example 4: Form From Curve Selection](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_04:_Form_From_Curve_Selection "Example 04: Form From Curve Selection")
 </div><div id="section_16"><span id="Example_5.3a_Creating_Nodes_-_Graph_Function_and_Connect_Points"></span>
 
-#### [Example 5: Creating Nodes - Graph Function and Connect Points](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_05:_Creating_Nodes_-_Graph_Function_and_Connect_Points "Example 05: Creating Nodes - Graph Function and Connect Points")
+#### [Example 5: Creating Nodes - Graph Function and Connect Points](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_05:_Creating_Nodes_-_Graph_Function_and_Connect_Points "Example 05: Creating Nodes - Graph Function and Connect Points") 
 </div><div id="section_17"><span id="Example_6a.3a_Using_Python_-_Create_Sine_Wave_From_Selected_Elements"></span>
 
 #### [Example 6a: Using Python - Create Sine Wave From Selected Elements](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_06a:_Using_Python_-_Create_Sine_Wave_From_Selected_Elements "Example 06a: Using Python - Create Sine Wave From Selected Elements")
@@ -106,13 +105,13 @@ We have provided some example workflows which you can find below.  Please keep i
 #### [Example 7: Using Solar Radiation Analysis to Drive the Model](/Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_07:_Using_Solar_Radiation_Analysis_to_Drive_the_Model "Example 07: Using Solar Radiation Analysis to Drive the Model")
 </div><div id="section_20"><span id="Example_8.3a_Get_Set_Family_Params"></span>
 
-#### [Example 8: Get Set Family Params](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_in_Progress/Dynamo_for_Vasari/Example_08%3a_Get_Set_Family_Parameters "Example 08: Get Set Family Parameters")
+#### [Example 8: Get Set Family Params]( https://github.com/ikeough/Dynamo/wiki/Example_08%3a_Get_Set_Family_Parameters "Example 08: Get Set Family Parameters")
 </div><div id="section_21"><span id="Example_9.3a_Dynamic_Python_Editing"></span>
 
-#### [Example 9: Dynamic Python Editing](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_in_Progress/Dynamo_for_Vasari/Example_09%3a_Dynamic_Python_Editing "Example 09: Dynamic Python Editing")
+#### [Example 9: Dynamic Python Editing]( https://github.com/ikeough/Dynamo/wiki/Example_09%3a_Dynamic_Python_Editing "Example 09: Dynamic Python Editing")
 </div><div id="section_22"><span id="Example_10.3a_Parametric_Tower"></span>
 
-#### [Example 10: Parametric Tower](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_in_Progress/Dynamo_for_Vasari/Example_10%3a_Parametric_Tower "Example 10: Parametric Tower")
+#### [Example 10: Parametric Tower]( https://github.com/ikeough/Dynamo/wiki/Example_10%3a_Parametric_Tower "Example 10: Parametric Tower")
 </div><div id="section_23"><span id="Example_11.3a_Indexed_Family_Instances"></span>
 
-#### [Example 11: Indexed Family Instances](http://wikihelp.autodesk.com/Vasari/enu/Community/Works_in_Progress/Dynamo_for_Vasari/Example_11%3a_Indexed_Family_Instances "Example 11: Indexed Family Instances")
+#### [Example 11: Indexed Family Instances]( https://github.com/ikeough/Dynamo/wiki/Example_11%3a_Indexed_Family_Instances "Example 11: Indexed Family Instances")
