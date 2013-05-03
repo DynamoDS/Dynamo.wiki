@@ -4,7 +4,7 @@
 2.  Click  ![File:Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_1:__Create_Point/V.png](http://buildz.info/downloads/wikiHelp/V-72230.png) > New > Family> Mass.rft
 3.  Go to Add-ins tab and launch Dynamo
 4.  From the Dynamo File Menu, go to **Help/Samples/ 1. Create Point**
-5.  Notice a few nodes (**Number**, **XYZ** and **Ref Point**) in the workspace. **Run** to create a single Reference Point at 0,0,0.
+5.  Notice a few nodes ( **Number**, **XYZ** and **Ref Point**) in the workspace. **Run** to create a single Reference Point at 0,0,0.
 6.  Select and move nodes by using the left mouse button, the right mouse button to delete
 7.  Now we will learn how to re-wire the workspace to add more inputs:
         1.  From the Component Bar, find the **Number** node by searching or expanding the **Primitives** Group
