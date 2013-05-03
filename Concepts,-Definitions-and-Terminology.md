@@ -11,11 +11,11 @@
 3.  Nodes can also represent operations like Math Functions.
 4.  Nodes have inputs and outputs.
 5.  The colors of Nodes change to indicate state.
--Orange Nodes are well-connected and have all of their inputs successfully connected. They are part of the active Program Flow.
--Grey Nodes are inactive and need to be connected with Wires to be part of the Program Flow in the active Workspace.
--Red Nodes are in an Error state. You can see what the error is by hovering your mouse over the node and reading the tooltip.
--Currently selected Nodes are Green. You can drag selected nodes around the workspace or right-click to see their properties.
--Nodes have input **Ports** on the left side and output Ports on the right side. Directionality of execution and program flow usually goes left to right.
+    Orange Nodes are well-connected and have all of their inputs successfully connected. They are part of the active Program Flow.
+    Grey Nodes are inactive and need to be connected with Wires to be part of the Program Flow in the active Workspace.
+    Red Nodes are in an Error state. You can see what the error is by hovering your mouse over the node and reading the tooltip.
+    Currently selected Nodes are Green. You can drag selected nodes around the workspace or right-click to see their properties.
+    Nodes have input **Ports** on the left side and output Ports on the right side. Directionality of execution and program flow usually goes left to right.
 
 **Wires **
 
