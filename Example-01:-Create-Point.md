@@ -15,5 +15,5 @@
 
 [![ex1-2.png](http://buildz.info/downloads/wikiHelp/ex1-2-72228.png)](http://buildz.info/downloads/wikiHelp/ex1-2-72228.png "ex1-2.png")
 
-1.  Now we are ready to re-run the workspace. Turn on **Run Automatically** checkbox and press **Run. **Notice a Reference Point has now been placed in the Revit view.
+1.  Now we are ready to re-run the workspace. Turn on **Run Automatically** checkbox and press **Run**. Notice a Reference Point has now been placed in the Revit view.
 2.  Now experiment with dragging the **Number Slider** input, notice the **Reference Point** moves up and down in the model view. Dynamo is automatically updating the Revit model via the Revit API as you make modifications to the visual programming workspace.
