@@ -21,55 +21,44 @@ _Sine Wave plotted by the Python Script Node inside Dynamo _
 
 1.  Below is the Python script. We will not dissect it in detail now but take a look at how the **beginPoint** and **endPoint** variables, get assigned objects from **IN**. The **IN** and **OUT** ports map to variable in the script.
 
-<table border="1" cellpadding="0" cellspacing="0" width="559"><tbody><tr><td>
+##
+    #derived from Nathan Miller's example [http://theprovingground.wikidot.com/...-api-py-curves](http://theprovingground.wikidot.com/revit-api-py-curves "http://theprovingground.wikidot.com/revit-api-py-curves")
+    import math
 
-#derived from Nathan Miller's example #[http://theprovingground.wikidot.com/...-api-py-curves](http://theprovingground.wikidot.com/revit-api-py-curves "http://theprovingground.wikidot.com/revit-api-py-curves")
+    doc = __revit__.ActiveUIDocument.Document
 
-import math
+    app = __revit__.Application
 
-doc = __revit__.ActiveUIDocument.Document
+    beginPoint = IN[0]
 
-app = __revit__.Application
+    endPoint = IN[1]
 
-beginPoint = IN[0]
+    lineRefPointArray = ReferencePointArray()
 
-endPoint = IN[1]
+    lineRefPointArray.Append(beginPoint)
 
-lineRefPointArray = ReferencePointArray()
+    lineRefPointArray.Append(endPoint)
 
-lineRefPointArray.Append(beginPoint)
+    crv = doc.FamilyCreate.NewCurveByPoints(lineRefPointArray)
 
-lineRefPointArray.Append(endPoint)
+    crvRef = crv.GeometryCurve
 
-crv = doc.FamilyCreate.NewCurveByPoints(lineRefPointArray)
+    refptarr = ReferencePointArray()
 
-crvRef = crv.GeometryCurve
+    use for loop to create a series of points
 
-refptarr = ReferencePointArray()
+    steps = 20
 
-#use for loop to create a series of points
-
-steps = 20
-
-for i in range(0,steps+1):
-
+    for i in range(0,steps+1)
     pt = crvRef.Evaluate(float(i)/steps,1) # returns and XYZ
-
     x = pt.X
-
     y = pt.Y
-
     z = pt.Z + math.sin(i)*steps
-
     myXYZ = XYZ(x,y,z)
-
     refPt = doc.FamilyCreate.NewReferencePoint(myXYZ)
-
     refptarr.Append(refPt)
+    crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)
 
-crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)
-
-</td></tr></tbody></table>
 
 _Python script to make a sine wave between two points_
 
@@ -85,27 +74,29 @@ _Using Python script to make a sine wave along a curve_
 2.  Press Run. You should see a sine wave be plotted along the curve.
 3.  Here is the Python script. The program flow is very similar, all we are doing is passing in a different object into IN and then creating new XYZs along the spline curve instead of in a strait line.
 
-<table border="1" cellpadding="0" cellspacing="0" width="559"><tbody><tr><td>
 
-#derived from Nathan Miller's example #[http://theprovingground.wikidot.com/...-api-py-curves](http://theprovingground.wikidot.com/revit-api-py-curves "http://theprovingground.wikidot.com/revit-api-py-curves")
 
-import math
+#
 
-doc = __revit__.ActiveUIDocument.Document
+    #derived from Nathan Miller's example http://theprovingground.wikidot.com/revit-api-py-curves 
 
-app = __revit__.Application
+    import math
 
-crv = IN
+    doc = __revit__.ActiveUIDocument.Document
 
-crvRef = crv.GeometryCurve
+    app = __revit__.Application
 
-refptarr = ReferencePointArray()
+    crv = IN
 
-#use for loop to create a series of points
+    crvRef = crv.GeometryCurve
 
-steps = 20
+    refptarr = ReferencePointArray()
 
-for i in range(0,steps+1):
+    #use for loop to create a series of points
+
+    steps = 20
+
+    for i in range(0,steps+1):
 
     pt = crvRef.Evaluate(float(i)/steps,1) # returns and XYZ
 
@@ -120,9 +111,8 @@ for i in range(0,steps+1):
     refPt = doc.FamilyCreate.NewReferencePoint(myXYZ)
 
     refptarr.Append(refPt)
+    
+    crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)
 
-crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)crv2 = doc.FamilyCreate.NewCurveByPoints(refptarr)
-
-</td></tr></tbody></table>
 
 _Python script to make a sine wave along a curve_
