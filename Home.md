@@ -8,6 +8,8 @@ Dynamo is an open source project - allowing developers and designers to become a
 
 ## How to Get Started
 
+### [Get Dynamo](https://github.com/ikeough/Dynamo/wiki/Dynamo-for-Vasari)
+### [Learn Dynamo](https://github.com/ikeough/Dynamo/wiki/Learning-Dynamo)
 ### Tutorials
 
 [Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
