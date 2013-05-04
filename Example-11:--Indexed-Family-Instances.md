@@ -4,13 +4,13 @@
 
 1.    From Vasari, Click  ![](http://buildz.info/downloads/wikiHelp/V-75390.png)   (Open).    
 
-2.    Navigate to  **your install directory\samples\11 Indexed Family Instances\**
+2.    Navigate to **your install directory\samples\11 Indexed Family Instances**
 
-3.    Open **testRevitatorIncrement.rfa** from the **samples\11 Indexed Family Instances\ **directory
+3.    Open **testRevitatorIncrement.rfa** from the **samples\11 Indexed Family Instances** directory
 
 4.    Go to Add-ins tab and launch Dynamo (re-launch it if you already had it open)
 
-5.    From the Dynamo File Menu, go to **Help/Samples/** **11 Indexed Family Instances\ Indexed Family Instances. **
+5.    From the Dynamo File Menu, go to **Help/Samples/11 Indexed Family Instances\Indexed Family Instances**
 
 ![](http://buildz.info/downloads/wikiHelp/Ex11-2-75392.png)
 
@@ -22,7 +22,7 @@
 
 8.    The **Family Type Selector** sets which family is being placed
 
-9.    The **Family Instance Creator  - Indexed** node is a user-created node to set certain instance parameters. The main one we are interested in is named ‘**increment’ **
+9.    The **Family Instance Creator  - Indexed** node is a user-created node to set certain instance parameters. The main one we are interested in is named **increment**
 
 10.  The **Number Sequence** node creates a list from start to end at a step increment
 
@@ -34,7 +34,7 @@
 
 13.  The main node is the actual **Family Instance Creator**, but then notice we use the **Set Instance****Parameter** node after that to set the increment value to the value of Index (the passed in variable)
 
-14.  Another **Set Instance****Parameter** node is used to set the instance param names ‘Offset’ to always be zero.
+14.  Another **Set Instance Parameter** node is used to set the instance param names ‘Offset’ to always be zero.
 
 15.  The transaction node at the right ensures a family instance is created after each pass through the loop and is updated on the screen.
 
