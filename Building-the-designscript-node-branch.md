@@ -2,7 +2,7 @@
 
 2. The DesignScript node project requires Revit 2014 installed. Install this if you haven't already.
 
-3. Copy the DesignScriptForDynamoForRevit addin file from `{reporoot}/src/DynamoDesignScript/DesignScriptForDynamoForRevit.addin` to the Revit 2014 addin directory (C:\Users\{USER_NAME}\AppData\Roaming\Autodesk\Revit\Addins\2014)
+3. Copy the DesignScriptForDynamoForRevit addin file from `{reporoot}/src/DynamoDesignScript/DesignScriptForDynamoForRevit.addin` to the Revit 2014 addin directory (`C:\Users\{USER_NAME}\AppData\Roaming\Autodesk\Revit\Addins\2014`)
 
 4. Compile DynamoDesignScript project in Release, and the DesignScript node should be available inside of Dynamo.
 
