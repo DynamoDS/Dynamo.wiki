@@ -13,60 +13,47 @@ Dynamo is a visual programming environment for Building Information Modeling.  W
 
 ### New Features in April 2013 Release 0.3.0:
 #### New and Updated Nodes
+May2013
 
-*   Watch 3d geometry preview
-*   Expanded Curve drawing nodes
-*   Transforms
-*   Vectors
-*   More Analysis capabilities
-*   Delaunay Tessellation
-*   Dynamic Relaxation
-*   Leap Motion interface
-*   Drafting view
-*   Syntax coloring for Python Node Editor
-*   Random Number generator
-*   Simplex Fields
-*   Read Image from File node
-*   Arduino node is more robust
-*   UDP node for responding to input over network
-*   UV Grids
-*   Surface Domain nodes
-*   More math nodes (modulo and exponent)
-*   Height node
-*   Dynamic Relaxation improvments</div><div id="section_4"><span id="UI"></span>
+Known Issues
+- Cannot run Python scripts from disk location (embedded is fine)
+- Delauny Tesselation node is always passing an empty list
+- Preview 3d geometry in the view background is not consistently refreshing
+- Formula node crashes when copy pasting when running in auto
 
-#### UI
 
-*   Custom Node creation from Selection
-*   Multiple Outputs from custom nodes
-*   Cut and Paste
-*   Box and Multi Select
-*   Search/Browse: Scalable browsing, more robust search
-*   Lacing: Data Matching for Lists
-*   Application Menu standardization
-*   Spline or Polyline Connector option
-*   More legible and compact node display</div><div id="section_5"><span id="Engineering"></span>
+Fixes
+- Dynamo now works alongside Revit Python Shell and other conflicting addins
+- Solar Radiation example works
+- More stability
 
-#### Engineering
 
-*   Code Cleanup
-*   Expanded code Documentation
-*   Code Separation (Disentangle UI, Engine, Revit code)
-*   API reflection: Ability to automatically generate nodes from the API
-*   Automated testing for improved stability</div><div id="section_6"><span id="Samples"></span>
+New and Updated Nodes
+- Adaptive Components
+- Formulas using N-Calc syntax
+- Compute Face Derivatives
+- Project Points on Curves and Faces
+- Extract Solids, Faces, and Edges from elements
+- Evalution of Curves and Edges
+- Selection of Imports, Host objects, Edges, Faces and Solids from Element
+- Watch3d improvements
+- Python node Autocomplete (in progress and only in Revit)
 
-#### Samples
+Functionality and UI
+- Apearance Cleanup
+- Preview geometry in Dynamo Background 
+- Category and Node Browsing Improvements
+- Ability to pass lists into nodes (Lacing and auto-mapping of lists)
+- New Node appearance
+- Graph retains memory and parametric control of elements created in previous sessions
+ 
 
-*   Dynamic Relaxation
-*   Curves
-*   Arduino
-*   CSV driving point creation
-*   Tesselation
-*   Transforms
+Engineering
+- MVVM standardization
 
-#### Known Issues
-
-*   Dynamo cannot start with Revit Python Shell Installed.
-*   Dynamo continues regenerating revit elements after closing when "Run Automatically" is checked
-*   Face selection of loaded families move origin to Revit 0,0,0
-*   Solar Radiation Optimization Sample may lock CSV file and stop running
+Samples
+- Adaptive Component Placement
+- Face Extraction from Solids
+- Formulas
+- Create Point Sequence
+- Some existing sample cleanup
