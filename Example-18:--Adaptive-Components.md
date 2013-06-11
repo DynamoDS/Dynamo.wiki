@@ -1,0 +1,1 @@
+[Video Tutorial on using Sample 18:  Adaptive Components](http://youtu.be/ItTL546nGfs)
