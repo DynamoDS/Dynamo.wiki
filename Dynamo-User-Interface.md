@@ -7,9 +7,11 @@
 3.  Use the View pulldown to activate background previews, view the console (log), and change wire appearance.
 
 **B.  Search Bar** 
+
 Use the Search Bar to find loaded Nodes 
 
 **C.  Node List**
+
 Browser for picking nodes.  Click on a node title to add to the Dynamo workspace
 
 **D.  Workspace**
