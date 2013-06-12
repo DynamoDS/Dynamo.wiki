@@ -26,9 +26,9 @@ e. Nodes have input **Ports** on the left side and output Ports on the right sid
 
 **Ports**
 
-1.  **Ports** are the white filled circles on Nodes, they are the receptors for Wires. Information flows through the Ports from left to right. 
+1.  **Ports** are the light rectangular areas on Nodes, they are the receptors for Wires. Information flows through the Ports from left to right. 
 a.  Inputs Ports are on the left side of the Node. 
-b.  Outputs Ports are on the right side of the node.
+b.  Outputs Ports are on the right side of the Node.
 
 2.  Ports are expecting to receive certain types of data, for example a Node might work on Point objects or Line objects. Try to connect like outputs to like inputs (XYZ->XYZ for example). Passing a Line object into the input Port of a Node that is expecting a Point will result in an error.
 3.  You can tell you what a specific Node is expecting to receive or to return from the text label. If the name is cut off, simply hover over the port and a tooltip will appear.
@@ -45,8 +45,9 @@ Workspaces have a Program Flow that is represents where to start program executi
 
 1.  You can create your own reusable Nodes in Dynamo without programming. These Nodes can be used in the current Workspace or in other Workspaces on your machine. You can also share these Nodes with others. Create new nodes from File>New Custom Node or by selecting existing nodes in the workspace and in Edit>Create Node From Selection (or right click in the canvas). Give the node a name and a category (selecting from the pulldown or by entering a new name. Notice the background color gets lighter when you are editing a user-created node.
 2.  Custom Nodes appear in the **Node List** like the other nodes. You can double click to edit these nodes at any time or by selecting their name from the View menu pulldown.
-3.  Custom Nodes are graphically distinguished from other Nodes by their white glow. When you see a node with a glow it is an indication you can double-click on it to edit the contents.4.  You can share nodes you create with other colleagues by using the Save-as command under Menu.  They can open the .dyn file you give them and Dynamo will import the node into the local definitions directory.
-4.  Custom Nodes can be nested inside of themselves to create recursive functionality, such as Fibonocci sequences or fractals.
+3.  Custom Nodes are graphically distinguished from other Nodes by their white glow. When you see a node with a glow it is an indication you can double-click on it to edit the contents.
+4.  You can share nodes you create with other colleagues by using the Save-as command under Menu.  They can open the .dyn file you give them and Dynamo will import the node into the local definitions directory.
+5.  Custom Nodes can be nested inside of themselves to create recursive functionality, such as Fibonacci sequences or fractals.
 
 **Workflow**
 The active environment that will be executed. The aggregation of the active workspace, python scripts and all dependent user-created nodes.
