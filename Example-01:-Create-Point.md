@@ -1,7 +1,7 @@
 **Goal:** Learn about Dynamo user interface concepts, placement of nodes, creating new wires and removing/remapping existing wires
 
 1.  Launch Vasari.
-2.  Click  ![File:Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_1:__Create_Point/V.png](http://buildz.info/downloads/wikiHelp/V-72230.png) > New > Family> Mass.rft
+2.  Click  ![File:Vasari/enu/Community/Works_In_Progress/Dynamo_for_Vasari/Example_1:__Create_Point/V.png](http://buildz.info/downloads/wikiHelp/ex1-2-72228.png) > New > Family> Mass.rft
 3.  Go to Add-ins tab and launch Dynamo
 4.  From the Dynamo File Menu, go to **Help/Samples/ 1. Create Point**
 5.  Notice a few nodes ( **Number**, **XYZ** and **Ref Point**) in the workspace. **Run** to create a single Reference Point at 0,0,0.
