@@ -34,6 +34,7 @@ b.  Outputs Ports are on the right side of the Node.
 3.  You can tell you what a specific Node is expecting to receive or to return from the text label. If the name is cut off, simply hover over the port and a tooltip will appear.
 
 **Program Flow**
+
 Workspaces have a Program Flow that is represents where to start program execution, what to do in the middle and how to know when program execution is complete. When you press “Run” Dynamo executes the visual program according to the established Program Flow.
 
 **Directionality of Execution**
