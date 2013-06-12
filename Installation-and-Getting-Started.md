@@ -10,5 +10,5 @@ You must download and run Revit or Vasari at least once before running this inst
 
 1. Launch Dynamo: Click Add-Ins tab>Dynamo.
 2. [Follow the example workflows](https://github.com/ikeough/Dynamo/wiki/Dynamo-for-Vasari#learning-dynamo) using the sample files in Help>Samples
-3. [A Short Video on the basics](http://youtu.be/SD0h_nMnCIo)
-4. [A short Video on making Revit or Vasari elements](http://youtu.be/LS_nqTE_t-M)
+3. [A short video on the basics](http://youtu.be/SD0h_nMnCIo)
+4. [A short video on making Revit or Vasari elements](http://youtu.be/LS_nqTE_t-M)
