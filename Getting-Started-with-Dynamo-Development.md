@@ -10,7 +10,7 @@ Users can contribute by simply writing nodes which they feel should be included 
 
 ###Revit 2013
 
-In order to work on the parts of Dynamo that use Revit, you will need to have some full-flavored variant of Revit 2013.  It's expensive, but it you're a student you can download it for free [here](http://students.autodesk.com/).  
+In order to work on the parts of Dynamo that use Revit, you will need to have some full-flavored variant of Revit 2013.  It's expensive, but it you're a student or educator you can download it for free [here](http://students.autodesk.com/).  
 
 ###IronPython
 
