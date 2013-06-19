@@ -1,8 +1,4 @@
-Auto-mapping is the process by which inputs to a node are passed directly into the node's evaluate method or treated as 
-
-Before a node's evaluate method is called, each argument in the list of incoming argument is compared to the corresponding type specified on the port data object corresponding to the port. This type will be one of the Value types Number, String, Container, or List. The way in which automatic mapping of inputs is handled is based on a 
-
-The cases are as follows:
+Before a node's evaluate method is called, each argument in the list of incoming arguments is compared to the corresponding type specified on the port data object corresponding to the port. This type will be one of the Value types Number, String, Container, or List. Auto-mapping, or the ability to use single elements or lists indiscriminately as inputs, uses matching logic to determine how to treat the inputs. The matching logic cases are outlined below.
 
 ### Full Match:
 All argument types match with all ports' expected types.   
