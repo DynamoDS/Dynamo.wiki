@@ -32,3 +32,4 @@ In this case, an additional operation is performed to determine if the argument 
 **Output:**  
 If map is performed, then this will return a list whose length is determined by the lacing strategy and contains multiple outputs from the node's evaluate method. Otherwise, this will return a single or list type as output by the node's evaluate method.
 
+![alt text](images/mapping.png)
