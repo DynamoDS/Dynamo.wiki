@@ -6,9 +6,9 @@ The cases are as follows:
 
 ### Full Match:
 All argument types match with all ports' expected types. 
-Mapping Behavior:
-No map is performed.
-Output:
+Mapping Behavior:  
+No map is performed.  
+Output:  
 A single or list type as output by the node's evaluate method.
 
 ### Partial Match:
