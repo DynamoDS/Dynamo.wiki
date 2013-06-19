@@ -6,23 +6,23 @@ The cases are as follows:
 
 ### Full Match:
 All argument types match with all ports' expected types.   
-Mapping Behavior:  
+**Mapping Behavior:  **
 No map is performed.  
-Output:  
+**Output:**  
 A single or list type as output by the node's evaluate method.
 
 ### Partial Match:
 Some argument types match with some ports' expected types.  
-Mapping Behavior:  
+**Mapping Behavior:  **
 Map is performed.  
-Output:  
+**Output:  **
 A list whose length is determined by the lacing strategy and contains multiple outputs from the node's evaluate method.
 
 ### No Match:
 No argument types match with any of the ports' expected types.   
-Mapping Behavior:  
+**Mapping Behavior:  **
 Map is performed.  
-Output:  
+**Output:  **
 A list whose length is determined by the lacing strategy and contains multiple outputs from the node's evaluate method.
 
 ### Partial Match With Invalidation:
