@@ -46,7 +46,7 @@ Workspaces have a Program Flow that is represents where to start program executi
 
 1.  You can create your own reusable Nodes in Dynamo without programming. These Nodes can be used in the current Workspace or in other Workspaces on your machine. You can also share these Nodes with others. Create new nodes from File>New Custom Node or by selecting existing nodes in the workspace and in Edit>Create Node From Selection (or right click in the canvas). Give the node a name and a category (selecting from the pulldown or by entering a new name. Notice the background color gets lighter when you are editing a user-created node.
 2.  Custom Nodes appear in the **Node List** like the other nodes. You can double click to edit these nodes at any time or by selecting their name from the View menu pulldown.
-3.  Custom Nodes are graphically distinguished from other Nodes by their white glow. When you see a node with a glow it is an indication you can double-click on it to edit the contents.
+3.  Custom Nodes are graphically distinguished from other Nodes by looking like a stack of nodes. When you see a node with a several more underneath, it is an indication you can double-click on it to edit the contents.
 4.  You can share nodes you create with other colleagues by using the Save-as command under Menu.  They can open the .dyn file you give them and Dynamo will import the node into the local definitions directory.
 5.  Custom Nodes can be nested inside of themselves to create recursive functionality, such as Fibonacci sequences or fractals.
 
