@@ -1,5 +1,11 @@
 # Development Guide
 
+
+*** 
+## This page is outdated! It will be refreshed once some new changes to the node API are in place.
+***
+
+
 ##The Spirit of Open-Source Development
 
 Because Dynamo is open-source on GitHub, anyone can make a copy of the code and modify it however they like. Since Dynamo is an entire programming language and is very much a Work in Progress, contributions to the source code from the community is strongly encouraged and is almost entirely necessary for it's success.
