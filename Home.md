@@ -30,7 +30,7 @@ Dynamo is an open source project - allowing developers and designers to become a
 * [Primitive Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryPrimitives.md)
 * [Revit Nodes](https://github.com/ikeough/Dynamo/tree/master/doc/distrib/nodes/CategoryRevit.md)
 * [DesignScript Node](https://github.com/ikeough/Dynamo/wiki/Designscript-node)
-* [Geometry ASM Nodes](https://github.com/ikeough/Dynamo/wiki/Geometry-(ASM)-Nodes)
+* [Geometry ASM Nodes](https://github.com/ikeough/Dynamo/wiki/Geometry-ASM-Nodes)
 
 ## How to Install a (relatively) Stable Version
 
