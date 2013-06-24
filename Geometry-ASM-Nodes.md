@@ -1,1 +1,1 @@
-Primative geometry types without Revit are offered through the DynamoAsm project. The project should build without issues from the main Dynamo solution. In order to run these nodes in the Sandbox, the dependent DLLs form extern/DynamoAsm into bin/Release.
+Primative geometry types without Revit are offered through the DynamoAsm project. The project should build without issues from the main Dynamo solution. 
