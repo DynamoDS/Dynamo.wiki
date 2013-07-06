@@ -1,6 +1,3 @@
-
-Example 05:  Attractors
-
 This exercise will guide the user through a simple computational design problem using Dynamo.  The user will construct an “attractor” logic wherein the distance between points will be used to drive a geometric variation.  
 *	Learn how to compute relationships between XYZ geometry.
 *	Learn how to construct a basic mathematical relationship with Dynamo Nodes.
