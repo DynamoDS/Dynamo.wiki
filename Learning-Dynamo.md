@@ -1,5 +1,6 @@
 We have provided some example workflows which you can find below.  Please keep in mind that these examples are very early stage proof of concepts and are subject to the fragility and limited range of Alpha level software. 
 
+#### [Dynamo Programming for Non-Programmers Workshop](https://github.com/ikeough/Dynamo/blob/master/doc/distrib/Dynamo-Programming%20for%20Non-Programmers.pdf?raw=true)
 
 #### [Installation and Getting Started](https://github.com/ikeough/Dynamo/wiki/Installation-and-Getting-Started)
 
