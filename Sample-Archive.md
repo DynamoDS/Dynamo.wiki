@@ -1,4 +1,4 @@
-In the Dynamo Help menu, you will find a number of Sample Dynamo files that demonstrate some of the capabilities of the Visual Programming application.  While many of the samples are self explanatory, these pages can help to understand their workings.
+In the Dynamo Help menu, you will find a number of Sample Dynamo files that demonstrate some of the capabilities of the Visual Programming application.  While many of the samples are self explanatory, these pages can help to understand their workings.  Dynamo is a rapidly evolving tool, and we apologize for descriptions that may be out of date.
 
 #### [Example 1: Create Point](https://github.com/ikeough/Dynamo/wiki/Example-01:-Create-Point)
 
