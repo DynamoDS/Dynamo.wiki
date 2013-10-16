@@ -41,7 +41,7 @@ An NUnit test case. Use the _name_ attribute to specify the name of the test cas
 
 ## The Journal File
 
-When the input file is parsed, the tests are run individually. For each test run, the python script automatically generates a journal file to run Revit. The template for the journal file looks like this:
+In order to isolate tests from one another, the python script executes each test as a separate shell process. For each test run, the python script automatically generates a journal file to run Revit. The template for the journal file which is located in Dynamo\src\DynamoTestFramework looks like this:
 
     '
     Dim Jrn
@@ -60,7 +60,35 @@ Everywhere you see text like _$resultsPath_, that text will be replaced with val
 3. Send a dictionary of data to the plugin.
 4. When the plugin is done executing, quit the application and select "No" on the save dialogue.
 
+The automatically generated journal file and the journal files generated during the test run are cleaned up when the test completes.
+
 ## The Tests
+
+The tests are written like any NUnit test, but because we are running on top of Revit there are some additional considerations. The only assumption that you can make at test start is that the model you specified in the input file has been opened, and if you chose to run the test with Dynamo, that Dynamo has started. If your testing logic requires a transaction, you must handle the opening, committing, and rollback of the transaction within the test. The following example shows a test which simply creates a reference point and verifies that the point was successfully created in the document:
+
+        [Test]
+        public void CanCreateAndDeleteAReferencePoint()
+        {
+            using (var trans = new Transaction(RevitData.Document.Document, "CreateAndDeleteAreReferencePoint"))
+            {
+                trans.Start();
+
+                FailureHandlingOptions fails = trans.GetFailureHandlingOptions();
+                fails.SetClearAfterRollback(true);
+                trans.SetFailureHandlingOptions(fails);
+
+                ReferencePoint rp = dynRevitSettings.Doc.Document.FamilyCreate.NewReferencePoint(new XYZ());
+
+                //make a filter for reference points.
+                ElementClassFilter ef = new ElementClassFilter(typeof(ReferencePoint));
+                FilteredElementCollector fec = new FilteredElementCollector(dynRevitSettings.Doc.Document);
+                fec.WherePasses(ef);
+                Assert.AreEqual(1, fec.ToElements().Count());
+
+                RevitData.Document.Document.Delete(rp);
+                trans.Commit();
+            }
+        } 
 
 ## The Addin File
 In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
