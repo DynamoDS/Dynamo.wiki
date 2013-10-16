@@ -28,23 +28,20 @@ Here's an example input file:
 	</testAssemblies>
     </tests>
 
-### pluginClass
-The class implementing the IExternalCommand interface.
+#### tests
+The root node of the input file. Use the _pluginClass_ parameter to specify the class implementing the IExternalCommand interface, and the _pluginGUID_ which uniquely identifies the plugin in the addin file.
 
-### pluginGUID
-The unique identifier of the plugin as specified in its addin file.
-
-### testAssemblies
+#### testAssemblies
 The root node for all test assemblies.
 
-### testAssembly
+#### testAssembly
 An individual test assembly. Creating multiple test assemblies allows you to call test cases from different .dlls. The "name" attribute is the relative path to the desired assembly.
 
-### testFixture
+#### testFixture
 The name of a test fixture to find within the specified assembly. In NUnit, this is a class with the [TestFixture] attribute.
 
-### test
-An NUnit test case. Use the "name" attribute to specify the name of the test case, and the "runDynamo" attribute to specify whether Dynamo is required for the test.
+#### test
+An NUnit test case. Use the _name_ attribute to specify the name of the test case. Use the _runDynamo_ attribute to specify whether Dynamo is required for the test. Use the _modelPath_ attribute to specify a model to be open prior to running the test.
 
 ## The Tests
 
