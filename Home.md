@@ -14,6 +14,10 @@ Dynamo is an open source project - allowing developers and designers to become a
 
 [Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
 
+### Test Dynamo On Revit
+
+[Dynamo Revit Test Framework](https://github.com/ikeough/Dynamo/wiki/Dynamo-Revit-Test-Framework)
+
 ### Coding standards
 
 [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
