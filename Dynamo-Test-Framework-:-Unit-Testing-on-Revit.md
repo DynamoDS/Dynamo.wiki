@@ -5,13 +5,15 @@ The Dynamo Test Framework is designed to allow the running of NUnit test cases. 
 
 RunRevitTests.py is a python script which handles the parsing of the input file, the creation of journal files, and the running of Revit using those journal files. To run the script from the command line you can call:
 
-    >python RunRevitTests.py -i MyTestInput.xml -r MyTestResults.xml
+    python RunRevitTests.py -i MyTestInput.xml -r MyTestResults.xml
 
 ## The Journal
 
 
 
 ## The Input File
+
+The input file is used to specify parameters for one or several tests. The inputs specified in this file will become replacements in a template journal file that is used to start Revit.
 
 Here's an example input file:
 
@@ -25,4 +27,26 @@ Here's an example input file:
 		</testAssembly>
 	</testAssemblies>
     </tests>
+
+### pluginClass
+The class implementing the IExternalCommand interface.
+
+### pluginGUID
+The unique identifier of the plugin as specified in its addin file.
+
+### testAssemblies
+The root node for all test assemblies.
+
+### testAssembly
+An individual test assembly. Creating multiple test assemblies allows you to call test cases from different .dlls. The "name" attribute is the relative path to the desired assembly.
+
+### testFixture
+The name of a test fixture to find within the specified assembly. In NUnit, this is a class with the [TestFixture] attribute.
+
+### test
+An NUnit test case. Use the "name" attribute to specify the name of the test case, and the "runDynamo" attribute to specify whether Dynamo is required for the test.
+
 ## The Tests
+
+## The Addin File
+In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
