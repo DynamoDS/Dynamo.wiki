@@ -68,27 +68,27 @@ The tests are written like any NUnit test, but because we are running on top of 
 
 '''C# 
 [Test]
-        public void CanCreateAndDeleteAReferencePoint()
-        {
-            using (var trans = new Transaction(RevitData.Document.Document, "CreateAndDeleteAreReferencePoint"))
-            {
-                trans.Start();
+public void CanCreateAndDeleteAReferencePoint()
+{
+using (var trans = new Transaction(RevitData.Document.Document, "CreateAndDeleteAreReferencePoint"))
+{
+trans.Start();
 
-                var fails = trans.GetFailureHandlingOptions();
-                fails.SetClearAfterRollback(true);
-                trans.SetFailureHandlingOptions(fails);
+var fails = trans.GetFailureHandlingOptions();
+fails.SetClearAfterRollback(true);
+trans.SetFailureHandlingOptions(fails);
 
-                var rp = dynRevitSettings.Doc.Document.FamilyCreate.NewReferencePoint(new XYZ());
+var rp = dynRevitSettings.Doc.Document.FamilyCreate.NewReferencePoint(new XYZ());
 
-                var ef = new ElementClassFilter(typeof(ReferencePoint));
-                var fec = new FilteredElementCollector(dynRevitSettings.Doc.Document);
-                fec.WherePasses(ef);
-                Assert.AreEqual(1, fec.ToElements().Count());
+var ef = new ElementClassFilter(typeof(ReferencePoint));
+var fec = new FilteredElementCollector(dynRevitSettings.Doc.Document);
+fec.WherePasses(ef);
+Assert.AreEqual(1, fec.ToElements().Count());
 
-                RevitData.Document.Document.Delete(rp);
-                trans.Commit();
-            }
-        }
+RevitData.Document.Document.Delete(rp);
+trans.Commit();
+}
+}
 '''
 
 ## The Addin File
