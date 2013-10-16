@@ -66,8 +66,8 @@ The automatically generated journal file and the journal files generated during 
 
 The tests are written like any NUnit test, but because we are running on top of Revit there are some additional considerations. The only assumption that you can make at test start is that the model you specified in the input file has been opened, and if you chose to run the test with Dynamo, that Dynamo has started. If your testing logic requires a transaction, you must handle the opening, committing, and rollback of the transaction within the test. The following example shows a test which simply creates a reference point and verifies that the point was successfully created in the document:
 
-     '''c# 
-     [Test]
+'''C# 
+[Test]
         public void CanCreateAndDeleteAReferencePoint()
         {
             using (var trans = new Transaction(RevitData.Document.Document, "CreateAndDeleteAreReferencePoint"))
