@@ -1,13 +1,12 @@
-The Dynamo Test Framework is designed to allow the running of NUnit test cases. It uses a python script to automatically generate Revit journal files. When run, these journal files handle opening a specified model, instigating the testing plugin, and running the test. This document outlines the components of the Dynamo Test Framework and provides examples of how to run NUnit tests against Revit from the command line.
+The Dynamo Test Framework is designed to allow the running of NUnit test cases on Revit. It uses a python script to automatically generate Revit journal files. When run, these journal files handle opening a specified model, instigating the testing plugin, and running the specified test. This document outlines the components of the Dynamo Revit Test Framework and provides examples of how to run NUnit tests against Revit from the command line.
 
-
-## The Python Script
+## Python Script
 
 RunRevitTests.py is a python script which handles the parsing of the input file, the creation of journal files, and the running of Revit using those journal files. To run the script from the command line you can call:
 
     python RunRevitTests.py -i MyTestInput.xml -r MyTestResults.xml
 
-## The Input File
+## Input File
 
 The input file is used to specify parameters for one or several tests. The inputs specified in this file will become replacements in a template journal file that is used to start Revit.
 
@@ -41,7 +40,7 @@ The name of a test fixture to find within the specified assembly. In NUnit, this
 #### test
 An NUnit test case. Use the _name_ attribute to specify the name of the test case. Use the _runDynamo_ attribute to specify whether Dynamo is required for the test. Use the _modelPath_ attribute to specify a model to be open prior to running the test.
 
-## The Journal File
+## Journal File
 
 In order to isolate tests from one another, the python script executes each test as a separate shell process. For each test run, the python script automatically generates a journal file to run Revit. The template for the journal file which is located in Dynamo\src\DynamoTestFramework looks like this:
 
@@ -59,14 +58,14 @@ Everywhere you see text like _$resultsPath_, that text will be replaced with val
 
 1. Open a model.
 2. Execute an external command.
-3. Send a dictionary of data to the plugin.
-4. When the plugin is done executing, quit the application and select "No" on the save dialogue.
+3. Send a dictionary of data to the external command.
+4. When the external command is done executing, quit the application and select "No" on the save dialogue.
 
 The automatically generated journal file and the journal files generated during the test run are cleaned up when the test completes.
 
-## The Tests
+## Tests
 
-The tests are written like any NUnit test, but because we are running on top of Revit there are some additional considerations. The only assumption that you can make at test start is that the model you specified in the input file has been opened, and if you chose to run the test with Dynamo, that Dynamo has started. If your testing logic requires a transaction, you must handle the opening, committing, and rollback of the transaction within the test. The following example shows a test which simply creates a reference point and verifies that the point was successfully created in the document:
+The tests are written like any NUnit test, but because we are running on top of Revit there are some additional considerations. The only assumption that you can make at test start is that the model you specified in the input file has been opened, and if you chose to run the test with Dynamo, that Dynamo has started. If your testing logic requires a transaction, and you are not running on top of Dynamo, you must handle the opening, committing, and rollback of the transaction within the test. The following example shows a test which simply creates a reference point and verifies that the point was successfully created in the document:
 
 ```csharp
 [Test]
@@ -94,6 +93,9 @@ public void CanCreateAndDeleteAReferencePoint()
     }
 }
 ```
+## Results
 
-## The Addin File
+The results from individual test cases are aggregated into the nunit results xml file specified on the command line. This results file is a proper nunit results file and should be able to be parsed as such by continuous integration systems like Jenkins, etc. CAUTION: The python script will delete any existing results file of the same name before starting the test runs, so if you want to save the results of a previous test run, rename or move the results file.
+
+## Addin File
 In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
