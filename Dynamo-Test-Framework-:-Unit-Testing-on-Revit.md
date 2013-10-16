@@ -7,10 +7,6 @@ RunRevitTests.py is a python script which handles the parsing of the input file,
 
     python RunRevitTests.py -i MyTestInput.xml -r MyTestResults.xml
 
-## The Journal
-
-
-
 ## The Input File
 
 The input file is used to specify parameters for one or several tests. The inputs specified in this file will become replacements in a template journal file that is used to start Revit.
@@ -42,6 +38,20 @@ The name of a test fixture to find within the specified assembly. In NUnit, this
 
 #### test
 An NUnit test case. Use the _name_ attribute to specify the name of the test case. Use the _runDynamo_ attribute to specify whether Dynamo is required for the test. Use the _modelPath_ attribute to specify a model to be open prior to running the test.
+
+## The Journal
+
+When the input file is parsed, the tests are run individually. For each test run, the python script automatically generates a journal file to run Revit. The template for the journal file looks like this:
+
+'
+    Dim Jrn
+    Set Jrn = CrsJournalScript
+    Jrn.Command "StartupPage" , "Open this project , ID_FILE_MRU_FIRST"
+    Jrn.Data "MRUFileName"  , "$modelName"
+    Jrn.RibbonEvent "Execute external command:$pluginGUID:$pluginClass"
+    Jrn.Data "APIStringStringMapJournalData", 5, "testName", "$testName", "fixtureName", "$fixtureName",      "testAssembly", "$testAssembly", "resultsPath", "$resultsPath", "runDynamo","$runDynamo"
+    Jrn.Command "SystemMenu" , "Quit the application; prompts to save projects , ID_APP_EXIT"
+    Jrn.Data "TaskDialogResult", "Do you want to save changes to empty.rfa?", "<unknown>", "IDNO"
 
 ## The Tests
 
