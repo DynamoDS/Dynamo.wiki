@@ -66,7 +66,7 @@ The automatically generated journal file and the journal files generated during 
 
 The tests are written like any NUnit test, but because we are running on top of Revit there are some additional considerations. The only assumption that you can make at test start is that the model you specified in the input file has been opened, and if you chose to run the test with Dynamo, that Dynamo has started. If your testing logic requires a transaction, you must handle the opening, committing, and rollback of the transaction within the test. The following example shows a test which simply creates a reference point and verifies that the point was successfully created in the document:
 
-'''C# 
+```C# 
 [Test]
 public void CanCreateAndDeleteAReferencePoint()
 {
@@ -89,7 +89,7 @@ RevitData.Document.Document.Delete(rp);
 trans.Commit();
 }
 }
-'''
+```
 
 ## The Addin File
 In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
