@@ -13,6 +13,7 @@ The input file is used to specify parameters for one or several tests. The input
 
 Here's an example input file:
 
+```xml
     <?xml version="1.0" encoding="utf-8"?>
     <tests pluginClass='Dynamo.Tests.DynamoTestFramework' pluginGUID='487f9ff0-5b34-4e7e-97bf-70fbff69194f'>
 	<testAssemblies>
@@ -23,6 +24,7 @@ Here's an example input file:
 		</testAssembly>
 	</testAssemblies>
     </tests>
+```
 
 #### tests
 The root node of the input file. Use the _pluginClass_ parameter to specify the class implementing the IExternalCommand interface, and the _pluginGUID_ which uniquely identifies the plugin in the addin file.
