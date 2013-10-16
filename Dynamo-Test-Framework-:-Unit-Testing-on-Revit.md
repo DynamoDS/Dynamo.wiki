@@ -70,6 +70,8 @@ The tests are written like any NUnit test, but because we are running on top of 
 [Test]
 public void CanCreateAndDeleteAReferencePoint()
 {
+    // Notice the use of the RevitData class which has two static properties 
+    // which store references to the application and to the document.
     using (var trans = new Transaction(RevitData.Document.Document, "CreateAndDeleteAreReferencePoint"))
     {
        trans.Start();
