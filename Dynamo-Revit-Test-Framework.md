@@ -99,3 +99,17 @@ The results from individual test cases are aggregated into the nunit results xml
 
 ## Addin File
 In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
+
+## Visual Studio Integration
+One significant drawback to this system, in comparison to ReSharper, is that you are not able to launch tests directly from visual studio. Instead you have to futz with the command line and batch files...until now. These instructions allow you to register an external command in visual studio, setup a hotkey to use the command, and connect with the Dynamo Test Framework to run tests right from visual studio.
+
+1. Register an External Command in Visual Studio by selecting Tools=>External Tools.
+2. Select Add and give your tool a name like "Dynamo Revit Tests".
+3. Fill in the fields as follows:
+Command : 
+    python.exe
+Arguments:
+    ..\..\src\DynamoTestFramework\RunRevitTests.py -i DynamoRevitTests.xml  -r  $(CurText)Result.xml -n $(CurText)
+Initial Directory (change this out with the location of the folder containing your tests input file - mine looks like this):
+    C:\Users\Ian\Documents\Dynamo\test\revit\
+Select "Use Output window"
