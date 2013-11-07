@@ -107,9 +107,9 @@ One significant drawback to this system, in comparison to ReSharper, is that you
 2. Select Add and give your tool a name like "Dynamo Revit Tests".
 3. Fill in the fields as follows:
 Command : 
-    python.exe
+>python.exe
 Arguments:
-    ..\..\src\DynamoTestFramework\RunRevitTests.py -i DynamoRevitTests.xml  -r  $(CurText)Result.xml -n $(CurText)
+>..\..\src\DynamoTestFramework\RunRevitTests.py -i DynamoRevitTests.xml  -r  $(CurText)Result.xml -n $(CurText)
 Initial Directory (change this out with the location of the folder containing your tests input file - mine looks like this):
-    C:\Users\Ian\Documents\Dynamo\test\revit\
+>C:\Users\Ian\Documents\Dynamo\test\revit\
 Select "Use Output window"
