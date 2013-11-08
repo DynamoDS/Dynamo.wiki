@@ -109,11 +109,11 @@ One significant drawback to unit testing on Revit is that, even with a kick-ass 
 
 Command : 
 
-    python.exe
+    C:\Users\Ian\Documents\Dynamo\test\revit\RunSingleTestByName.bat
 
 Arguments:
 
-    ..\..\src\DynamoTestFramework\RunRevitTests.py -i DynamoRevitTests.xml  -r  $(CurText)Result.xml -n $(CurText)
+    $(CurText)
 
 Initial Directory (change this out with the location of the folder containing your tests input file - mine looks like this):
 
