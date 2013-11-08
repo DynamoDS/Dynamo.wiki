@@ -107,7 +107,7 @@ One significant drawback to unit testing on Revit is that, even with a kick-ass 
 2. Select Add and give your tool a name like "Dynamo Revit Tests".
 3. Fill in the fields as follows:
 
-Command : 
+Command (Change this to the location of this batch file in your local repo): 
 
     C:\Users\Ian\Documents\Dynamo\test\revit\RunSingleTestByName.bat
 
