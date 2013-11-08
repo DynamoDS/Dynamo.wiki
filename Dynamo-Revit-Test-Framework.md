@@ -101,31 +101,43 @@ The results from individual test cases are aggregated into the nunit results xml
 In our source, you'll see that the Dynamo\test\revit folder contains an addin file called DynamoTestFramework.addin. In order that tests can be isolated with journaling, Revit will only load addins that are in the same file as the journal file launching Revit. If the addin isn't there, you'll get an exception when the journal attempts to run saying something to the effect of "Journal can not be run to completion." This is because the journal file is specifying to initiate a plugin which hasn't been loaded.
 
 ## Visual Studio Integration
-One significant drawback to unit testing on Revit is that, even with a kick-ass framework like the Dynamo Revit Test Framework, you are not able to launch tests directly from visual studio. Instead you have to futz with the command line and batch files. These instructions allow you to register an external command in visual studio, setup a hotkey to use the command, and connect with the Dynamo Test Framework to run tests right from visual studio.
+One significant drawback to unit testing on Revit is that, even with a kick-ass framework like the Dynamo Revit Test Framework, you are not able to launch tests directly from visual studio as you would be able to using ReSharper. With a couple of batch files, two Visual Studio External commands and some hot keys, we can come pretty close though. Located in the Dynamo Revit Test Framework folder are two batch files:
+
+    RunSingleTestByName.bat
+    RunFixtureByName.bat
+
+As their names suggest, one if for running a single test by name, and the other is for running an entire fixture of tests by name. Both batch files take an input argument, the name, which will be supplied by the VS external command.
+
+These instructions show you how to register an external command in visual studio, setup a hotkey to use the command, and connect with the Dynamo Test Framework to run tests right from visual studio. The following procedure will need to be repeated for both batch files in order to have commands for running both fixtures and individual tests.
 
 1. Register an External Command in Visual Studio by selecting Tools -> External Tools.
-2. Select Add and give your tool a name like "Dynamo Revit Tests".
+2. Select Add and give your tool a name like "Run Revit Test By Name".
 3. Fill in the fields as follows:
 
-Command (Change this to the location of this batch file in your local repo): 
+    Command: 
+    This is the path to the batch file. Change this path the location of this batch file in your local repo. Here's what mine looks like:
 
-    C:\Users\Ian\Documents\Dynamo\test\revit\RunSingleTestByName.bat
+        C:\Users\Ian\Documents\Dynamo\test\revit\RunSingleTestByName.bat
 
-Arguments:
+    Arguments:
+    There is one command line argument to the batch file and it's a VS parameter which takes the currently selected text.
 
-    $(CurText)
+        $(CurText)
 
-Initial Directory (change this out with the location of the folder containing your tests input file - mine looks like this):
+    Initial Directory:
+    Change this out with the location of the folder containing your tests input file - mine looks like this:
 
-    C:\Users\Ian\Documents\Dynamo\test\revit\
+        C:\Users\Ian\Documents\Dynamo\test\revit\
 
 4. Select "Use Output window"
 5. Select Ok.
 
-The $(CurText) variable is a convenience provided by VS which allows you to pass in the currently selected text as a value. We'll use this with our hotkey. To setup a hotkey:
+To setup a hotkey for your external command:
 
 1. Go to Tools -> Customize -> Keyboard
-2. Find your external command by using the "Show commands containing:" box. External commands are called "Tools.ExternalCommandXXX" where XXX is the number of your tool in the list. Select your command in the list.
-3. Assign a hot key. I use Ctrl+Alt+Shift+D.
+2. Find your external command by using the "Show commands containing:" box. External commands are called "Tools.ExternalCommandXXX" where XXX is the number of your tool in the list of commands. Select your command in the list.
+3. Assign a hot key. I use Ctrl+Alt+Shift+T to run single tests and Ctrl+Alt+Shift+F to run a fixture.
 4. Select Ok.
-5. Run your command by double clicking on the name of revit test to select it and hitting your hotkey.
+5. To run your command, double click on the name of revit test or the fixture to select the name and hit the hotkey representing the test to run.
+
+When testing is complete, the generated test result file will open in whichever application is set to handle xml files. By setting VS to handle xml file viewing, you can have a seamless experience with test launching from VS and the results being viewable there as well.
