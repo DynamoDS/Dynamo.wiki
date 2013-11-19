@@ -41,7 +41,7 @@ Dynamo is an open source project - allowing developers and designers to become a
 
 Upon building the solution, all binaries are copied to {reporoot}/bin.  These binaries will work for Vasari Beta 2 or Revit 2013.  You can put these wherever you'd like, just remember where you've put them.  
 
-Like all Revit or Vasari plug-ins, a .addin must be provided to the application such that it can find the plug-in .dll at startup.  A template for such a .addin file is found at {reporoot}/src/DynamoRevit/DynamoForRevit.addin.  You can edit this document to match where you've placed your binaries (including DynamoRevit.dll).
+Like all Revit or Vasari plug-ins, a .addin must be provided to the application such that it can find the plug-in .dll at startup.  A template for such a .addin file is found at {reporoot}/src/DynamoRevit/addins/DynamoForRevit.addin.  You can edit this document to match where you've placed your binaries (including DynamoRevit.dll).
 
 Finally, place your .addin file where Revit or Vasari can find it.  For Revit, place the .addin file in:
 
