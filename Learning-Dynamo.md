@@ -1,7 +1,7 @@
 ***
  
 
-### [Dynamo Visual Programming for Design (.pdf download)](https://github.com/ikeough/Dynamo/blob/master/doc/distrib/Dynamo%20Visual%20Programming%20for%20Design.pdf?raw=true) 
+### [Dynamo Visual Programming for Design (.pdf download)](https://github.com/ikeough/Dynamo/blob/0.6.2/doc/distrib/Dynamo%20Visual%20Programming%20for%20Design.pdf?raw=true) 
 - A step by step written tutorial of key Dynamo concepts 
 
 ### [Video Tutorials](https://www.youtube.com/playlist?list=PLAQfn-QKbiAkYnQoxuk7AdT8ZQjmNyGXr)
