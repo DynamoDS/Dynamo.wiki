@@ -1,5 +1,8 @@
 The Dynamo Revit Testing Framework is designed to allow the running of NUnit test cases on Revit. It uses a python script to automatically generate Revit journal files. When run, these journal files handle opening a specified model, instigating the testing plugin, and running the specified test. This document outlines the components of the Dynamo Revit Test Framework and provides examples of how to run NUnit tests against Revit from the command line.
 
+##Setup
+In order for the test framework to run, you'll need both python and revit in your system's PATH. The python script responsible for running the tests starts Revit as a subprocess by simple calling "Revit someJournal.txt".
+
 ## Python Script
 
 RunRevitTests.py is a python script which handles the parsing of the input file, the creation of journal files, and the running of Revit using those journal files. To run the script from the command line you can call:
