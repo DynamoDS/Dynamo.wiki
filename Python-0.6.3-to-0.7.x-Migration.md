@@ -1,3 +1,15 @@
+<!-- MarkdownTOC depth=3 -->
+
+- [Input Variable(s)](#vars)
+- [RevitAPI](#revit)
+    - [Document](#revit-doc)
+    - [Elements](#revit-elements)
+    - [Transactions](#revit-transactions)
+- [Passing Functions to Python](#functions)
+
+<!-- /MarkdownTOC -->
+
+
 ## Input Variable(s)
 
 In the 0.6.3 environment, inputs to the `Python Script` node are accessed via the `IN` variable from inside of the Python script. In the case of the `Python Node With Variable Inputs`, each `IN` varable had the port index appended to the end, so the first input is accessed thru `IN0`, the second from `IN1`, and so on.
