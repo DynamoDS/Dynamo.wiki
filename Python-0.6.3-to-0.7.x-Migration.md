@@ -66,7 +66,7 @@ All Elements coming out of Dynamo Nodes are actually wrappers around core Revit 
     refPtArray = System.Array[ReferencePoint]([startRefPt, endRefPt])
     OUT = CurveByPoints.ByReferencePoints(refPtArray)
 
-If you would prefer to use the RevitAPI directly, you will need to unwrap the Element before operating on it, use our `TransactionManager` to ensure that you're operating inside of a RevitAPI Transaction, and wrap any Element you wish to return.
+If you would prefer to use the RevitAPI directly, you will need to unwrap the Element before operating on it, use our `TransactionManager` to ensure that you're operating inside of a RevitAPI Transaction, and wrap any Element you wish to return.  
 
     import clr
     
@@ -87,8 +87,8 @@ If you would prefer to use the RevitAPI directly, you will need to unwrap the El
     clr.ImportExtensions(Revit.Elements)
     
     # Unwrap
-    startRefPt = IN[0].InternalElement
-    endRefPt = IN[1].InternalElement
+    startRefPt = UnwrapElement( IN[0] )
+    endRefPt = UnwrapElement( IN[1] )
     
     # Start Transaction
     doc = DocumentManager.Instance.CurrentDBDocument
@@ -108,10 +108,10 @@ If you would prefer to use the RevitAPI directly, you will need to unwrap the El
 
 #### Unwrapping
 
-Wrapped Elements are located in the `Revit.Elements` namespace. All wrapped Elements extend the `Revit.Elements.Element` abstract class. This class provides a public property `InternalElement` which contains a reference to the underlying RevitAPI Element, of type `Autodesk.Revit.DB.Element`.
+Wrapped Elements are located in the `Revit.Elements` namespace. All wrapped Elements extend the `Revit.Elements.Element` abstract class. This class provides a public property `InternalElement` which contains a reference to the underlying RevitAPI Element, of type `Autodesk.Revit.DB.Element`.  Alternatively, Dynamo provides a convenience function `UnwrapElement(element)` function that accepts wrapped Elements or arbitrarily nested lists of wrapped Elements.  If passed a non-Element it will simply return the object unmodified.
 
     wrappedElement = IN[0]
-    unwrappedElement = wrappedElement.InternalElement
+    unwrappedElement = UnwrapElement( wrappedElement )
     # Now I can use 'unwrappedElement' with the RevitAPI
 
 #### Wrapping
