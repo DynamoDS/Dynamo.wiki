@@ -13,4 +13,4 @@ In most cases, C# static methods and Classes can be imported without modificatio
             return a * 2.0;
         }
     }
-}'
+}`
