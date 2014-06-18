@@ -2,4 +2,8 @@ This page outlines the process of developing a custom Dynamo node in C# using th
 
 # Basics
 
-In a simple case, C# static methods and Classes can be imported without modifi
+In most cases, C# static methods and Classes can be imported without modification. 
+
+`aoeu`
+`aoe`
+`uaoeu`
