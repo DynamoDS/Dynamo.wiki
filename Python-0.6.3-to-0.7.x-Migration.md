@@ -1,11 +1,11 @@
 <!-- MarkdownTOC depth=3 -->
 
-- [Input Variable(s)](#vars)
-- [RevitAPI](#revit)
-    - [Document](#revit-doc)
-    - [Elements](#revit-elements)
-    - [Transactions](#revit-transactions)
-- [Passing Functions to Python](#functions)
+- [Input Variable(s)](#input-variables)
+- [RevitAPI](#revitapi)
+    - [Document](#document)
+    - [Elements](#elements)
+    - [Transactions](#transactions)
+- [Passing Functions to Python](#passing-functions-to-python)
 
 <!-- /MarkdownTOC -->
 
