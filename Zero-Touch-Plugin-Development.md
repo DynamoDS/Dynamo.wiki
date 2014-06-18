@@ -4,6 +4,13 @@ This page outlines the process of developing a custom Dynamo node in C# using th
 
 In most cases, C# static methods and Classes can be imported without modification. 
 
-`aoeu`
-`aoe`
-`uaoeu`
+`namespace ZeroTouchExample
+{
+    public class ZeroTouchExample
+    {
+        public static double MultByTwo(double a) 
+        {
+            return a * 2.0;
+        }
+    }
+}'
