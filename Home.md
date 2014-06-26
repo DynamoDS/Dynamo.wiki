@@ -22,6 +22,10 @@ Dynamo is an open source project - allowing developers and designers to become a
 
 [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
 
+### Library Development
+
+[Library development with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
+
 ## How to Install a (relatively) Stable Version
 
 Upon building the solution, all binaries are copied to {reporoot}/bin.  These binaries will work for Vasari Beta 2, Revit 2013, and 2014.  You can put these wherever you'd like, just remember where you've put them!  
