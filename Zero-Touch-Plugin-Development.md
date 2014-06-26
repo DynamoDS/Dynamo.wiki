@@ -46,7 +46,7 @@ This creates a new node that outputs two doubles, "add" and "mult" containing th
 
 # Objects
 
-Dynamo doesn't have a "new" keyword, so objects need to be constructed via static constructors. Dynamo uses the "By" prefix to indicate a static method is a constructor, and while this it is optional, it will help your library better fit into the existing Dynamo style.
+Dynamo doesn't have a "new" keyword, so objects need to be constructed via static constructors. Dynamo uses the "By" prefix to indicate a static method is a constructor, and while this it is optional, using "By" will help your library better fit into the existing Dynamo style.
 
     namespace ZeroTouchExample
     {
