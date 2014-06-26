@@ -6,9 +6,6 @@ An example Visual Studio 2012 project can be found here: [https://github.com/hlp
 
 In most cases, C# static methods and Classes can be imported without modification. If your library only needs to call functions, and not construct new objects, this can be achieved very easily with static methods. When Dynamo loads your DLL, it will strip off the namespace of your classes, and expose all static methods as nodes. For instance, we can create a node that takes a single number and multiplies it by 2 as follows:
 
-    using Autodesk.DesignScript.Interfaces;
-    using Autodesk.DesignScript.Geometry;
-    
     namespace ZeroTouchExample
     {
         public class ZeroTouchExample
@@ -77,6 +74,9 @@ Dynamo doesn't have a "new" keyword, so objects need to be constructed via stati
 
 Dynamo libraries can also use native Dynamo geometry types as inputs, and create new geometry as outputs. The first step is to reference both "ProtoGeometry.dll" and "ProtoInterface.dll" in your project, and include "using Autodesk.DesignScript.Interfaces;" and "using Autodesk.DesignScript.Geometry;" in the top of your C# file. Dynamo geometry objects are then used like any other passed object to your functions. For example, we can clean up our MyLine example above by using Dynamo's native geometry types:
 
+    using Autodesk.DesignScript.Interfaces;
+    using Autodesk.DesignScript.Geometry;
+    
     namespace ZeroTouchExample
     {
         public class MyLine
