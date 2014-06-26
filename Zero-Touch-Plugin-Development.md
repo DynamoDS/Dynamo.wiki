@@ -99,3 +99,29 @@ Dynamo libraries can also use native Dynamo geometry types as inputs, and create
         }
     }
 
+# Documentation, Tooltips, and Search
+
+It's best practice to add documentation to your Dynamo nodes. This is done through XML documentation tags. The main documentation for your node should be in the "<summary>...</summary>" XML tags. This will appear as a tooltip over your node in the left search side bar. Documentation on specific input parameters should appear in the <param name="inputName">...</param> XML tag.
+
+Control over how your node appears in the Dynamo search results is similarly controlled through the "<search>...</search>" XML documentation tag. This tag should contain a comma-separated list of search terms that, if matched, will cause your node to appear in search results.
+
+We can add documentation an search to our original example as follows:
+
+    namespace ZeroTouchExample
+    {
+        public class ZeroTouchExample
+        {
+            /// <summary>
+            /// This is an example node demonstrating how to use the Zero Touch import mechanism.
+            /// It returns the input number multiplied by 2.
+            /// </summary>
+            /// <param name="inputNumber">Number that will get multiplied by 2</param>
+            /// <search>
+            /// example, multiply, math
+            /// </search>
+            public static double MultByTwo(double inputNumber) 
+            {
+                return inputNumber * 2.0;
+            }
+        }
+    }
