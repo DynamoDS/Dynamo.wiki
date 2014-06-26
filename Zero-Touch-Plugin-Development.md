@@ -21,7 +21,26 @@ A node will appear in the Dynamo menu called "MultByTwo" in the "ZeroTouchExampl
 
 # Returning multiple values
 
-Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work.
+Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. The first step is to add the "MultiReturn" attribute to your function. It should contain an array of strings, containing the names of the output ports. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should match the parameter names in your attribute. For example:
+
+    namespace ZeroTouchExample
+    {
+        public class ZeroTouchExample
+        {
+            
+            [MultiReturn(new[] { "add", "mult" })]
+            public static Dictionary<string, object> ReturnMultiExample(double a, double b)
+            {
+                return new Dictionary<string, object>
+                {
+                    { "add", (a + b) },
+                    { "mult", (a * b) }
+                };
+            }
+        }
+    }
+
+This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers.
 
 # Objects
 
@@ -31,12 +50,47 @@ Dynamo doesn't have a "new" keyword, so objects need to be constructed via stati
     {
         public class MyLine
         {
+            private double _x1;
+            private double _y1;
+            private double _x2;
+            private double _y2;
+            
             public static MyLine ByStartPointEndPoint(double x1, double y1, double x2, double y2)
             {
-
+                _x1 = x1;
+                _y1 = y1;
+                _x2 = x2;
+                _y2 = y2;
+            }
+            
+            public double Length()
+            {
+                return Math.sqrt(Math.Pow(x2 - x1, 2) + Math.Pow(y2 - y1, 2));
             }
         }
     }
 
 # Using Dynamo geometry types
+
+Dynamo libraries can also use native Dynamo geometry types as inputs, and create new geometry as outputs. The first step is to reference both "ProtoGeometry.dll" and "ProtoInterface.dll" in your project, and include "using Autodesk.DesignScript.Interfaces;" and "using Autodesk.DesignScript.Geometry;" in the top of your C# file. Dynamo geometry objects are then used like any other passed object to your functions. For example, we can clean up our MyLine example above by using Dynamo's native geometry types:
+
+    namespace ZeroTouchExample
+    {
+        public class MyLine
+        {
+            private Autodesk.DesignScript.Geometry.Point _p1;
+            private Autodesk.DesignScript.Geometry.Point _p2;
+            
+            public static MyLine ByStartPointEndPoint(Autodesk.DesignScript.Geometry.Point p1, Autodesk.DesignScript.Geometry.Point p2)
+            {
+                _p1 = p1;
+                _p2 = p2;
+            }
+            
+            public double Length()
+            {
+                return Math.sqrt(Math.Pow(_p2.X- _p1.X, 2) + Math.Pow(_p2.Y - _p1.Y, 2));
+            }
+        }
+    }
 
