@@ -6,6 +6,9 @@ An example Visual Studio 2012 project can be found here: [https://github.com/hlp
 
 In most cases, C# static methods and Classes can be imported without modification. If your library only needs to call functions, and not construct new objects, this can be achieved very easily with static methods. When Dynamo loads your DLL, it will strip off the namespace of your classes, and expose all static methods as nodes. For instance, we can create a node that takes a single number and multiplies it by 2 as follows:
 
+    using Autodesk.DesignScript.Interfaces;
+    using Autodesk.DesignScript.Geometry;
+    
     namespace ZeroTouchExample
     {
         public class ZeroTouchExample
