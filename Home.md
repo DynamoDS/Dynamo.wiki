@@ -6,25 +6,17 @@ Dynamo is a visual programming environment originally built for Building Informa
 
 Dynamo is an open source project - allowing developers and designers to become actively involved in improving or extending the tools.  
 
-## How to Get Started
+### Getting Started
 
-### [Download Dynamo](http://dynamobim.org/download/)
-### [Learn Dynamo](http://dynamobim.org/learn/)
+[Download Dynamo](http://dynamobim.org/download/)  
+[Learn Dynamo](http://dynamobim.org/learn/)
+
 ### Develop Dynamo
 
 [Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)  
-[Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
-
-### Test Dynamo On Revit
-
-[Dynamo Revit Test Framework](https://github.com/ikeough/Dynamo/wiki/Dynamo-Revit-Test-Framework)
-
-### Coding standards
-
-[Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
-
-### Library Development
-
+[Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
+[Revit Test Framework (RTF)](https://github.com/ikeough/Dynamo/wiki/Dynamo-Revit-Test-Framework)  
+[Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)  
 [Library development with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
 
 ## How to Install a (relatively) Stable Version
