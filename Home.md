@@ -12,8 +12,8 @@ Dynamo is an open source project - allowing developers and designers to become a
 ### [Learn Dynamo](http://dynamobim.org/learn/)
 ### Build Dynamo
 
-[Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development)
-[Signing Installers](https://github.com/ikeough/Dynamo/wiki/Building-And-Signing-Installers)
+[Development Tutorial](https://github.com/ikeough/Dynamo/wiki/Getting-Started-with-Dynamo-Development) 
+[Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
 
 ### Test Dynamo On Revit
 
