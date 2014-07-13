@@ -35,9 +35,9 @@ This will allow the rest of your code to continue using the `IN` variable.
 
 To facilitate easier interaction between the RevitAPI and Dynamo, we have written a comprehensive library for interacting with Revit. This means that all of our Revit data types passed between Dynamo nodes are actually wrappers around the core data types; these wrappers help Dynamo remain in sync with Revit. These changes will affect old Python scripts written for 0.6.3.
 
-### Document
+### Document and Application
 
-The Revit Document can be accessed via the Dynamo `DocumentManager`.
+The Revit Document/Application can be accessed via the Dynamo `DocumentManager`.
 
 ```python
 import clr
@@ -48,6 +48,8 @@ import RevitServices
 from RevitServices.Persistence import DocumentManager
 
 doc = DocumentManager.Instance.CurrentDBDocument
+uiapp = DocumentManager.Instance.CurrentUIApplication
+app = uiapp.Application
 ```
 
 ### Elements
