@@ -4,7 +4,10 @@
 - [RevitAPI](#revitapi)
     - [Document](#document)
     - [Elements](#elements)
+    - [Units](#units)
+    - [GeometryObjects](#geometryobjects)
     - [Transactions](#transactions)
+    
 - [Passing Functions to Python](#passing-functions-to-python)
 
 <!-- /MarkdownTOC -->
@@ -51,6 +54,7 @@ doc = DocumentManager.Instance.CurrentDBDocument
 uiapp = DocumentManager.Instance.CurrentUIApplication
 app = uiapp.Application
 ```
+
 
 ### Elements
 
@@ -144,6 +148,90 @@ OUT = [
     docPt.ToDSType(true), #Not created in script, mark as Revit-owned
     newPt.ToDSType(false) #Created in script, mark as non-Revit-owned
 ]
+```
+### Units
+
+Dynamo uses meters for length units and the Revit API uses feet for length units.  This is true regardless of what the "user-facing" units are in either application.  Dynamo's Geometry Conversion capabilities make it so you don't often have to think about this when converting Geometry.   However, you will need to manually do a unit conversion when:
+
+* passing a length value to a Python node and then invoking the Revit API using those lengths
+* extracting a length from the RevitAPI and then returning that value from a Python node
+
+```
+metersToFeet = 0.3048
+feetToMeters = 1 / metersToFeet 
+
+# Convert a length from Dynamo to Revit API units
+dynamoUnitsLength = someDynamoLengthFunction() 
+revitUnitsAfterConvert = dynamoUnitsLength * metersToFeet 
+
+# Convert a length from the Revit API to Dynamo units
+revitUnitsLength = someRevitLengthFunction()
+dynamoUnitsLengthAfterConvert = revitUnitsLength * feetToMeters
+```
+
+### GeometryObjects 
+
+Revit Geometry (solids, points, curves, etc) are all kinds of `GeometryObject`'s.  All `Geometry` coming out of Dynamo Nodes are NOT Revit `GeometryObject`'s, so they need to be converted when used with the Revit API.  To make matters worse, Dynamo represents all Geometry in meters, while Revit uses feet.  Dynamo's GeometryConversion facilities make this relatively painless.
+
+To import the GeometryConversion tools, do this:
+
+```python
+import clr
+
+clr.AddReference("RevitNodes")
+import Revit
+
+# Import ToProtoType, ToRevitType geometry conversion extension methods
+clr.ImportExtensions(Revit.GeometryConversion)
+```
+
+To convert a Revit `GeometryObject` to Dynamo's geometry system, use:
+
+```python
+dynamoGeometry = revitGeometryObject.ToProtoType()
+```
+
+To convert a piece of Dynamo `Geometry` to a Revit `GeometryObject`, use:
+
+```python
+revitGeometryObject = dynamoGeometry.ToRevitType()
+```
+
+You can omit the unit conversion, by passing false as the argument to `ToRevitType()` or `ToProtoType()`.
+
+Here's an example:
+
+```python
+import clr
+
+# Import RevitAPI
+clr.AddReference("RevitAPI")
+import Autodesk
+
+clr.AddReference("RevitNodes")
+import Revit
+
+# Import ToProtoType, ToRevitType geometry conversion extension methods
+clr.ImportExtensions(Revit.GeometryConversion)
+
+# Import Element wrapper extension methods
+clr.ImportExtensions(Revit.Elements)
+
+# Unwrap the Point, yielding a Revit XYZ in Revit unit system
+xyz = IN[0].ToRevitType() 
+
+# Start Transaction
+doc = DocumentManager.Instance.CurrentDBDocument
+TransactionManager.Instance.EnsureInTransaction(doc)
+
+# Create a Reference Point
+refPt = doc.FamilyCreate.NewReferencePoint(xyz)
+
+# End Transaction
+TransactionManager.Instance.TransactionTaskDone()
+
+# Wrap ReferencePoint Element
+OUT = cbp.ToDSType(false)
 ```
 
 ### Transactions
