@@ -197,7 +197,15 @@ To convert a piece of Dynamo `Geometry` to a Revit `GeometryObject`, use:
 revitGeometryObject = dynamoGeometry.ToRevitType()
 ```
 
-You can omit the unit conversion, by passing false as the argument to `ToRevitType()` or `ToProtoType()`.
+An Revit XYZ is not a GeometryObject (unfortunately, there is such a thing as a Revit Point, which is handled correctly by ToProtoType()) and there is more than one way to convert an XYZ (i.e. convert it to a Vector or Point):
+
+```python
+point = xyz.ToPoint()
+vector = xyz.ToVector()
+xyz = pointOrVector.ToXyz()
+```
+
+You can omit the unit conversion, by passing false as the argument to `ToRevitType()`, `ToProtoType()` `ToXyz()`.
 
 Here's an example:
 
@@ -211,6 +219,12 @@ import Autodesk
 clr.AddReference("RevitNodes")
 import Revit
 
+# Import DocumentManager and TransactionManager
+clr.AddReference("RevitServices")
+import RevitServices
+from RevitServices.Persistence import DocumentManager
+from RevitServices.Transactions import TransactionManager
+
 # Import ToProtoType, ToRevitType geometry conversion extension methods
 clr.ImportExtensions(Revit.GeometryConversion)
 
@@ -218,7 +232,7 @@ clr.ImportExtensions(Revit.GeometryConversion)
 clr.ImportExtensions(Revit.Elements)
 
 # Unwrap the Point, yielding a Revit XYZ in Revit unit system
-xyz = IN[0].ToRevitType() 
+xyz = IN[0].ToXyz() 
 
 # Start Transaction
 doc = DocumentManager.Instance.CurrentDBDocument
@@ -231,7 +245,7 @@ refPt = doc.FamilyCreate.NewReferencePoint(xyz)
 TransactionManager.Instance.TransactionTaskDone()
 
 # Wrap ReferencePoint Element
-OUT = cbp.ToDSType(false)
+OUT = refPt.ToDSType(false)
 ```
 
 ### Transactions
