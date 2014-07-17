@@ -197,7 +197,7 @@ To convert a piece of Dynamo `Geometry` to a Revit `GeometryObject`, use:
 revitGeometryObject = dynamoGeometry.ToRevitType()
 ```
 
-An Revit XYZ is not a GeometryObject (unfortunately, there is such a thing as a Revit Point, which is handled correctly by ToProtoType()) and there is more than one way to convert an XYZ (i.e. convert it to a Vector or Point):
+A Revit XYZ is not a GeometryObject (unfortunately, there is such a thing as a Revit Point, which is handled correctly by ToProtoType()) and there is more than one way to convert an XYZ (i.e. convert it to a Vector or Point):
 
 ```python
 point = xyz.ToPoint()
@@ -205,7 +205,7 @@ vector = xyz.ToVector()
 xyz = pointOrVector.ToXyz()
 ```
 
-You can omit the unit conversion, by passing false as the argument to `ToRevitType()`, `ToProtoType()` `ToXyz()`.
+You can omit the unit conversion, by passing false as the argument to `ToRevitType()`, `ToProtoType()` `ToXyz()`, `ToPoint()`, or `ToVector()`.
 
 Here's an example:
 
@@ -225,7 +225,7 @@ import RevitServices
 from RevitServices.Persistence import DocumentManager
 from RevitServices.Transactions import TransactionManager
 
-# Import ToProtoType, ToRevitType geometry conversion extension methods
+# Import geometry conversion extension methods
 clr.ImportExtensions(Revit.GeometryConversion)
 
 # Import Element wrapper extension methods
