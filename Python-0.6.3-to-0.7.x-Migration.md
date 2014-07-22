@@ -9,6 +9,7 @@
     - [Transactions](#transactions)
     
 - [Passing Functions to Python](#passing-functions-to-python)
+- [Passing Python Nodes as Functions](#passing-python-nodes-as-functions)
 
 <!-- /MarkdownTOC -->
 
@@ -287,3 +288,7 @@ You may also use RevitAPI Sub-Transactions alongside (but not as a substitute fo
 ## Passing Functions to Python
 
 Currently, passing functions to Python scripts through Dynamo is not supported in 0.7.x. This capability will be returning some time in the future.
+
+## Passing Python Nodes as Functions
+
+Currently, passing Python nodes to other nodes as functions is not supported in 0.7.x. This capability will be returning in the next release of Dynamo, 0.7.2.
