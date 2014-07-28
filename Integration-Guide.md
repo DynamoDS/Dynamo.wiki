@@ -39,6 +39,9 @@ Welcome back. By now you know how to go about writing some C# and have it appear
 
 If you’re writing some simple libraries, that all you’ll need to know. It’ll just work, however, larger applications often need a little more support. Starting with object life cycles.
 
-### Object life cycles, IDisposable
+### Object life cycles, `IDisposable`
+
+
+
 
  
