@@ -41,7 +41,59 @@ If you’re writing some simple libraries, that all you’ll need to know. It’
 
 ### Object life cycles, `IDisposable`
 
+_When to use: When you need you have object that have state that needs to be cleaned up_
 
+Object life cycles are often used to describe the way in which objects are constructed. Lets use the example of building a toy 2D geometry library for WPF. 
+
+**[TODO(lukechurch): Add Ref to WPF sample project]**
+
+We could start off by building ourselves a very simple 2D point class that started a UI window and displayed a point-hog at its location.
+
+We could do this simply with a static method
+
+`private static List<Hog> HogList;`
+
+`Hog HogByPoint(double x, double y) `
+`{`
+	`EnsureVisible();`
+	`HogList.add(New Hog(x, y));`
+`}`
+
+All good. And we can now use this in Dynamo as you can see. 
+
+**[TODO(lukechurch): Screenshot]**
+
+However, there’s a bit of a problem. If we remove the node, the hog doesn’t disappear.
+
+We can fix this by implementing the Dispose method
+
+`class Hog : IDisposable`
+`{`
+	`public void Dispose()`
+	`{`
+		`HogList.RemoveElement(this);`
+	`}`
+`}`
+
+The Dynamo engine contains a fast, ref-counting garbage collector. When geometry is no longer available (e.g. because the node that created it has been deleted), the garbage collector detects this and calls Dispose on it immediately.
+
+This is different to .NET’s garbage collector. The Dynamo garbage collector is deterministic. It will call Dispose on all object no later than the end of the end of the current execution cycle.
+
+By contrast the .NET GC cleans memory when there is a need to do so, caused by e.g. a shortness of available memory (this is a gross simplification of a fascinating but complicated problem – see [TODO(lukechurch) REF] for more). 
+
+There is a strict ordering here. Dynamo’s garbage collector will always do its collection first. The only time when the Dynamo dispose call may not get called is on application exit, or because of a crash.
+
+So we now have an object life cycle:
+
+1 – Object is created by a factory call
+2 – Object is used 
+3 – Dynamo calls Dispose (if the IDisposable Interface is implemented)
+4 – At some point later, .NET’s garbage collector will delete the object if the target application is holding no further references to it
+
+### Errors
+If the application experiences an error, the exception is marshalled back into Dynamo and displayed on the node that caused it, see for example the below:
+
+**[TODO(lukechurch): Screenshot of error display]**
 
 
  
