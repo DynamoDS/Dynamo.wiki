@@ -18,6 +18,8 @@ Dynamo is an open source project - allowing developers and designers to become a
 [Revit Test Framework (RTF)](https://github.com/ikeough/Dynamo/wiki/Dynamo-Revit-Test-Framework)  
 [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)  
 [Library development with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
+[How to integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
+
 
 ### How to Install a (relatively) Stable Version
 
