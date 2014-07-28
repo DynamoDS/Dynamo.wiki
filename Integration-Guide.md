@@ -6,3 +6,24 @@ The aim is that this document and its examples are self contained. You’ll need
 
 Dynamo is a work in progress. We’re still improving how it works on a regular basis. This will break things from time to time. That said there are a number of folks build tools on top of it already, so there’s no need to wait. If you like, drop us a note and we’ll try and keep in touch before we do anything that causes you to need to do some work. The good news is that this state means that if there are things that don’t work for you we can, and will, look at changing Dynamo to make them better.
 
+### How to use this document
+
+We want integrating with Dynamo to be a bit like buying sweets in a pick-and-mix shop. You only pay for what you take. Along this line there are a number of different ways of integrating, each offering more functionality, a tighter level of integration but needing a bit more work.
+
+1. Import/Export
+2. Zero Touch Import
+3. .NET interop with support utils
+4. Subclass Dynamo Application
+5. Fork Dynamo
+
+## 1. Import/Export
+
+_When to use: Use Import/Export when you need to get geometry into and out of Dynamo, but don’t need to add new functionality or change the way Dynamo works_
+
+Dynamo can import and export geometry as a SAT file. Simply create your geometry and select File, Export as SAT.
+You can then import this file into another application.
+
+Below shows an example of what this looks like.
+
+[TODO(lukechurch): Add UI screenshot]
+
