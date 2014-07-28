@@ -25,5 +25,20 @@ You can then import this file into another application.
 
 Below shows an example of what this looks like.
 
-[TODO(lukechurch): Add UI screenshot]
+**[TODO(lukechurch): Add UI screenshot]**
 
+## 2. Zero Touch Import ##
+
+Dynamo can import and use .NET libraries with minimal modification and automatically present them as nodes. This is the easiest way of getting started with building an integration. 
+
+[This document](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development) gives an introduction to this process. Please head there and return here when you’re done.
+
+***
+
+Welcome back. By now you know how to go about writing some C# and have it appear as nodes in Dynamo. We use this mechanism for handling all our nodes in Dynamo. 
+
+If you’re writing some simple libraries, that all you’ll need to know. It’ll just work, however, larger applications often need a little more support. Starting with object life cycles.
+
+### Object life cycles, IDisposable
+
+ 
