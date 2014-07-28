@@ -51,13 +51,13 @@ We could start off by building ourselves a very simple 2D point class that start
 
 We could do this simply with a static method
 
-`private static List<Hog> HogList;
-
-Hog HogByPoint(double x, double y) 
-{
-	EnsureVisible();
-	HogList.add(New Hog(x, y));
-}`
+	private static List<Hog> HogList;
+	
+	Hog HogByPoint(double x, double y) 
+	{
+		EnsureVisible();
+		HogList.add(New Hog(x, y));
+	}
 
 All good. And we can now use this in Dynamo as you can see. 
 
@@ -84,7 +84,6 @@ By contrast the .NET GC cleans memory when there is a need to do so, caused by e
 There is a strict ordering here. Dynamo’s garbage collector will always do its collection first. The only time when the Dynamo dispose call may not get called is on application exit, or because of a crash.
 
 So we now have an object life cycle:
-
 
 1. Object is created by a factory call 
 2. Object is used 
