@@ -67,13 +67,13 @@ However, there’s a bit of a problem. If we remove the node, the hog doesn’t 
 
 We can fix this by implementing the Dispose method
 
-`class Hog : IDisposable
-{
-	public void Dispose()
+	class Hog : IDisposable
 	{
-		HogList.RemoveElement(this);
+		public void Dispose()
+		{
+			HogList.RemoveElement(this);
+		}
 	}
-}`
 
 The Dynamo engine contains a fast, ref-counting garbage collector. When geometry is no longer available (e.g. because the node that created it has been deleted), the garbage collector detects this and calls Dispose on it immediately.
 
