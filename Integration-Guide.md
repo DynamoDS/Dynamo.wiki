@@ -95,5 +95,62 @@ If the application experiences an error, the exception is marshalled back into D
 
 **[TODO(lukechurch): Screenshot of error display]**
 
+### Trace and Element Binding
+
+_When to use: When you need to reuse the same objects, rather than deleting and recreating them._
+
+Lets go back to our hogxample. There’s another difficulty. The hogs don’t move!
+
+Consider the graph below, now change the slider position.
+
+**[TODO(lukechurch): Screenshot of error update]**
+
+You can see that the hog appears to move, it is no longer in the old position and appears in the new location. However, it’s not really moving, it’s actually deleting the hog at the old position and creating a new one at the new location. We can see this by associating an identity with the hog, and incrementing it everytime we create a new one.
+
+Right now, we can see that every time we move the slider a hog is getting created. The old one is no longer referenced and so gets cleaned up.
+
+**[TODO(lukechurch): Screenshot of ID update count]**
+
+We might ask whether this matters? After-all the end state is the same, there is a hog at (10, 10) and not at (0, 0). There are two cases in which it does matter:
+
+1. If objects in your system use their identity for other behaviours. Consider the humble reference point in Revit. If you delete and recreate a ref point, then any lines attached to it also get deleted. Here the strategy of deletion and recreation in untenable it destroys other important relationships
+
+**[TODO(lukechurch): Comparison screen shot]**
+
+2. If creating and destroying your objects is really expensive, but mutating them is cheap. At which point you may not want to go through the creation cycle.
+
+The Dynamo engine includes a mechanism called Trace which can be used to re-associate objects with previous executions, this works by the function storing information in a slot in the Thread Local Storage (TLS).
+
+The mechanism below outlines how it works:
+
+
+First execution
+
+* Call is made (Hog.ByPoint) to the constructor with an empty TLS
+* Constructor creates object, extracts an element ID
+* Constructor loads the element ID into the TLS before returning from the constructor
+* Engine checks the TLS after the constructor returns and saves the ID into the Callsite
+
+
+Second execution
+
+* Engine loads the ID from the Callsite into the TLS
+* Call to (Hog.ByPoint) is made
+* Hog.ByPoint reads the TLS, finds the element, looks up that element and updates it rather than creating another
+* Hog.ByPoint leaves the element data in TLS
+* The Engine maintains the data in the Callsite cache
+
+Example of how to use this:
+
+**[TODO(lukechurch): Copy full example]**
+
+Implementation notes:
+
+Use of this mechanism will soon require the [RegisterForTrace(ID)] attribute to be marked on the methods. At the moment it is on by default, but this is imposes a performance cost on methods that don’t need the feature
+
+Right now, the engine uses a hard-coded slot ID. This is a temporary limitation that will be removed at the same time as the above. When it is, the engine will use the ID registered with the attribute
 
  
+### Attributes
+
+**[TODO(lukechurch): Arbitrary array binding ]**
