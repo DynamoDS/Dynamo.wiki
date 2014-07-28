@@ -114,9 +114,7 @@ Right now, we can see that every time we move the slider a hog is getting create
 We might ask whether this matters? After-all the end state is the same, there is a hog at (10, 10) and not at (0, 0). There are two cases in which it does matter:
 
 1. If objects in your system use their identity for other behaviours. Consider the humble reference point in Revit. If you delete and recreate a ref point, then any lines attached to it also get deleted. Here the strategy of deletion and recreation in untenable it destroys other important relationships
-
 **[TODO(lukechurch): Comparison screen shot]**
-
 2. If creating and destroying your objects is really expensive, but mutating them is cheap. At which point you may not want to go through the creation cycle.
 
 The Dynamo engine includes a mechanism called Trace which can be used to re-associate objects with previous executions, this works by the function storing information in a slot in the Thread Local Storage (TLS).
