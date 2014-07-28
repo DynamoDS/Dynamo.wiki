@@ -51,13 +51,13 @@ We could start off by building ourselves a very simple 2D point class that start
 
 We could do this simply with a static method
 
-`private static List<Hog> HogList;`
+`private static List<Hog> HogList;
 
-`Hog HogByPoint(double x, double y) `
-`{`
-	`EnsureVisible();`
-	`HogList.add(New Hog(x, y));`
-`}`
+Hog HogByPoint(double x, double y) 
+{
+	EnsureVisible();
+	HogList.add(New Hog(x, y));
+}`
 
 All good. And we can now use this in Dynamo as you can see. 
 
@@ -67,13 +67,13 @@ However, there’s a bit of a problem. If we remove the node, the hog doesn’t 
 
 We can fix this by implementing the Dispose method
 
-`class Hog : IDisposable`
-`{`
-	`public void Dispose()`
-	`{`
-		`HogList.RemoveElement(this);`
-	`}`
-`}`
+`class Hog : IDisposable
+{
+	public void Dispose()
+	{
+		HogList.RemoveElement(this);
+	}
+}`
 
 The Dynamo engine contains a fast, ref-counting garbage collector. When geometry is no longer available (e.g. because the node that created it has been deleted), the garbage collector detects this and calls Dispose on it immediately.
 
@@ -85,10 +85,11 @@ There is a strict ordering here. Dynamo’s garbage collector will always do its
 
 So we now have an object life cycle:
 
-1 – Object is created by a factory call
-2 – Object is used 
-3 – Dynamo calls Dispose (if the IDisposable Interface is implemented)
-4 – At some point later, .NET’s garbage collector will delete the object if the target application is holding no further references to it
+
+1. Object is created by a factory call 
+2. Object is used 
+3. Dynamo calls Dispose (if the IDisposable Interface is implemented)
+4. At some point later, .NET’s garbage collector will delete the object if the target application is holding no further references to it
 
 ### Errors
 If the application experiences an error, the exception is marshalled back into Dynamo and displayed on the node that caused it, see for example the below:
