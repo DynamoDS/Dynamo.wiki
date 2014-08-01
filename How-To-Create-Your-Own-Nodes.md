@@ -32,6 +32,8 @@ In Dynamo, many nodes are functions, this means they have some input, and they p
   
 You can tell that a node is acting as a **function** if its title bar is light grey.  This means that one of its input arguments is left blank.  For instance when we **map** this function over a list, we'll execute the custom node once for each item in the list and each time the current item will get set to that input.  Thats the super quick functional programming intro - for more information check out the function passing sample in the help menu of Dynamo.
 
+#### Recursion
+...
 ####Sharing
 
 Any set of custom nodes you design and build in the UI can be uploaded to the package manager and shared.  You can supply tags for others to search for it, and you can upload different versions to make fixes and changes.  At this time only custom nodes built in the UI can be shared on the package manager.  A much requested feature that is being worked on is the ability to upload .dlls and share nodes built with the other two methods.
@@ -40,3 +42,27 @@ Any set of custom nodes you design and build in the UI can be uploaded to the pa
 This method is internally referred to as **Zero Touch Import**.  The idea is that you can use c# to code a series of types, static methods, and static constructors which will get automatically converted into nodes and exposed inside of dynamo when you import the library.  A library is a .dll file which is a complied version of a library project file.
 
 TODO (Mike/Patrick) Fold in https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development
+
+### Custom Nodes With Custom UI
+
+You might want to create a custom UI for displaying an image, building some kind of interactivity, like a slider or dropdown box, or getting some feedback about the state of the node.  
+
+![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-11.58.34-AM.png)
+
+The color range node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. 
+
+When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to override a few inherited methods.  These are inherited from IWpfNode and NodeModel.  
+
+These methods include: 
+SetupCustomUIElements(dynNodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
+
+ BuildOutputAst(List<AssociativeNode> inputAstNodes) where you transform your inputs into your outputs and wrap them in the correct node data types,
+
+DispatchOnUIThread(delegate) which will call the code you use to update the UI of your node.  WPF requires that you only make changes to data bound to the UI on the UI thread.  This method lets you make sure you execute those changes on the UI thread.
+
+UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  SetupCustomUIElements(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
+
+Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor ColorRange(), which takes no parameters, this is unlike zero touch nodes.
+
+
+
