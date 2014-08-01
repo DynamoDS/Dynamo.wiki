@@ -49,7 +49,7 @@ You might want to create a custom UI for displaying an image, building some kind
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-11.58.34-AM.png)
 
-The color range node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. 
+The color range node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is locate at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs*
 
 When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to override a few inherited methods.  These are inherited from IWpfNode and NodeModel.  
 
@@ -63,6 +63,5 @@ DispatchOnUIThread(delegate) which will call the code you use to update the UI o
 UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  SetupCustomUIElements(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
 
 Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor ColorRange(), which takes no parameters, this is unlike zero touch nodes.
-
 
 
