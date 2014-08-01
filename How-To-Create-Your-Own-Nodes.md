@@ -37,4 +37,6 @@ You can tell that a node is acting as a **function** if its title bar is light g
 Any set of custom nodes you design and build in the UI can be uploaded to the package manager and shared.  You can supply tags for others to search for it, and you can upload different versions to make fixes and changes.  At this time only custom nodes built in the UI can be shared on the package manager.  A much requested feature that is being worked on is the ability to upload .dlls and share nodes built with the other two methods.
 
 ### Automatically Generating Nodes From Code
-This method is internally referred to as **Zero Touch Import**.  
+This method is internally referred to as **Zero Touch Import**.  The idea is that you can use c# to code a series of types, static methods, and static constructors which will get automatically converted into nodes and exposed inside of dynamo when you import the library.  A library is a .dll file which is a complied version of a library project file.
+
+TODO (Mike/Patrick) Fold in https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development
