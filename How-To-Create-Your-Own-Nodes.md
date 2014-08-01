@@ -54,14 +54,175 @@ The color range node is an example of a node that requires a custom UI.  It draw
 When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to override a few inherited methods.  These are inherited from IWpfNode and NodeModel.  
 
 These methods include: 
-SetupCustomUIElements(dynNodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
+**SetupCustomUIElements**(dynNodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
 
- BuildOutputAst(List<AssociativeNode> inputAstNodes) where you transform your inputs into your outputs and wrap them in the correct node data types,
+**BuildOutputAst**(List<AssociativeNode> inputAstNodes) where you transform your inputs into your outputs and wrap them in the correct node data types,
 
-DispatchOnUIThread(delegate) which will call the code you use to update the UI of your node.  WPF requires that you only make changes to data bound to the UI on the UI thread.  This method lets you make sure you execute those changes on the UI thread.
+**DispatchOnUIThread**(delegate) which will call the code you use to update the UI of your node.  WPF requires that you only make changes to data bound to the UI on the UI thread.  This method lets you make sure you execute those changes on the UI thread.
 
-UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  SetupCustomUIElements(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
+UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  **SetupCustomUIElements**(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
 
-Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor ColorRange(), which takes no parameters, this is unlike zero touch nodes.
+Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor **ColorRange**(), which takes no parameters, this is unlike zero touch nodes.
+```
+[IsDesignScriptCompatible]
+    [NodeName("Color Range")]
+    [NodeCategory("Core.Color.Create")]
+    [NodeDescription("Get a color given a color range.")]
+    public class ColorRange : NodeModel, IWpfNode
+    {
+        public event EventHandler RequestChangeColorRange;
+        protected virtual void OnRequestChangeColorRange(object sender, EventArgs e)
+        {
+            if (RequestChangeColorRange != null)
+                RequestChangeColorRange(sender, e);
+        }
+```
 
 
+This constructor takes no parameters, and defines input ports and output ports explicitly.  It also subscribes an eventhandler that responds to changing properties of the node.  This can be used so that the color gradient that is displayed from this node is updated only when necessary, and can be done on the UI thread.
+```
+        public ColorRange()
+        {
+            InPortData.Add(new PortData("start", "The start color."));
+            InPortData.Add(new PortData("end", "The end color."));
+            InPortData.Add(new PortData("value", "The value between 0 and 1 of the selected color."));
+            OutPortData.Add(new PortData("color", "The selected color."));
+
+            RegisterAllPorts();
+
+            this.PropertyChanged += ColorRange_PropertyChanged;
+        }
+
+        void ColorRange_PropertyChanged(object sender, PropertyChangedEventArgs e)
+        {
+            if (e.PropertyName != "IsUpdated")
+               
+                return;
+
+            if (InPorts.Any(x => x.Connectors.Count == 0))
+                return;
+
+           OnRequestChangeColorRange(this, EventArgs.Empty);
+        }
+```
+
+
+
+
+**BuildOutputAst** is where the outputs of this node are calculated. This method is used to do the work that a compiler usually does by parsing the inputs *List<AssociativeNode> inputAstNodes* into an abstract syntax tree.  All nodes are converted to an AST, this is just a different representation of what Dynamo will do with the inputs when it comes time to evaluate this node. Unlike the **evaluate** method in previous versions of Dynamo, no evaluation happens in this method. 
+
+Using the AstFactory class a function call is constructed that creates a color node, it calls the function by class.function name, and the arguments are passed as a list.  Then this function call result is set to an output port.  The Function **BuildColorFromRange** is defined on the **Color** class in CoreNodes.
+
+```
+        public override IEnumerable<AssociativeNode> BuildOutputAst(List<AssociativeNode> inputAstNodes)
+        {
+            var functionCall = AstFactory.BuildFunctionCall("Color", "BuildColorFromRange", inputAstNodes);
+
+            return new[]
+            {
+                AstFactory.BuildAssignment(GetAstIdentifierForOutputIndex(0), functionCall)
+            };
+        }
+
+```
+**SetupCustomUIElements** is where we can define WPF elements and bindings to data.  It is important to read up on WPF and data bindings if you’re not already familiar.  Most nodes define their UI through c# directly instead of using XAML files.
+
+```
+        public void SetupCustomUIElements(dynNodeView view)
+        {
+            var drawPlane = new Image
+            {
+                Stretch = Stretch.Fill,
+                HorizontalAlignment = HorizontalAlignment.Stretch,
+                Width = 100,
+                Height = 200
+            };
+
+            view.inputGrid.Children.Add(drawPlane);
+
+```
+The code to generate a dropdown box and bind it to some list might look like this.  In the code below we bind the combobox’s ItemSouceProperty to a list of items.  Now the combobox dropdown will populate with these items.  We also bind the selected index of the dropdown so we can store the selection.  This combobox could then be added to the inputgrid of the node.
+
+```
+var combo = new ComboBox
+                        {
+                            Width = System.Double.NaN,
+                            MinWidth = 100,
+                            Height = Configurations.PortHeightInPixels,
+                            HorizontalAlignment = HorizontalAlignment.Stretch,
+                            VerticalAlignment = VerticalAlignment.Center
+                        };
+            	sp.Children.Add(combo);
+             //set the data context for this combobox to this node
+ 		combo.DataContext = this;
+            //bind this combo box to the selected item hash
+            var bindingVal = new System.Windows.Data.Binding("Items") 
+                              { Mode = BindingMode.TwoWay, Source = this };
+            combo.SetBinding(ItemsControl.ItemsSourceProperty, bindingVal);
+
+            //bind the selected index to the selected index property of the index wrapper we just created above
+            var indexBinding = new Binding()
+            {
+                Path = new PropertyPath("SelectedIndex"),
+                Mode = BindingMode.TwoWay,
+                Source = new_selected_index
+            };
+            combo.SetBinding(Selector.SelectedIndexProperty, indexBinding);
+
+            return combo;
+```
+In some cases, the UI you’re building may need to not only accept input, but give feedback based on its incoming data.  We can use the dynamo EngineController to lookup the data associated with a specific port when the graph is run.  Then we can use that data to alter our databound UI and WPF will update our elements as needed.
+
+Our callback for the color needing to be updated is dispatched on the UI thread here.  The code below uses **GetMirror**(), which is method to get the data associated with a specific port on a specific node.  We use the incoming color objects to generate a new gradient bitmap, which is displayed in the UI.
+
+**NOTE GetMirror()** lets you access other nodes in the graph, but this is most likely not safe, you should limit your use of **GetMirror()** to read the input values to the current node, like is done below to generate an image to display in the node UI
+```
+            RequestChangeColorRange += delegate
+            {
+                DispatchOnUIThread(delegate
+                {
+                    var colorStartNode = InPorts[0].Connectors[0].Start.Owner;
+                    var startIndex = InPorts[0].Connectors[0].Start.Index;
+                    var colorEndNode = InPorts[1].Connectors[0].Start.Owner;
+                    var endIndex = InPorts[1].Connectors[0].Start.Index;
+
+                    var startId = colorStartNode.GetAstIdentifierForOutputIndex(startIndex).Name;
+                    var endId = colorEndNode.GetAstIdentifierForOutputIndex(endIndex).Name;
+
+                    var startMirror = dynSettings.Controller.EngineController.GetMirror(startId);
+                    var endMirror = dynSettings.Controller.EngineController.GetMirror(endId);
+
+                    object start = null;
+                    object end = null;
+
+                    if (startMirror.GetData().IsCollection)
+                    {
+                        start = startMirror.GetData().GetElements().Select(x => x.Data).FirstOrDefault();
+                    }
+                    else
+                    {
+                        start = startMirror.GetData().Data;
+                    }
+
+                    if (endMirror.GetData().IsCollection)
+                    {
+                        end = endMirror.GetData().GetElements().Select(x => x.Data).FirstOrDefault();
+                    }
+                    else
+                    {
+                        end = endMirror.GetData().Data;
+                    }
+
+                    Color startColor = start as Color;
+                    Color endColor = end as Color;
+                    if (null != startColor && null != endColor)
+                    {
+                        WriteableBitmap bmp = CompleteColorScale(startColor, endColor);
+                        drawPlane.Source = bmp;
+                    }
+                });
+            };
+        }
+```
+
+### Unit Testing Custom Nodes
