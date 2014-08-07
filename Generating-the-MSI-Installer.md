@@ -14,7 +14,7 @@ In order to build the Install project you will need to define the following envi
 `DYNAMO_SAMPLES_PATH` - This is a path to the samples to be included with the installer.  
 `DYNAMO_REVIT_SIGN_TOOLS` - This is the path to a folder which contains the signing tools used to generate a signature file for verifying Dynamo as a Revit internal addin. Only Autodesk employees will have access to these tools, so .msi files generated on third-party development systems will not be able to generate the signature file required to verify Dynamo as a Revit internal AddIn.
 
-This installer behaves differently than the .exe installer. The .exe installer installs Dynamo into C:\Program Files\Dynamo (or the user's standard program files folder). The .msi installer installs Dynamo within the Revit installation: C:\Program Files\Autodesk\Revit\AddIns\Dynamo.
+This installer behaves differently than the .exe installer. The .exe installer installs Dynamo into `C:\Program Files\Dynamo` (or the user's standard program files folder). The .msi installer installs Dynamo within the Revit installation: `C:\Program Files\Autodesk\Revit\AddIns\Dynamo`.
 
 The installer has two properties that can be called from the command line:
 `REVIT_FLAVOR` - This parameter specifies the version of Revit under which you would like to install Dynamo. 
