@@ -21,10 +21,8 @@ The Dynamo msi installer is created using the WIX Toolset. The .msi installer pr
 The project includes a prebuild step which generates a signature file and harvests the appropriate files.
 
 ###Install Location   
-The .msi installer installs Dynamo under a Revit installation. For example:  
-`C:\Program Files\Autodesk\Revit\AddIns\Dynamo`. The location of the Revit install under which Dynamo is installed is determined using the Autodesk registry keys created for the uninstall of applications. These keys look like this:  
-`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\[REVIT_FLAVOR]\InstallLocation`
-
+The .msi installer installs Dynamo as an "internal" addin under a Revit installation. For example:  
+`C:\Program Files\Autodesk\Revit\AddIns\Dynamo`.  
 
 ###Installer Properties   
 The installer has three properties that can be set from the command line:
