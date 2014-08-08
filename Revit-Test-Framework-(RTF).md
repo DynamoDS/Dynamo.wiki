@@ -1,1 +1,1 @@
-The Revit Test Framework now has [its own repository](https://github.com/DynamoDS/RevitTestFramework). Please visit [the wiki](https://github.com/DynamoDS/RevitTestFramework/wiki) for updated instructions.
+The Revit Test Framework now has [its own repository](https://github.com/DynamoDS/RevitTestFramework).
