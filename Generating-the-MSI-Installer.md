@@ -4,7 +4,7 @@
 [WIX Toolset](http://wixtoolset.org/)
 
 ####Environment Variables  
-The following environment variables are all set to defaults in Instal.props. But, you can inject them into the environment when running on the CI. This will allow you to configure the path for things like the sign tools and the harvest directory.
+The following environment variables are all set to defaults in Install.props. But, you can inject them into the environment when running on the CI. This will allow you to configure the path for things like the sign tools and the harvest directory.
 * `DYNAMO_BASE` - This is the path to the Dynamo repository on your machine.  
 * `DYNAMO_HARVEST_PATH` - This is a folder where the installation files will be staged prior to building the installer. Wix's [Heat tool](http://wixtoolset.org/documentation/manual/v3/overview/heat.html) is used to "harvest" the installation files from this directory.
 * `DYNAMO_MIGRATION_NODES_PATH` - This is a path to the directory which contains the common custom nodes used for migrations.  
