@@ -19,5 +19,5 @@ Dynamo is an open source project - allowing developers and designers to become a
 [Library development with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
 [How to integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 
-[Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
+[Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
 [HowTo: Write usable error message](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
