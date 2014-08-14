@@ -1,1 +1,0 @@
-[A brief video demonstration of using formulas in Dynamo](http://youtu.be/X5Bh2k9b_m0)
