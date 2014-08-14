@@ -1,1 +1,0 @@
-Primative geometry types without Revit are offered through the DynamoAsm project. The project should build without issues from the main Dynamo solution. 
