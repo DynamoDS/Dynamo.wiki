@@ -20,4 +20,4 @@ Dynamo is an open source project - allowing developers and designers to become a
 [How to integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 
 [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
-[HowTo: Write usable error message](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
+[HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
