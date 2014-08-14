@@ -1,3 +1,79 @@
+###0.7.0###
+This is an alpha quality release which represents a significant refactoring of the underlying code.  There are some notable (temporary) restricitions to the functionality that is available in 0.6.3, and major enhancements to others. To allow users to continue work with 0.6.3 while exploring 0.7.0, this release can be installed side by side with older releases.  
+
+New
+
+- New geometry tools:  Dynamo now has a much more extensive collection of geometric operations that are available in stand alone mode as well as when running in Revit. 
+- New scripting interface:  Dynamo now allows for direct input of DesignScript code into CodeBlock nodes.  Please see this document for learning DesignScript syntax and capabilities: http://designscript.org/manual.pdf  
+ 
+ 
+Temporarily Unavailable Functionality from 0.6.3 (coming back soon!)
+
+- Upgrade:  0.6 Dynamo files cannot be opened in 0.7.0.  We are actively working on the upgrade mechanism
+- Package Manager: currently disabled until migration is working
+- Recursion in custom nodes
+- Revit Element explosion to geometry.  Currently users cannot generically extract geometric information from Revit elements.  However, there are different tools that, on a per elment basis, can extract geometric data.  For instance, After selecting a curve from Revit, a user can look in Revit>Element>CurveElement>Query>Curve to extract the geometry.  Similarly, a Family Instance can be queried for such items as faces, curves, location, etc.  
+- Revit Elements created in a Revit session are not remembered in subsequent sessions.  New elements will be created when files are re-opened.
+ 
+ 
+Known Problem Areas
+- You can only load 0.7.0 or 0.6.3 in a Revit session.  You must close Revit before changing from one to the other.
+- Visualization can be slow with lots of curvy stuff
+- Manually Deleting and recreating Revit elements created by Dynamo can cause element duplication or failure to be re-created when the graph is re-run,
+- Search tags are in progress.  If you don't find what you are looking for via search, try browsing.
+
+ 
+
+###0.6.3###
+
+March 2014
+
+New
+
+- Dynamo Sandbox:   Explore Dynamo without running Revit or Vasari (see your Start Menu)
+- Application level settings for Imperial and Metric Units
+- Daylighting with cloud Rendering service sample files
+- Set Parameters Node (not restricted to Families)
+- Add name to reference plane node.
+- Convert to Unitzed measures (Length, Area, Volume)
+- Explode Node (Solids to Faces, Faces to Edges) 
+- Solids from Elements handles lists
+- Select All Elements of Type and Category Nodes
+- Wall nodes element IDs persist after changes
+- Area Node
+- Volume Measure node
+- Length from Curve Node
+- Topography from Points and Points from Topography Nodes
+- Last of List Node
+- Fileter by Boolean Mask
+- Group by Key Node
+- Is Null node (for filtering out null values) 
+- Explode Node (replaces Explode Solid)
+- Python nodes now can take node inputs as functions
+- Shuffle List Node
+- Select All Elements of Category Nodes
+- Divided Path Node updates
+- XYZs from Divided path
+- Treat curves and edges the same for intersection operations
+- Preserve Wall Elements on change
+- Improvments to node Help descriptions
+- Toolbar shortcuts
+- Improvements to Preview bubble display (fades, compact error messages, etc)
+
+Fixes
+
+- More robust handling of null values
+- Better handling of educational licenses for Daylighting
+- Fix for V subdivision in Divided Surface node 
+- Fixed bad equals comparison
+- Fix for jumpy zoom controls
+- Increased zoom limits
+- Many fixes for Preview bubble alignments and appearance
+- Many Fixes for Excel interoperability
+- Allow unpluggeed ports on Perform All
+- Sphere cannot be made anywhere but 0,0,0
+- Crash when making revolved geometry
+
 ###0.5.3###
 
 July 2013
