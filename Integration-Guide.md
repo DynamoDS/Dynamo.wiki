@@ -163,11 +163,29 @@ To understand the structuring lets consider the diagram of the dependencies:
 
 ![Component dependencies](https://github.com/DynamoDS/Dynamo/raw/master/doc/system/Dynamo%20System%20Overview.png)
 
-Starting at the top. The host has a dynamic, runtime dependency on Dynamo. this is used to register Dynamo as an extension to the primary application. In Revit this is achieved by an Addin file: 
+Starting at the top. The host has a dynamic, runtime dependency on Dynamo. this is used to register Dynamo as an extension to the primary application. In Revit this is achieved by an Addin file: https://github.com/DynamoDS/Dynamo/blob/master/tools/install/Extra/DynamoForRevit2015.addin
 
-https://github.com/DynamoDS/Dynamo/blob/master/tools/install/Extra/DynamoForRevit2015.addin
+This loads a specialised version of the application. In Revit this is the DynamoRevit application. This provides a number of extensions to the regular DynamoCore. A key one is the use of IdlePromises for scheduling execution.
 
+The IdlePromise mechanism is used to facilitate executing within the threading constraints of the application. It achieves this by scheduling the execution of the Engine (see below) onto the UI thread within the transaction envelope that Revit needs.
 
+TODO(lukechurch):Ref to Idle Promise class.
+
+The next two elements, the UI Layer and the DynamoCore layer provide the behaviour of the user interface. It is unusual that an application needs to modify the behaviour supplied in these classes. We'll talk more use cases that do require modifications to this in section 5.
+
+The final component in the LHS vertical stack is the Engine itself. This is where the execution is done. It is the code that handles loading the libraries used into the VM and dispatching function calls to them. We haven't come across an integration use case that required modifications to engine itself yet - if you have one, please get in touch!
+
+The code that the engine loads is a selection of user supplied functions. These are the functions that we discussed how to write in the previous sections of the document. In the cases where the nodes have counterpart customised UI implementations, these are kept in a separate library of nodes. These UI Nodes emit AST that calls the implementation in the node libraries themselves.
+
+This process is discussed in more detail in: TODO(lukechurch): Ref to custom UI nodes doc
+
+Whilst this architecture in itself is enough to implement most functionality, it is usually convenient to have an additional services library. In the Revit integration this is provided by the Host Services library here: https://github.com/DynamoDS/Dynamo/tree/master/src/Libraries/Revit/RevitServices
+
+This also contains functionality that is shared between the nodes that implement the behaviour in Revit and the UI elements that need to use similar behaviour.
+
+Some common challenges that occur during the integration of Dynamo into larger applications are
+
+## Shared object ownership
 
 
 
