@@ -147,8 +147,24 @@ Implementation notes:
 Use of this mechanism will soon require the [RegisterForTrace(ID)] attribute to be marked on the methods. At the moment it is on by default, but this is imposes a performance cost on methods that don’t need the feature
 
 Right now, the engine uses a hard-coded slot ID. This is a temporary limitation that will be removed at the same time as the above. When it is, the engine will use the ID registered with the attribute
-
  
 ### Attributes
 
 **[TODO(lukechurch): Arbitrary array binding ]**
+
+
+# 4. Subclass Dynamo Application
+
+_When to use: When you need to deeply integrate Dynamo into another application, to e.g. meet additional threading requirements_
+
+Many larger applications have additional requirements for how plugins that use their API are loaded, and how they use threading. Revit is one example of an application like this.
+
+To understand the structuring lets consider the diagram of the dependencies:
+
+![Component dependencies](https://github.com/DynamoDS/Dynamo/raw/master/doc/system/Dynamo%20System%20Overview.png)
+
+
+
+
+
+
