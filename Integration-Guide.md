@@ -183,9 +183,12 @@ Whilst this architecture in itself is enough to implement most functionality, it
 
 This also contains functionality that is shared between the nodes that implement the behaviour in Revit and the UI elements that need to use similar behaviour.
 
-Some common challenges that occur during the integration of Dynamo into larger applications are
+Some common challenges that occur during the integration of Dynamo into larger applications are Shared Object Ownership, Identity management and dirty object detection.
 
 ## Shared object ownership
 
+Most user workflows require that objects that are created in the host are not deleted by Dynamo. Consider for example creating a wall in Revit. Then using the SelectElement to locate the wall. Then deleting the select element node.
 
+If no special support was added, the object would no longer have anything in the graph referring to it and so it would be deleting by calling the Dispose method. This is not likely to be the desirable outcome. This is because logically the object was owned by Revit, not by Dynamo.
 
+In DynamoRevit this is handled by a lifecycle manager. TODO(lukechurch)
