@@ -163,6 +163,9 @@ To understand the structuring lets consider the diagram of the dependencies:
 
 ![Component dependencies](https://github.com/DynamoDS/Dynamo/raw/master/doc/system/Dynamo%20System%20Overview.png)
 
+Starting at the top. The host has a dynamic, runtime dependency on Dynamo. this is used to register Dynamo as an extension to the primary application. In Revit this is achieved by an Addin file: 
+
+https://github.com/DynamoDS/Dynamo/blob/master/tools/install/Extra/DynamoForRevit2015.addin
 
 
 
