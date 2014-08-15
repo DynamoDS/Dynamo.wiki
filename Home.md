@@ -6,5 +6,5 @@
 [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
 
 [HowTo: Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
-[HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
+[HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
 [HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
