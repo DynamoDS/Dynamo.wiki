@@ -105,6 +105,8 @@ It's best practice to add documentation to your Dynamo nodes. This is done throu
 
 Control over how your node appears in the Dynamo search results is similarly controlled through the ```<search>...</search>``` XML documentation tag. This tag should contain a comma-separated list of search terms that, if matched, will cause your node to appear in search results.
 
+To get Dynamo to pickup the tags you must enable XML documentation generation through visual studio, this setting is in the Build tab of the project settings.
+
 We can add documentation an search to our original example as follows:
 
     namespace ZeroTouchExample
