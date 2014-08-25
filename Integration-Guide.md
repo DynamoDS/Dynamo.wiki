@@ -16,6 +16,8 @@ We want integrating with Dynamo to be a bit like buying sweets in a pick-and-mix
 4. Subclass Dynamo Application
 5. Fork Dynamo
 
+There's a sample library that is an example of everything we talk about here: [Example](https://github.com/lukechurch/dynamo-integration-example/blob/master/SampleIntegration/Hog.cs)
+
 ## 1. Import/Export
 
 _When to use: Use Import/Export when you need to get geometry into and out of Dynamo, but don’t need to add new functionality or change the way Dynamo works_
