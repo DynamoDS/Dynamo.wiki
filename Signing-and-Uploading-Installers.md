@@ -20,7 +20,7 @@ Select "Include all extended properties."
 Enter the password for the .pfx file. This will have etched into the blade of the sword provided to you by Odin. 
 
 ###Fourth Screen:###
-Select "Automatically selecte the certificate store based on the type of certificate."
+Select "Automatically select the certificate store based on the type of certificate."
 
 ###Fifth Screen:###
 Select "Finish"
