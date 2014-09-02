@@ -1,10 +1,14 @@
-### Development with Dynamo
+## Development with Dynamo
 
-[Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
-[Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))  
-[Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)  
-[Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
+* Installers
+ * [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
+ * [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
 
-[HowTo: Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
-[HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
-[HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
+* [Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))  
+* [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)  
+* [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
+
+* How To
+ * [HowTo: Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
+ * [HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
+ * [HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
