@@ -146,8 +146,8 @@ clr.ImportExtensions(Revit.Elements)
 docPt = FetchRefPtFromDoc() #Fetch an existing ref pt (not a real method)
 newPt = CreateNewRefPt()    #Create a new ref pt (not a real method)
 OUT = [ 
-    docPt.ToDSType(true), #Not created in script, mark as Revit-owned
-    newPt.ToDSType(false) #Created in script, mark as non-Revit-owned
+    docPt.ToDSType(True), #Not created in script, mark as Revit-owned
+    newPt.ToDSType(False) #Created in script, mark as non-Revit-owned
 ]
 ```
 ### Units
