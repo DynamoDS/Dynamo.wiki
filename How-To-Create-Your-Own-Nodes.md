@@ -3,7 +3,7 @@ Dynamo has a large assortment of core nodes that you can rely on to build pretty
 
 ### So Many Ways
 
-Dynamo also offers three different methods for importing and creating custom nodes.  Each method gives you some more control of how the node interacts with the graph, and they get increasingly complex to build.  For most day to day work you'll probably want to stick with **custom nodes** built directly in dynamo using the UI or **Zero Touch importing**, which lets you import a .dll of c# code that will get turned automatically into a series of nodes.  The last option is to build **explicit custom nodes in c#**.  Nodes built this way have the most flexibility, you can create custom UI's, respond to other nodes, or effect the state of the graph. 
+Dynamo also offers three different methods for importing and creating custom nodes.  Each method gives you some more control of how the node interacts with the graph, and they get increasingly complex to build.  For most day to day work you'll probably want to stick with **custom nodes** built directly in dynamo using the UI or **Zero Touch importing**, which lets you import a .dll of c# code that will get turned automatically into a series of nodes.  The last option is to build **explicit custom nodes in c#**.  Nodes built this way have the most flexibility, you can create custom UI's, respond to other nodes, or affect the state of the graph. 
 
 ###Custom Nodes
 
@@ -39,7 +39,7 @@ You can tell that a node is acting as a **function** if its title bar is light g
 Any set of custom nodes you design and build in the UI can be uploaded to the package manager and shared.  You can supply tags for others to search for it, and you can upload different versions to make fixes and changes.  At this time only custom nodes built in the UI can be shared on the package manager.  A much requested feature that is being worked on is the ability to upload .dlls and share nodes built with the other two methods.
 
 ### Automatically Generating Nodes From Code
-This method is internally referred to as **Zero Touch Import**.  The idea is that you can use c# to code a series of types, static methods, and static constructors which will get automatically converted into nodes and exposed inside of dynamo when you import the library.  A library is a .dll file which is a complied version of a library project file.
+This method is internally referred to as **Zero Touch Import**.  The idea is that you can use C# to code a series of types, static methods, and static constructors in your own, seperate project file in an IDE like Visual Studio. You create a new library project (a .dll) and add your code there. When you compile the result is a .dll, a dynamically linked library. As long as your library is .NET-compliant it will get automatically converted into nodes and exposed inside of dynamo when you import the library.  
 
 TODO (Mike/Patrick) Fold in https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development
 
