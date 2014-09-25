@@ -1,6 +1,7 @@
 Consider the example of loading icon for Excel.
 
 1) Go to src\Resources\
+
 2) Find folder with your Project (if it's not presented create it).
 Note: name of folder is equal to . resx file, so it's easy to find appropriate file of resources.
 
