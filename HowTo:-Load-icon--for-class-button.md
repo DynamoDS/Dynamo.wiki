@@ -16,6 +16,7 @@ Note: name of folder is equal to . resx file, so it's easy to find appropriate f
 ![image](https://cloud.githubusercontent.com/assets/8158404/4407045/524a5d64-44c7-11e4-8139-09040de6c6ed.png)
 
 5) Add to git like: $ git add C:/../Dynamo/scr/Resources/\*.png
+
 6) Open Project DynamoIcons.
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/4407069/7d72c026-44c7-11e4-8a64-ca97f24f158e.png)
