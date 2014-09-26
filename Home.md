@@ -13,3 +13,4 @@
  * [HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
  * [HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
  * [HowTo: Load icon  for class button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon--for-class-button)
+ * [HowTo: Load icon for method button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button)
