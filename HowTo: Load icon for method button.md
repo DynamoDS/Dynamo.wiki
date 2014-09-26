@@ -1,3 +1,26 @@
+# Generate icon name?
+Some cases:
+
+- _General_: Namespace.Class.MethodName.Small.png
+
+e.g. DSCore.Color.ByARGB.Small.png
+- _NodeSearchElement_ (from folder Dynamo\bin\AnyCPU\Debug\nodes\): Namespace.Class.Small.png
+
+e.g. DSIronPythonNode.PythonNode.Small.png
+- _Builtin_: Method.Small.png
+
+e.g. AllFalse.Small.png
+- _Operators_ use not theirs' real name, because it can be like % or !=, so VS doesn't allow such names. Operators use `FunctionDescriptor.Name`.Small.png
+
+e.g. add.Small.png
+- _Overloaded methods_: Namespace.Class.MethodName.1st_par_type-2nd_par_type.Small.png
+
+e.g.
+
+Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.Point.Small.png
+Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.double-double.Small.png
+
+# Load icon?
 Consider the example of loading icon for category Core, class View, method Watch3D.
 
 1) Run Dynamo to ensure from which project came node.
@@ -104,3 +127,9 @@ Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry1.SmallIcon.png
 
 All the above is also suitable for tooltip's icon, except you should change SmallIcon to LargeIcon everywhere.
 
+
+# More examples:
+
+Geometry.Point
+Operators
+Revit.
