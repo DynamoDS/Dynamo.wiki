@@ -131,5 +131,7 @@ All the above is also suitable for tooltip's icon, except you should change Smal
 # More examples:
 
 Geometry.Point
-Operators
+
+[Operators](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Loading-icons(example-Operator))
+
 Revit.
