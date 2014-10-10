@@ -101,7 +101,7 @@ If the application experiences an error, the exception is marshalled back into D
 
 _When to use: When you need to reuse the same objects, rather than deleting and recreating them._
 
-Lets go back to our hogxample. There’s another difficulty. The hogs don’t move!
+Lets go back to our hog example. There’s another difficulty. The hogs don’t move!
 
 Consider the graph below, now change the slider position.
 
