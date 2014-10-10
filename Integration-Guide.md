@@ -43,7 +43,7 @@ If you’re writing some simple libraries, that all you’ll need to know. It’
 
 ### Object life cycles, `IDisposable`
 
-_When to use: When you need you have object that have state that needs to be cleaned up_
+_When to use: When you need to have objects that have state that needs to be cleaned up_
 
 Object life cycles are often used to describe the way in which objects are constructed. Lets use the example of building a toy 2D geometry library for WPF. 
 
