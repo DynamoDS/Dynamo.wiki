@@ -6,6 +6,9 @@ The UX of failure is a tricky thing. In general a good scheme is:
 
 This scheme needs to be interpreted with some flexibility. 
 
+Examples of errors:
+- user has wired the wrong data type into a port (like a string into a double).  Given the kind of data that is available in the node, we can throw an error that reads: "Warning: One or more of the input types are not matching, please check that the right variable types are being passed to the inputs. Couldn't find a version of <node method> that takes arguments of type (<input type used>,<input type used>)."  So, for a String passed into a Point.ByCoordinates, the error message is: "Warning: One or more of the input types are not matching, please check that the right variable types are being passed to the inputs. Couldn't find a version of ByCoordinates that takes arguments of type (string,double)." 
+
 **Notes**
 
 For (1) it's especially important to be clear when this is a problem in Dynamo, vs in the users' graph. Currently the two get conflated which makes it hard for users to know when they need to fix something and when they can leave it as it is.
