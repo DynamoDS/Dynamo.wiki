@@ -129,3 +129,10 @@ We can add documentation an search to our original example as follows:
             }
         }
     }
+
+
+# Migrations
+
+As you publish newer versions of your library, you may want to change the names of ZeroTouch nodes. It is possible to specify these name changes in a migrations file so that graphs built on previous versions of you library don't break when you create an update.
+
+Migration files should be named in the following format: [BaseDLLName].Migrations.xml. ProtoGeometry.dll, Dynamo's core geometry library, has a migration file named ProtoGeometry.Migrations.xml [here](https://github.com/DynamoDS/Dynamo/blob/master/extern/ProtoGeometry/ProtoGeometry.Migrations.xml).
