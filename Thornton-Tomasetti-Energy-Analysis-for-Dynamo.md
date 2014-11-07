@@ -1,6 +1,6 @@
-This page consolidates resources on Thornton Tomassetti's Energy Analysis plugin for Dynamo
+This page consolidates resources on Thornton Tomassetti's Energy Analysis package for Dynamo, a package connecting Dynamo to Autodesk's Green Building Studio (GBS)
 
-### Blog Posts Detailing Plugin:
+### Blog Posts Detailing Package:
 
 [Energy Analysis For Dynamo Alpha Announcement](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-announcement-and-alpha-release/)
 
