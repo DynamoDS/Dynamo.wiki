@@ -21,16 +21,6 @@ Sample Files:
 
 Nodes:
 
-1. Dog
-    1. German Shepherd
-    2. Belgian Shepherd
-        1. Malinois
-        2. Groenendael
-        3. Tervuren
-2. Cat
-    1. Siberian
-    2. Siamese
-
 1. Energy Settings: Nodes to set-up project’s EnergySettings from Dynamo
     1. Building Type Dropdown
     2. Conceptual Construction Types Dropdown
@@ -40,6 +30,7 @@ Nodes:
     6. Space Type Dropdown
     7. Set EnergySettings
     8. Get EnergySettings
+
 2. Prepare Energy Model: Nodes to create the analytical model parametrically out of mass family
     1. Analysis Surface Point: returns center point of analysis surface
     2. Analysis Surface Vector: returns surface vector for analysis surface
@@ -51,11 +42,13 @@ Nodes:
     8. Set Roof Surface Parameters
     9. Set Wall Surface Parameters
     10. Set Zone Parameters
+
 3. Run Analysis: Nodes to set-up and run energy simulation using Green Building Studio
     1. Create Project
     2. Export Mass To gbXML
     3. Export Zones to gbXML
     4. Run Energy Analysis
+
 4. Get Analysis Results: Load the results of the analysis from Green Building Studio
     1. Load Analysis Results
     2. Get Project List
