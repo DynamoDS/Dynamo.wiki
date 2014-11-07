@@ -1,6 +1,6 @@
 This page consolidates resources on Thornton Tomassetti's Energy Analysis plugin for Dynamo
 
-### Blog Posts Detailing the plugin:
+### Blog Posts Detailing Plugin:
 
 [Energy Analysis For Dynamo Alpha Announcement](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-announcement-and-alpha-release/)
 
