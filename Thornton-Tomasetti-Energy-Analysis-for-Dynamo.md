@@ -1,25 +1,25 @@
-This page outlines resources on Thornton Tomassetti's Energy Analysis plugin for Dynamo
+This page consolidates resources on Thornton Tomassetti's Energy Analysis plugin for Dynamo
 
-Blog Posts Detailing the plugin:
+### Blog Posts Detailing the plugin:
 
 [Energy Analysis For Dynamo Alpha Announcement](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-announcement-and-alpha-release/)
 
 [Energy Analysis For Dynamo Beta Announcement](http://core.thorntontomasetti.com/energy-analysis-for-dynamo-open-beta-release/)
 
 
-Videos:
+### Videos:
 
 [Model Preparation](https://www.youtube.com/watch?v=txsMMrAb2xk)
 
 [Run Analysis](https://www.youtube.com/watch?v=4zGQ58S1OT0)
 
 
-Sample Files:
+### Sample Files:
 
 [Example Files Link](https://github.com/tt-acm/EnergyAnalysisForDynamo/tree/master/exampleFiles)
 
 
-Nodes:
+### Nodes:
 
 1. Energy Settings: Nodes to set-up project’s EnergySettings from Dynamo
     1. Building Type Dropdown
