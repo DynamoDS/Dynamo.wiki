@@ -32,36 +32,36 @@ Nodes:
     2. Siamese
 
 1. Energy Settings: Nodes to set-up project’s EnergySettings from Dynamo
-    i. Building Type Dropdown
-    ii. Conceptual Construction Types Dropdown
-    iii. Condition Types Dropdown
-    iv. HVAC Systems Type Dropdown
-    v. Operating Schedules Dropdown
-    vi. Space Type Dropdown
-    vii. Set EnergySettings
-    viii. Get EnergySettings
+    1. Building Type Dropdown
+    2. Conceptual Construction Types Dropdown
+    3. Condition Types Dropdown
+    4. HVAC Systems Type Dropdown
+    5. Operating Schedules Dropdown
+    6. Space Type Dropdown
+    7. Set EnergySettings
+    8. Get EnergySettings
 2. Prepare Energy Model: Nodes to create the analytical model parametrically out of mass family
-    i. Analysis Surface Point: returns center point of analysis surface
-    ii. Analysis Surface Vector: returns surface vector for analysis surface
-    iii. Create Energy Model from Mass
-    iv. Create Energy Model from Mass and Levels
-    v. Decompose Zone
-    vi. Draw Analysis Surface
-    vii. Draw Analysis Zone
-    viii. Set Roof Surface Parameters
-    ix.	Set Wall Surface Parameters
-    x.	Set Zone Parameters
+    1. Analysis Surface Point: returns center point of analysis surface
+    2. Analysis Surface Vector: returns surface vector for analysis surface
+    3. Create Energy Model from Mass
+    4. Create Energy Model from Mass and Levels
+    5. Decompose Zone
+    6. Draw Analysis Surface
+    7. Draw Analysis Zone
+    8. Set Roof Surface Parameters
+    9. Set Wall Surface Parameters
+    10. Set Zone Parameters
 3. Run Analysis: Nodes to set-up and run energy simulation using Green Building Studio
-    i. Create Project
-    ii. Export Mass To gbXML
-    iii. Export Zones to gbXML
-    iv. Run Energy Analysis
+    1. Create Project
+    2. Export Mass To gbXML
+    3. Export Zones to gbXML
+    4. Run Energy Analysis
 4. Get Analysis Results: Load the results of the analysis from Green Building Studio
-    i. Load Analysis Results
-    ii. Get Project List
-    iii. Get Run Ids
-    iv. Get Carbon Neutral Potential
-    v. Get Electric Power Plant Sources
-    vi. Get Energy Carbon Cost Summary
-    vii. Get LEED Potential (Place holder: Needs changes in API to be functional)
-    viii. Get Energy Model Files  (Place holder: Needs changes in API to be functional)
+    1. Load Analysis Results
+    2. Get Project List
+    3. Get Run Ids
+    4. Get Carbon Neutral Potential
+    5. Get Electric Power Plant Sources
+    6. Get Energy Carbon Cost Summary
+    7. Get LEED Potential (Place holder: Needs changes in API to be functional)
+    8. Get Energy Model Files  (Place holder: Needs changes in API to be functional)
