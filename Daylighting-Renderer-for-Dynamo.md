@@ -1,8 +1,6 @@
 * Analyze: category to access all nodes for setting up renders and daylight renders
-
     A. Analyze.Render: nodes for setting up cloud renderings
-        
-        1. __CloudRenderingJob.Create.ByViewName,Width,Height__: returns a cloud rendering job to be uploaded and rendered
+        1. **CloudRenderingJob.Create.ByViewName,Width,Height**: returns a cloud rendering job to be uploaded and rendered
         2. **DateTime.Create.ByDateInformation**: returns datetimeobject that is used to control rendering time
         3. **Do Cloud Render**: actually performs the rendering job, returns the resultant rendering images or in the case of a daylight render job the path to the rendering file on disk
         4. **Export Cloud Render Data**: exports model data by revit view to a file       
@@ -13,11 +11,8 @@
         9. **Select SkyModelType**: for daylight analysis, select a skymodel type to light the model
         10. **SkyModel.Create.ByTypeConstants**: returns a skymodel that is used for daylight renderings, the inputs for the skymodel can be found in climate files for specicic sites gathered from green building studio or other sources.
     B. Analyze.SiteLocation:
-        
         1. **Site Location**: returns the sitelocation from the Revit Document to be used for daylight analysis renderings
-
     C. Analyze.Daylighting: nodes for setting up daylight analysis renders
-        
         1. **CloudDaylightingJob.Create.ByViewName,Divisions,Boundary**: a node that sets up a daylight render and returns the job object that will be uploaded
         2. DaylightingResults
             a. Actions: nodes for extracting information from daylight results
@@ -42,7 +37,6 @@
              	1. **B**: Blue Channel
              	2. **G**: Green Channel
              	3. **R**: Red Channel
-             	
              	
 small sample files are here, these are the ones that had been tested as working on .7x before daylighting stopped working, so untested as of now. <https://www.dropbox.com/sh/ka428xtqtr83xb2/AAAeFkKrcjZRtXhhjbpMVOu0a?dl=0>
 
