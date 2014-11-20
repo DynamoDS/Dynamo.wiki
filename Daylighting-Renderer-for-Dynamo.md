@@ -1,5 +1,5 @@
 * Analyze: category to access all nodes for setting up renders and daylight renders
-    A. Analyze.Render: nodes for setting up cloud renderings
+    1. Analyze.Render: nodes for setting up cloud renderings
         1. **CloudRenderingJob.Create.ByViewName,Width,Height**: returns a cloud rendering job to be uploaded and rendered
         2. **DateTime.Create.ByDateInformation**: returns datetimeobject that is used to control rendering time
         3. **Do Cloud Render**: actually performs the rendering job, returns the resultant rendering images or in the case of a daylight render job the path to the rendering file on disk
@@ -10,9 +10,9 @@
         8. **Select RenderType**: a render type for cloud rendering service to perform: could be an image, illuminance image, solar study or panorama,
         9. **Select SkyModelType**: for daylight analysis, select a skymodel type to light the model
         10. **SkyModel.Create.ByTypeConstants**: returns a skymodel that is used for daylight renderings, the inputs for the skymodel can be found in climate files for specicic sites gathered from green building studio or other sources.
-    B. Analyze.SiteLocation:
+    2. Analyze.SiteLocation:
         1. **Site Location**: returns the sitelocation from the Revit Document to be used for daylight analysis renderings
-    C. Analyze.Daylighting: nodes for setting up daylight analysis renders
+    3. Analyze.Daylighting: nodes for setting up daylight analysis renders
         1. **CloudDaylightingJob.Create.ByViewName,Divisions,Boundary**: a node that sets up a daylight render and returns the job object that will be uploaded
         2. DaylightingResults
             a. Actions: nodes for extracting information from daylight results
