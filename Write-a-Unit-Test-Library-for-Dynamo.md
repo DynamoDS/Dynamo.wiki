@@ -20,7 +20,20 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 
 ###Setting Up A Visual Studio Project for Testing
 
-Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a [code]\lib\ directory in your library. This allows your library to be portable and does not require any knowledge of where Dynamo is located 
+Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. There are several methods to create references to Dynamo libraries.
+
+####Method 1: Local Assemblies
+The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a \lib directory in your library. This allows your library to be portable and does not require your library to know where Dynamo is located. The down side to this method is that you'll need to keep the Dynamo libraries in your \lib directory up to date. 
+
+###Method 2: Relative Paths
+If you already have a fork of the Dynamo repository, or an install of Dynamo, you can reference dlls in those locations using relative paths. Visual Studio will default to creating a relative path when you select References -> Add Reference in the interface. This is a fast way to pull in a Dynamo library, and is convenient if you are the only developer on a project. The down side to this method is that if you move either your library's directory or the Dynamo directory, all of these relative paths will break and your references will be unresolved. Additionally, if you share your source code with anyone else, these references will fail to resolve unless that person has their system setup exactly like yours.
+
+###Method 3: Environment Variables
+The most flexible method for referencing Dynamo dlls is to create an environment variable that specifies the Dynamo core directory from where the referenced assemblies will be pulled. Then, as you add references to your project, you can edit the .csproj file, replacing the relative path with your environment variable. Then, you can create a batch file to start your solution which 
+
+To create an environment variable, you can create a 
+
+The second method require a little more setup, but will allow you to pull references from either a Dynamo install or a fork of the Dynamo repo. 
 
  you need to construct your Visual Studio project in a way that pulls those references from another location on disk. 
 
