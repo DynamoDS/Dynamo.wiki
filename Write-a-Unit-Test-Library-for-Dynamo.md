@@ -4,14 +4,14 @@ There are two types of tests that you will find in the Dynamo project, and which
 
 There are thousands of tests available in the Dynamo source if you need to see how to write a test. For example, CoreNodesTests contains unit tests for Dynamo's core node library. WorkflowTests contains unit tests for some of Dynamo's samples.
 
-###Test Libraries:
+###Test Libraries
 Several libraries are provided with Dynamo which contain base classes and utility methods to facilitate testing.
 
 - TestServices - Contains the base class for Dynamo unit tests.
 - SystemTestServices - Contains the base class for Dynamo system tests.
 
-###Base Classes:
-Several base classes are provided to facilitate writing tests for Dynamo.
+###Base Classes
+Several base classes are provided to facilitate writing tests for Dynamo. Using these base classes means you don't have to worry about things like initializing Dynamo and its geometry library for units tests, or providing access to the Dynamo workspace in system tests.
 
 - GeometricTestBase - For unit tests that can use the geometry library.
 - SystemTestBase - For system tests that start Dynamo and can use .dyn files.
