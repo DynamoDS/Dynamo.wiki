@@ -18,3 +18,10 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 - RevitNodeTestBase - For unit tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 - RevitSystemTestBase - For system tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 
+###Setting Up A Visual Studio Project for Testing
+
+Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a [code]\lib\ directory in your library. This allows your library to be portable and does not require any knowledge of where Dynamo is located 
+
+ you need to construct your Visual Studio project in a way that pulls those references from another location on disk. 
+
+The strategy that we recommend is to use environment variables to setup your visual studio project in a way that locates these dependencies when opening the project. The way 
