@@ -3,6 +3,7 @@
 
 ###Library Guides
 * [Daylight Analysis For Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Daylight-Analysis-for-Dynamo)
+* [Energy Analysis for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Thornton-Tomasetti-Energy-Analysis-for-Dynamo)
 
 ###Development with Dynamo
 * How To  
