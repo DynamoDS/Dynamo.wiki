@@ -26,18 +26,20 @@ Because your tests will rely on Dynamo libraries, you'll need to reference Dynam
 If you already have a fork of the Dynamo repository, or an install of Dynamo, you can reference dlls in those locations using relative paths. Visual Studio will default to creating a relative path when you select References -> Add Reference in the interface. This is a fast way to pull in a Dynamo library, and is convenient if you are the only developer on a project. The down side to this method is that if you move either your library's directory or the Dynamo directory, all of these relative paths will break and your references will be unresolved. Additionally, if you share your source code with anyone else, these references will fail to resolve unless that person has their system setup exactly like yours.
 
 ####Method 2: Local Assemblies
-The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a \lib directory in your library. This allows your library to be portable and does not require your library to know where Dynamo is located. The down side to this method is that you'll need to keep the Dynamo libraries in your \lib directory up to date. 
+The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a `\lib` directory in your library. This allows your library to be portable and does not require your library to know where Dynamo is located. The down side to this method is that you'll need to keep the Dynamo libraries in your `\lib` directory up to date. 
 
 ####Method 3: Environment Variables
 The most flexible method for referencing Dynamo assemblies is to create an environment variable that specifies the Dynamo core directory from where the referenced assemblies will be pulled. Then, as you add references to your project, you can edit the .csproj file, replacing the relative path with your environment variable. Then, you can create a batch file to start your solution which sets the environment variable to the correct value, thereby pulling the referenced assemblies from the correct locations. This method is portable, allowing for other developers to use your source on their systems specifying a value for the environment variable that works on their system, and it's robust insofar as it keeps the references up to date with the version of Dynamo that you supply as the base path. The one down side to this method is the necessity to start Visual Studio using a script to set the environment variable.  
 
-Here is an example of Method 3 from the Solar Analysis for Dynamo package.
+The following code shows part of the cs.props file used for the Solar Analysis for Dynamo package.
 
     <?xml version="1.0" encoding="utf-8"?>
     <Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
       <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
         <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+        ...
         <DYNAMO_BASE Condition=" '$(DYNAMO_BASE)' == ''">..\..\Dynamo\bin\AnyCPU\Debug</DYNAMO_BASE>
+        ...
         <BaseIntermediateOutputPath>$(OutputPath)\int\</BaseIntermediateOutputPath>
         <DebugSymbols>true</DebugSymbols>
         <DebugType>full</DebugType>
@@ -48,6 +50,9 @@ Here is an example of Method 3 from the Solar Analysis for Dynamo package.
       </PropertyGroup>
       <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
         <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+        ...
+        <DYNAMO_BASE Condition=" '$(DYNAMO_BASE)' == ''">..\..\Dynamo\bin\AnyCPU\Debug</DYNAMO_BASE>
+        ...
         <BaseIntermediateOutputPath>$(OutputPath)\int\</BaseIntermediateOutputPath>
         <DebugType>pdbonly</DebugType>
         <Optimize>true</Optimize>
@@ -56,3 +61,14 @@ Here is an example of Method 3 from the Solar Analysis for Dynamo package.
         <WarningLevel>4</WarningLevel>
       </PropertyGroup>
     </Project>
+
+The `DYNAMO_BASE` variable is used to define the location of Dynamo from where the assemblies will be pulled. You can set a default value in the .props file, and override that value using our Visual Studio startup script. The startup batch file used to start Visual Studio with the correct value for this variable looks like:
+
+    Set DYNAMO_BASE=C:\Users\Ian\Documents\GitHub\Dynamo\bin\AnyCPU\Debug
+    "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\devenv.exe" "DynamoSolarAnalysis.sln"
+
+Here, the first line sets the `DYNAMO_BASE` variable to the location of Dynamo on my machine. The second line starts Visual Studio specifying my solution file. 
+
+
+
+
