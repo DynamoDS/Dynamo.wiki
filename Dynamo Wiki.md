@@ -1,4 +1,5 @@
 ###Getting Started
+* [Release notes](https://github.com/DynamoDS/Dynamo/wiki/Archive-of-Release-Fixes-and-Improvements)
 * [Concepts, Definitions, and Terminology](https://github.com/DynamoDS/Dynamo/wiki/Concepts,-Definitions-and-Terminology)
 
 ###Library Guides
