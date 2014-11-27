@@ -62,12 +62,20 @@ The following code shows part of the cs.props file used for the Solar Analysis f
       </PropertyGroup>
     </Project>
 
-The `DYNAMO_BASE` variable is used to define the location of Dynamo from where the assemblies will be pulled. You can set a default value in the .props file, and override that value using our Visual Studio startup script. The startup batch file used to start Visual Studio with the correct value for this variable looks like:
+The `DYNAMO_BASE` variable is used to define the location of Dynamo from where the assemblies will be pulled. You can set a default value in the .props file, and override that value using our Visual Studio startup script. You can then reference this .props file in your project file by inserting a reference to it as follows:
+
+    <ImportGroup Label="PropertySheets">
+        <Import Project="$(SolutionDir)/Config/CS.props" />
+    </ImportGroup>
+
+The startup batch file used to start Visual Studio with the correct value for this variable looks like:
 
     Set DYNAMO_BASE=C:\Users\Ian\Documents\GitHub\Dynamo\bin\AnyCPU\Debug
     "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\devenv.exe" "DynamoSolarAnalysis.sln"
 
 Here, the first line sets the `DYNAMO_BASE` variable to the location of Dynamo on my machine. The second line starts Visual Studio specifying my solution file. 
+
+
 
 
 
