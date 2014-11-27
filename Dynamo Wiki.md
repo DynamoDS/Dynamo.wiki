@@ -1,5 +1,8 @@
-### Development with Dynamo
+###Library Guides
+* Daylight Analysis For Dynamo
+* Solar Analysis For Dynamo
 
+###Development with Dynamo
 * ####Installers
  * [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
  * [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
