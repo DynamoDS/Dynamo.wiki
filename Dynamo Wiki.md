@@ -1,3 +1,6 @@
+###Getting Started
+* [Concepts, Definitions, and Terminology](https://github.com/DynamoDS/Dynamo/wiki/Concepts,-Definitions-and-Terminology)
+
 ###Library Guides
 * [Daylight Analysis For Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Daylight-Analysis-for-Dynamo)
 
