@@ -13,7 +13,7 @@
  * [Load an icon  for a class button.](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon--for-class-button)
  * [Load an icon for method button.](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button)
  * [Write unit tests for your Dynamo library.](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
-  * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
+    * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 * Installers
  * [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
  * [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
