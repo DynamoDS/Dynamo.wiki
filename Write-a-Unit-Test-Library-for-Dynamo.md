@@ -29,12 +29,30 @@ If you already have a fork of the Dynamo repository, or an install of Dynamo, yo
 The easiest way to do this is to copy the necessary dlls from either a Dynamo install or a fork of the Dynamo repository on your disk to a \lib directory in your library. This allows your library to be portable and does not require your library to know where Dynamo is located. The down side to this method is that you'll need to keep the Dynamo libraries in your \lib directory up to date. 
 
 ####Method 3: Environment Variables
-The most flexible method for referencing Dynamo dlls is to create an environment variable that specifies the Dynamo core directory from where the referenced assemblies will be pulled. Then, as you add references to your project, you can edit the .csproj file, replacing the relative path with your environment variable. Then, you can create a batch file to start your solution which sets the environment variable to the correct value, thereby pulling the referenced assemblies from the correct locations. This method is portable, allowing for other developers to use your source on their systems specifying a value for the environment variable that works on their system, and it's robust insofar as it keeps the references up to date with the version of Dynamo that you supply as the base path. The one down side to this method is the necessity to start Visual Studio using a script to set the environment variable.  
+The most flexible method for referencing Dynamo assemblies is to create an environment variable that specifies the Dynamo core directory from where the referenced assemblies will be pulled. Then, as you add references to your project, you can edit the .csproj file, replacing the relative path with your environment variable. Then, you can create a batch file to start your solution which sets the environment variable to the correct value, thereby pulling the referenced assemblies from the correct locations. This method is portable, allowing for other developers to use your source on their systems specifying a value for the environment variable that works on their system, and it's robust insofar as it keeps the references up to date with the version of Dynamo that you supply as the base path. The one down side to this method is the necessity to start Visual Studio using a script to set the environment variable.  
 
-To create an environment variable, you can create a 
+Here is an example of Method 3 from the Solar Analysis for Dynamo package.
 
-The second method require a little more setup, but will allow you to pull references from either a Dynamo install or a fork of the Dynamo repo. 
-
- you need to construct your Visual Studio project in a way that pulls those references from another location on disk. 
-
-The strategy that we recommend is to use environment variables to setup your visual studio project in a way that locates these dependencies when opening the project. The way 
+    <?xml version="1.0" encoding="utf-8"?>
+    <Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+      <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+        <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+        <DYNAMO_BASE Condition=" '$(DYNAMO_BASE)' == ''">..\..\Dynamo\bin\AnyCPU\Debug</DYNAMO_BASE>
+        <BaseIntermediateOutputPath>$(OutputPath)\int\</BaseIntermediateOutputPath>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+      </PropertyGroup>
+      <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+        <BaseIntermediateOutputPath>$(OutputPath)\int\</BaseIntermediateOutputPath>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+      </PropertyGroup>
+    </Project>
