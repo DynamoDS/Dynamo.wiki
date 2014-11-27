@@ -12,5 +12,6 @@
  * [HowTo: Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
  * [HowTo: Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
  * [HowTo: Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
- * [HowTo: Load icon  for class button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon--for-class-button)
- * [HowTo: Load icon for method button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button)
+ * [HowTo: Load an icon  for a class button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon--for-class-button)
+ * [HowTo: Load an icon for method button](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button)
+ * [HowTo: Write unit tests for your Dynamo library.](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
