@@ -1,6 +1,5 @@
 ###Library Guides
-* Daylight Analysis For Dynamo
-* Solar Analysis For Dynamo
+* [Daylight Analysis For Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Daylight-Analysis-for-Dynamo)
 
 ###Development with Dynamo
 * ####Installers
