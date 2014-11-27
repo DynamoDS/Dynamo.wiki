@@ -1,6 +1,6 @@
-## Development with Dynamo
+### Development with Dynamo
 
-* Installers
+* ####Installers
  * [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)  
  * [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
 
@@ -8,7 +8,7 @@
 * [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)  
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)  
 
-* How To
+* ####How To
  * [Create your own library for Dynamo.](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
  * [Write a Library with ZeroTouch.](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)  
  * [Integrate Dynamo with another host.](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)  
