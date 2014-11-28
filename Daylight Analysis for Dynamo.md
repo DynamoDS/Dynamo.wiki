@@ -38,7 +38,7 @@
              	2. **G**: Green Channel
              	3. **R**: Red Channel
              	
-small sample files are here, these are the ones that had been tested as working on .7x before daylighting stopped working, so untested as of now. (View Sample Files)[http://googledrive.com/host/0B6C2vEjQ5JdLeFNGUzZkYmpnZDQ]
+small sample files are here, these are the ones that had been tested as working on .7x before daylighting stopped working, so untested as of now. [View Sample Files](http://googledrive.com/host/0B6C2vEjQ5JdLeFNGUzZkYmpnZDQ)
 
 samples include: a daylight rendering, a cloud rendering, and a brute force iteration with daylight renderings, weather file, rvt file, and custom nodes are included, will need to add the custom nodes to the definitons folder in %appdata%. The nodes are only required for the brute forcing sample.  **Once daylighting is working in master again we can supply this set of examples and and nodes as a package.**
 
