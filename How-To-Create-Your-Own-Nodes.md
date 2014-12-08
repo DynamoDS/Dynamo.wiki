@@ -49,11 +49,11 @@ You might want to create a custom UI for displaying an image, building some kind
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-11.58.34-AM.png)
 
-The `ColorRange` node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is locate at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs*
+The `ColorRange` node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is located at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs* and *Dynamo\src\Libraries\CoreNodesUI\UI\ColorRangeNodeViewCustomization.cs*
 
-When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to implement two classes: `NodeModel` and `INodeViewCustomization<T>`.
+When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to implement a `NodeModel` class to represent the core logic of the node and provide a class implementing `INodeViewCustomization<ColorRange>`, which handles building the WPF-specific user interface logic.  
 
-On our implementation of `INodeViewCustomization`, we need to implement: 
+On `ColorRangeNodeViewCustomization`, we need to implement: 
 
 **CustomizeView**(ColorRange node, NodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
 
@@ -158,8 +158,8 @@ var combo = new ComboBox
                             VerticalAlignment = VerticalAlignment.Center
                         };
             	sp.Children.Add(combo);
-             //set the data context for this combobox to this node model
- 		combo.DataContext = model;
+             //set the data context for this combobox to this NodeModel
+ 		    combo.DataContext = model;
             //bind this combo box to the selected item hash
             var bindingVal = new System.Windows.Data.Binding("Items") 
                               { Mode = BindingMode.TwoWay, Source = model };
@@ -229,5 +229,3 @@ Our callback for the color needing to be updated is dispatched on the UI thread 
             };
         }
 ```
-
-### Unit Testing Custom Nodes
