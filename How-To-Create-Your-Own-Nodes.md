@@ -49,18 +49,23 @@ You might want to create a custom UI for displaying an image, building some kind
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-11.58.34-AM.png)
 
-The color range node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is locate at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs*
+The `ColorRange` node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is locate at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs*
 
-When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to override a few inherited methods.  These are inherited from IWpfNode and NodeModel.  
+When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to implement two classes: `NodeModel` and `INodeViewCustomization<T>`.
 
-These methods include: 
-**SetupCustomUIElements**(dynNodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
+On our implementation of `INodeViewCustomization`, we need to implement: 
+
+**CustomizeView**(ColorRange node, NodeView view) to build our custom UI using Windows Presentation Foundation (WPF) 
+
+**Dispose**() this gives us the ability to remove any event callbacks we've created as part of our UI.  
+
+On our implementation of `NodeModel`, we need to implement:
 
 **BuildOutputAst**(List<AssociativeNode> inputAstNodes) where you transform your inputs into your outputs and wrap them in the correct node data types,
 
 **DispatchOnUIThread**(delegate) which will call the code you use to update the UI of your node.  WPF requires that you only make changes to data bound to the UI on the UI thread.  This method lets you make sure you execute those changes on the UI thread.
 
-UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  **CustomizeView**(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
+UI is created using WPF elements.  The initial UI is built with c# in the method  **CustomizeView**(ColorRange node, NodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
 
 Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor **ColorRange**(), which takes no parameters, this is unlike zero touch nodes.
 ```
@@ -125,10 +130,10 @@ Using the AstFactory class a function call is constructed that creates a color n
         }
 
 ```
-**SetupCustomUIElements** is where we can define WPF elements and bindings to data.  It is important to read up on WPF and data bindings if you’re not already familiar.  Most nodes define their UI through c# directly instead of using XAML files.
+**ColorRangeNodeViewCustomization.CustomizeView** is where we can define WPF elements and bindings to data.  It is important to read up on WPF and data bindings if you’re not already familiar.  Most nodes define their UI through c# directly instead of using XAML files.
 
 ```
-        public void SetupCustomUIElements(dynNodeView view)
+        public void CustomizeView(ColorRange model, dynNodeView view)
         {
             var drawPlane = new Image
             {
@@ -153,11 +158,11 @@ var combo = new ComboBox
                             VerticalAlignment = VerticalAlignment.Center
                         };
             	sp.Children.Add(combo);
-             //set the data context for this combobox to this node
- 		combo.DataContext = this;
+             //set the data context for this combobox to this node model
+ 		combo.DataContext = model;
             //bind this combo box to the selected item hash
             var bindingVal = new System.Windows.Data.Binding("Items") 
-                              { Mode = BindingMode.TwoWay, Source = this };
+                              { Mode = BindingMode.TwoWay, Source = model };
             combo.SetBinding(ItemsControl.ItemsSourceProperty, bindingVal);
 
             //bind the selected index to the selected index property of the index wrapper we just created above
