@@ -60,15 +60,15 @@ These methods include:
 
 **DispatchOnUIThread**(delegate) which will call the code you use to update the UI of your node.  WPF requires that you only make changes to data bound to the UI on the UI thread.  This method lets you make sure you execute those changes on the UI thread.
 
-UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  **SetupCustomUIElements**(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
+UI is created using Windows Presentation Foundation elements.  The initial UI is built with c# in the method  **CustomizeView**(dynNodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
 
 Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor **ColorRange**(), which takes no parameters, this is unlike zero touch nodes.
 ```
-[IsDesignScriptCompatible]
+    [IsDesignScriptCompatible]
     [NodeName("Color Range")]
     [NodeCategory("Core.Color.Create")]
     [NodeDescription("Get a color given a color range.")]
-    public class ColorRange : NodeModel, IWpfNode
+    public class ColorRange : NodeModel
     {
         public event EventHandler RequestChangeColorRange;
         protected virtual void OnRequestChangeColorRange(object sender, EventArgs e)
