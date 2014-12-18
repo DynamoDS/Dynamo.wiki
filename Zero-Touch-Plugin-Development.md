@@ -140,3 +140,30 @@ Migration files should be named in the following format: BaseDLLName.Migrations.
 The migrations file should be valid XML. The file should contain one "migrations" element, containing several "priorNameHint" elements. Each prior name element should have one "oldName" element, and one "newName" element. Old name should contain the complete name, including namespace, of the previous method name. newName should contain the new name, also including complete namespace. See [ProtoGeometry.Migrations.xml](https://github.com/DynamoDS/Dynamo/blob/master/extern/ProtoGeometry/ProtoGeometry.Migrations.xml) for a template migrations file.
 
 Note that in its current state, the migrations file gives hints to Dynamo about up how to handle missing nodes in a DLL, but doesn't specify in absolute terms a mapping between versions. So, for instance, if you "depreciate" a node name, then begin re-using the name in a subsequent version, the migration will likely fail.
+
+# Dispose / using Statement
+
+If you are using the Dynamo geometry library in your C# plugins, you'll need to manually manage the geometry resources created in your functions **which are not returned out of your functions**. Any resources returned out of your functions will be managed by the Dynamo engine. The are two ways to do this, a "using" statement, or manual Dispose() calls. The using statement is documented [here](http://msdn.microsoft.com/en-us/library/yh598w02.aspx). Here are two examples:
+
+With using
+
+    using (Point p1 = new Point.ByCoordinates(0, 0, 0))
+    {
+        using (Point p2 = new Point.ByCoordinates(10, 10, 0))
+        {
+            return Line.ByStartPointEndPoint(p1, p2);
+        }
+    }
+
+With Dispose
+
+    Point p1 = new Point.ByCoordinates(0, 0, 0);
+    Point p2 = new Point.ByCoordinates(10, 10, 0);
+    Line l = Line.ByStartPointEndPoint(p1, p2);
+    p1.Dispose();
+    p2.Dispose();
+    return l;
+
+
+
+
