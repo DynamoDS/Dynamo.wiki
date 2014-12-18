@@ -147,7 +147,9 @@ Note that in its current state, the migrations file gives hints to Dynamo about 
 
 If you are using the Dynamo geometry library in your C# plugins, you'll need to manually manage the geometry resources created in your functions **which are not returned out of your functions**. Any resources returned out of your functions will be managed by the Dynamo engine. The are two ways to do this, a "using" statement, or manual Dispose() calls. The using statement is documented [here](http://msdn.microsoft.com/en-us/library/yh598w02.aspx). 
 
-[alert danger]**IF YOU DO NOT IMPLEMENT THIS YOU WILL PUT BOTH DYNAMO AND REVIT INTO AN UNDEFINED STATE CAUSING BOTH TO MYSTERIOUSLY CRASH!!!**[/alert]
+![](http://ih.constantcontact.com/fs167/1104412490796/img/1458.jpg)
+
+**IF YOU DO NOT IMPLEMENT THIS YOU WILL PUT BOTH DYNAMO AND REVIT INTO AN UNDEFINED STATE CAUSING BOTH TO MYSTERIOUSLY CRASH!!!**
 
 Here are two examples:
 
