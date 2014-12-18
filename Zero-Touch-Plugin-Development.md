@@ -2,7 +2,9 @@ This page outlines the process of developing a custom Dynamo node in C# using th
 
 An example Visual Studio 2012 project can be found here: [https://github.com/hlp/ZeroTouchEssentials](https://github.com/hlp/ZeroTouchEssentials)
 
-**Note: Make sure your Visual Studio project's "Platform target" is set to "Any CPU" or x64, and "Prefer 32-bit" is un-checked.**
+**Note 1: Make sure your Visual Studio project's "Platform target" is set to "Any CPU" or x64, and "Prefer 32-bit" is un-checked.**
+
+**Note 2: If you are creating Geometry objects in your ZeroTouch nodes, see a VERY IMPORTANT note at the bottom.**
 
 # Basics
 
