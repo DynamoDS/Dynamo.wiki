@@ -16,7 +16,7 @@ We want integrating with Dynamo to be a bit like buying sweets in a pick-and-mix
 4. Subclass Dynamo Application
 5. Fork Dynamo
 
-There's a sample library that is an example of everything we talk about here: [Example](https://github.com/lukechurch/dynamo-integration-example/blob/master/SampleIntegration/Hog.cs)
+There's a sample library that is an example of everything we talk about here: [Example](https://github.com/DynamoDS/Dynamo/tree/master/src/Libraries/Samples/SampleIntegration)
 
 ## 1. Import/Export
 
