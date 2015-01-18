@@ -13,9 +13,7 @@
 * [Create your own library for Dynamo.](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
 * [Write a Library with ZeroTouch.](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
 * [Integrate Dynamo with another host.](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
-
 * [Write usable error messages.](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
 * [Load an icon for a class button.](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon--for-class-button)
 * [Load an icon for method button.](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button)
-
 * [Write unit tests for your Dynamo library.](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
