@@ -111,12 +111,9 @@ You can see that the hog appears to move, it is no longer in the old position an
 
 Right now, we can see that every time we move the slider a hog is getting created. The old one is no longer referenced and so gets cleaned up.
 
-**[TODO(lukechurch): Screenshot of ID update count]**
-
 We might ask whether this matters? After-all the end state is the same, there is a hog at (10, 10) and not at (0, 0). There are two cases in which it does matter:
 
 1. If objects in your system use their identity for other behaviours. Consider the humble reference point in Revit. If you delete and recreate a ref point, then any lines attached to it also get deleted. Here the strategy of deletion and recreation in untenable it destroys other important relationships
-**[TODO(lukechurch): Comparison screen shot]**
 2. If creating and destroying your objects is really expensive, but mutating them is cheap. At which point you may not want to go through the creation cycle.
 
 The Dynamo engine includes a mechanism called Trace which can be used to re-associate objects with previous executions, this works by the function storing information in a slot in the Thread Local Storage (TLS).
@@ -131,6 +128,7 @@ First execution
 * Constructor loads the element ID into the TLS before returning from the constructor
 * Engine checks the TLS after the constructor returns and saves the ID into the Callsite
 
+![How the first call in trace works](https://github.com/DynamoDS/Dynamo/blob/master/doc/images/Trace-first-call.png)
 
 Second execution
 
@@ -140,9 +138,8 @@ Second execution
 * Hog.ByPoint leaves the element data in TLS
 * The Engine maintains the data in the Callsite cache
 
-Example of how to use this:
 
-**[TODO(lukechurch): Copy full example]**
+![How the second call in trace works](https://github.com/DynamoDS/Dynamo/blob/master/doc/images/Trace-second-call.png)
 
 Implementation notes:
 
