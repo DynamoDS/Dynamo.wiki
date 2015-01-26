@@ -151,6 +151,9 @@ Right now, the engine uses a hard-coded slot ID. This is a temporary limitation 
 
 **[TODO(lukechurch): Arbitrary array binding ]**
 
+#### Workspace Events
+
+You've now learned how to make a zero touch library, and how to bind elements created in your host application to objects created in your graph through Trace. The beauty of zero touch is that your library doesn't have to reference any of DynamoCore. But what if your library needs to know when certain things happen in the Dynamo application, like the opening or closing of Workspaces? For example, when a Workspace is closed you might need your zero touch library to know this so that you can conduct some cleanup on the host application's document. For this we've provided a set of static events which are available in the DynamoServices library. These include, `WorkspaceAdded` and `WorkspaceRemoved`. Because these are static events, the zero touch library implementor must be sure to un-hook any event handlers during Dispose, or at another appropriate time, to avoid memory leaks. 
 
 # 4. Subclass Dynamo Application
 
