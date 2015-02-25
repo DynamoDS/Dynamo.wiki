@@ -36,7 +36,7 @@ Let's imagine you have dll, that contains next structure:
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371680/ac392302-bd06-11e4-81d4-930fe2fab747.png)
 
-2) Add icons to resource file
+2) Add icons to resource file.
 About giving icon name you can read [here](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button).
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371715/fe1225fc-bd06-11e4-963a-3848dedff532.png)
