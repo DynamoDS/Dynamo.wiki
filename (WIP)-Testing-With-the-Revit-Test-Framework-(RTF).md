@@ -5,6 +5,7 @@ If you are not already using a `.props` file for your project, you will need to 
 ### NEED PROPERTIES FILE EXAMPLE
 
 ### Step 1: Reference the Required Assemblies for Testing
+In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. You must add the following assemblies to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal` by default. When you build, you will get these assemblies and all of their dependencies in your build directory. DO NOT set `CopyLocal` to false. Doing so will prevent RTF from being able to load your assembly for testing. The assemblies copied to your test's build directory will not be used during your test run, but are required for RTF to load your assembly for testing.
 * RevitTestServices - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
 * RevitTestFrameworkTypes - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
 * For system testing
