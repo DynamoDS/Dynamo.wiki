@@ -1,8 +1,11 @@
 This document explains how to build Dynamo system tests that are compatible with the Revit Test Framework (RTF). If you need more information about RTF, it has [its own repository](https://github.com/DynamoDS/RevitTestFramework). This document documents an example setup project which, when applied to your project, will make it easy to create libraries of system tests for Dynamo.
 
-### Step 0: Create a Properties File
+### Step 1: Create a Properties File
 If you are not already using a `.props` file for your project, you will need to create one. The properties file will be used to set environment variables that will help to configure your project environment when the project is loaded in Visual Studio. An example properties file looks like this:
 ### NEED PROPERTIES FILE EXAMPLE
+
+### Step 2: Create a TestServices Config File
+In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `.config` file which contains information for setting up your tests from a remote location. A typical config file will look like [this](EXAMPLE).
 
 ### Step 1: Reference the Required Assemblies for Testing
 In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. You must add the following assemblies to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal` by default. When you build, you will get these assemblies and all of their dependencies in your build directory. DO NOT set `CopyLocal` to false. Doing so will prevent RTF from being able to load your assembly for testing. The assemblies copied to your test's build directory will not be used during your test run, but are required for RTF to load your assembly for testing.
