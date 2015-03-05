@@ -127,5 +127,29 @@ The example provided above only opens and runs a Dynamo definition, asserting th
 ### Step 7: Update your Project File to Use Environment Variables
 Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. Using the environment variables will allow you to relocate your tests relative to the location of the referenced assemblies.
 
+Before:
+```xml
+...
+<Reference Include="DynamoCore">
+      <HintPath>..\..\..\Dynamo\bin\AnyCPU\Debug\DynamoCore.dll</HintPath>
+</Reference>
+...
+<Reference Include="RevitTestServices">
+      <HintPath>..\..\..\Dynamo\bin\AnyCPU\Debug\Revit_2015\RevitTestServices.dll</HintPath>
+</Reference>
+...
+```
+After:
+```xml
+<Reference Include="DynamoCore">
+      <HintPath>$(DYNAMO_API)\DynamoCore.dll</HintPath>
+</Reference>
+...
+<Reference Include="RevitTestServices">
+      <HintPath>$(DYNAMO_API)\$(REVIT_VERSION)\RevitTestServices.dll</HintPath>
+</Reference>
+```
+
+
 ### Other Notes
 - When referencing assemblies from Dynamo core into your test project, these assemblies will be copied during build into your build folder. These assemblies are not required to be bundled as part of your package, because they are part of Dynamo core. They will be resolved when running Dynamo. Your package should contain only those assemblies necessary for your package.
