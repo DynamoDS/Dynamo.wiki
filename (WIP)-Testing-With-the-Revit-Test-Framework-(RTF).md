@@ -42,6 +42,16 @@ If you are not already using a `.props` file for your project, you will need to 
 - `DYNAMO_API` - This is the folder where DynamoCore.dll is located.
 - `REVIT_VERSION` - This is the name of the sub-folder in the Dynamo build directory from which you will reference revit-based dependencies. The value supplied here should correlate to the value of `REVIT_API` specified. The example above shows a configuration based on Revit 2015. 
 
+### Step 2: Create a Startup Script
+Visual Studio is notorious for not properly reloading references based on values specified in the properties file. Creating a script to start Visual Studio and load your solution, setting the correct environment variable values, is easy, and guarantees that your environment will be configured correctly. A simple `.bat` file which does this looks like this:
+```
+set DYNAMO_API=C:\Users\Joe\Documents\GitHub\Dynamo\bin\AnyCPU\Debug
+set REVIT_API=C:\Program Files\Autodesk\Revit Architecture 2015
+set REVIT_VERSION=Revit_2015
+"C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\devenv.exe" "MyAwesomeDynamoSolution.sln"
+```
+The environment variables are set as described above and Visual Studio is started specifying the name of your solution. You can create multiple start-up scripts representing multiple configurations.
+
 ### Step 2: Create a TestServices Config File
 Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
 ```xml
