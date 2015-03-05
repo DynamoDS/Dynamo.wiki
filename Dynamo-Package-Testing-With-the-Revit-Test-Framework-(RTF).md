@@ -125,7 +125,7 @@ namespace Tests
 The example provided above only opens and runs a Dynamo definition, asserting that now exception is thrown. Further test logic will need to be added to your tests to verify that your graph is performing as expected. Many examples of system testing logic and utility methods provided for this purpose can be found in the `DynamoCoreUITests` project in the Dynamo repository.
 
 ### Step 7: Update your Project File to Use Environment Variables
-Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. Using the environment variables will allow you to relocate your tests relative to the location of the referenced assemblies.
+Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. This step is optional, but editing your project file to use your environment variables will allow you to easily reconfigure you project's references and take advantage of start-up scripts.
 
 Before:
 ```xml
