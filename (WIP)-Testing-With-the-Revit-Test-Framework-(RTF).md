@@ -1,19 +1,19 @@
 This document explains how to build Dynamo system tests that are compatible with the Revit Test Framework (RTF). If you need more information about RTF, it has [its own repository](https://github.com/DynamoDS/RevitTestFramework). This document documents an example setup project which, when applied to your project, will make it easy to create libraries of system tests for Dynamo.
 
-### Require Assemblies for Testing
+### Step 0: Create a Properties File
+If you are not already using a `.props` file for your project, you will need to create one. The properties file will be used to set environment variables that will help to configure your project environment when the project is loaded in Visual Studio. An example properties file looks like this:
+### NEED PROPERTIES FILE EXAMPLE
+
+### Step 1: Reference the Required Assemblies for Testing
 * RevitTestServices - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
 * RevitTestFrameworkTypes - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
 * For system testing
 ** DynamoCore - This assembly contains Dynamo's core model.
 
-### After You've Added Your Assemblies
+### Step 2: Update your Project File to Use Environment Variables
 Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. Using the environment variables will allow you to relocate your tests relative to the location of the referenced assemblies.
 
-###The Properties File
-If you are not already using a `.props` file for your project, you will need to create one. The properties file will be used to set environment variables that will help to configure your project environment when the project is loaded in Visual Studio. An example properties file looks like this:
-
-### NEED PROPERTIES FILE EXAMPLE
-
+### Other Useful Tidbits
 * Create a post build step to copy the final assets into a folder representing your package.  
   * Project -> Properties -> Build Events -> Post-build event command line.
   * Be sure to copy ONLY the assets needed for your package. All Dynamo dependencies will be resolved at run-time from the Dynamo installation directory.
