@@ -99,6 +99,30 @@ In order to test against Dynamo, your test fixture classes will need to derive f
   - `DynamoCore.dll` - This assembly contains Dynamo's core model.
 
 ### Step 6: Write a Test
+```c#
+using NUnit.Framework;
+using RevitTestServices;
+using RTF.Framework;
+
+namespace Tests
+{
+    [TestFixture]
+    public class SystemTestExample : RevitSystemTestBase
+    {
+        [Test, TestModel(@".\Models\Test.rvt")]
+        public void Location()
+        {
+            OpenAndRunDynamoDefinition(@".\test.dyn");
+
+            // Your test logic goes here.
+        }
+    }
+}
+```
+- The `TestModel` attribute is supplied by RTF and allows you to specify a Revit model to open when the test session starts. This path is relative to the `WorkingDirectory` specified in the RTF interface or on the RTF command line.
+- The `OpenAndRunDynamoDefinition` method is provided by the `SystemTestBase` class. It opens and runs the Dynamo definition that you've supplied, relative to the workingDirectory that you defined in the `RevitTestConfiguration.xml`. 
+
+The example provided above only opens and runs a Dynamo definition, asserting that now exception is thrown. Further test logic will need to be added to your tests to verify that your graph is performing as expected. Many examples of system testing logic and utility methods provided for this purpose can be found in the `DynamoCoreUITests` project in the Dynamo repository.
 
 ### Step 7: Update your Project File to Use Environment Variables
 Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. Using the environment variables will allow you to relocate your tests relative to the location of the referenced assemblies.
