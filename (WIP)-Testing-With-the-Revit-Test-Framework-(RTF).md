@@ -52,7 +52,7 @@ set REVIT_VERSION=Revit_2015
 ```
 The environment variables are set as described above and Visual Studio is started specifying the name of your solution. You can create multiple start-up scripts representing multiple configurations.
 
-### Step 2: Create a TestServices Config File
+### Step 3: Create a TestServices Config File
 Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -63,7 +63,6 @@ Most third-party developers will not be building their content into the Dynamo c
   </appSettings>
 </configuration>
 ```
-
 - The `DynamoBasePath` is the directory where DynamoCore.dll is located. If you are testing against an installed version of Dynamo, this will be something like `C:\Program Files\Dynamo\0.8\`. If you're testing against a build of Dynamo from source, this path can be set to anything on your machine.
 - The `RequestedLibraryVersion` signifies which version of the `DynamoShapeManager` you want to load. In order to test against a specific version of Revit, you'll need to set the correct version:
   - `Version219` - Revit 2014
@@ -72,19 +71,36 @@ Most third-party developers will not be building their content into the Dynamo c
 
 The `TestServices.dll.config` must be located in the same directory as `TestServices.dll`. There are two options for ensuring that the config file ends up in the right location:
 - Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
-- Include `TestServices.dll.config` as an item in your project, setting its Build Action to `None` and its 
+- Include `TestServices.dll.config` as an item in your project, setting its Build Action to `Content` and its 
 Copy To Output Directory to `Copy if newer`
 
-### Step 3: Reference the Required Assemblies for Testing
+
+### Step 4: Create a RevitTestConfigurationFile
+The `RevitTestConfiguration.xml` provides configuration information specific to Revit:
+```xml
+<?xml version="1.0"?>
+<RevitTestConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WorkingDirectory>C:\Users\Ian\Documents\GitHub\Dynamo-Solar-Radiation\packages\Solar Analysis for Dynamo\extra</WorkingDirectory>
+  <SamplesPath>C:\Users\Ian\Documents\GitHub\DynamoRevit\doc\distrib\Samples</SamplesPath>
+  <DefinitionsPath>C:\Users\Ian\Documents\GitHub\DynamoRevit\doc\distrib\dynamo_packages\Dynamo Sample Custom Nodes\dyf</DefinitionsPath>
+</RevitTestConfiguration>
+```
+- The `WorkingDirectory` is the path relative to which all calls to `OpenDynamoDefinition` will run. Set this path to the path containing your `.dyn` files for testing.
+- The `SamplesPath` is not required for your testing, but must be set. Set it to the samples path of your Dynamo install or of your Dynamo repository.
+- The `DefinitionsPath` is not required for your testing, but must be set. Set it to a folder containing custom node definitions.
+
+The `RevitTestConfiguration.xml` file must be located in the same directory as `RevitTestServices.dll`. Using the instructions supplied above for copying the `TestServices.dll.config` file, copy the `RevitTestConfiguration.xml` file to your output directory.
+
+### Step 5: Reference the Required Assemblies for Testing
 In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. You must add the following assemblies to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal` by default. When you build, you will get these assemblies and all of their dependencies in your build directory. DO NOT set `CopyLocal` to false. Doing so will prevent RTF from being able to load your assembly for testing. The assemblies copied to your test's build directory will not be used during your test run, but are required for RTF to load your assembly for testing.
 - `RevitTestServices.dll` - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
 - `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
 - For system testing:  
   - `DynamoCore.dll` - This assembly contains Dynamo's core model.
 
-### Step 4: Write a Test
+### Step 6: Write a Test
 
-### Step 5: Update your Project File to Use Environment Variables
+### Step 7: Update your Project File to Use Environment Variables
 Edit your .csproj file, so that the referenced paths of the assemblies use the environment variables defined in your properties file. Visual Studio will, by default, make all paths to referenced assemblies relative to the project directory. Using the environment variables will allow you to relocate your tests relative to the location of the referenced assemblies.
 
 ### Other Useful Tidbits
