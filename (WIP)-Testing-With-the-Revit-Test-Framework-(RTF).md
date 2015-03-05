@@ -40,10 +40,10 @@ If you are not already using a `.props` file for your project, you will need to 
 
 - `REVIT_API` - This is the folder where RevitAPI.dll is located.
 - `DYNAMO_API` - This is the folder where DynamoCore.dll is located.
-- `REVIT_VERSION` - This is the version of against which you want to build your tests. 
+- `REVIT_VERSION` - This is the name of the sub-folder in the Dynamo build directory from which you will reference revit-based dependencies. The value supplied here should correlate to the value of `REVIT_API` specified. The example above shows a configuration based on Revit 2015. 
 
 ### Step 2: Create a TestServices Config File
-In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
+Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
@@ -60,13 +60,17 @@ In order to allow testing from directories other than Dynamo's core directory, `
   - `Version220` - Revit 2015
   - `Version221` - Revit 2016 
 
+The `TestServices.dll.config` must be located in the same directory as `TestServices.dll`. There are two options for ensuring that the config file ends up in the right location:
+- Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
+- Include `TestServices.dll.config` as an item in your project, setting its Build Action to `None` and its 
+Copy To Output Directory to `Copy if newer`
 
 ### Step 3: Reference the Required Assemblies for Testing
 In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. You must add the following assemblies to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal` by default. When you build, you will get these assemblies and all of their dependencies in your build directory. DO NOT set `CopyLocal` to false. Doing so will prevent RTF from being able to load your assembly for testing. The assemblies copied to your test's build directory will not be used during your test run, but are required for RTF to load your assembly for testing.
-* RevitTestServices - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
-* RevitTestFrameworkTypes - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
-* For system testing
-** DynamoCore - This assembly contains Dynamo's core model.
+- `RevitTestServices.dll` - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
+- `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
+- For system testing:  
+  - `DynamoCore.dll` - This assembly contains Dynamo's core model.
 
 ### Step 4: Write a Test
 
@@ -77,4 +81,3 @@ Edit your .csproj file, so that the referenced paths of the assemblies use the e
 * Create a post build step to copy the final assets into a folder representing your package.  
   * Project -> Properties -> Build Events -> Post-build event command line.
   * Be sure to copy ONLY the assets needed for your package. All Dynamo dependencies will be resolved at run-time from the Dynamo installation directory.
-
