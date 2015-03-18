@@ -23,6 +23,19 @@ In most cases, C# static methods and Classes can be imported without modificatio
 
 A node will appear in the Dynamo menu called "MultByTwo" in the "ZeroTouchExample" category. It will have one input, called "inputNumber".
 
+# Default values
+
+Dynamo can support having default values for input ports on the node. These are the values that will be supplied to the node if the ports aren't wired up.
+
+They can be expressed with the C# way of specifying optional arguments (https://msdn.microsoft.com/en-us/library/dd264739.aspx).
+
+public static double Pow(double inputNumber, double power = 2.0) 
+{
+     return Math.Pow(inputNumber, power);
+}
+
+Currently the default types that are supported are numbers, bools and Strings, like in C#. We're working on expanding the set of support items soon.
+
 # Returning multiple values
 
 Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. First step is to reference "ProtoInterface.dll" in your project, found in the Dynamo install location, and add "using Autodesk.DesignScript.Runtime;" to the top of your C# script. The second step is to add the "MultiReturn" attribute to your function. It should contain an array of strings, containing the names of the output ports. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should match the parameter names in your attribute. For example:
@@ -174,6 +187,5 @@ With Dispose
     p1.Dispose();
     p2.Dispose();
     return l;
-
 
 
