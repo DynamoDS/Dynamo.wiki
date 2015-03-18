@@ -29,10 +29,10 @@ Dynamo can support having default values for input ports on the node. These are 
 
 They can be expressed with the C# way of specifying optional arguments (https://msdn.microsoft.com/en-us/library/dd264739.aspx).
 
-public static double Pow(double inputNumber, double power = 2.0) 
-{
-     return Math.Pow(inputNumber, power);
-}
+    public static double Pow(double inputNumber, double power = 2.0) 
+    {
+        return Math.Pow(inputNumber, power);
+    }
 
 Currently the default types that are supported are numbers, bools and Strings, like in C#. We're working on expanding the set of support items soon.
 
@@ -187,5 +187,4 @@ With Dispose
     p1.Dispose();
     p2.Dispose();
     return l;
-
 
