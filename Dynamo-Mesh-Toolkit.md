@@ -17,7 +17,7 @@ The Dynamo Mesh Toolkit is part of Autodesk's ongoing mesh research, and as such
 ImportFile takes the name of a file as input. The file can be of the following types:
 * .obj - Wavefront OBJ file
 * .mix - Meshmixer file
-![]()
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/import_file.png)
 
 #### ByGeometry
 
@@ -29,7 +29,7 @@ ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Po
 
 ByVerticesIndices takes a list of Points, representing the corners of the mesh triangles, and a list of indices, representing how the mesh is stitched together, and create a new mesh. The vertices input should be a flat list of sets of three points. The indices input should be a flat list of integers. Each set of three integer designates a triangle in the mesh. The integers specify the index of the point in the point list. The indexes should be 0-indexed, ie the first point of list has index 0, the second point has index 1, etc.
 
-![](https://docs.google.com/file/d/0B6C2vEjQ5JdLU0l6NVVuZmNVQ0U)
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/by_verts_indices.png)
 
 ### Query Methods
 * VertexCount
