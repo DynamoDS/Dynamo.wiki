@@ -12,7 +12,7 @@ The Dynamo Mesh Toolkit is part of Autodesk's ongoing mesh research, and as such
 
 ### Constructors
 * ImportFile
-![](https://docs.google.com/a/adsk-oss.com/file/d/0B6C2vEjQ5JdLY2pmbWJhZWVfdEU/edit)
+![](https://drive.google.com/open?id=0B6C2vEjQ5JdLY2pmbWJhZWVfdEU)
 
 * ByGeometry
 * ByVerticesAndIndices
