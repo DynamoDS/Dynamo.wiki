@@ -29,7 +29,7 @@ ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Po
 
 ByVerticesIndices takes a list of Points, representing the corners of the mesh triangles, and a list of indices, representing how the mesh is stitched together, and create a new mesh. The vertices input should be a flat list of sets of three points. The indices input should be a flat list of integers. Each set of three integer designates a triangle in the mesh. The integers specify the index of the point in the point list. The indexes should be 0-indexed, ie the first point of list has index 0, the second point has index 1, etc.
 
-![](https://lh6.googleusercontent.com/xoz79Q8f1ISa0ukjqWKjRIg_U_LksFALDw77U4v-bKn4y91Rt8hRnWRqi4Bdd39Qt3ZreCVZT8NDQTg=w1363-h762)
+![](https://lh4.googleusercontent.com/a_B-OpyHG1pklx_XHkn_awpJAFqNVFTS00W0Xss-5J0e6512Y7SQGudoS7jKagIS20ecC8RDJGeHq0o=w2560-h1294)
 
 ### Query Methods
 * VertexCount
