@@ -23,7 +23,7 @@ ImportFile takes the name of a file as input. The file can be of the following t
 
 ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Points and Curves have no mesh representations so are not valid inputs. The number of triangles produced in the conversion is controlled by the Dynamo Render Precision under the Settings menu. A higher render precision will produce meshes with a larger number of triangles.
 
-![]()
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/by_geometry.png)
 
 #### ByVerticesAndIndices
 
