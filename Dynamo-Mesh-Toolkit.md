@@ -13,9 +13,18 @@ The Dynamo Mesh Toolkit is part of Autodesk's ongoing mesh research, and as such
 ### Constructors
 
 #### ImportFile
+
+ImportFile takes the name of a file as input. The file can be of the following types:
+* .obj - Wavefront OBJ file
+* .mix - Meshmixer file
 ![](https://lh6.googleusercontent.com/YLu8CK0hG9e0hUvrHkY8EeUHQ--Na4lQVMRc7YwNDgOeVuP6A0x6DNlUW6BlhAE1fCbcPZ-VbIwjhgI=w2560-h1294)
 
-* ByGeometry
+#### ByGeometry
+
+ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Points and Curves have no mesh representations so are not valid inputs. The number of triangles produced in the conversion is controlled by the Dynamo Render Precision under the Settings menu. A higher render precision will produce meshes with a larger number of triangles.
+
+![](https://lh6.googleusercontent.com/uiRYt10dmsckQMU62iRHlLVVfvseOAVLEshySBc-bXvPci0ZXRlXLX6z0TiCjr0l-hcnkFSZE9z4eVc=w2560-h1294)
+
 * ByVerticesAndIndices
 
 ### Query Methods
