@@ -60,6 +60,13 @@ This method intersects the mesh with an input Plane, returning a PolyCurve. This
 
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
 
+#### MakeWatertight
+
+The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
+
+This image shows a non-watertight vase, and its watertight equivalent
+
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
 
 #### Repair
 
@@ -69,10 +76,4 @@ The repair method attempts to rectify mesh defects such as holes and non-manifol
 
 The CloseCracks method removes internal boundaries on a mesh object. 
 
-#### MakeWatertight
 
-The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
-
-This image shows a non-watertight vase, and its watertight equivalent
-
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
