@@ -40,9 +40,28 @@ The Vertices, Edges, and Triangles methods return the underlying Points (vertice
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/vertices_edges_triangles.png)
 
 ### Other Methods
-* Repair
-* CloseCracks
+
+#### ExportMeshes
+
+Eports the mesh into a file format. The following formats are supported:
+* .mix - Meshmixer
+* .obj - Wavefront OBJ
+* .stl - STL format
+* .dae - COLLADA
+* .ply - Polygon File Format
+
+#### Intersect
+
+Intersects the mesh with the input Plane. This is useful for slicing the mesh for fabrication.
+
+#### Repair
+
+The repair method attempts to rectify mesh defects such as holes and non-manifold regions. The goal of the method is to preserve as much of the original mesh as possible but achieve a watertight result.
+
+#### CloseCracks
+
+The CloseCracks method removes internal boundaries on a mesh object. 
+
 * MakeWatertight
-* ExportMeshes
-* Intersect
+
 
