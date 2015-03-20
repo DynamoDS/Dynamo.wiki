@@ -43,7 +43,7 @@ The Vertices, Edges, and Triangles methods return the underlying Points (vertice
 
 #### ExportMeshes
 
-Eports the mesh into a file format. The following formats are supported:
+Eports the mesh into a file format. The type of mesh to export is determined by the file name extension; for instance a file name ending in ".stl" will be exported in the STL format. The following formats are supported:
 * .mix - Meshmixer
 * .obj - Wavefront OBJ
 * .stl - STL format
