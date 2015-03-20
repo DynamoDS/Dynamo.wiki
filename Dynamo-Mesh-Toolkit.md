@@ -58,6 +58,10 @@ This image shows the conversion of an OBJ mesh into an STL:
 
 Intersects the mesh with the input Plane. This is useful for slicing the mesh for fabrication.
 
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
+
+
+
 #### Repair
 
 The repair method attempts to rectify mesh defects such as holes and non-manifold regions. The goal of the method is to preserve as much of the original mesh as possible but achieve a watertight result.
