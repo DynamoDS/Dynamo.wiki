@@ -32,12 +32,12 @@ ByVerticesIndices takes a list of Points, representing the corners of the mesh t
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/by_verts_indices.png)
 
 ### Query Methods
-* VertexCount
-* EdgeCount
-* TriangleCount
-* Vertices
-* Edges
-* Triangles
+
+#### Vertices, Edges, Triangles
+
+The Vertices, Edges, and Triangles methods return the underlying Points (vertices), Curves (edges), and Surfaces (triangles) of the mesh.
+
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/vertices_edges_triangles.png)
 
 ### Other Methods
 * Repair
