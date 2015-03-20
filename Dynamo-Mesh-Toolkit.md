@@ -50,6 +50,8 @@ Eports the mesh into a file format. The following formats are supported:
 * .dae - COLLADA
 * .ply - Polygon File Format
 
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/export.png)
+
 #### Intersect
 
 Intersects the mesh with the input Plane. This is useful for slicing the mesh for fabrication.
@@ -65,6 +67,5 @@ The CloseCracks method removes internal boundaries on a mesh object.
 #### MakeWatertight
 
 The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
-
 
 
