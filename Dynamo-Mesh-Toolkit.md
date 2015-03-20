@@ -35,7 +35,7 @@ ByVerticesIndices takes a list of Points, representing the corners of the mesh t
 
 #### Vertices, Edges, Triangles
 
-The Vertices, Edges, and Triangles methods return the underlying Points (vertices), Curves (edges), and Surfaces (triangles) of the mesh.
+The Vertices, Edges, and Triangles methods return the underlying Points (vertices), Curves (edges), and Surfaces (triangles) of the mesh. The geometry returned from this method is native Dynamo geometry, with all geometry operations supported, such as extrude, trim, thicken, etc.
 
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/vertices_edges_triangles.png)
 
@@ -46,6 +46,3 @@ The Vertices, Edges, and Triangles methods return the underlying Points (vertice
 * ExportMeshes
 * Intersect
 
-### Transformation Methods
-
-## Examples
