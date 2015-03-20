@@ -78,4 +78,4 @@ Note how the repaired mesh below differs from the MakeWatertight mesh above. The
 
 #### CloseCracks
 
-The CloseCracks method removes internal boundaries on a mesh object. 
+The CloseCracks method removes internal boundaries on a mesh object. You normally shouldn't have to use this method, unless you have an imported mesh with imported boundaries you would like removed.
