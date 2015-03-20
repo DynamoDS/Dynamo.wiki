@@ -50,6 +50,8 @@ Eports the mesh into a file format. The following formats are supported:
 * .dae - COLLADA
 * .ply - Polygon File Format
 
+This image shows the conversion of an OBJ mesh into an STL:
+
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/export.png)
 
 #### Intersect
