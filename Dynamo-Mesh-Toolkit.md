@@ -73,4 +73,7 @@ The CloseCracks method removes internal boundaries on a mesh object.
 
 The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
 
+This image shows a non-watertight vase, and its watertight equivalent
+
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
 
