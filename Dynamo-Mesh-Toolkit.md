@@ -72,8 +72,11 @@ This image shows a non-watertight vase, and its watertight equivalent
 
 The repair method attempts to rectify mesh defects such as holes and non-manifold regions. The goal of the method is to preserve as much of the original mesh as possible but achieve a watertight result.
 
+Note how the repaired mesh below differs from the MakeWatertight mesh above. The MakeWatertight method uses a filling operation, while repair uses a simple capping operation.
+
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
+
 #### CloseCracks
 
 The CloseCracks method removes internal boundaries on a mesh object. 
-
 
