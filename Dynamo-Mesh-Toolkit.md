@@ -56,10 +56,9 @@ This image shows the conversion of an OBJ mesh into an STL:
 
 #### Intersect
 
-Intersects the mesh with the input Plane. This is useful for slicing the mesh for fabrication.
+This method intersects the mesh with an input Plane, returning a PolyCurve. This is useful for slicing the mesh for fabrication, for instance on a laser cutter, waterjet cutter, or CNC mill. 
 
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
-
 
 
 #### Repair
