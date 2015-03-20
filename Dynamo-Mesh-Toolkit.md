@@ -21,9 +21,9 @@ ImportFile takes the name of a file as input. The file can be of the following t
 
 #### ByGeometry
 
-ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Points and Curves have no mesh representations so are not valid inputs. The number of triangles produced in the conversion is controlled by the Dynamo Render Precision under the Settings menu. A higher render precision will produce meshes with a larger number of triangles.
+ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Points and Curves have no mesh representations so are not valid inputs. The number of triangles produced in the conversion is controlled by the two inputs. Tolerance sets an upper bound over the precision of the mesh, meaning the mesh will be at least as close to the base Surface or Solid as specified (sometimes closer). Set this to -1 to let Dynamo choose a sensible tolerance. maxGridLines sets the maximum number of triangles in the U or V direction. This can help you set a loose upper bound on the number of triangles produced.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/by_geometry.png)
+![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/sphere.png)
 
 #### ByVerticesAndIndices
 
@@ -76,4 +76,3 @@ The MakeWatertight takes a different a different approach than repair or close c
 This image shows a non-watertight vase, and its watertight equivalent
 
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
-
