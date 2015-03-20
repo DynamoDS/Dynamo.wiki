@@ -62,6 +62,9 @@ The repair method attempts to rectify mesh defects such as holes and non-manifol
 
 The CloseCracks method removes internal boundaries on a mesh object. 
 
-* MakeWatertight
+#### MakeWatertight
+
+The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
+
 
 
