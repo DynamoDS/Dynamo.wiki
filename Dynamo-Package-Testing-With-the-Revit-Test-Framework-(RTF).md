@@ -92,9 +92,9 @@ Most third-party developers will not be building their content into the Dynamo c
   - `Version221` - Revit 2016 
 
 The `TestServices.dll.config` must be located in the same directory as `TestServices.dll`. There are two options for ensuring that the config file ends up in the right location:
-- Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
 - Include `TestServices.dll.config` as an item in your project, setting its Build Action to `Content` and its 
 Copy To Output Directory to `Copy if newer`
+- Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
 
 ### Step 6: Create a RevitTestConfigurationFile (Required for system tests)
 The `RevitTestConfiguration.xml` provides configuration information specific to Revit:
