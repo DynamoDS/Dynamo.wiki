@@ -1,7 +1,7 @@
 This document provides a step-by-step procedure for creating a Visual Studio project which is properly configured for testing against Dynamo on Revit. It is assumed that the reader of this document is writing a package for Dynamo for Revit and that their test assemblies will be in a folder that is NOT Dynamo's core directory. The test assemblies built following these procedures are compatible with the Revit Test Framework (RTF). More information about RTF can be found in [the RTF repository](https://github.com/DynamoDS/RevitTestFramework).
 
-### Step 1: Create a Project
-Create a new 'Class Library' project in Visual Studio. You can create this project in any directory you like.
+### Step 1: Create a Solution and a Project
+The testing configuration described on this page allows you to create your own solution and project files, and your own output directory. You do not have to build into one of the Dynamo directories. Create a new solution or open an existing solution and create a new 'Class Library' project in Visual Studio.
 
 ### Step 2: Create a Properties File
 Using a text editor, create a `.props` file for your project, if you don't already have one. The properties file will be used to set environment variables that will help to configure your project environment when the project is loaded in Visual Studio. 
