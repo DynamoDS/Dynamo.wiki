@@ -68,11 +68,14 @@ set REVIT_VERSION=Revit_2015
 The environment variables are set as described above and Visual Studio is started specifying the name of your solution. You can create multiple start-up scripts representing multiple configurations.
 
 ### Step 4: Reference the Required Assemblies for Testing
-In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. You must add the following assemblies to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal=true` by default. When you build, you will get these assemblies and all of their dependencies in your build directory. DO NOT set `CopyLocal=false`. Doing so will prevent RTF from being able to load your assembly for testing. The assemblies copied to your test's build directory will not be used during your test run, but are required for RTF to load your assembly for testing.
-- `RevitTestServices.dll` - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
-- `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
-- For system testing:  
+In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. Referencing these assemblies and ensuring that you get the right versions requires the following steps:
+- Add the following assemblies to as references to your project to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal=true` by default. 
+  - `RevitTestServices.dll` - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
+  - `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
+  - For system testing:  
   - `DynamoCore.dll` - This assembly contains Dynamo's core model.
+- For all of these assemblies, turn `CopyLocal=False` so these assemblies (and their dependencies) are not copied to your testing directory. 
+- Add the directories of these assemblies to RTF's `AdditionalResolutionDirectories` property. This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests.
 
 ### Step 5: Create a TestServices Config File (Required for system and unit tests)
 Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
