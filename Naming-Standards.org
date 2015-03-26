@@ -1,3 +1,5 @@
+This document provides standards and guidelines for naming categories, nodes, and input and output ports in Dynamo.  The core libraries of Dynamo will be renovated to reflect these standards.  External developers are free to take these rules as suggestions.
+
 * Library and Categories
 
 Names of libraries and categories should be capitalized.
@@ -72,9 +74,12 @@ Code Block-callable nodes of this category must list the port for the object it 
 - Ex: =point= not =Point=
 - Ex: =filePath= not =FilePath= or =Filepath=
 
-
 All name-lists should be zero-indexed.
 - Ex:  =list0=, =list1=, =list2=,...
+
+/Output ports use the name of the data type/ unless otherwise indicated by the developer.
+Unless more specificity is needed, output ports should list the data type
+- Ex: =Point.ByCartesianCoordinates= yields =Point=, which is the name of the data type. Should the developer chose, a special name could be used.
 
 *** Indicating Quantity
 
@@ -86,10 +91,6 @@ All name-lists should be zero-indexed.
 - Ex: =Element.Geometry= always returns a list, even if the list only contains one item, so its output port should read =geomList= not =geometry= or =geometries=. Note that since "geometry" has a conditionally-acceptable abbreviation, the shortened form can be used with "List".
 - Ex: =List.Transpose= operates on and produces a list of lists that may contain any type.  The simplest description for both input and output ports is therefore =listList=.
 
-/Output ports use the name of the data type/ unless otherwise indicated by the developer.
-Unless more specificity is needed, output ports should list the data type
-- Ex: =Point.ByCartesianCoordinates= yields =Point=, which is the name of the data type. Should the developer chose, a special name could be used.
-
 * Abbreviations
 
 /Always acceptable abbreviations:/
@@ -98,10 +99,8 @@ Unless more specificity is needed, output ports should list the data type
 - Standard math: =exp=, =abs=, =log=, =log10=, =pow=, =sqrt=
 - Strings: =str=
 
-/Conditionally-acceptable abbreviations:/
-- Further abbreviations are allowed if a word that can be abbreviated is not by itself.
-- Ex: =point= cannot be abbreviated, but =startPoint= can be abbreviated as =startPt= since the word “point” is not alone.
-- Conditionally-acceptable abbreviations:
+/Conditionally-acceptable abbreviations/ are those which can occur only when a word is not by itself.
+- Ex: The port name =point= cannot be abbreviated, but =startPoint= can be abbreviated as =startPt= since the word “point” is used together with the word "start".
 
 |Abbreviation|Long-form|Example|
 |---+---+---|
@@ -119,4 +118,3 @@ Unless more specificity is needed, output ports should list the data type
 |srf|surface|projectionSrf|
 |struct|structural|structFramingType|
 |sys|system|coordSys|
-
