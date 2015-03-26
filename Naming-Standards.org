@@ -76,23 +76,25 @@ Code Block-callable nodes of this category must list the port for the object it 
 All name-lists should be zero-indexed.
 - Ex:  =list0=, =list1=, =list2=,...
 
-*** Indicating quantity
+*** Indicating Quantity
 
-/Always use the singular form of the word./ If a single item is an acceptable input, only use the single form of the word and nothing to indicate plurality.
-- Ex: =Circle.ByCenterPointRadius= has ports =centerPt= and =radius=, each of which is singular even thothough lists can be passed to them, in which case replication behavior results.
-for List.RemoveItemAtIndex, port says: index even though it can take a list
-Data that must be in the form of a list must use the word list in the port name.  If the type is known or if any other name is used, *List must be appended to the end of the name.
-Ex: Element.Geometry always returns a list, so its output port should read geomList rather than simply geometry.
-Ex: List.Transpose operates on and produces a list of lists, so its ports both read listList rather than list or lists.
+/Always use the singular form of the word/ for port names in order to indicate the least-complex acceptable data type.  If a single item is an acceptable input, only use the single form of the word and nothing to indicate plurality.
+- Ex: =Circle.ByCenterPointRadius= has ports =centerPt= and =radius=, each of which is singular even though lists can be passed to them, in which case replication behavior results.
+- Ex: =Vector.ByTwoPoints= has a plural word in the node name, which is fine, but the port names are singular, =start= and =end=.
 
+/Data that must be in the form of a list must use the word "list" in the port name./  If the type is known or if any other name is used, *List must be appended to the end of the name.
+- Ex: =Element.Geometry= always returns a list, even if the list only contains one item, so its output port should read =geomList= not =geometry= or =geometries=. Note that since "geometry" has a conditionally-acceptable abbreviation, the shortened form can be used with "List".
+- Ex: =List.Transpose= operates on and produces a list of lists that may contain any type.  The simplest description for both input and output ports is therefore =listList=.
+
+/Output ports use the name of the data type/ unless otherwise indicated by the developer.
 Unless more specificity is needed, output ports should list the data type
-Ex: Math.Cos should yield number, not cosine
+- Ex: =Point.ByCartesianCoordinates= yields =Point=, which is the name of the data type. Should the developer chose, a special name could be used.
 
-** Abbreviations
+* Abbreviations
 
 /Always acceptable abbreviations:/
-- Range: =sin=, =sax=
-- Trigonometry: =sin=, =sos=, =atan=, =sinh=, etc...
+- Range: =min=, =max=
+- Trigonometry: =sin=, =cos=, =atan=, =sinh=, etc...
 - Standard math: =exp=, =abs=, =log=, =log10=, =pow=, =sqrt=
 - Strings: =str=
 
@@ -103,18 +105,18 @@ Ex: Math.Cos should yield number, not cosine
 
 |Abbreviation|Long-form|Example|
 |---+---+---|
-|=bool=|boolean|bool0, bool1,...|
-|=coord=|coordinate|coordSys|
-|=comp=|component|adaptiveComp|
-|=crv=|curve|guideCrv|
-|=elem=|element|hostedElem|
-|=func=|function|conditionalFunc|
-|=geom=|geometry|geomList|
-|=num=|number|num0, num1,...|
-|=param=|parameter|startParam|
-|=pt=|point|startPt|
-|=ref=|reference|refPlane|
-|=srf=|surface|projectionSrf|
-|=struct=|structural|structFramingType|
-|=sys=|system|coordSys|
+|bool|boolean|bool0, bool1,...|
+|coord|coordinate|coordSys|
+|comp|component|adaptiveComp|
+|crv|curve|guideCrv|
+|elem|element|hostedElem|
+|func|function|conditionalFunc|
+|geom|geometry|geomList|
+|num|number|num0, num1,...|
+|param=|parameter|startParam|
+|pt|point|startPt|
+|ref|reference|refPlane|
+|srf|surface|projectionSrf|
+|struct|structural|structFramingType|
+|sys|system|coordSys|
 
