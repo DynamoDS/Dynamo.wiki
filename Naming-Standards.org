@@ -112,7 +112,7 @@ Unless more specificity is needed, output ports should list the data type
 |func|function|conditionalFunc|
 |geom|geometry|geomList|
 |num|number|num0, num1,...|
-|param=|parameter|startParam|
+|param|parameter|startParam|
 |pt|point|startPt|
 |ref|reference|refPlane|
 |srf|surface|projectionSrf|
