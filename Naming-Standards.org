@@ -105,6 +105,7 @@ Unless more specificity is needed, output ports should list the data type
 |Abbreviation|Long-form|Example|
 |---+---+---|
 |bool|boolean|bool0, bool1,...|
+|char|character|padChar|
 |coord|coordinate|coordSys|
 |comp|component|adaptiveComp|
 |crv|curve|guideCrv|
