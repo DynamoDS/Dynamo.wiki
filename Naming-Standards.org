@@ -27,7 +27,7 @@ Code Block-callable nodes of this category must list the port for the object it 
 /Avoid redundancy./
 - Ex: =Line.ByTwoPoints= not =Line.ByStartPointEndPoint=
 
-/No abbreviations/ except for the list of always-acceptable abbreviations (see list below).  Conditionally-acceptable abbreviations are not allowed in node names.
+/No abbreviations/ except for the list of always-acceptable math and range abbreviations (see list below).  Conditionally-acceptable abbreviations are not allowed in node names.
 - Ex: =DateTime.Min= is okay because "Min" is an always-acceptable abbreviation.
 - Ex: =Vector.ByTwoPoints= not =Vector.ByTwoPts= because "Point" is a conditionally-acceptable abbreviation.
 
