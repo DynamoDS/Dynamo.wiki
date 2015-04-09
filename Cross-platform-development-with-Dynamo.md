@@ -30,6 +30,8 @@ On any platform:
 
 #### Making a simple project referencing DynamoCore
 
+Make `Program.cs` and put this inside:
+
 ```
 using Dynamo.Core;
 
@@ -38,5 +40,15 @@ public class Program {
     var model = DynamoModel.Start();
   }
 }
+```
+
+From the command line:
+```
+# mcs -r:DynamoCore.dll Program.cs
+```
+
+Run:
+```
+# mono Program.exe
 ```
 
