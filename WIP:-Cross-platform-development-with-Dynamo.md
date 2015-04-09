@@ -1,3 +1,5 @@
+#### Requires http://adsk-oss.myjetbrains.com/youtrack/issue/MAGN-6977
+
 Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  Not all parts of Dynamo are cross-platform - notably Dynamo's WPF UI can not be run on OS X or Linux.
 
 ### Getting started
