@@ -34,11 +34,9 @@ On any platform:
 using Dynamo.Core;
 
 public class Program {
-public static void Main(){
-
-var model = DynamoModel.Start();
-
+  public static void Main(){
+    var model = DynamoModel.Start();
+  }
 }
-
 ```
 
