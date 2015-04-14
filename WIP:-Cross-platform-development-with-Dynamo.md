@@ -30,7 +30,7 @@ On any platform:
 # xbuild Dynamo.All.2013.sln
 ```
 
-#### Making a simple project referencing DynamoCore
+#### 3. Making a simple project referencing DynamoCore
 
 Make `Program.cs` and put this inside:
 
