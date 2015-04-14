@@ -4,7 +4,7 @@ Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  No
 
 ### Getting started
 
-#### Installing mono
+#### 1. Installing mono
 
 Mono is required to build and run Dynamo on non-windows platforms.  
 
@@ -22,7 +22,7 @@ Install homebrew from [brew.sh](http://brew.sh)
 # brew install mono
 ```
 
-#### Building Dynamo
+#### 2. Building Dynamo
 
 On any platform:
 
