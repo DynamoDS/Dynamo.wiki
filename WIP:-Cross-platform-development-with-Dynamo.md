@@ -29,7 +29,7 @@ Install homebrew from [brew.sh](http://brew.sh)
 On any platform:
 
 ```
-# xbuild Dynamo.All.2013.sln
+# xbuild Dynamo.Mono.sln
 ```
 
 #### 3. Making a simple project referencing DynamoCore
