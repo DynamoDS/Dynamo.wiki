@@ -37,7 +37,7 @@ Once you've built Dynamo, make a file called `Program.cs` and put this inside:
 
 ```
 using System;
-using Dynamo.Core;
+using Dynamo.Models;
 
 public class Program {
   public static void Main(){
