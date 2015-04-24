@@ -1,5 +1,9 @@
 Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  Not all parts of Dynamo are cross-platform - notably Dynamo's WPF UI can not be run on OS X or Linux.
 
+#### Maintainers
+
+@pboyer is the primary developer contact for cross-platform usage of Dynamo.
+
 ### Getting started
 
 #### Installing mono
