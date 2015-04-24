@@ -4,8 +4,8 @@ Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  No
 
 #### 1. Installing mono
 
-Mono is required to build and run Dynamo on non-windows platforms.  
-TODO - link to where it can be obtained and the version required
+Mono is required to build and run Dynamo on non-windows platforms.  The current version of Mono we're using is 
+Mono JIT compiler version **3.2.8**.
 
 ##### Installing Mono on Ubuntu
 
