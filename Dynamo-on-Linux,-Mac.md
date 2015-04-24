@@ -29,7 +29,7 @@ On any platform:
 # xbuild /p:Configuration=Release src/Dynamo.Mono.sln
 ```
 
-This builds Dynamo and delivers the dll's to `{RepoRoot}/bin/AnyCPU/{Configuration}/`.  When omitting the `/p:Configuration=Release` flag.  
+This builds Dynamo and delivers the dll's to `{RepoRoot}/bin/AnyCPU/{Configuration}/`.  Omitting the `/p:Configuration=Release` flag will cause Dynamo to be built in Debug.
 
 ### Making a simple project referencing DynamoCore
 
