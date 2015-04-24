@@ -2,7 +2,7 @@ Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  No
 
 ### Getting started
 
-#### 1. Installing mono
+#### Installing mono
 
 Mono is required to build and run Dynamo on non-windows platforms.  The current version of Mono we're using is 
 Mono JIT compiler version **3.2.8**.  Newer versions should work as well.
@@ -21,7 +21,7 @@ Install homebrew from [brew.sh](http://brew.sh)
 # brew install mono
 ```
 
-#### 2. Building Dynamo
+#### Building Dynamo
 
 On any platform:
 
@@ -29,7 +29,7 @@ On any platform:
 # xbuild src/Dynamo.Mono.sln
 ```
 
-#### 3. Making a simple project referencing DynamoCore
+### Making a simple project referencing DynamoCore
 
 Make `Program.cs` and put this inside:
 
