@@ -1,8 +1,4 @@
-Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  Not all parts of Dynamo are cross-platform - notably Dynamo's WPF UI can not be run on OS X or Linux.
-
-#### Maintainers
-
-@pboyer is the primary developer contact for cross-platform usage of Dynamo.
+Dynamo's core can be built and run on OS X and Linux using the Mono runtime.  Not all parts of Dynamo are cross-platform - notably Dynamo's WPF UI can not be run on OS X or Linux.  @pboyer is the primary developer contact for cross-platform usage of Dynamo.  
 
 ### Getting started
 
@@ -40,6 +36,7 @@ This builds Dynamo and delivers the dll's to `{RepoRoot}/bin/AnyCPU/{Configurati
 Once you've built Dynamo, make a file called `Program.cs` and put this inside:
 
 ```
+using System;
 using Dynamo.Core;
 
 public class Program {
@@ -48,7 +45,7 @@ public class Program {
     var model = DynamoModel.Start();
 
     // print the current version of Dynamo
-    System.Console.WriteLine( model.Version );
+    Console.WriteLine( model.Version );
   }
 }
 ```
