@@ -26,19 +26,25 @@ Install homebrew from [brew.sh](http://brew.sh)
 On any platform:
 
 ```
-# xbuild src/Dynamo.Mono.sln
+# xbuild /p:Configuration=Release src/Dynamo.Mono.sln
 ```
+
+This builds Dynamo and delivers the dll's to `{RepoRoot}/bin/AnyCPU/{Configuration}/`.  When omitting the `/p:Configuration=Release` flag.  
 
 ### Making a simple project referencing DynamoCore
 
-Make `Program.cs` and put this inside:
+Once you've built Dynamo, make a file called `Program.cs` and put this inside:
 
 ```
 using Dynamo.Core;
 
 public class Program {
   public static void Main(){
+    // create a default instance of Dynamo
     var model = DynamoModel.Start();
+
+    // print the current version of Dynamo
+    System.Console.WriteLine( model.Version );
   }
 }
 ```
@@ -48,7 +54,8 @@ From the command line:
 # mcs -r:DynamoCore.dll Program.cs
 ```
 
-Run:
+With the Dynamo dll's in the same directory as Program.exe, use mono to run the executable:
+
 ```
 # mono Program.exe
 ```
