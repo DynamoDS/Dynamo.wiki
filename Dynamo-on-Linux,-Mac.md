@@ -33,6 +33,14 @@ On any platform:
 
 This builds Dynamo and delivers the dll's to `{RepoRoot}/bin/AnyCPU/{Configuration}/`.  Omitting the `/p:Configuration=Release` flag will cause Dynamo to be built in Debug.
 
+### Guidelines for cross-platform development
+
+1.  Do not introduce platform-specific code without considering where it will be run.  Where possible, make the platform explicit.  
+2.  Write your tests to minimize external dependencies, namely PresentationCore or WindowsBase
+3.  Copying operations should use a Copy task.  For example, see src/DynamoCore/DynamoCore.csproj.
+
+
+
 ### Making a simple project referencing DynamoCore
 
 Once you've built Dynamo, make a file called `Program.cs` and put this inside:
@@ -62,12 +70,4 @@ With the Dynamo dll's in the same directory as Program.exe, use mono to run the 
 ```
 # mono Program.exe
 ```
-
-### Guidelines for cross-platform development
-
-1.  Do not introduce platform-specific code without considering where it will be run.  Where possible, make the platform explicit.  
-2.  Write your tests to minimize external dependencies, namely PresentationCore or WindowsBase
-3.  Copying operations should use a Copy task.  For example, see src/DynamoCore/DynamoCore.csproj.
-
-
 
