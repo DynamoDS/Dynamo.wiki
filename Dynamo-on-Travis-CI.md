@@ -3,7 +3,7 @@ You might notice various "badges" around the Dynamo GitHub page indicating build
 ![](https://travis-ci.org/DynamoDS/Dynamo.svg?branch=master)
 
 **You can also sign up to have your own fork of Dynamo be tested by Travis CI!**  By signing up, Travis CI will:
-* send you e-mails about all of your branches indicating their testing status, without you needing to do anything but commit your work to Github.  
+* send you e-mails for all of your branches indicating their testing status, without you needing to do anything but commit your work to Github.  
 * Provide you with an easy place to see the status of your repo, for any branch
 * Show nice badges on your pull requests to Dynamo, indicating the build status
 
