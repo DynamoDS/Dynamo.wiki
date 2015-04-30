@@ -23,4 +23,4 @@ To help keep this light there are a few different formats. To help decide which 
 
 ***
 
-Any other PRs should use the "Other request template".
+Any other PRs should use the **"Other request template"**.
