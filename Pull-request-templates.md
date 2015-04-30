@@ -5,7 +5,7 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR perform a global refactoring?
 * Does your PR touch many files?
 
-**====> If yes, to any use the "Brobdingnagian change template"**
+**====> If yes, to any use the "Brobdingnagian PR template"**
 
 ***
 
@@ -13,13 +13,13 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR change a public API?
 * Does your PR add a new component? (DLL, CSPROJ, SLN)
 
-**====> If yes, to any use the "Biggie Olde change request template"**
+**====> If yes, to any use the "Biggie Olde PR template"**
 
 ***
 
 * Does your PR make any code changes?
 
-**====> Use the "Bijou change request template"**
+**====> Use the "Bijou PR template"**
 
 ***
 
