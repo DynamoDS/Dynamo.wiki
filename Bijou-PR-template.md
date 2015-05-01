@@ -5,7 +5,7 @@ This template should only be used for small incremental changes, which are not e
 ```
 # Purpose
 
-[FILL ME IN] This section describes why this PR is here. Usually it would include a reference 
+(FILL ME IN) This section describes why this PR is here. Usually it would include a reference 
 to the tracking task that it is part or all of the solution for.
 
 ## Declarations
@@ -17,12 +17,12 @@ Check these iff you believe they are true
 
 ## Reviewers
 
-[] [FILL ME IN] Reviewer 1
+[] (FILL ME IN) Reviewer 1
 
-[FILL ME IN, optional] Any additional notes to reviewers or testers.
+(FILL ME IN, optional) Any additional notes to reviewers or testers.
 
 ## FYIs
 
-[FILL ME IN, Optional] Names of anyone else you wish to be notified of
+(FILL ME IN, Optional) Names of anyone else you wish to be notified of
 
 ```
