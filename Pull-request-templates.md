@@ -22,7 +22,7 @@ To help keep this light there are a few different formats. To help decide which 
 
 * Does your PR make any code changes?
 
-**====> Use the "Bijou PR template"**
+**====> Use the [Bijou PR Template](https://github.com/DynamoDS/Dynamo/wiki/Bijou-PR-template)**
 
 ***
 
