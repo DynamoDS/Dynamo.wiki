@@ -8,7 +8,7 @@ This template should only be used for small incremental changes, which are not e
 (FILL ME IN) This section describes why this PR is here. Usually it would include a reference 
 to the tracking task that it is part or all of the solution for.
 
-## Declarations
+# Declarations
 
 Check these iff you believe they are true
 
