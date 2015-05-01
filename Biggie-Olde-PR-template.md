@@ -1,0 +1,29 @@
+# WIP
+
+How to use: Please copy and paste this into the PR, filing in the areas marked as "FILL ME IN".
+
+This template should be used for substantial changes that don't have 'special interest' requirements such as legal or security.
+
+```
+# Purpose
+
+(FILL ME IN) This section describes why this PR is here. This must include a reference 
+to the tracking task that it is part or all of the solution for.
+
+(FILL ME IN) This section describes how a user would experience the feature, include either
+a screen shot or a video, or an explanation as to why they are not relevant.
+
+# Impact assessment
+
+[] Changes a public interface (Add @lukechurch to the reviewer list)
+[] Changes the way 3rd party nodes work (Add @ikeough to the reviewer list)
+[] Includes migrations (Add @ikeough to the reviewer list)
+[] Affect which components of the system depends on which other components (Add @pboyer to the reviewer list)
+[] Introduces new components (Add @lukechurch to the reviewer list)
+[] Has a performance impact (Add @keyu to the reviewer list)
+[] Changes the installer (Add @sharadkjaiswal to the reviewer list)
+
+## Reviewers
+
+[] (FILL ME IN) Reviewer 1
+(FILL ME IN, optional) Any additional notes to reviewers.
