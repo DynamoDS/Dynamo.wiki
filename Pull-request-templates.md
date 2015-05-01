@@ -3,7 +3,7 @@ Want to send us a Pull Request (PR), excellent. Please copy and paste one of the
 To help keep this light there are a few different formats. To help decide which one, answer the following questions:
 
 * Does your PR perform a global refactoring?
-* Does your PR touch many files?
+* Does your PR touch many (50+) files?
 
 **====> If yes, to any use the "Brobdingnagian PR template"**
 
