@@ -1,4 +1,4 @@
-how to use: Please copy and paste this into the PR, filing in the areas marked as "FILL ME IN".
+How to use: Please copy and paste this into the PR, filing in the areas marked as "FILL ME IN".
 
 This template should only be used for small incremental changes, which are not expected to have substantial implications. If in doubt use the Biggie Olde Review template
 
