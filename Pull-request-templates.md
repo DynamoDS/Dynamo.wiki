@@ -1,9 +1,10 @@
 Want to send us a Pull Request (PR), excellent. Please copy and paste one of these templates - that'll help us review it as quickly as possible.
 
-To help keep this light there are a few different formats. To help decide which one, answer the following questions:
+To help keep this light there are a few different formats. To help decide which one, answer the following questions (please use common sense in selecting which, more substantial changes need to use the larger templates)
 
 * Does your PR perform a global refactoring?
 * Does your PR touch many (50+) files?
+* Does your PR result in a change to how or what Dynamo communicates over a network?
 
 **====> If yes, to any use the "Brobdingnagian PR template"**
 
@@ -12,6 +13,7 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR add a new feature?
 * Does your PR change a public API?
 * Does your PR add a new component? (DLL, CSPROJ, SLN)
+* Does your PR break backwards compatibility?
 
 **====> If yes, to any use the "Biggie Olde PR template"**
 
