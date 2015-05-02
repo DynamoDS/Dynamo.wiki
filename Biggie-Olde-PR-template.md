@@ -1,5 +1,3 @@
-# WIP
-
 How to use: Please copy and paste this into the PR, filing in the areas marked as "FILL ME IN".
 
 This template should be used for substantial changes that don't have 'special interest' requirements such as legal or security.
