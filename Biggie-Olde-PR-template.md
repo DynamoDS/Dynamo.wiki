@@ -23,7 +23,7 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 
 ## References (FILL ME IN)
 
-* Link to architectural design (Needed for 
+* Link to architectural design (Needed for new components)
 * Link to UI design (Needed for major UI changes)
 * Link to communications doc (Needed for changes that impact nodes)
 
