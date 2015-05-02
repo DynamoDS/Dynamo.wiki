@@ -23,7 +23,26 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 [] Has a performance impact (Add @keyu to the reviewer list)
 [] Changes the installer (Add @sharadkjaiswal to the reviewer list)
 
-## Reviewers
+## References (FILL ME IN)
 
+* Link to architectural design (Needed for 
+* Link to UI design (Needed for major UI changes)
+* Link to communications doc (Needed for changes that impact nodes)
+
+## Testing strategy (FILL ME IN)
+
+This section describes how this feature is going to be tested, and what the state of the tests are expected to be upon merging.
+If there is a requirement for repeated manual testing, then add @lukechurch to the reviewers list.
+
+## Review staging
+
+[] Architectural Design Review
+[] UI Review
+
+Code review:
 [] (FILL ME IN) Reviewer 1
 (FILL ME IN, optional) Any additional notes to reviewers.
+
+Product review
+[] @kronz or @rodrecker
+
