@@ -2,7 +2,7 @@ This page introduces you to some rules of thumb for efficiently working with lar
 
 Contents:
 * Geometry generation vs tessellation
-* Memory use. ZeroTouch, Python, and nodes
+* Memory use
 * Revit API
 
 ## Geometry generation vs tessellation
@@ -18,3 +18,12 @@ More information about using ZeroTouch nodes here: [https://github.com/DynamoDS/
 *Can someone confirm this? What about if preview is disabled?
 
 ## Memory Use
+
+If you are no longer tessellating geometry, you may run into a memory bottleneck from excess geometry accumulation. Geometry objects in Dynamo consume a minor, but not insignificant amount of memory on creation. If you are working with hundreds of thousands or millions of objects, this can add up and cause Dynamo or Revit to crash. One way to avoid creating lots of geometry is to dispose of the objects when you are done with them. For instance, let's say you were creating hundreds of thousands of NurbsCurves, each requiring dozens of Points. One way to create them is a 2 dimensional list in Dynamo, and feed that into a NurbsCurve.ByPoints node. However, that requires creating millions of Points. Another way is to use a Python or ZeroTouch node. In this node, you can create a dozen points, feed that into NurbsCurve.ByPoints, and then dispose of the dozen points with the .Dispose() method call. See [the ZeroTouch plugin guide](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development) for more information. Disposing of your geometry objects after you create them can drastically cut down on the amount of memory you use in certain circumstances.
+
+## Revit API
+
+
+
+
+
