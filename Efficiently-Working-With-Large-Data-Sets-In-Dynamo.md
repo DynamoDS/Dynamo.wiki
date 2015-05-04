@@ -1,5 +1,3 @@
-# Efficiently Working With Large Data Sets In Dynamo
-
 This page introduces you to some rules of thumb for efficiently working with large data sets in Dynamo. Hopefully you can use the tips to identify bottlenecks in your graphs, so that your graph will execute in a matter of minutes, rather than a matter of hours.
 
 Contents:
