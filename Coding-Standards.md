@@ -106,7 +106,7 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 
 ###Formatting
 
-##Conditional Blocks
+####Conditional Blocks
 - All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
 ```csharp
 // Acceptable...
@@ -122,5 +122,5 @@ if(something)
   return;
 ```
 
-##Const
+####Const
 - [Magic numbers](http://en.wikipedia.org/wiki/Magic_number_%28programming%29) should be avoided. Mark values as `const` and name them according to the [MSDN Capitalization Conventions](https://msdn.microsoft.com/en-us/library/vstudio/ms229043(v=vs.90).aspx)
