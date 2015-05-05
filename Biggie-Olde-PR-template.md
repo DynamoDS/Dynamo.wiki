@@ -37,6 +37,7 @@ If there is a requirement for repeated manual testing, then add lukechurch to th
 [] Architectural Design Review
 [] UI Review
 
-### Code review
+### Reviewers
+
 [] (FILL ME IN) Reviewer 1
 (FILL ME IN, optional) Any additional notes to reviewers.
