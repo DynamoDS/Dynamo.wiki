@@ -15,13 +15,13 @@ Check these iff you believe they are true
 - [] The code base is in a better state after this PR
 - [] The level of testing this PR includes is appropriate
 
-#### Reviewers
+### Reviewers
 
 - [] (FILL ME IN) Reviewer 1
 
 (FILL ME IN, optional) Any additional notes to reviewers or testers.
 
-#### FYIs
+### FYIs
 
 (FILL ME IN, Optional) Names of anyone else you wish to be notified of
 
