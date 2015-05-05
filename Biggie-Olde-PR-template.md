@@ -3,7 +3,7 @@ How to use: Please copy and paste this into the PR, filing in the areas marked a
 This template should be used for substantial changes that don't have 'special interest' requirements such as legal or security.
 
 ```
-# Purpose
+### Purpose
 
 (FILL ME IN) This section describes why this PR is here. This must include a reference 
 to the tracking task that it is part or all of the solution for.
@@ -11,7 +11,7 @@ to the tracking task that it is part or all of the solution for.
 (FILL ME IN) This section describes how a user would experience the feature, include either
 a screen shot or a video, or an explanation as to why they are not relevant.
 
-# Impact assessment
+### Impact assessment
 
 [] Changes the way 3rd party nodes work (Add ikeough to the reviewer list)
 [] Includes migrations (Add ikeough to the reviewer list)
@@ -21,15 +21,15 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 [] Has a performance impact (Add keyu to the reviewer list)
 [] Changes the installer (Add sharadkjaiswal to the reviewer list)
 
-## References (FILL ME IN)
+#### References (FILL ME IN)
 
 * Link to architectural design (Needed for new components)
 * Link to UI design (Needed for major UI changes)
 * Link to communications doc (Needed for changes that impact nodes)
 
-## Testing strategy (FILL ME IN)
+#### Testing strategy
 
-This section describes how this feature is going to be tested, and what the state of the tests are expected to be upon merging.
+(FILL ME IN) This section describes how this feature is going to be tested, and what the state of the tests are expected to be upon merging.
 If there is a requirement for repeated manual testing, then add lukechurch to the reviewers list.
 
 ## Review staging
