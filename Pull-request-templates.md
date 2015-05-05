@@ -8,7 +8,7 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR have security implications
 * Does your PR add a new component? (DLL, CSPROJ, SLN)
 
-**====> If yes, to any use the [Brobdingnagian PR template](https://github.com/DynamoDS/Dynamo/wiki/Brobdingnagian-PR-template)**
+**====> If yes to any, use the [Brobdingnagian PR template](https://github.com/DynamoDS/Dynamo/wiki/Brobdingnagian-PR-template)**
 
 ***
 
@@ -16,7 +16,7 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR change a public API?
 * Does your PR break backwards compatibility?
 
-**====> If yes, to any use the [Biggie Olde PR template](https://github.com/DynamoDS/Dynamo/wiki/Biggie-Olde-PR-template)**
+**====> If yes to any, use the [Biggie Olde PR template](https://github.com/DynamoDS/Dynamo/wiki/Biggie-Olde-PR-template)**
 
 ***
 
