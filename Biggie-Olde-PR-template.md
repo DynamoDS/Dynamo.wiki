@@ -40,7 +40,3 @@ If there is a requirement for repeated manual testing, then add lukechurch to th
 Code review:
 [] (FILL ME IN) Reviewer 1
 (FILL ME IN, optional) Any additional notes to reviewers.
-
-Product review
-[] kronz or rodrecker
-
