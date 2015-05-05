@@ -19,7 +19,7 @@ The Dynamo project uses NUnit for testing. If using ReSharper, this allows you t
 
 ###Naming
 
-Unit tests should be placed in a separate assembly from the one you are testing and named by appending "Tests" to the project name.  For example, for the "DynamoElements" project the unit test assembly is called "DynamoElementsTests."  Putting unit tests in a separate assemblies allows us to omit unit tests when shipping and naming them as such allows us to easily identify those assemblies.
+Unit tests should be placed in a separate assembly from the one you are testing and named by appending "Tests" to the project name.  For example, for the "DynamoCore" project the unit test assembly is called "DynamoCoreTests."  Putting unit tests in a separate assemblies allows us to omit unit tests when shipping and naming them as such allows us to easily identify those assemblies.
 
 ###Design considerations for unit-testing
 
