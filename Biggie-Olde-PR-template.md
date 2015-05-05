@@ -13,13 +13,13 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 
 # Impact assessment
 
-[] Changes the way 3rd party nodes work (Add @ikeough to the reviewer list)
-[] Includes migrations (Add @ikeough to the reviewer list)
-[] Changes a public interface (Add @lukechurch to the reviewer list)
-[] Affects which components of the system depends on which other components (Add @pboyer to the reviewer list)
-[] Introduces new components (Add @lukechurch to the reviewer list)
-[] Has a performance impact (Add @keyu to the reviewer list)
-[] Changes the installer (Add @sharadkjaiswal to the reviewer list)
+[] Changes the way 3rd party nodes work (Add ikeough to the reviewer list)
+[] Includes migrations (Add ikeough to the reviewer list)
+[] Changes a public interface (Add lukechurch to the reviewer list)
+[] Affects which components of the system depends on which other components (Add pboyer to the reviewer list)
+[] Introduces new components (Add lukechurch to the reviewer list)
+[] Has a performance impact (Add keyu to the reviewer list)
+[] Changes the installer (Add sharadkjaiswal to the reviewer list)
 
 ## References (FILL ME IN)
 
@@ -30,7 +30,7 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 ## Testing strategy (FILL ME IN)
 
 This section describes how this feature is going to be tested, and what the state of the tests are expected to be upon merging.
-If there is a requirement for repeated manual testing, then add @lukechurch to the reviewers list.
+If there is a requirement for repeated manual testing, then add lukechurch to the reviewers list.
 
 ## Review staging
 
@@ -42,5 +42,5 @@ Code review:
 (FILL ME IN, optional) Any additional notes to reviewers.
 
 Product review
-[] @kronz or @rodrecker
+[] kronz or rodrecker
 
