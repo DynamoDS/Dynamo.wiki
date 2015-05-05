@@ -41,3 +41,14 @@ If there is a requirement for repeated manual testing, then add lukechurch to th
 
 [] (FILL ME IN) Reviewer 1
 (FILL ME IN, optional) Any additional notes to reviewers.
+
+### Reviewers
+
+- [] (FILL ME IN) Reviewer 1
+
+(FILL ME IN, optional) Any additional notes to reviewers or testers.
+
+### FYIs
+
+(FILL ME IN, Optional) Names of anyone else you wish to be notified of
+```
