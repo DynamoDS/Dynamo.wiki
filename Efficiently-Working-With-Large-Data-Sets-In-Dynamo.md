@@ -23,6 +23,7 @@ If you are no longer tessellating geometry, you may run into a memory bottleneck
 
 ## Revit API
 
+If you are aggressively Disposing objects in a ZeroTouch or Python node, and still running into memory or performance problems, it may be necessary to bypass Dynamo entirely and create Revit objects directly through the API. For instance, you may parse an Excel file for point information, and use this information to create XYZ, and other Revit Elements, through their API. At this point, Revit will become the ultimate bottleneck, which can't be avoided.
 
 
 
