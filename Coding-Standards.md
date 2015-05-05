@@ -104,3 +104,19 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 }
 ```
 
+###Formatting
+
+- All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
+```csharp
+// Acceptable...
+if(something) return;
+
+if(something)
+{
+  return;
+}
+
+//Not acceptable...
+if(something)
+  return;
+```
