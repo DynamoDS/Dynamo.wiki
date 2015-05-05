@@ -32,11 +32,11 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 (FILL ME IN) This section describes how this feature is going to be tested, and what the state of the tests are expected to be upon merging.
 If there is a requirement for repeated manual testing, then add lukechurch to the reviewers list.
 
-## Review staging
+### Review staging
 
 [] Architectural Design Review
 [] UI Review
 
-Code review:
+### Code review
 [] (FILL ME IN) Reviewer 1
 (FILL ME IN, optional) Any additional notes to reviewers.
