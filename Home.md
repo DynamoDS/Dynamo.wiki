@@ -1,6 +1,6 @@
 # Development with Dynamo
 
-## Submitting Code to this Repository
+## Submitting
 
 * [Submitting a Pull Request](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
 
