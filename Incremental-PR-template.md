@@ -17,7 +17,7 @@ Check these iff you believe they are true
 
 ### Reviewers
 
-(FILL ME IN) Reviewer 1  (Make sure to assign the Reviewer for the PR!)
+(FILL ME IN) Reviewer 1  (If possible, assign the Reviewer for the PR)
 
 (FILL ME IN, optional) Any additional notes to reviewers or testers.
 
