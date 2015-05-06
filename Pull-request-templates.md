@@ -22,7 +22,7 @@ To help keep this light there are a few different formats. To help decide which 
 
 * Does your PR make any code changes?
 
-**====> Use the [Big PR Template](https://github.com/DynamoDS/Dynamo/wiki/Big-PR-template)**
+**====> Use the [Incremental PR Template](https://github.com/DynamoDS/Dynamo/wiki/Incremental-PR-template)**
 
 ***
 
