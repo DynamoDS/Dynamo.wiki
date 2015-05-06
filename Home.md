@@ -2,7 +2,7 @@
 
 ## Submitting
 
-* [Pull Request Templates](https://github.com/DynamoDS/Dynamo/wiki/Pull-request-templates)
+* [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Pull-request-templates)
   * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-PR-template)
   * [Standard](https://github.com/DynamoDS/Dynamo/wiki/Big-PR-template)
   * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-PR-template)
