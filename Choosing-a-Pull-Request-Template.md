@@ -1,4 +1,4 @@
-Want to send us a Pull Request (PR)?  Excellent. **Please copy and paste one of these templates - that'll help us review it as quickly as possible.**
+Want to send us a Pull Request (PR)?  Excellent. Please copy and paste one of these templates - that'll help us review it as quickly as possible.
 
 To help keep this light there are a few different formats. To help decide which one, answer the following questions (please use common sense in selecting which, more substantial changes need to use the larger templates)
 
