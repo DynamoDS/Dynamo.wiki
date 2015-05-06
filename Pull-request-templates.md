@@ -26,4 +26,4 @@ To help keep this light there are a few different formats. To help decide which 
 
 ***
 
-Any other PRs should use the [Other request template](https://github.com/DymamoDS/Dynamo/wiki/Other-PR-template).
+Any other PRs should use the [Other request template](https://github.com/DynamoDS/Dynamo/wiki/Other-PR-Template).
