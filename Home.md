@@ -1,6 +1,6 @@
 # Development with Dynamo
 
-## Submitting
+## Contributing
 
 * [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Pull-request-templates)
   * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-PR-template)
