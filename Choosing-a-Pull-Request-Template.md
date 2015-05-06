@@ -8,7 +8,7 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR have security implications
 * Does your PR add a new component? (DLL, CSPROJ, SLN)
 
-**====> If yes to any, use the [Major PR template](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-PR-template)**
+**====> If yes to any, use the [Major Template](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-PR-template)**
 
 ***
 
@@ -16,13 +16,13 @@ To help keep this light there are a few different formats. To help decide which 
 * Does your PR change a public API?
 * Does your PR break backwards compatibility?
 
-**====> If yes to any, use the [Big PR template](https://github.com/DynamoDS/Dynamo/wiki/Big-PR-template)**
+**====> If yes to any, use the [Feature template](https://github.com/DynamoDS/Dynamo/wiki/Big-PR-template)**
 
 ***
 
 * Does your PR make any code changes?
 
-**====> Use the [Incremental PR Template](https://github.com/DynamoDS/Dynamo/wiki/Incremental-PR-template)**
+**====> Use the [Incremental Template](https://github.com/DynamoDS/Dynamo/wiki/Incremental-PR-template)**
 
 ***
 
