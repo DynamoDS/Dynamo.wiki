@@ -12,8 +12,8 @@ to the tracking task that it is part or all of the solution for.
 
 Check these iff you believe they are true
 
-- [] The code base is in a better state after this PR
-- [] The level of testing this PR includes is appropriate
+- [ ] The code base is in a better state after this PR
+- [ ] The level of testing this PR includes is appropriate
 
 ### Reviewers
 
