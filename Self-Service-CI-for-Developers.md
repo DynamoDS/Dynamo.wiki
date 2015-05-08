@@ -14,3 +14,4 @@ These emails basically have the same format as all other CI email reports - whet
 3. Under the `Projects` tab, navigate to `Dynamo` project
 4. Search for the `Procedure` titled `DevCI_Self_Service_Dynamo` and open it
 5. In the `DevCI_Self_Service_Dynamo` procedure page
+
