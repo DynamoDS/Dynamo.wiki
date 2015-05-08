@@ -39,11 +39,6 @@ If there is a requirement for repeated manual testing, then add lukechurch to th
 
 ### Reviewers
 
--[ ] (FILL ME IN) Reviewer 1
-(FILL ME IN, optional) Any additional notes to reviewers.
-
-### Reviewers
-
 - [ ] (FILL ME IN) Reviewer 1
 
 (FILL ME IN, optional) Any additional notes to reviewers or testers.
