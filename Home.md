@@ -18,7 +18,7 @@
 ## How To
 
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
-* [Write a Library with ZeroTouch.](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
+* [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
 * [Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 * [Integrate localized resource files](https://github.com/DynamoDS/Dynamo/wiki/Integrate-localized-resource-files)
 * [Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
