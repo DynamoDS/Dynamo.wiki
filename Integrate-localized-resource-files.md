@@ -4,8 +4,8 @@ Once the World Wide Localization (WWL) team is done with localizing `en-US` (Eng
 ### Localized resource sharing location
 The WWL team delivers localized resources through a common folder on the Autodesk network (for this reason, the person who integrates the resource files need to be on the ADS network):
 
-    \\lion.autodesk.com\BRE_MASTERS_AEC\Dynamo\2015\px86x64\%branch%_%yyyymmddhhmm%_wwl
-    \\deer.autodesk.com\BRE_MASTERS_AEC\Dynamo\2015\px86x64\%branch%_%yyyymmddhhmm%_wwl
+    \\lion\BRE_MASTERS_AEC\Dynamo\2015\px86x64\%branch%_%yyyymmddhhmm%_wwl
+    \\deer\BRE_MASTERS_AEC\Dynamo\2015\px86x64\%branch%_%yyyymmddhhmm%_wwl
 
 Where `branch` represents the branch from which the build was made, and `yyyymmddhhmm` represents the time-stamp of build. Please ensure the latest version from the right branch is copied for integration.
 
