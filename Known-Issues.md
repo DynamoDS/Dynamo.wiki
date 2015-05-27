@@ -1,5 +1,6 @@
 #### 0.8.1
 - Systems with dedicated Intel HD Graphics Family cards will not support anti-aliasing.
+- We recommend that you update to the latest graphics adapter drivers from the appropriate websites for NVidia, Amd, Ati, Intel etc.
 - Paralells for Mac only supports DirectX 10 functionality and does not support anti-aliasing.
 - If you have added DynamoSandbox.exe to the NVidia control panel's list of applications, when re-installing or updating Dynamo you may see a blank 3D view or missing menus. Remove the DynamoSandbox.exe entry from the list of applications in the NVidia control panel to solve this issue. You may have to re-add this program entry in the NVidia Control Panel to override specific graphics features for Dynamo. If your NVidia graphics adapter supports it, we recommend the "High Performance Processor" mode.
 
