@@ -74,8 +74,8 @@ In order to test against Dynamo, your test fixture classes will need to derive f
   - `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
   - For system testing:  
   - `DynamoCore.dll` - This assembly contains Dynamo's core model.
-- For all of these assemblies, turn `CopyLocal=False` so these assemblies (and their dependencies) are not copied to your testing directory. 
-- Add the directories of these assemblies to RTF's `AdditionalResolutionDirectories` property. This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests.
+- **For all of these assemblies, turn `CopyLocal=False` so these assemblies (and their dependencies) are not copied to your testing directory. **
+- Add the directories of these assemblies to RTF's `AdditionalResolutionDirectories` property. This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests. With reflection-only loading the assemblies will not be locked and you'll be able to rebuild your test assembly with RT still running.
 
 ### Step 5: Create a TestServices Config File (Required for system and unit tests)
 Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
@@ -166,6 +166,3 @@ After:
       <HintPath>$(DYNAMO_API)\$(REVIT_VERSION)\RevitTestServices.dll</HintPath>
 </Reference>
 ```
-
-### Other Notes
-- When referencing assemblies from Dynamo core into your test project, these assemblies will be copied during build into your build folder. These assemblies are not required to be bundled as part of your package, because they are part of Dynamo core. They will be resolved when running Dynamo. Your package should contain only those assemblies necessary for your package.
