@@ -37,7 +37,6 @@ In order to add an "AfterBuild" target, you'll have to edit the `.csproj` file f
     <Copy SourceFiles="@(Pdbs)" DestinationFolder="$(SolutionDir)..\packages\MyDynamoPackage\bin\" />
     <Copy SourceFiles="@(Xmls)" DestinationFolder="$(SolutionDir)..\packages\MyDynamoPackage\bin\" />
     <Copy SourceFiles="@(Configs)" DestinationFolder="$(SolutionDir)..\packages\MyDynamoPackage\bin\" />
-    <Copy SourceFiles="$(ProjectDir)\MyDynamoPackageAssembly_DynamoCustomization.xml" DestinationFolder="$(SolutionDir)..\packages\MyAwesomePackage\bin\" />
     <MakeDir Directories="$(SolutionDir)..\packages\MyDynamoPackage\dyf" />
     <MakeDir Directories="$(SolutionDir)..\packages\MyDynamoPackage\extra" />
   </Target>
