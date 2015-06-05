@@ -4,7 +4,7 @@ This document provides a step-by-step procedure for creating a Visual Studio pro
 The testing configuration described on this page allows you to create your own solution and project files, and your own output directory. You do not have to build into one of the Dynamo directories. Create a new solution or open an existing solution and create a new 'Class Library' project in Visual Studio.
 
 ### Step 1a (Optional) : Create a Build Target to Make a Package
-For instructions on how to setup your project directory and build tasks to generate a package when building your project, see [this article](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio).
+For instructions on how to setup your project directory and build tasks to generate a package when building your project, see [Building a Package for Dynamo in Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio).
 
 ### Step 2: Create a Properties File
 Using a text editor, create a `.props` file for your project, if you don't already have one. The properties file will be used to set environment variables that will help to configure your project environment when the project is loaded in Visual Studio. 
