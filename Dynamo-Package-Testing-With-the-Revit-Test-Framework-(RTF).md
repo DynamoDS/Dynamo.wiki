@@ -81,29 +81,7 @@ In order to test against Dynamo, your test fixture classes will need to derive f
 - **For all of these assemblies, turn `CopyLocal=False` so these assemblies (and their dependencies) are not copied to your testing directory. **
 - Add the directories of these assemblies to RTF's `AdditionalResolutionDirectories` property. This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests. With reflection-only loading the assemblies will not be locked and you'll be able to rebuild your test assembly with RT still running.
 
-### Step 5: Create a TestServices Config File (Required for system and unit tests)
-Most third-party developers will not be building their content into the Dynamo core directory. In order to allow testing from directories other than Dynamo's core directory, `TestServices.dll` allows you to also supply a `TestServices.dll.config` file which contains information for setting up your tests from a remote location. A typical config file will look like:
-```xml
-<?xml version="1.0" encoding="utf-8" ?>
-<configuration>
-  <appSettings>
-    <add key="DynamoBasePath" value="C:\Users\Joe\Documents\GitHub\Dynamo\bin\AnyCPU\Debug"/>
-    <add key="RequestedLibraryVersion" value="Version220"/>
-  </appSettings>
-</configuration>
-```
-- The `DynamoBasePath` is the directory where `DynamoCore.dll` is located. If you are testing against an installed version of Dynamo, this will be something like `C:\Program Files\Dynamo\0.8\`. If you're testing against a build of Dynamo from source, this path would be set to Dynamo's build directory.
-- The `RequestedLibraryVersion` signifies which version of the `DynamoShapeManager` you want to load. In order to test against a specific version of Revit, you'll need to set the correct version:
-  - `Version219` - Revit 2014
-  - `Version220` - Revit 2015
-  - `Version221` - Revit 2016 
-
-The `TestServices.dll.config` must be located in the same directory as `TestServices.dll`. There are two options for ensuring that the config file ends up in the right location:
-- Include `TestServices.dll.config` as an item in your project, setting its Build Action to `Content` and its 
-Copy To Output Directory to `Copy if newer`
-- Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
-
-### Step 6: Write a Test
+### Step 5: Write a Test
 ```c#
 using NUnit.Framework;
 using RevitTestServices;
