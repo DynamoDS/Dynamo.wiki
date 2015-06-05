@@ -79,7 +79,7 @@ In order to test against Dynamo, your test fixture classes will need to derive f
   - For system testing:  
   - `DynamoCore.dll` - This assembly contains Dynamo's core model.
 - **For all of these assemblies, turn `CopyLocal=False` so these assemblies (and their dependencies) are not copied to your testing directory.**
-- **Add the directories of these assemblies to RTF's** `AdditionalResolutionDirectories` **property. This will allow RTF's assembly resolver to locate necessary referenced assemblies at run-time.**. This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests. With reflection-only loading the assemblies will not be locked and you'll be able to rebuild your test assembly with RT still running.
+- **Add the directories of these assemblies to RTF's** `AdditionalResolutionDirectories` **property. This will allow RTF's assembly resolver to locate necessary referenced assemblies at run-time.** This can be done through RTF's UI by specifying a ';' delimited list of directory paths in the "Additional Resolution Directories" box. This enables RTF to use reflection-only assembly loading to interrogate your testing assembly for tests. With reflection-only loading the assemblies will not be locked and you'll be able to rebuild your test assembly with RT still running.
 
 ### Step 5: Write a Test
 ```c#
