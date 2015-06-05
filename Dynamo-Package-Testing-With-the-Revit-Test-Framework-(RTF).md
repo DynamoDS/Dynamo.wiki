@@ -73,6 +73,7 @@ The environment variables are set as described above and Visual Studio is starte
 ### Step 4: Reference the Required Assemblies for Testing
 In order to test against Dynamo, your test fixture classes will need to derive from one of several test base classes. Referencing these assemblies and ensuring that you get the right versions requires the following steps:
 - Add the following assemblies to as references to your project to get the required base classes. When these assemblies are referenced, they will be set to `CopyLocal=true` by default. 
+  - `SystemTestServices.dll` - This assembly is required for `RevitTestServices.dll` which you'll load in the next step.  
   - `RevitTestServices.dll` - This assembly contains the base classes for Revit testing, `RevitSystemTestBase` and `RevitNodeTestBase`
   - `RevitTestFrameworkTypes.dll` - This assembly, provided by RTF, contains the `TestModelAttribute`, which is used to specify a Revit model to open when the test runs.
   - For system testing:  
