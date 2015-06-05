@@ -103,23 +103,7 @@ The `TestServices.dll.config` must be located in the same directory as `TestServ
 Copy To Output Directory to `Copy if newer`
 - Add a post build event which copies your `TestServices.dll.config` to your build folder where `TestServices.dll` will be located after building.
 
-### Step 6: Create a RevitTestConfigurationFile (Required for system tests)
-The `RevitTestConfiguration.xml` provides configuration information specific to Revit:
-```xml
-<?xml version="1.0"?>
-<RevitTestConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <WorkingDirectory>C:\Users\Ian\Documents\GitHub\Dynamo-Solar-Radiation\packages\Solar Analysis for Dynamo\extra</WorkingDirectory>
-  <SamplesPath>C:\Users\Ian\Documents\GitHub\DynamoRevit\doc\distrib\Samples</SamplesPath>
-  <DefinitionsPath>C:\Users\Ian\Documents\GitHub\DynamoRevit\doc\distrib\dynamo_packages\Dynamo Sample Custom Nodes\dyf</DefinitionsPath>
-</RevitTestConfiguration>
-```
-- The `WorkingDirectory` is the path relative to which all calls to `OpenDynamoDefinition` will run. Set this path to the path containing your `.dyn` files for testing.
-- The `SamplesPath` is not required for your testing, but must be set. Set it to the samples path of your Dynamo install or of your Dynamo repository.
-- The `DefinitionsPath` is not required for your testing, but must be set. Set it to a folder containing custom node definitions.
-
-The `RevitTestConfiguration.xml` file must be located in the same directory as `RevitTestServices.dll`. Using the instructions supplied above for copying the `TestServices.dll.config` file, copy the `RevitTestConfiguration.xml` file to your output directory.
-
-### Step 7: Write a Test
+### Step 6: Write a Test
 ```c#
 using NUnit.Framework;
 using RevitTestServices;
@@ -127,6 +111,16 @@ using RTF.Framework;
 
 namespace Tests
 {
+    [SetUp]
+    public void Setup()
+    {
+        // Set the working directory. This will allow you to use the OpenAndRunDynamoDefinition method,
+        // specifying a relative path to the .dyn file you want to test.
+
+        var asmDirectory = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+        workingDirectory = Path.GetFullPath(Path.Combine(asmDirectory, @"..\..\..\exampleFiles"));
+    }  
+
     [TestFixture]
     public class SystemTestExample : RevitSystemTestBase
     {
