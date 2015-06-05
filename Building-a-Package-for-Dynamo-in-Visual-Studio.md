@@ -1,4 +1,6 @@
-If you are developing assemblies to be published in a package for Dynamo, you can easily configure your project to gather all the necessary assets and put them in a package-compatible directory structure. There are two methods for doing this:
+If you are developing assemblies to be published in a package for Dynamo, you can easily configure your project to gather all the necessary assets and put them in a package-compatible directory structure. This enables you to move quickly from building your project to testing it as a package, simulating the way that users will experience your package. 
+
+There are two methods for doing this:
   - Add post-build events through the project settings dialogue, and use xcopy, python scripts, etc., to copy the necessary files.
   - Use the "AfterBuild" build target in your `.csproj` file to create file and directory copy tasks. This is the method that will be covered in this article, and the preferred method for these types of operations as it does not rely on technologies for file copying which may not be available on the build machine. 
 
