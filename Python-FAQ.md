@@ -1,4 +1,4 @@
-Q: I get the error `Type error. Expected Array[float], got list.` when attempting to put a Dynamo list into python.  
+Q:   I get the error `Type error. Expected Array[float], got list.` when attempting to put a Dynamo list into python.  
 A: If you receive this error, you need to make a typed array in Python and load it with the values from the incoming list. You can do this like so:
 
 ```python
