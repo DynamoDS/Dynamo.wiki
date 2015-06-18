@@ -7,17 +7,13 @@ When testing the package manager, don't send your test packages to the productio
 In the Dynamo install directory, find a file called **DynamoCore.dll.config**.  It will contain a line like this:
 
 ```
-...
 <add key="packageManagerAddress" value="https://www.dynamopackages.com" />
-...
 ```
 
 Simply change this to point to the staging server at [http://107.20.146.184/](http://107.20.146.184/).  So now, it should look like this:
 
 ```
-...
 <add key="packageManagerAddress" value="http://107.20.146.184/" />
-...
 ```
 
 ### Gotchas
