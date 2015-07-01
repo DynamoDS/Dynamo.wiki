@@ -17,6 +17,10 @@ Once you're in the yellow background canvas, you know you're working inside of a
 
 **Inputs** - input nodes create input ports on this custom nodes whenever it is placed, strictly speaking these are not necessary, since you could build a custom node that only has an output.  Like a constant value.
 
+![](https://cloud.githubusercontent.com/assets/2600379/5158002/a4467948-7368-11e4-9005-0fc2de92354a.png)
+
+If you want to be able to use "lacing" properties on your nodes, be sure to identify the data type in the input.  Also, you can add default values.  Syntax is input name : datatype = default value
+
 **Outputs** - these nodes are necessary and dynamo will create outputs automatically for you if you don't specify one.  It's good practice to define these explicitly.  Similar to inputs, these will create outports on the custom node when it's used in another graph.
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-9.55.49-AM.png)
