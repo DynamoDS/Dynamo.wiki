@@ -1,9 +1,9 @@
 #### 0.8.1
-- Users with Revit 2016 and Dynamo 0.8.0, should run a manual install or run the installation from Revit 2015, or the Sandbox version.
+- Automatic update (run through the little green cloud) of Dynamo on Revit 2016 causes a crash, users should run a manual install or run the upgrade from Dynamo on Revit 2015, or the DynamoSandbox.exe
 - Automatic update (run through the little green cloud update mechanism in-app) will crash when installed on non-English Operating Systems.  Users with non-English OS should run a manual install.
 - Systems with dedicated Intel HD Graphics Family cards will not support anti-aliasing.
 - We recommend that you update to the latest graphics adapter drivers from the appropriate websites for NVidia, Amd, Ati, Intel etc.
-- Paralells for Mac only supports DirectX 10 functionality and does not support anti-aliasing.
+- Parallels for Mac only supports DirectX 10 functionality and does not support anti-aliasing.
 - If you have added DynamoSandbox.exe to the NVidia control panel's list of applications, when re-installing or updating Dynamo you may see a blank 3D view or missing menus. Remove the DynamoSandbox.exe entry from the list of applications in the NVidia control panel to solve this issue. You may have to re-add this program entry in the NVidia Control Panel to override specific graphics features for Dynamo. If your NVidia graphics adapter supports it, we recommend the "High Performance Processor" mode.
 - Building-scale projects in mm may experience some graphics artifacts.  This is fixed in 0.8.2 
 
