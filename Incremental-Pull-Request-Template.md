@@ -14,6 +14,7 @@ Check these if you believe they are true
 
 - [ ] The code base is in a better state after this PR
 - [ ] The level of testing this PR includes is appropriate
+- [ ] User facing strings, if any, are extracted into `*.resx` files
 
 ### Reviewers
 
