@@ -20,6 +20,7 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 - [ ] Introduces new components (Add lukechurch to the reviewer list)
 - [ ] Has a performance impact (Add keyu to the reviewer list)
 - [ ] Changes the installer (Add sharadkjaiswal to the reviewer list)
+- [ ] User facing strings, if any, are extracted into `*.resx` files
 
 #### References (FILL ME IN)
 
