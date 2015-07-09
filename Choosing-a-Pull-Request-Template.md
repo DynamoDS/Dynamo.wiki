@@ -27,3 +27,5 @@ To help keep this light there are a few different formats. To help decide which 
 ***
 
 Any other PRs should use the [Other request template](https://github.com/DynamoDS/Dynamo/wiki/Other-PR-Template).
+
+Refer to this [link] (https://engineering.autodesk.com/blog/github-pull-request-description-template-bookmarklet/) on how to create bookmarks for PR templates to avoid copy-pasting the template each time you create a new PR.
