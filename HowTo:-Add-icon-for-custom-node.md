@@ -45,3 +45,7 @@ Open node with Notepad. Find its ID. It will something like
 
 ## NB! Default icon
 You can add default icon, if you want to use 1 icon for all custom nodes. You have to make all steps, described above. But name of your icon should be DefaultCustomNode.Small
+
+##Extracting a large number of node IDs
+If your package contains a large number of nodes you can use this cript to automatically extract the IDs of all nodes in a given directory:
+https://raw.githubusercontent.com/CAAD-RWTH/ClockworkForDynamo/master/workflow_samples/0.7.x/ExtractNodeIDs/ExtractNodeIDs.dyn
