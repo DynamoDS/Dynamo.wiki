@@ -17,25 +17,18 @@ Open node with Notepad. Find its ID. It will something like
 6) Uncomment BeforeBuild part.
 7) Write next code:
 
-`<Target Name="BeforeBuild">`
-
-`<GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">`
-
-`<Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />`
-
-`</GetReferenceAssemblyPaths>`
-
-`<GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx"` 
-
-`OutputResources="$(ProjectDir)PackageImages.resources"` 
-
-`References="$(FrameworkAssembliesPath)System.Drawing.dll" />`
-
-`<AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources"`
-
-`OutputAssembly="$(OutDir)Package.customization.dll" />`
-
-`</Target>`
+```xml
+<Target Name="BeforeBuild">`
+<GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">`
+<Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />`
+</GetReferenceAssemblyPaths>`
+<GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx"` 
+OutputResources="$(ProjectDir)PackageImages.resources"` 
+References="$(FrameworkAssembliesPath)System.Drawing.dll" />`
+<AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources"`
+OutputAssembly="$(OutDir)Package.customization.dll" />`
+</Target>
+```
 
 8) Rebuild your project. `Package.customization.dll` will be in project's output folder.
 
