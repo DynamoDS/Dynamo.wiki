@@ -23,8 +23,8 @@ Open node with Notepad. Find its ID. It will something like
 <Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />`
 </GetReferenceAssemblyPaths>`
 <GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx"` 
-OutputResources="$(ProjectDir)PackageImages.resources"` 
-References="$(FrameworkAssembliesPath)System.Drawing.dll" />`
+  OutputResources="$(ProjectDir)PackageImages.resources"` 
+  References="$(FrameworkAssembliesPath)System.Drawing.dll" />`
 <AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources"`
 OutputAssembly="$(OutDir)Package.customization.dll" />`
 </Target>
