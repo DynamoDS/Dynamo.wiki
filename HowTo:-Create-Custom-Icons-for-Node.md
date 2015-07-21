@@ -56,7 +56,7 @@ then like that
 Namespace.Class.Method.int .Small.png
 Namespace.Class.Method.int-double.Small.png
 
-8) Add to git like: $ git add C:/../Dynamo/scr/Resources/\*.png
+8) Add to git like: `$ git add C:/../Dynamo/src/Resources/\*.png`
 
 9) Open Project DynamoIcons.
 ![image](https://cloud.githubusercontent.com/assets/8158404/4418887/86f22f18-4564-11e4-9298-eb3c52d05aa2.png)
