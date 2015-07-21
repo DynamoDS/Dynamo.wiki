@@ -1,5 +1,7 @@
-Consider the example of loading icon for Geomerty.Point.
+### What
+On this page you'll see an example using `Geometry.Point` of how to load a custom icon for a node.
 
+### How
 1) Go to src\Resources\
 
 2) Find folder with your Project (if it's not presented create it).
