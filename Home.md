@@ -1,5 +1,3 @@
-# Development with Dynamo
-
 ## Contributing
 
 * [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Choosing-a-Pull-Request-Template)
