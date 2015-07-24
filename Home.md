@@ -4,12 +4,6 @@
   * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-Pull-Request-Template)
   * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
   * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
-
-## Installers
-
-* [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
-* [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
-* [Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))
 * [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 
@@ -24,8 +18,15 @@
 * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
 * [Build Dynamo on Linux, Mac](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-on-Linux,-Mac)
 * [Efficiently Working With Large Data Sets In Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Efficiently-Working-With-Large-Data-Sets-In-Dynamo)
+* [Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))
 
 ## Libraries
 
 * [Dynamo Revit.](https://github.com/DynamoDS/DynamoRevit)
 * [Dynamo Mesh Toolkit.](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Mesh-Toolkit)
+
+
+## Installers
+
+* [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
+* [Generating the MSI Installer](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
