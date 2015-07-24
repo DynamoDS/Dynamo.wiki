@@ -17,6 +17,9 @@
 * [Build Dynamo on Linux, Mac](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-on-Linux,-Mac)
 * [Efficiently Working With Large Data Sets In Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Efficiently-Working-With-Large-Data-Sets-In-Dynamo)
 * [Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))
+
+## Standards
+
 * [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 
