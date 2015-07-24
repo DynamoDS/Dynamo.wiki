@@ -1,0 +1,1 @@
+#### Looking for help with using the Dynamo application? Try [dynamobim.org](http://dynamobim.org).
