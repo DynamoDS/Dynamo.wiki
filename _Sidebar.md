@@ -4,7 +4,7 @@
   * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-Pull-Request-Template)
   * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
   * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
-* [Coding standards](https://github.com/ikeough/Dynamo/wiki/Coding-Standards)
+* [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 
 ## How To
