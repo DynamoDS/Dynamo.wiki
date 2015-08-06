@@ -99,6 +99,8 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 }
 ```
 
+For zero-touch methods, it is highly recommended that you include the names of the output ports. This is discussed in more depth [here](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development).
+
 ###Formatting
 
 ####Conditional Blocks
