@@ -59,7 +59,7 @@ Accepting multiple inputs into a node is easy: just specify multiple parameters 
         }
     }
 
-This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers.
+This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers. 
 
 # Objects
 
@@ -120,7 +120,11 @@ Dynamo libraries can also use native Dynamo geometry types as inputs, and create
 
 It's best practice to add documentation to your Dynamo nodes. This is done through XML documentation tags. The main documentation for your node should be in the ```<summary>...</summary>``` XML tags. This will appear as a tooltip over your node in the left search side bar. Documentation on specific input parameters should appear in the ```<param name="inputName">...</param>``` XML tag.
 
-You can specify the name of the output parameter with the ```<returns>...</returns>``` XML tag. Add a "name" attribute with the output name to the tag. The tag should contain the tooltip of the output port.
+You can specify the name of the output parameter with the ```<returns>...</returns>``` XML tag. Add a "name" attribute with the output name to the tag (as shown belo). The tag should contain the tooltip of the output port. For multiple output zero touch methods, simply add more "returns" fields:
+```
+/// <returns name="foo">The first output</param>
+/// <returns name="bar">The second output</param>
+```
 
 Control over how your node appears in the Dynamo search results is similarly controlled through the ```<search>...</search>``` XML documentation tag. This tag should contain a comma-separated list of search terms that, if matched, will cause your node to appear in search results.
 
@@ -187,4 +191,3 @@ With Dispose
     p1.Dispose();
     p2.Dispose();
     return l;
-
