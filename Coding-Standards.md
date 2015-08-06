@@ -1,12 +1,7 @@
 Coding Standards
 =========
 
-Beyond correctness, there is nothing more important to our codebase than _maintainability_ and _scalability_.  These two practices help keep our code maintainable and scalable:
-
-- Testing
-- Comments
-
-This document aims to outline basic expectations for working on the Dynamo codebase with respect to commenting and testing.
+Beyond correctness, there is nothing more important to our codebase than _maintainability_ and _scalability_.  
 
 Testing
 -----------
