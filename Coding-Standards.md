@@ -10,7 +10,7 @@ For all new pieces of functionality, provide unit tests.
 
 ####Framework
 
-The Dynamo project uses NUnit for testing. If using ReSharper, this allows you to run unit tests directly from Visual Studio. If you don't have ReSharper, you probably should get it.  Otherwise, get yourself a copy of NUnit - it's free.  
+The Dynamo project uses NUnit for testing. Using ReSharper allows you to run unit tests directly from Visual Studio. If you don't have ReSharper, you probably should get it.  Otherwise, get yourself a copy of NUnit - it's free.  
 
 ####Naming
 
