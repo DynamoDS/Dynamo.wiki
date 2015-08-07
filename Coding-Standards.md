@@ -101,7 +101,7 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 
 For zero-touch methods, it is highly recommended that you include the names of the output ports. This is discussed in more depth [here](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development).
 
-###Formatting
+##Formatting
 
 ####Conditional Blocks
 - All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
