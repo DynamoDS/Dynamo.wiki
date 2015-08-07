@@ -18,7 +18,7 @@ Unit tests should be placed in a separate assembly from the one you are testing 
 
 ####Design considerations for unit-testing
 
-If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing dynBench as a reference to a method or class, you're probably doing something bad.  
+If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
 
 
 ##Comments
