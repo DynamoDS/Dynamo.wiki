@@ -9,6 +9,9 @@ Making a project localizable includes the following steps:
 These steps are detailed in the following sections.
 
 ### Adding `*.resx` and `*.en-US.resx` files
+TODO: Add images for steps to add these files...
+
+Note that both `*.resx` and `*.en-US.resx` files must always be kept completely in-sync. The process of updating these files typically includes adding the desirable strings into `*.resx` file, and then copy it to overwrite `*.en-US.resx` file. This way they are always 100% identical.
 
 ### Updating `AssemblyInfo.cs` file
 With `*.resx` and `*.en-US.resx` files added to the project, the `AssemblyInfo.cs` must be updated to specify a fallback assembly in the event that a desirable localized `*.resources.dll` cannot be found during runtime (typically the fallback is on `en-US` resources). This can be done in either of the following ways.
