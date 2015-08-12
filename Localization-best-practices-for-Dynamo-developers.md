@@ -40,14 +40,33 @@ If for some reason *Option 1* is not feasible, then the existing `Properties/Ass
 ```
 
 ### Referencing the string resource in `*.cs` files
+To reference a string by its ID `SettingsMigrationDialogTitle` in a CSharp file, do this:
+
+```csharp
+string dialogTitle = Properties.Resources.SettingsMigrationDialogTitle;
+```
 
 ### Referencing the string resource in `*.xaml` files
+To reference the same string in `*.xaml` file, do this:
 
+```xaml
+<Window xmlns:p="clr-namespace:Dynamo.Wpf.Properties"
+        ...
+        Title="{x:Static p:Resources.SettingsMigrationDialogTitle}" 
+        ...>
+
+    <Button Content="{x:Static p:Resources.MigrationAcceptButton}" ... />
+
+</Window>
+```
 
 
 ## Updating resources of an existing project
 
 
-## Things to note:
+## Things to note
 
 1. Use `string.Format` instead of string concatenation.
+2. Adding description for a `NodeModel`
+3. Adding search terms for a `NodeModel`
+4. Localizing `enum` values for display
