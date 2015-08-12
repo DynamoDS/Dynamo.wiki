@@ -64,9 +64,23 @@ To reference the same string in `*.xaml` file, do this:
 ## Updating resources of an existing project
 
 
-## Things to note
+## Miscellaneous
 
-1. Use `string.Format` instead of string concatenation.
-2. Adding description for a `NodeModel`
+### Use `string.Format` instead of string concatenation.
+### Adding description for a `NodeModel`
+
+1. Move **_Get a color given a color range_** string into the corresponding `*.resx` file.
+1. Give an Id of `ColorRangeDescription` to the newly added string.
+1. Copy the `*.resx` file to overwrite `*.en-US.resx` file so they match up.
+1. Add a `NodeDescription` attribute like so:
+
+  ```csharp
+  [NodeDescription("ColorRangeDescription",typeof(DSCoreNodesUI.Properties.Resources))]
+  public class ColorRange : NodeModel
+  {
+      // ...
+  }
+  ```
+
 3. Adding search terms for a `NodeModel`
 4. Localizing `enum` values for display
