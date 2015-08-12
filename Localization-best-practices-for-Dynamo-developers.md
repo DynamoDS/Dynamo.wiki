@@ -1,1 +1,50 @@
-Work in progress...
+## Add localizable resources to a new project
+Making a project localizable includes the following steps:
+
+- Adding `*.resx` and `*.en-US.resx` files to project
+- Updating `AssemblyInfo.cs` of the project
+- Referencing the string resource in `*.cs` files
+- Referencing the string resource in `*.xaml` files
+
+These steps are detailed in the following sections.
+
+### Adding `*.resx` and `*.en-US.resx` files
+
+### Updating `AssemblyInfo.cs` file
+With `*.resx` and `*.en-US.resx` files added to the project, the `AssemblyInfo.cs` must be updated to specify a fallback assembly in the event that a desirable localized `*.resources.dll` cannot be found during runtime (typically the fallback is on `en-US` resources). This can be done in either of the following ways.
+
+#### Option 1
+This is the preferred way for any development work under `DynamoDS/Dynamo` repository. In addition to the existing `Properties/AssemblyInfo.cs` file that came with the project, add a *link reference* to `AssemblySharedInfo.cs` file at this location:
+ 
+    Dynamo/src/AssemblySharedInfoGenerator/AssemblySharedInfo.cs
+
+Having this reference ensures that the version number always matches that of the main Dynamo build. This is how a *link reference* can be added:
+
+TODO: Add an image with screenshot
+
+#### Option 2
+If for some reason *Option 1* is not feasible, then the existing `Properties/AssemblyInfo.cs` can be updated by adding the following line:
+
+```csharp
+//In order to begin building localizable applications, set 
+//<UICulture>CultureYouAreCodingWith</UICulture> in your .csproj file
+//inside a <PropertyGroup>.  For example, if you are using US english
+//in your source files, set the <UICulture> to en-US.  Then uncomment
+//the NeutralResourceLanguage attribute below.  Update the "en-US" in
+//the line below to match the UICulture setting in the project file.
+
+[assembly: NeutralResourcesLanguage("en-US", UltimateResourceFallbackLocation.Satellite)]
+```
+
+### Referencing the string resource in `*.cs` files
+
+### Referencing the string resource in `*.xaml` files
+
+
+
+## Updating resources of an existing project
+
+
+## Things to note:
+
+1. Use `string.Format` instead of string concatenation.
