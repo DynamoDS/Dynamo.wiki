@@ -72,15 +72,30 @@ To reference the same string in `*.xaml` file, do this:
 1. Move **_Get a color given a color range_** string into the corresponding `*.resx` file.
 1. Give an Id of `ColorRangeDescription` to the newly added string.
 1. Copy the `*.resx` file to overwrite `*.en-US.resx` file so they match up.
-1. Add a `NodeDescription` attribute like so:
+1. Add a `NodeDescription` attribute to `ColorRange` class like so:
 
   ```csharp
-  [NodeDescription("ColorRangeDescription",typeof(DSCoreNodesUI.Properties.Resources))]
+  [NodeDescription("ColorRangeDescription", 
+      typeof(DSCoreNodesUI.Properties.Resources))]
   public class ColorRange : NodeModel
   {
       // ...
   }
   ```
 
-3. Adding search terms for a `NodeModel`
-4. Localizing `enum` values for display
+### Adding search terms for a `NodeModel`
+1. Move **_colorrange;color;range;_** string into the corresponding `*.resx` file.
+1. Give an Id of `ColorRangeSearchTags` to the newly added string.
+1. Copy the `*.resx` file to overwrite `*.en-US.resx` file so they match up.
+1. Add a `NodeSearchTags` attribute to `ColorRange` class like so:
+
+  ```csharp
+  [NodeSearchTags("ColorRangeSearchTags", typeof(DSCoreNodesUI.Properties.Resources))]
+  public class ColorRange : NodeModel
+  {
+      // ...
+  }
+  ```
+
+ColorRangeSearchTags
+### Localizing `enum` values for display
