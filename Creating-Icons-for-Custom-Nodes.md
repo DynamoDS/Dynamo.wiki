@@ -4,7 +4,7 @@ Custom nodes, that are the part of package, support icons.
 Open node with Notepad. Find its ID. It will look something like 
      ID="4cdf5500-fe21-402e-acb7-bb9fc1b5a64b"
 
-2) Open Visual Studio. Create in your solution resx file, named `PackageImages.resx`.
+2) Open Visual Studio. As a template, choose ```Visual C#``` > ```Class Library```. Create in your solution resx file, named `PackageImages.resx`.
 
 3) Add to recently created file your image. Change your image name to <Custom-node-ID>.Small.png
 ![image](https://cloud.githubusercontent.com/assets/8158404/8082608/2a78b61a-0f87-11e5-8a8d-891ac0cbc405.png)
