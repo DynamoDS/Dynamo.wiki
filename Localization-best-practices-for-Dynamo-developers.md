@@ -83,19 +83,21 @@ To reference the same string in `*.xaml` file, do this:
   }
   ```
 
-### Adding search terms for a `NodeModel`
+### Adding search tags for a `NodeModel`
 1. Move **_colorrange;color;range;_** string into the corresponding `*.resx` file.
 1. Give an Id of `ColorRangeSearchTags` to the newly added string.
 1. Copy the `*.resx` file to overwrite `*.en-US.resx` file so they match up.
 1. Add a `NodeSearchTags` attribute to `ColorRange` class like so:
 
   ```csharp
-  [NodeSearchTags("ColorRangeSearchTags", typeof(DSCoreNodesUI.Properties.Resources))]
+  [NodeSearchTags("ColorRangeSearchTags",
+      typeof(DSCoreNodesUI.Properties.Resources))]
   public class ColorRange : NodeModel
   {
       // ...
   }
   ```
 
-ColorRangeSearchTags
+Search tags for a given `NodeModel` class is made up of multiple `;` delimited substrings. In a localized language, it is up to the localizer to add additional search terms in local languages. For the `colorrange;color;range` example in French language, the search terms can be localized as `colorrange;color;range;couleur` (with one new entry added just for French language).
+
 ### Localizing `enum` values for display
