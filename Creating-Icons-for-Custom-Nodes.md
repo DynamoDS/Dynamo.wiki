@@ -18,15 +18,15 @@ Open node with Notepad. Find its ID. It will look something like
 7) Write next code:
 
 ```xml
-<Target Name="BeforeBuild">`
-<GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">`
-<Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />`
-</GetReferenceAssemblyPaths>`
-<GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx"` 
-  OutputResources="$(ProjectDir)PackageImages.resources"` 
-  References="$(FrameworkAssembliesPath)System.Drawing.dll" />`
-<AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources"`
-OutputAssembly="$(OutDir)Package.customization.dll" />`
+<Target Name="BeforeBuild">
+<GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">
+<Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />
+</GetReferenceAssemblyPaths>
+<GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx" 
+  OutputResources="$(ProjectDir)PackageImages.resources" 
+  References="$(FrameworkAssembliesPath)System.Drawing.dll" />
+<AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources"
+OutputAssembly="$(OutDir)Package.customization.dll" />
 </Target>
 ```
 
