@@ -9,7 +9,18 @@ Making a project localizable includes the following steps:
 These steps are detailed in the following sections.
 
 ### Adding `*.resx` and `*.en-US.resx` files
-TODO: Add images for steps to add these files...
+Follow the following steps to add a new resource file:
+
+1. Select `Add` > `New Item` from a CSharp project for `Add New Item` dialog.
+2. Select `Visual C# Items` on the tree to the left of the dialog.
+3. Select `Resources File` from the list.
+4. Rename it to `Resource.resx` (instead of `Resource1.resx`).
+5. Double-click on `Resource.resx` file to open the resource editor.
+6. Change the `Access Modifier` from `Internal` to `Public`.
+7. Duplicate the `Resource.resx` as `Resource.en-US.resx` in Explorer.
+8. Select `Add` > `Existing Item` from the project and select `Resource.en-US.resx` to include it in the project.
+
+Notice that `Resource.en-US.resx` does not come with `Resource.Designer.cs` like `Resource.resx` file does. This is because its `Access Modifier` is set to `No code generation`, and that is okay.
 
 Note that both `*.resx` and `*.en-US.resx` files must always be kept completely in-sync. The process of updating these files typically includes adding the desirable strings into `*.resx` file, and then copy it to overwrite `*.en-US.resx` file. This way they are always 100% identical.
 
