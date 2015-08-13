@@ -62,7 +62,7 @@ To reference the same string in `*.xaml` file, do this:
 
 
 ## Updating resources of an existing project
-
+Note that both `*.resx` and `*.en-US.resx` files must always be kept completely in-sync. The process of updating these files typically includes adding the desirable strings into `*.resx` file, and then copy it to overwrite `*.en-US.resx` file. This way they are always 100% identical.
 
 ## Miscellaneous
 
