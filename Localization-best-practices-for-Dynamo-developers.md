@@ -28,13 +28,13 @@ Note that both `*.resx` and `*.en-US.resx` files must always be kept completely 
 With `*.resx` and `*.en-US.resx` files added to the project, the `AssemblyInfo.cs` must be updated to specify a fallback assembly in the event that a desirable localized `*.resources.dll` cannot be found during runtime (typically the fallback is on `en-US` resources). This can be done in either of the following ways.
 
 #### Option 1
-This is the preferred way for any development work under `DynamoDS/Dynamo` repository. In addition to the existing `Properties/AssemblyInfo.cs` file that came with the project, add a *link reference* to `AssemblySharedInfo.cs` file at this location:
+This is the preferred way for any development work under `DynamoDS/Dynamo` repository. Follow the following steps to add a *link reference* to `AssemblySharedInfo.cs` file:
+
+1. Select `Add` > `Existing Item` menu to bring up `Add Existing Item` dialog.
+2. Navigate to this folder: `Dynamo/src/AssemblySharedInfoGenerator`.
+3. Select `AssemblySharedInfo.cs` file and select `Add as Link` (through drop down of `Add` button).
  
-    Dynamo/src/AssemblySharedInfoGenerator/AssemblySharedInfo.cs
-
-Having this reference ensures that the version number always matches that of the main Dynamo build. This is how a *link reference* can be added:
-
-TODO: Add an image with screenshot
+Having this reference ensures that the version number always matches that of the main Dynamo build.
 
 #### Option 2
 If for some reason *Option 1* is not feasible, then the existing `Properties/AssemblyInfo.cs` can be updated by adding the following line:
