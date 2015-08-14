@@ -156,8 +156,6 @@ The xml output file would have the form:
 You can use this file to lookup a node's output values by its ID. For example, in the above output file, we can see that one node has changed its value from "C:\Users\Dale\state1.txt" to 
 "C:\Users\Dale\state2.txt".
 
-####Note:
-A potential bug is being investigated with incorrect outputs for nodes that return lists.
 
 `-h /h` use this to get a list of the possible options
 
