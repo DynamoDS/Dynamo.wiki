@@ -4,9 +4,13 @@ Custom nodes, that are the part of package, support icons.
 Open node with Notepad. Find its ID. It will look something like 
      ID="4cdf5500-fe21-402e-acb7-bb9fc1b5a64b"
 
-2) Open Visual Studio. As a template, choose ```Visual C#``` > ```Class Library```. Create in your solution resx file, named `PackageImages.resx`.
+2) Open Visual Studio. As a template, choose ```Visual C#``` > ```Class Library```. 
 
-3) Add to recently created file your image. Change your image name to <Custom-node-ID>.Small.png
+3) Create in your solution resx file, named `PackageImages.resx`. Right click in Solution Explorer, choose ```Add``` > ```New Item...```. Scroll down to ```Resources File```. 
+
+Add Item Dialog Image
+
+3) Add to recently created file your image. Change your image resource name to <Custom-node-ID>.Small while changing your image file name (Solution Explorer) to <Custom-node-ID>.Small.png
 ![image](https://cloud.githubusercontent.com/assets/8158404/8082608/2a78b61a-0f87-11e5-8a8d-891ac0cbc405.png)
 
 4) Change icon persistence to Embedded in .resx
@@ -38,6 +42,12 @@ OutputAssembly="$(OutDir)Package.customization.dll" />
 
 ## NB! Default icon
 You can add default icon, if you want to use 1 icon for all custom nodes. You have to make all steps, described above. But name of your icon should be DefaultCustomNode.Small
+
+## NB! Large icon
+You can also add a large icon (used when tool-tip dialog pops up) by following all of the above steps but naming your images/resources with the following name: <Custom-node-ID>.Large and <Custom-node-ID>.Large.png
+
+## NB! Image size
+Small image should be 32x32px while large image works best at 64x64px. 
 
 ##Extracting a large number of node IDs
 If your package contains a large number of nodes you can use this script to automatically extract the IDs of all nodes in a given directory:
