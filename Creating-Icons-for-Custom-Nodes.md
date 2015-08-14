@@ -10,7 +10,7 @@ Open node with Notepad. Find its ID. It will look something like
 
 ![](http://archi-lab.net/wp-content/uploads/2015/08/Capture.png)
 
-3) Add to recently created file your image. Change your image resource name to <Custom-node-ID>.Small while changing your image file name (Solution Explorer) to <Custom-node-ID>.Small.png
+3) Add to recently created file your image. Change your image resource name to <Custom-node-ID>.Small while changing your image file name (Solution Explorer) to <Custom-node-ID>.Small.png Note: that if you change file names in the Windows Explorer before importing into Visual Studio, you will not have to do this step as VS will take care of it. 
 
 ![](http://archi-lab.net/wp-content/uploads/2015/08/Capture.jpg)
 
