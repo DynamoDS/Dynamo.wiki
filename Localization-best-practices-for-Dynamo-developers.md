@@ -112,3 +112,43 @@ Note that both `*.resx` and `*.en-US.resx` files must always be kept completely 
 Search tags for a given `NodeModel` class is made up of multiple `;` delimited substrings. In a localized language, it is up to the localizer to add additional search terms in local languages. For the `colorrange;color;range` example in French language, the search terms can be localized as `colorrange;color;range;couleur` (with one new entry added just for French language).
 
 ### Localizing `enum` values for display
+Similar to `NodeSearchTags` and `NodeDescription` attributes above, to display localized values for an `enum` value, a `EnumDescription` attribute is added right next to each `enum` value. For example:
+
+```csharp
+public enum DayOfWeek
+{
+    [EnumDescription("EnumDateOfWeekSunday", typeof(Properties.Resources))]     Sunday,
+    [EnumDescription("EnumDateOfWeekMonday", typeof(Properties.Resources))]     Monday,
+    [EnumDescription("EnumDateOfWeekTuesday", typeof(Properties.Resources))]    Tuesday,
+    [EnumDescription("EnumDateOfWeekWednesday", typeof(Properties.Resources))]  Wednesday,
+    [EnumDescription("EnumDateOfWeekThursday", typeof(Properties.Resources))]   Thursday,
+    [EnumDescription("EnumDateOfWeekFriday", typeof(Properties.Resources))]     Friday,
+    [EnumDescription("EnumDateOfWeekSaturday", typeof(Properties.Resources))]   Saturday
+}
+```
+
+And in the corresponding `*.resx` file:
+
+```xml
+<data name="EnumDateOfWeekFriday" xml:space="preserve">
+  <value>Friday</value>
+</data>
+<data name="EnumDateOfWeekMonday" xml:space="preserve">
+  <value>Monday</value>
+</data>
+<data name="EnumDateOfWeekSaturday" xml:space="preserve">
+  <value>Saturday</value>
+</data>
+<data name="EnumDateOfWeekSunday" xml:space="preserve">
+  <value>Sunday</value>
+</data>
+<data name="EnumDateOfWeekThursday" xml:space="preserve">
+  <value>Thursday</value>
+</data>
+<data name="EnumDateOfWeekTuesday" xml:space="preserve">
+  <value>Tuesday</value>
+</data>
+<data name="EnumDateOfWeekWednesday" xml:space="preserve">
+  <value>Wednesday</value>
+</data>
+```
