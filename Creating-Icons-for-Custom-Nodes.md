@@ -11,7 +11,8 @@ Open node with Notepad. Find its ID. It will look something like
 ![](http://archi-lab.net/wp-content/uploads/2015/08/Capture.png)
 
 3) Add to recently created file your image. Change your image resource name to <Custom-node-ID>.Small while changing your image file name (Solution Explorer) to <Custom-node-ID>.Small.png
-![image](https://cloud.githubusercontent.com/assets/8158404/8082608/2a78b61a-0f87-11e5-8a8d-891ac0cbc405.png)
+
+![](http://archi-lab.net/wp-content/uploads/2015/08/Capture.jpg)
 
 4) Change icon persistence to Embedded in .resx
 
@@ -19,6 +20,9 @@ Open node with Notepad. Find its ID. It will look something like
 
 5) Open .csproj file. Use Notepad.
 6) Uncomment BeforeBuild part.
+
+![](http://archi-lab.net/wp-content/uploads/2015/08/Capture1.png)
+
 7) Write next code:
 
 ```xml
