@@ -1,24 +1,26 @@
 Coding Standards
 =========
 
-Beyond correctness, there is nothing more important to our codebase than _maintainability_ and _scalability_.  
+##Formatting
 
-##Testing
+####Conditional Blocks
+- All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
+```csharp
+// Acceptable...
+if(something) return;
 
+if(something)
+{
+  return;
+}
 
-For all new pieces of functionality, provide unit tests. 
+//Not acceptable...
+if(something)
+  return;
+```
 
-####Framework
-
-The Dynamo project uses NUnit for testing. Using ReSharper allows you to run unit tests directly from Visual Studio. If you don't have ReSharper, you probably should get it.  Otherwise, get yourself a copy of NUnit - it's free.  
-
-####Naming
-
-Unit tests should be placed in a separate assembly from the one you are testing and named by appending "Tests" to the project name.  For example, for the "DynamoCore" project the unit test assembly is called "DynamoCoreTests."  Putting unit tests in a separate assemblies allows us to omit unit tests when shipping and naming them as such allows us to easily identify those assemblies.
-
-####Design considerations for unit-testing
-
-If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
+####Const
+- [Magic numbers](http://en.wikipedia.org/wiki/Magic_number_%28programming%29) should be avoided. Mark values as `const` and name them according to the [MSDN Capitalization Conventions](https://msdn.microsoft.com/en-us/library/vstudio/ms229043(v=vs.90).aspx)
 
 
 ##Documentation
@@ -100,23 +102,20 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 
 For zero-touch methods, it is highly recommended that you include the names of the output ports. This is discussed in more depth [here](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development).
 
-##Formatting
+##Testing
 
-####Conditional Blocks
-- All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
-```csharp
-// Acceptable...
-if(something) return;
 
-if(something)
-{
-  return;
-}
+For all new pieces of functionality, provide unit tests. 
 
-//Not acceptable...
-if(something)
-  return;
-```
+####Framework
 
-####Const
-- [Magic numbers](http://en.wikipedia.org/wiki/Magic_number_%28programming%29) should be avoided. Mark values as `const` and name them according to the [MSDN Capitalization Conventions](https://msdn.microsoft.com/en-us/library/vstudio/ms229043(v=vs.90).aspx)
+The Dynamo project uses NUnit for testing. Using ReSharper allows you to run unit tests directly from Visual Studio. If you don't have ReSharper, you probably should get it.  Otherwise, get yourself a copy of NUnit - it's free.  
+
+####Naming
+
+Unit tests should be placed in a separate assembly from the one you are testing and named by appending "Tests" to the project name.  For example, for the "DynamoCore" project the unit test assembly is called "DynamoCoreTests."  Putting unit tests in a separate assemblies allows us to omit unit tests when shipping and naming them as such allows us to easily identify those assemblies.
+
+####Design considerations for unit-testing
+
+If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
+
