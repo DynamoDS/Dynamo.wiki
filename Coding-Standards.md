@@ -25,14 +25,9 @@ if(something)
 
 ##Documentation
 
-Beyond correctness, there is nothing more important to our codebase than MAINTAINABILITY.  If another developer can't understand your code and it's not commented, it could very well get ripped out for no good reason.  Let's prevent that from happening by writing good comments.
-
-So, all developers are expected to comment their code. _Note, in Visual Studio typing "///" on the line above a method will make Visual Studio automatically outline your comments._
-
 ####Inline Comments
 
-Use common sense.  If the block of code you're writing is obstruse or does a lot in one line, consider commenting it.  A good example are dense LINQ calls.  
-
+Use common sense.  If the block of code you're writing is abstruse or does a lot in one line, consider commenting it.  A good example are dense LINQ calls.  
 
 ####Class definition
 
