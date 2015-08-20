@@ -21,7 +21,7 @@ Unit tests should be placed in a separate assembly from the one you are testing 
 If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
 
 
-##Comments
+##Documentation
 
 Beyond correctness, there is nothing more important to our codebase than MAINTAINABILITY.  If another developer can't understand your code and it's not commented, it could very well get ripped out for no good reason.  Let's prevent that from happening by writing good comments.
 
