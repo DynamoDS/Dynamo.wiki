@@ -1,5 +1,6 @@
-In this article we look through process of creation customization dll.
-Let's imagine you have dll, that contains next structure:
+In this article we describe the approach of adding icons to a basic Zero Touch node library.
+
+Let's imagine you have dll, that contains following structure:
 
     namespace Namespace
     {
