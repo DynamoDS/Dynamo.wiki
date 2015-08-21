@@ -36,9 +36,21 @@ Let's imagine you have dll, that contains next structure:
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371680/ac392302-bd06-11e4-81d4-930fe2fab747.png)
 
-2) Add icons to resource file.
-About giving icon name you can read [here](https://github.com/DynamoDS/Dynamo/wiki/HowTo:-Load-icon-for-method-button).
+For clarity I named my Resource File the following: ```DLLImages.resx```. If your *.dll name is BumblebeeUI.dll then name your file ```BumblebeeUIImages.resx```. It just makes the next step a lot clearer.
 
+2) Add Images to our project first, put them in a Resource folder (trying to keep our file neat) and then we can add them to Resource File. 
+* Before we add images to our project let's rename them properly. Image name should follow the following structure: ```Namespace.Class.Class.Small.png``` where "Namespace" is the actual name of the Namespace (see above). "Class" is the actual name of the public class and finally "Class" is the name of the class. Last step is to dedicate the image to be "Small" (image used in the drop down menu) or "Large" (image used for the slide out Tool Tip menu) and give it file extension *.png. For clarity imagine that we have this Namespace and Class structure in our file:
+![](http://archi-lab.net/wp-content/uploads/2015/08/fileName.jpg)
+This would be our file name for Large and Small images: 
+![](http://archi-lab.net/wp-content/uploads/2015/08/fileName1.jpg)
+* Before we drag and drop them into our Resource File, let's make sure that we disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning. All you have to do is remove anything in the Custom Tool box:
+![](http://archi-lab.net/wp-content/uploads/2015/08/resource1.jpg)
+* Now, let's drag and drop our images into the Resource File:
+![](http://archi-lab.net/wp-content/uploads/2015/08/Capture2.jpg)
+* Next thing we do is select the resource images, and change their "Persistence" to ```Embedded in rsx```
+![](http://archi-lab.net/wp-content/uploads/2015/08/images22.jpg)
+
+Here's what the Resources will look like for the Sample post in here:
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371715/fe1225fc-bd06-11e4-963a-3848dedff532.png)
 
 3) Open .csproj file
@@ -77,13 +89,17 @@ In the end you have to have such .csproj file:
 
 `</Target>`
 
-7) Rebuild project. In output folder you would find customization dll.
+Now, this is important. Since my project name is different than one used here (mine is BumblebeeUI while here DLL is used) so will my edits look a little different. However, the end goal is to create a customization.dll file that applies to your project. In my case the target name is bumblebeeUI.customization.dll so here's what an alternative edits might look like:
+
+![](http://archi-lab.net/wp-content/uploads/2015/08/csprojectFile.jpg)
+
+7) Rebuild project. In output folder you would find *.customization.dll file.
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6372029/b81bfce6-bd09-11e4-862d-96ae04712feb.png)
 
-Keep this dll in the same folder as your main dll.
+Keep this dll in the same folder as your main dll. That will most likely be in the packages\yourPackageName\bin\
 
-8) Import your main dll in Dynamo.
+8) Import your main dll in Dynamo. You can also just add it to Package via Package Manager when its ready for distribution and that will place it in the folder for you.
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6372084/11f062ca-bd0a-11e4-88be-9d063338f960.png)
 
@@ -91,4 +107,6 @@ Keep this dll in the same folder as your main dll.
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6372122/579a3134-bd0a-11e4-9368-6c3ec4de4b4f.png)
 
+Alternative result using Bumblebee:
 
+![](http://archi-lab.net/wp-content/uploads/2015/08/resultImage.jpg)
