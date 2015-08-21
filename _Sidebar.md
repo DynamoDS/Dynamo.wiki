@@ -5,6 +5,7 @@
   * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
   * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
 * [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
+* [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 
 ## How To
