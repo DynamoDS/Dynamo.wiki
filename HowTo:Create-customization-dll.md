@@ -110,3 +110,5 @@ Keep this dll in the same folder as your main dll. That will most likely be in t
 Alternative result using Bumblebee:
 
 ![](http://archi-lab.net/wp-content/uploads/2015/08/resultImage.jpg)
+
+Note: Image size for small image should be 32x32 pixels while the large image size works best with 128x128 pixels.
