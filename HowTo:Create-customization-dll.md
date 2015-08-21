@@ -40,17 +40,29 @@ For clarity I named my Resource File the following: ```DLLImages.resx```. If you
 
 2) Add Images to our project first, put them in a Resource folder (trying to keep our file neat) and then we can add them to Resource File. 
 * Before we add images to our project let's rename them properly. Image name should follow the following structure: ```Namespace.Class.Class.Small.png``` where "Namespace" is the actual name of the Namespace (see above). "Class" is the actual name of the public class and finally "Class" is the name of the class. Last step is to dedicate the image to be "Small" (image used in the drop down menu) or "Large" (image used for the slide out Tool Tip menu) and give it file extension *.png. For clarity imagine that we have this Namespace and Class structure in our file:
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/fileName.jpg)
+
 This would be our file name for Large and Small images: 
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/fileName1.jpg)
+
 * Before we drag and drop them into our Resource File, let's make sure that we disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning. All you have to do is remove anything in the Custom Tool box:
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/resource1.jpg)
+
+We are doing this to prevent this custom tool from overriding our resource names. It might try to change resource images names containing "." (periods) in it to "_" (underscores) which effectively kills our attempts here. Please verify before Building that your names have periods separating class names rather than underscores. 
+
 * Now, let's drag and drop our images into the Resource File:
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/Capture2.jpg)
+
 * Next thing we do is select the resource images, and change their "Persistence" to ```Embedded in rsx```
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/images22.jpg)
 
 Here's what the Resources will look like for the Sample post in here:
+
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371715/fe1225fc-bd06-11e4-963a-3848dedff532.png)
 
 3) Open .csproj file
