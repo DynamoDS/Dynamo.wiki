@@ -22,7 +22,7 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 
 7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".  
 
-8. Add the following in the "AfterBuild" section:  
+8. Add the following in the "AfterBuild" section:
 ```xml
 <Target Name="AfterBuild">
     <!-- Get System.Drawing.dll -->
@@ -38,11 +38,10 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
     <AL TargetType="library" EmbedResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" OutputAssembly="$(OutDir)SampleLibraryZeroTouch.customization.dll" Version="%(AssemblyInfo.Version)" />
   </Target>
 ```  
-This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.  
-_NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
+This code will compile the `.customization.dll` file that will be required for Dynamo to find your images. _NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
 
 9. Rebuild your solution. In output folder you should have a `.customization.dll` assembly which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
 
-10. Distribute the `.customization.dll` file in the same folder as your assembly. For a package, this would be in the packages\<Your Package Name>\bin folder.
+10. Distribute the `.customization.dll` file in the same folder as your assembly. For a package, this would be in the packages\<Your Package Name>\bin folder.  
 
-11. When running Dynamo, you should now find that your functionality has an icon for both the node in the library and the help bubble.
+11. When running Dynamo, you should now find that your functionality has an icon for both the node in the library and the help bubble.  
