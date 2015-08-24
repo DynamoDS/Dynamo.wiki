@@ -2,35 +2,37 @@ In this article we describe the approach of adding icons to a basic Zero Touch n
 
 Let's imagine you have dll, that contains following structure:
 
-    namespace Namespace
+```c#
+namespace Namespace
+{
+  public class Class
+  {
+    public Class()
     {
-      public class Class
-      {
-        public Class()
-        {
-        }
-
-        public Class(string str)
-        {
-        }
-
-        public Class(int i, string str)
-        {
-        }
-
-        private string query;
-        public string Query
-        {
-            set { value = query; }
-            get { return query; }
-        }
-
-        public void Action(string str)
-        {
-            Query = str;
-        }
-      }
     }
+
+    public Class(string str)
+    {
+    }
+
+    public Class(int i, string str)
+    {
+    }
+
+    private string query;
+    public string Query
+    {
+      set { value = query; }
+      get { return query; }
+    }
+
+    public void Action(string str)
+    {
+      Query = str;
+    }
+  }
+}
+```
 1) Add resource file
 
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371664/8e13ce0e-bd06-11e4-8fec-3bf7dff62484.png)
