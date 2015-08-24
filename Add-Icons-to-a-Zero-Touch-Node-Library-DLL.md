@@ -1,0 +1,49 @@
+In this article we describe how to add icons to a Zero Touch node library.
+
+This article is based on the `PeriodicUpdateExample` class in the [Dynamo Samples](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryZeroTouch/Examples/PeriodicUpdateExample.cs) repository.
+
+1. In Visual Studio, add a resource file by right clicking on the project name, selecting Add->New Item->Visual C# Items->Resources file. I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly.  
+
+2. Add a `Resources` folder to your project directory. This folder will contain the images to be imported as resources into our project. 
+* Add two images to the resources folder:
+  * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Small.png` is a 32px x 32px image which will be the icon used in the library view.
+  * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Large.png` is a 128px x 128px image which will be used in the help bubble.
+  * _NOTE: Image names must mirror the full name of the class, including the namespace._  
+
+3. Before adding the images to our resources file, we need to disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning.
+*  With your `.resx` file selected, go to the Properties panel and clear the "Custom Tool" field.
+* _NOTE: Failing to clear the "Custom Tool" field will result in Visual Studio converting `.` to `_` in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores.   
+
+4. In Visual Studio, double click your `.resx` file to enter the resources designer.  
+
+5. Drag and drop your image files into the resources designer.  
+
+6. For each image now imported in your project, right click on the image in the Solution Explorer, open its properties, and change "Persistence" to "Embedded in .rsx"  
+
+7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".  
+
+8. Add the following in the "AfterBuild" section:  
+```xml
+<Target Name="AfterBuild">
+    <!-- Get System.Drawing.dll -->
+    <GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">
+      <Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />
+    </GetReferenceAssemblyPaths>
+    <!-- Get assembly -->
+    <GetAssemblyIdentity AssemblyFiles="$(OutDir)$(TargetName).dll">
+      <Output TaskParameter="Assemblies" ItemName="AssemblyInfo" />
+    </GetAssemblyIdentity>
+    <!-- Generate customization dll -->
+    <GenerateResource UseSourcePath="true" Sources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resx" OutputResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" References="$(FrameworkAssembliesPath)System.Drawing.dll" />
+    <AL TargetType="library" EmbedResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" OutputAssembly="$(OutDir)SampleLibraryZeroTouch.customization.dll" Version="%(AssemblyInfo.Version)" />
+  </Target>
+```  
+This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.  
+
+_NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
+
+9. Rebuild your solution. In output folder you should a customization dll which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
+
+10. Distribute the `.customization.dll` file in the same folder as your assembly. For a package, this would be in the packages\<Your Package Name>\bin folder.
+
+11. When running Dynamo, you should now find that your functionality has an icon for both the node in the library and the help bubble.
