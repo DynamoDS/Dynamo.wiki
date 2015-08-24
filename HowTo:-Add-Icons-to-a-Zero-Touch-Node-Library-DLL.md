@@ -5,30 +5,30 @@ Let's imagine you have dll, that contains following structure:
 ```c#
 namespace Namespace
 {
-  public class Class
+  public class Foo
   {
-    public Class()
+    public Foo()
     {
     }
 
-    public Class(string str)
+    public Foo(string str)
     {
     }
 
-    public Class(int i, string str)
+    public Foo(int i, string str)
     {
     }
 
-    private string query;
-    public string Query
+    private string bar;
+    public string Bar
     {
-      set { value = query; }
-      get { return query; }
+      set { bar = value; }
+      get { return bar; }
     }
 
-    public void Action(string str)
+    public void SomeMethod()
     {
-      Query = str;
+      ...
     }
   }
 }
