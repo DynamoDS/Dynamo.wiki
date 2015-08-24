@@ -11,11 +11,14 @@
 ## How To
 
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
-* [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
+  ### Zero Touch
+  * [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
+  * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
+  * [Add Icons for a Zero Touch Assembly](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly)
+
 * [Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 * [Integrate localized resource files](https://github.com/DynamoDS/Dynamo/wiki/Integrate-localized-resource-files)
 * [Write usable error messages](http://github.com/DynamoDS/Dynamo/wiki/HowTo-Write-Error-Messages)
-* [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Unit-Test-Library-for-Dynamo)
 * [Build Dynamo on Linux, Mac](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-on-Linux,-Mac)
 * [Efficiently Working With Large Data Sets In Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Efficiently-Working-With-Large-Data-Sets-In-Dynamo)
 * [Revit Test Framework (RTF)](https://github.com/DynamoDS/Dynamo/wiki/Revit-Test-Framework-(RTF))

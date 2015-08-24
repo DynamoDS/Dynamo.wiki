@@ -20,7 +20,7 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 
 6. For each image now imported in your project, right click on the image in the Solution Explorer, open its properties, and change "Persistence" to "Embedded in .rsx"  
 
-7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".
+7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".  
 
 8. Add the following in the "AfterBuild" section:  
 ```xml
@@ -37,10 +37,10 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
     <GenerateResource UseSourcePath="true" Sources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resx" OutputResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" References="$(FrameworkAssembliesPath)System.Drawing.dll" />
     <AL TargetType="library" EmbedResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" OutputAssembly="$(OutDir)SampleLibraryZeroTouch.customization.dll" Version="%(AssemblyInfo.Version)" />
   </Target>
-```
-This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.
+```  
+This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.  
 
-Now, this is important. Since my project name is different than one used here (mine is BumblebeeUI while here DLL is used) so will my edits look a little different. However, the end goal is to create a customization.dll file that applies to your project. In my case the target name is bumblebeeUI.customization.dll so here's what an alternative edits might look like:
+_NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
 
 9. Rebuild your solution. In output folder you should a customization dll which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
 
