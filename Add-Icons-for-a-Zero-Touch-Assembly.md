@@ -5,14 +5,14 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 1. In Visual Studio, add a resource file by right clicking on the project name, selecting Add->New Item->Visual C# Items->Resources file. I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly.  
 
 2. Add a `Resources` folder to your project directory. This folder will contain the images to be imported as resources into our project. 
-  * Add two images to the resources folder:  
-    * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Small.png` is a 32px x 32px image which will be the icon used in the library view.  
-    * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Large.png` is a 128px x 128px image which will be used in the help bubble.  
-    * _NOTE: Image names must mirror the full name of the class, including the namespace._  
+  - Add two images to the resources folder:  
+    - `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Small.png` is a 32px x 32px image which will be the icon used in the library view.  
+    - `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Large.png` is a 128px x 128px image which will be used in the help bubble.  
+    - _NOTE: Image names must mirror the full name of the class, including the namespace._  
 
 3. Before adding the images to our resources file, we need to disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning.  
-  *  With your `.resx` file selected, go to the Properties panel and clear the "Custom Tool" field.  
-  * _NOTE: Failing to clear the "Custom Tool" field will result in Visual Studio converting periods to underscores in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores._     
+  -  With your `.resx` file selected, go to the Properties panel and clear the "Custom Tool" field.  
+  - _NOTE: Failing to clear the "Custom Tool" field will result in Visual Studio converting periods to underscores in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores._     
 
 4. In Visual Studio, double click your `.resx` file to enter the resources designer.  
 
@@ -23,7 +23,7 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".  
 
 8. Add the following in the "AfterBuild" section:
-```xml
+  ```xml
 <Target Name="AfterBuild">
     <!-- Get System.Drawing.dll -->
     <GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">
