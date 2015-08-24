@@ -12,7 +12,7 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 
 3. Before adding the images to our resources file, we need to disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning.
 *  With your `.resx` file selected, go to the Properties panel and clear the "Custom Tool" field.
-* _NOTE: Failing to clear the "Custom Tool" field will result in Visual Studio converting `.` to `_` in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores._   
+* _NOTE: Failing to clear the "Custom Tool" field will result in Visual Studio converting periods to underscores in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores._   
 
 4. In Visual Studio, double click your `.resx` file to enter the resources designer.  
 
