@@ -38,11 +38,11 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
     <AL TargetType="library" EmbedResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" OutputAssembly="$(OutDir)SampleLibraryZeroTouch.customization.dll" Version="%(AssemblyInfo.Version)" />
   </Target>
 ```  
-This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.  
+This code will compile the `.customization.dll` file that will be required for Dynamo to find your images.    
 
-_NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
+_NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._  
 
-9. Rebuild your solution. In output folder you should a customization dll which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
+9. Rebuild your solution. In output folder you should have a `.customization.dll` assembly which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
 
 10. Distribute the `.customization.dll` file in the same folder as your assembly. For a package, this would be in the packages\<Your Package Name>\bin folder.
 
