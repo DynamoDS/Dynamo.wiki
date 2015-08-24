@@ -1,47 +1,18 @@
-In this article we describe the approach of adding icons to a basic Zero Touch node library.
+In this article we describe how to add icons to a Zero Touch node library.
 
-Let's imagine you have dll, that contains following structure:
+This article is based on the `PeriodicUpdateExample` class in the [Dynamo Samples](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryZeroTouch/Examples/PeriodicUpdateExample.cs) repository.
 
-```c#
-namespace Namespace
-{
-  public class Foo
-  {
-    public Foo()
-    {
-    }
-
-    public Foo(string str)
-    {
-    }
-
-    public Foo(int i, string str)
-    {
-    }
-
-    private string bar;
-    public string Bar
-    {
-      set { bar = value; }
-      get { return bar; }
-    }
-
-    public void SomeMethod()
-    {
-      ...
-    }
-  }
-}
-```
-1) Add resource file
-
+1. Add resource file  
 ![image](https://cloud.githubusercontent.com/assets/8158404/6371664/8e13ce0e-bd06-11e4-8fec-3bf7dff62484.png)
+![image](https://cloud.githubusercontent.com/assets/8158404/6371680/ac392302-bd06-11e4-81d4-930fe2fab747.png)  
+I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly.  
 
-![image](https://cloud.githubusercontent.com/assets/8158404/6371680/ac392302-bd06-11e4-81d4-930fe2fab747.png)
+2. Add a `Resources` folder to your project directory. This folder will contain the images to be imported as resources into our project. 
+* Add two images to the resources folder:
+  * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Small.png` is a 32px x 32px image which will be the icon used in the library view.
+  * `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Large.png` is a 128px x 128px image which will be used in the help bubble.
+  * _NOTE: Image names must mirror the full name of the class, including the namespace._  
 
-For clarity I named my Resource File the following: ```DLLImages.resx```. If your *.dll name is BumblebeeUI.dll then name your file ```BumblebeeUIImages.resx```. It just makes the next step a lot clearer.
-
-2) Add Images to our project first, put them in a Resource folder (trying to keep our file neat) and then we can add them to Resource File. 
 * Before we add images to our project let's rename them properly. Image name should follow the following structure: ```Namespace.Class.Class.Small.png``` where "Namespace" is the actual name of the Namespace (see above). "Class" is the actual name of the public class and finally "Class" is the name of the class. Last step is to dedicate the image to be "Small" (image used in the drop down menu) or "Large" (image used for the slide out Tool Tip menu) and give it file extension *.png. For clarity imagine that we have this Namespace and Class structure in our file:
 
 ![](http://archi-lab.net/wp-content/uploads/2015/08/fileName.jpg)
