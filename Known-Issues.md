@@ -10,7 +10,7 @@
     * Windows 8.1 and a NVidia FX1800 graphics card and updated drivers 
     * Windows 7 with a Radeon Radeon™ HD 6770M graphics card and updated drivers
     * Parallels and Windows 10 the background preview may not display.
--	With Parallels when the mac goes into sleep mode Dynamo crashes with a DirectX exception with a DirectX exception
+-	With Parallels when the mac goes into sleep mode Dynamo crashes with a DirectX exception
     * WORKAROUND: none at this time
 -	Logoff/login to Windows can disable hardware acceleration with an NVIDIA graphics adapter
     * WORKAROUND: remain in the session
