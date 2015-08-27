@@ -1,3 +1,34 @@
+#### 0.8.2
+-	With larger Packages the Manager’s “Show Contents” functionality can cause the ui control at the right to disappear so that it is no longer possible to manage any of the installed packages.
+    * WORKAROUND: close the session and re-launch Dynamo
+-	Manage Packages' “Show Contents” scroll bar is unresponsive and jumpy
+    * WORKAROUND: none at this time
+-	Package Manager status bar truncates lengthier error messages
+    * WORKAROUND: none at this time
+-	Certain graphics cards do not work well with the new hardware capabilities in Dynamo 0.8.2. We are working to address this in the next release of Dynamo. For now the Workaround is to continue using Dynamo 0.8.0. The known configurations with this issue are:
+    * Windows 8.1 or 10 with a NVidia 9600M GT graphics card and updated drivers 
+    * Windows 8.1 and a NVidia FX1800 graphics card and updated drivers 
+    * Windows 7 with a Radeon Radeon™ HD 6770M graphics card and updated drivers
+    * Parallels and Windows 10 the background preview may not display.
+-	With Parallels when the mac goes into sleep mode Dynamo crashes with a DirectX exception with a DirectX exception
+    * WORKAROUND: none at this time
+-	Logoff/login to Windows can disable hardware acceleration with an NVIDIA graphics adapter
+    * WORKAROUND: remain in the session
+-	A few Packages, such as Presets, give an erroneous version message at download time
+    * WORKAROUND: click Ok
+-	Zooming all the way up can corrupt Pan, Orbit and Zoom functionality
+    * WORKAROUND: click the background preview’s MinMax control (top one at upper right)
+-	Incomplete background preview grid is displayed
+    * WORKAROUND: reduce the scale of the rendered graphics
+-	“Add to Group” option is enabled in context menu even though the node is not selected
+    * WORKAROUND: none at this time
+-	The ImportInstance.ByGeometry node can give a spurious “out of API context” warning message
+    * WORKAROUND: re-evaluate the graph with updated inputs
+-	Hooking up a degenerate vector to Plane.ByOrigin NormalXAxis or Arc.ByStartPointEndPointTangent gives a crash
+    * WORKAROUND: update the vector
+
+
+
 #### 0.8.1
 - Automatic update (run through the little green cloud) of Dynamo on Revit 2016 causes a crash, users should run a manual install or run the upgrade from Dynamo on Revit 2015, or the DynamoSandbox.exe
 - Automatic update (run through the little green cloud update mechanism in-app) will crash when installed on non-English Operating Systems.  Users with non-English OS should run a manual install.
