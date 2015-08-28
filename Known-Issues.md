@@ -16,7 +16,7 @@
     * WORKAROUND: remain in the session
 -	A few Packages, such as Presets, give an erroneous version message at download time
     * WORKAROUND: click Ok
--	Zooming all the way up can corrupt Pan, Orbit and Zoom functionality
+-	Zooming all the way up can corrupt Pan, Orbit, and Zoom functionality
     * WORKAROUND: click the background preview’s MinMax control (top one at upper right)
 -	Incomplete background preview grid is displayed
     * WORKAROUND: reduce the scale of the rendered graphics
@@ -26,6 +26,8 @@
     * WORKAROUND: re-evaluate the graph with updated inputs
 -	Hooking up a degenerate vector to Plane.ByOrigin NormalXAxis or Arc.ByStartPointEndPointTangent gives a crash
     * WORKAROUND: update the vector
+- After publishing a package locally, Publish dialog doesn't get closed automatically but it say Uploaded.
+    * WORKAROUND: Just closed the dialog, the package is already published.
 
 
 
