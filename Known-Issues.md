@@ -26,7 +26,7 @@
     * WORKAROUND: re-evaluate the graph with updated inputs
 -	Hooking up a degenerate vector to Plane.ByOrigin NormalXAxis or Arc.ByStartPointEndPointTangent gives a crash
     * WORKAROUND: update the vector
-- After publishing a package locally, Publish dialog doesn't get closed automatically but it say Uploaded.
+- After publishing a package locally, Publish dialog doesn't get closed automatically but it shows Uploaded.
     * WORKAROUND: Just closed the dialog, the package is already published.
 
 
