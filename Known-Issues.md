@@ -29,8 +29,9 @@
 - After publishing a package locally, Publish dialog doesn't get closed automatically but it shows Uploaded.
     * WORKAROUND: Just closed the dialog, the package is already published.
 - Updating CBN with new lines of data can affect a connected node adversely
-    * WORKAROUND: Remove the extra lines
-
+    * WORKAROUND: Remove the extra lines.
+- Top Search item does not show the Icon for Custom Nodes (puzzle piece) but should
+    * WORKAROUND: None.
 
 #### 0.8.1
 - Automatic update (run through the little green cloud) of Dynamo on Revit 2016 causes a crash, users should run a manual install or run the upgrade from Dynamo on Revit 2015, or the DynamoSandbox.exe
