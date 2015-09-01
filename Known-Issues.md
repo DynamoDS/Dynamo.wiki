@@ -28,9 +28,9 @@
     * WORKAROUND: update the vector
 - After publishing a package locally, Publish dialog doesn't get closed automatically but it shows Uploaded.
     * WORKAROUND: Just closed the dialog, the package is already published.
-- Updating CBN with new lines of data can affect a connected node adversely
+- With Run Automatic updating a CBN with additional lines of data can affect a downstream connected node adversely
     * WORKAROUND: Remove the extra lines.
-- Top Search item does not show the Icon for Custom Nodes (puzzle piece) but should
+- Searching for an item in the library gives a top search hit whose icon is not the Custom Nodes icon (the puzzle piece) when it should be
     * WORKAROUND: None.
 
 #### 0.8.1
