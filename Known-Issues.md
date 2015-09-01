@@ -28,7 +28,8 @@
     * WORKAROUND: update the vector
 - After publishing a package locally, Publish dialog doesn't get closed automatically but it shows Uploaded.
     * WORKAROUND: Just closed the dialog, the package is already published.
-
+- Updating CBN with new lines of data can affect a connected node adversely
+    * WORKAROUND: Remove the extra lines
 
 
 #### 0.8.1
