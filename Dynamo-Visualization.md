@@ -10,4 +10,4 @@ The background 3D preview in Dynamo is created using the HelixToolkit. Specifica
 Dynamo supports Remote Desktop using the [Windows Advanced Rasterization Driver (WARP)](https://msdn.microsoft.com/en-us/library/windows/desktop/gg615082(v=vs.85).aspx) driver. This driver, as implemented in the HelixTookit provides <strong>software rendering</strong> of the same feature level as the device on the machine into which you are remoting.
 
 ###Parallels###
-Dynamo support Windows running on Parallels on the Mac. As of this writing, Parallels supports DirectX 10. Some features, like line antialiasing are also unavailable on Dynamo on Parallels as of this writing.
+Dynamo supports Windows running on Parallels on the Mac. As of this writing, Parallels supports DirectX 10. Some features, like line anti-aliasing are also unavailable on Dynamo on Parallels as of this writing.
