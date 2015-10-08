@@ -22,6 +22,11 @@ if(something)
 ####Const
 - [Magic numbers](http://en.wikipedia.org/wiki/Magic_number_%28programming%29) should be avoided. Mark values as `const` and name them according to the [MSDN Capitalization Conventions](https://msdn.microsoft.com/en-us/library/vstudio/ms229043(v=vs.90).aspx)
 
+##Mutation
+
+####Class Properties
+
+Class property getters and setters should minimize side effects. Although possible, it's particularly dangerous to mutate other properties in a property setter.
 
 ##Documentation
 
@@ -113,4 +118,3 @@ Unit tests should be placed in a separate assembly from the one you are testing 
 ####Design considerations for unit-testing
 
 If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
-
