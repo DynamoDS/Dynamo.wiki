@@ -15,7 +15,8 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 
 - [ ] Changes the way 3rd party nodes work (Add ikeough to the reviewer list)
 - [ ] Includes migrations (Add ikeough to the reviewer list)
-- [ ] Changes a public interface (Add lukechurch to the reviewer list)
+- [ ] Adds or changes a public interface (Add lukechurch to the reviewer list)
+- [ ] API change is added to the API Changes document.
 - [ ] Affects which components of the system depends on which other components (Add pboyer to the reviewer list)
 - [ ] Introduces new components (Add lukechurch to the reviewer list)
 - [ ] Has a performance impact (Add keyu to the reviewer list)
