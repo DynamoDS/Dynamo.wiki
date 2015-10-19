@@ -38,3 +38,7 @@
 
 * [Dynamo FAQ](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ)
 * [Python FAQ](https://github.com/DynamoDS/Dynamo/wiki/Python-FAQ)
+
+## API
+
+* [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes)
