@@ -1,7 +1,7 @@
 This document details changes to the Dynamo API.
 
 - [Dynamo Core](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#dynamo-core)
-- [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libaries)
+- [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libraries)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
 
 ##Dynamo Core   
