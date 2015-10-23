@@ -22,6 +22,7 @@ a screen shot or a video, or an explanation as to why they are not relevant.
 - [ ] Has a performance impact (Add keyu to the reviewer list)
 - [ ] Changes the installer (Add sharadkjaiswal to the reviewer list)
 - [ ] User facing strings, if any, are extracted into `*.resx` files
+- [ ] All tests pass using the self-service CI.
 
 #### References (FILL ME IN)
 
