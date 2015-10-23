@@ -16,6 +16,7 @@ Check these if you believe they are true
 - [ ] Is documented according to the [standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
 - [ ] The level of testing this PR includes is appropriate
 - [ ] User facing strings, if any, are extracted into `*.resx` files
+- [ ] All tests pass using the self-service CI.
 
 ### Reviewers
 
