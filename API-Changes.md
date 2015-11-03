@@ -28,6 +28,77 @@ This document details changes to the Dynamo API.
   - `Dynamo.Services.Heartbeat` is now `Dynamo.Logging.Hearbeat`
   - `Dynamo.Services.InstrumentationLogger` is now `Dynamo.Logging.InstrumentationLogger`
   - `Dynamo.Services.StabilityTracking` is now `Dynamo.Logging.StabilityTracking`
+- `Dynamo.Graph`
+  - `Dynamo.Core.NodeGraph` is now `Dynamo.Graph.NodeGraph`
+  - `Dynamo.Models.ModelBase` is now `Dynamo.Graph.ModelBase`
+  - `Dynamo.Graph.Annotations`
+    - `Dynamo.Models.AnnotationModel` is now `Dynamo.Graph.Annotations.AnnotationModel`
+  - `Dynamo.Graph.Connectors`
+    - `Dynamo.Models.ConnectorModel` is now `Dynamo.Graph.Connectors.ConnectorModel`
+  - `Dynamo.Graph.Nodes`
+    - `Dynamo.Graph.Nodes.CustomNodes`
+      - `Dynamo.Nodes.CustomNodes.CustomNodeController` is now `Dynamo.Graph.Nodes.CustomNodes.CustomNodeController`
+      - `Dynamo.Nodes.CustomNodes.Function` is now `Dynamo.Graph.Nodes.CustomNodes.Function`
+      - `Dynamo.Interfaces.ICustomNodeManager` is now `Dynamo.Graph.Nodes.CustomNodes.ICustomNodeManager`
+      - `Dynamo.Interfaces.ICustomNodeSource` is now `Dynamo.Graph.Nodes.CustomNodes.ICustomNodeSource`
+    - `Dynamo.Graph.Nodes.NodeLoaders`
+      - `Dynamo.Models.NodeLoaders.CodeBlockNodeLoader` is now `Dynamo.Graph.Nodes.NodeLoaders.CodeBlockNodeLoader`
+      - `Dynamo.Models.NodeLoaders.CustomNodeLoader` is now `Dynamo.Graph.Nodes.NodeLoaders.CustomNodeLoader`
+      - `Dynamo.Models.NodeLoaders.InputNodeLoader` is now `Dynamo.Graph.Nodes.NodeLoaders.InputNodeLoader`
+      - `Dynamo.Models.NodeLoaders.CustomNodeLoader` is now `Dynamo.Graph.Nodes.NodeLoaders.CustomNodeLoader`
+      - `Dynamo.Models.NodeFactory` is now `Dynamo.Graph.Nodes.NodeLoaders.NodeFactory`
+      - `Dynamo.Models.NodeLoaders.ZeroTouchNodeLoader` is now `Dynamo.Graph.Nodes.NodeLoaders.ZeroTouchNodeLoader`
+    - `Dynamo.Graph.Nodes.ZeroTouch`
+      - `Dynamo.Nodes.ZeroTouch.DSFunction` is now `Dynamo.Graph.Nodes.ZeroTouch.DSFunction`
+      - `Dynamo.Nodes.ZeroTouch.DSFunctionBase` is now `Dynamo.Graph.Nodes.ZeroTouch.DSFunctionBase`
+      - `Dynamo.Nodes.ZeroTouch.DSVarArgFunction` is now `Dynamo.Graph.Nodes.ZeroTouch.DSVarArgFunction`
+      - `Dynamo.Nodes.ZeroTouch.UnresolvedFunctionException` is now `Dynamo.Graph.Nodes.ZeroTouch.UnresolvedFunctionException`
+    - `Dynamo.Nodes.NodeNameAttribute` is now `Dynamo.Graph.Nodes.NodeNameAttribute`
+    - `Dynamo.Nodes.NodeCategoryAttribute` is now `Dynamo.Graph.Nodes.NodeCategoryAttribute`
+    - `Dynamo.Nodes.NodeSearchTagsAttribute` is now `Dynamo.Graph.Nodes.NodeSearchTagsAttribute`
+    - `Dynamo.Nodes.NotSearchableInHomeWorkspace` is now `Dynamo.Graph.Nodes.NotSearchableInHomeWorkspace`
+    - `Dynamo.Nodes.NotSearchableInCustomNodeWorkspace` is now `Dynamo.Graph.Nodes.NotSearchableInCustomNodeWorkspace`
+    - `Dynamo.Nodes.IsInteractiveAttribute` is now `Dynamo.Graph.Nodes.IsInteractiveAttribute`
+    - `Dynamo.Nodes.NodeDescriptionAttribute` is now `Dynamo.Graph.Nodes.NodeDescriptionAttribute`
+    - `Dynamo.Nodes.NodeSearchableAttribute` is now `Dynamo.Graph.Nodes.NodeSearchableAttribute`
+    - `Dynamo.Nodes.NodeTypeIdAttribute` is now `Dynamo.Graph.Nodes.NodeTypeIdAttribute`
+    - `Dynamo.Nodes.DoNotLoadOnPlatformsAttribute` is now `Dynamo.Graph.Nodes.DoNotLoadOnPlatformsAttribute`
+    - `Dynamo.Nodes.NodeDeprecatedAttribute` is now `Dynamo.Graph.Nodes.NodeDeprecatedAttribute`
+    - `Dynamo.Nodes.AlsoKnownAsAttribute` is now `Dynamo.Graph.Nodes.AlsoKnownAsAttribute`
+    - `Dynamo.Nodes.IsMetaNodeAttribute` is now `Dynamo.Graph.Nodes.IsMetaNodeAttribute`
+    - `Dynamo.Nodes.IsDesignScriptCompatibleAttribute` is now `Dynamo.Graph.Nodes.IsDesignScriptCompatibleAttribute`
+    - `Dynamo.Nodes.NodeObsoleteAttribute` is now `Dynamo.Graph.Nodes.NodeObsoleteAttribute`
+    - `Dynamo.Nodes.InPortNamesAttribute` is now `Dynamo.Graph.Nodes.InPortNamesAttribute`
+    - `Dynamo.Nodes.InPortDescriptionsAttribute` is now `Dynamo.Graph.Nodes.InPortDescriptionsAttribute`
+    - `Dynamo.Nodes.InPortTypesAttribute` is now `Dynamo.Graph.Nodes.InPortTypesAttribute`
+    - `Dynamo.Nodes.OutPortNamesAttribute` is now `Dynamo.Graph.Nodes.OutPortNamesAttribute`
+    - `Dynamo.Nodes.OutPortDescriptionsAttribute` is now `Dynamo.Graph.Nodes.OutPortDescriptionsAttribute`
+    - `Dynamo.Nodes.OutPortTypesAttribute` is now `Dynamo.Graph.Nodes.OutPortTypesAttribute`
+    - `Dynamo.Nodes.CodeBlockNodeModel` is now `Dynamo.Graph.Nodes.CodeBlockNodeModel`
+    - `Dynamo.Nodes.CodeBlockUtils` is now `Dynamo.Graph.Nodes.CodeBlockUtils`
+    - `Dynamo.Nodes.DummyNode` is now `Dynamo.Graph.Nodes.DummyNode`
+    - `Dynamo.Nodes.FunctionCallBase` is now `Dynamo.Graph.Nodes.FunctionCallBase`
+    - `Dynamo.Nodes.FunctionCallNodeController` is now `Dynamo.Graph.Nodes.FunctionCallNodeController`
+    - `Dynamo.Nodes.BuiltinNodeCategories` is now `Dynamo.Graph.Nodes.BuiltinNodeCategories`
+    - `Dynamo.Models.NodeModel` is now `Dynamo.Graph.Nodes.NodeModel`
+    - `Dynamo.Nodes.NodeModelExtension` is now `Dynamo.Graph.Nodes.NodeModelExtension`
+    - `Dynamo.Models.PortModel` is now `Dynamo.Graph.Nodes.PortModel`
+    - `Dynamo.Models.ScopedNodeModel` is now `Dynamo.Graph.Nodes.ScopedNodeModel`
+    - `Dynamo.Models.TypeLoadData` is now `Dynamo.Graph.Nodes.TypeLoadData`
+    - `Dynamo.Nodes.VariableInputNode` is now `Dynamo.Graph.Nodes.VariableInputNode`
+    - `Dynamo.Nodes.VariableInputNodeController` is now `Dynamo.Graph.Nodes.VariableInputNodeController`
+    - `Dynamo.Graph.Notes`
+      - `Dynamo.Models.NoteModel` is now `Dynamo.Graph.Notes.NoteModel`
+    - `Dynamo.Graph.Presets`
+      - `Dynamo.Models.PresetModel` is now `Dynamo.Graph.Presets.PresetModel`
+    - `Dynamo.Graph.Workspaces`
+      - `Dynamo.Model.CustomNodeWorkspaceModel` is now `Dynamo.Graph.Workspaces.CustomNodeWorkspaceModel`
+      - `Dynamo.Model.HomeWorkspaceModel` is now `Dynamo.Graph.Workspaces.HomeWorkspaceModel`
+      - `Dynamo.Interfaces.ICustomNodeWorkspaceModel` is now `Dynamo.Graph.Workspaces.ICustomNodeWorkspaceModel`
+      - `Dynamo.Model.IWorkspaceModel` is now `Dynamo.Graph.Workspaces.IWorkspaceModel`
+      - `Dynamo.Model.WorkspaceInfo` is now `Dynamo.Graph.Workspaces.WorkspaceInfo`
+      - `Dynamo.Model.WorkspaceModel` is now `Dynamo.Graph.Workspaces.WorkspaceModel`
+
 
 ## Libraries ##  
 ### 0.9.0 ###
