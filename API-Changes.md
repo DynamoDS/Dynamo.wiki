@@ -102,6 +102,7 @@ This document details changes to the Dynamo API.
       - `Dynamo.Model.IWorkspaceModel` is now `Dynamo.Graph.Workspaces.IWorkspaceModel`
       - `Dynamo.Model.WorkspaceInfo` is now `Dynamo.Graph.Workspaces.WorkspaceInfo`
       - `Dynamo.Model.WorkspaceModel` is now `Dynamo.Graph.Workspaces.WorkspaceModel`
+- `Dynamo.Services` has been removed.
 
 ##Libraries  
 
