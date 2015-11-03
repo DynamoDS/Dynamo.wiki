@@ -107,3 +107,6 @@ This document details changes to the Dynamo API.
 - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
 - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
 - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
+
+### 0.9.1 ###
+- All classes in the DSCoreNodesUI assembly are now in the `DSCoreNodesUI` namespace.
