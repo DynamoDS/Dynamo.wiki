@@ -1,3 +1,10 @@
+#### 0.9.0
+-	Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
+    * WORKAROUND: See [FAQ Section on](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
+-	Passing infinite numbers (for example, 1/0) to some nodes will crash Dynamo.  
+    * WORKAROUND: Don't pass infinite numbers.
+
+
 #### 0.8.2
 -	With larger Packages the Manager’s “Show Contents” functionality can cause the ui control at the right to disappear so that it is no longer possible to manage any of the installed packages.
     * WORKAROUND: close the session and re-launch Dynamo
