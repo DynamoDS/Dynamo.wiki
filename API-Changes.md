@@ -104,6 +104,12 @@ This document details changes to the Dynamo API.
       - `Dynamo.Model.WorkspaceModel` is now `Dynamo.Graph.Workspaces.WorkspaceModel`
 - `Dynamo.Services` has been removed.
 
+- `Dynamo.Search` 
+    - `Dynamo.Interfaces.ISource` is now `Dynamo.Search.ISource`
+    - `Dynamo.Search.SearchElementGroup` is now `Dynamo.Search.SearchElements.SearchElementsGroup`
+    - `Dynamo.Search.Interfaces.ISearchEntry` is now `Dynamo.Search.ISearchEntry`
+    - `Dynamo.Search.Interfaces.ISearchCategory` is now `Dynamo.Search.ISearchCategory`
+
 ##Libraries  
 
 ###DSCoreNodesUI
@@ -117,4 +123,3 @@ This document details changes to the Dynamo API.
   - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
   - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
   - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
-
