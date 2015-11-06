@@ -1,6 +1,6 @@
 #### 0.9.0
 -	Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
-    * WORKAROUND: See [FAQ Section on](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
+    * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
 -	Passing infinite numbers (for example, 1/0) to some nodes will crash Dynamo.  
     * WORKAROUND: Don't pass infinite numbers.
 
