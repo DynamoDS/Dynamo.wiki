@@ -110,6 +110,21 @@ This document details changes to the Dynamo API.
     - `Dynamo.Search.Interfaces.ISearchEntry` is now `Dynamo.Search.ISearchEntry`
     - `Dynamo.Search.Interfaces.ISearchCategory` is now `Dynamo.Search.ISearchCategory`
 
+- `Dynamo.Updates`
+    - `Dynamo.UpdateManager` is now `Dynamo.Updates`
+    - `Dynamo.UpdateManager.UpdateDownloadedEventArgs` is now `Dynamo.Updates.UpdateDownloadedEventArgs`
+    - `Dynamo.UpdateManager.IUpdateManager` is now `Dynamo.Updates.IUpdateManager `
+    - `Dynamo.UpdateManager.IDynamoLookup` is now `Dynamo.Updates.IDynamoLookup `
+    - `Dynamo.UpdateManager.IUpdateManagerConfiguration` is now `Dynamo.Updates.IUpdateManagerConfiguration `
+    - `Dynamo.UpdateManager.IAppVersionInfo` is now `Dynamo.Updates.IAppVersionInfo `
+    - `Dynamo.UpdateManager.IAsynchronousRequest ` is now `Dynamo.Updates.IAsynchronousRequest `
+    - `Dynamo.UpdateManager.AppVersionInfo ` is now `Dynamo.Updates.AppVersionInfo`
+    - `Dynamo.UpdateManager.UpdateRequest ` is now `Dynamo.Updates.UpdateRequest `
+    - `Dynamo.UpdateManager.UpdateManagerConfiguration` is now `Dynamo.Updates.UpdateManagerConfiguration `
+    - `Dynamo.UpdateManager.UpdateManager` is now `Dynamo.Updates.UpdateManager `
+    - `Dynamo.UpdateManager.DynamoLookUp ` is now `Dynamo.Updates. DynamoLookUp `
+    - `Dynamo.UpdateManager.BinaryVersion` is now `Dynamo.Updates.BinaryVersion`
+
 ##Libraries  
 
 ###DSCoreNodesUI
