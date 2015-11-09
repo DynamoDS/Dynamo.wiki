@@ -28,6 +28,9 @@ if(something)
 
 Class property getters and setters should minimize side effects. Although possible, it's particularly dangerous to mutate other properties in a property setter.
 
+##Namespaces
+Namespaces should adhere to the [Namespace Naming Guidelines](https://msdn.microsoft.com/en-us/library/893ke618(v=vs.71).aspx) provided by Microsoft. Project sub-folder organization in Visual Studio should reflect the namespace structure.
+
 ##Documentation
 
 ####Inline Comments
