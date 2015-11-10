@@ -6,3 +6,12 @@
 
 **Q:** Can I use Dynamo on a virtual machine like those provided by Amazon EC2?  
 **A:** Yes. The best way is to use a G2 (GPU) instance. You can see more about instance types [here](http://aws.amazon.com/ec2/instance-types/). Dynamo also supports [WARP](https://msdn.microsoft.com/en-us/library/windows/desktop/gg615082(v=vs.85).aspx), so it may also be possible to use a non-GPU instance type which has been configured to support WARP, but this has not been tested at the time of this writing.
+
+**Q:** I'm a BIM manager, can I turn off update notifications in Dynamo?  
+**A:** Yes. If you can create an xml file named UpdateManagerConfig.xml with following content, in your Dynamo installation directory, then update manager is disabled. Once this file is deleted, update manager is available again.
+`
+    <?xml version="1.0"?>
+    <UpdateManagerConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <InstallerNameBase>DONOTINSTALL</InstallerNameBase>
+    </UpdateManagerConfiguration>
+`
