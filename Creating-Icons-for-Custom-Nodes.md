@@ -8,6 +8,10 @@ Open node with Notepad. Find its ID. It will look something like
 
 3) Create in your solution resx file, named `PackageImages.resx`. Right click in Solution Explorer, choose ```Add``` > ```New Item...```. Scroll down to ```Resources File```. 
 
+_Note: Before adding the images to our resources file, we need to disable the "strong typing" in our Resource file,    because it will change our resource images names if we leave it on, causing our efforts to fail without warning._
+
+_With your .resx file selected, go to the Properties panel and clear the "Custom Tool" field. Failing to clear the "Custom Tool" field will result in Visual Studio converting periods to underscores in your resource names. Please verify before Building that your resource names have periods separating class names rather than underscores._
+
 ![](http://archi-lab.net/wp-content/uploads/2015/08/Capture.png)
 
 3) Add to recently created file your image. Change your image resource name to ```Custom-node-ID.Small``` while changing your image file name (Solution Explorer) to ```Custom-node-ID.Small.png``` 
