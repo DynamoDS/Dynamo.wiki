@@ -3,6 +3,8 @@
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
 -	Passing infinite numbers (for example, 1/0) to some nodes will crash Dynamo.  
     * WORKAROUND: Don't pass infinite numbers.
+-	Get Family Parameter node is broken.  
+    * WORKAROUND: Use Element.Parameters and use the actual string for the parameter or enter the string value (text) that corresponds to the needed family parameter in a string or code block node.
 
 
 #### 0.8.2
