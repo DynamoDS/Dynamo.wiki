@@ -127,9 +127,9 @@ This document details changes to the Dynamo API.
 
 ##Libraries  
 
-###DSCoreNodesUI
+###CoreNodeModels
 ####0.9.1
-- All classes in the DSCoreNodesUI assembly are now in the `DSCoreNodesUI` namespace.
+- DSCoreNodesUI assembly is renamed to CoreNodeModels. All classes in the assembly are now in the `CoreNodeModels` namespace.
 
 ###Python  
 ####0.9.0  
