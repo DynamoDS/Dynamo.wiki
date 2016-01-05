@@ -129,7 +129,71 @@ This document details changes to the Dynamo API.
 
 ###CoreNodeModels
 ####0.9.1
-- DSCoreNodesUI assembly is renamed to CoreNodeModels. All classes in the assembly are now in the `CoreNodeModels` namespace.
+- DSCoreNodesUI assembly is renamed to CoreNodeModels. All classes in the assembly are now in the `CoreNodeModels` namespace
+  - The `DSCoreNodesUI` namespace has been renamed to `CoreNodeModels`:
+    - `DSCoreNodesUI.ColorRange` is now `CoreNodeModels.ColorRange`
+    - `DSCoreNodesUI.CreateList` is now `CoreNodeModels.CreateList`
+    - `DSCoreNodesUI.DynamoDropDownItem` is now `CoreNodeModels.DynamoDropDownItem`
+    - `DSCoreNodesUI.DSDropDownBase` is now `CoreNodeModels.DSDropDownBase`
+    - `DSCoreNodesUI.DynamoConvert` is now `CoreNodeModels.DynamoConvert`
+    - `DSCoreNodesUI.EnumAsInt<T>` is now `CoreNodeModels.EnumAsInt<T>`
+    - `DSCoreNodesUI.EnumAsString<T>` is now `CoreNodeModels.EnumAsString<T>`
+    - `DSCoreNodesUI.EnumBase<T>` is now `CoreNodeModels.EnumBase<T>`
+    - `DSCoreNodesUI.AllChildrenOfType<T>` is now `CoreNodeModels.AllChildrenOfType<T>`
+    - `DSCoreNodesUI.Formula` is now `CoreNodeModels.Formula`
+    - `DSCoreNodesUI.SelectionType` is now `CoreNodeModels.SelectionType`
+    - `DSCoreNodesUI.SelectionObjectType` is now `CoreNodeModels.SelectionObjectType`
+    - `DSCoreNodesUI.IModelSelectionHelper<out T>` is now `CoreNodeModels.IModelSelectionHelper<out T>`
+    - `DSCoreNodesUI.Range` is now `CoreNodeModels.Range`
+    - `DSCoreNodesUI.Sequence` is now `CoreNodeModels.Sequence`
+    - `DSCoreNodesUI.ElementsSelectionDelegate` is now `CoreNodeModels.ElementsSelectionDelegate`
+    - `DSCoreNodesUI.SelectionBase<TSelection, TResult>` is now `CoreNodeModels.SelectionBase<TSelection, TResult>`
+    - `DSCoreNodesUI.ToStringNodeBase` is now `CoreNodeModels.ToStringNodeBase`
+    - `DSCoreNodesUI.FromObject` is now `CoreNodeModels.FromObject`
+    - `DSCoreNodesUI.FromArray` is now `CoreNodeModels.FromArray`
+    - `DSCoreNodesUI.Watch` is now `CoreNodeModels.Watch`
+    - `DSCoreNodesUI.WatchImageCore` is now `CoreNodeModels.WatchImageCore`
+    - `DSCoreNodesUI.WebRequest` is now `CoreNodeModels.WebRequest`
+  - The `DSCoreNodesUI.HigherOrder` namespace has been renamed to `CoreNodeModels.HigherOrder`:
+    - `DSCoreNodesUI.HigherOrder.ApplyFunction` is now `CoreNodeModels.HigherOrder.ApplyFunction`
+    - `DSCoreNodesUI.HigherOrder.ComposeFunctions` is now `CoreNodeModels.HigherOrder.ComposeFunctions`
+    - `DSCoreNodesUI.HigherOrder.Map` is now `CoreNodeModels.HigherOrder.Map`
+    - `DSCoreNodesUI.HigherOrder.CombinatorNode` is now `CoreNodeModels.HigherOrder.CombinatorNode`
+    - `DSCoreNodesUI.HigherOrder.Combine` is now `CoreNodeModels.HigherOrder.Combine`
+    - `DSCoreNodesUI.HigherOrder.ForEach` is now `CoreNodeModels.HigherOrder.ForEach`
+    - `DSCoreNodesUI.HigherOrder.LaceShortest` is now `CoreNodeModels.HigherOrder.LaceShortest`
+    - `DSCoreNodesUI.HigherOrder.LaceLongest` is now `CoreNodeModels.HigherOrder.LaceLongest`
+    - `DSCoreNodesUI.HigherOrder.CartesianProduct` is now `CoreNodeModels.HigherOrder.CartesianProduct`
+    - `DSCoreNodesUI.HigherOrder.Reduce` is now `CoreNodeModels.HigherOrder.Reduce`
+    - `DSCoreNodesUI.HigherOrder.ScanList` is now `CoreNodeModels.HigherOrder.ScanList`
+    - `DSCoreNodesUI.HigherOrder.Filter` is now `CoreNodeModels.HigherOrder.Filter`
+    - `DSCoreNodesUI.HigherOrder.Replace` is now `CoreNodeModels.HigherOrder.Replace`
+  - The `DSCoreNodesUI.Input` namespace has been renamed to `CoreNodeModels.Input`:
+    - `DSCoreNodesUI.Input.StringInput` is now `CoreNodeModels.Input.StringInput`
+    - `DSCoreNodesUI.Input.ConversionDelegate` is now `CoreNodeModels.Input.ConversionDelegate`
+    - `DSCoreNodesUI.Input.DoubleInput` is now `CoreNodeModels.Input.DoubleInput`
+    - `DSCoreNodesUI.Input.BasicInteractive<T>` is now `CoreNodeModels.Input.BasicInteractive<T>`
+    - `DSCoreNodesUI.Input.Bool` is now `CoreNodeModels.Input.Bool`
+    - `DSCoreNodesUI.Input.BoolSelector` is now `CoreNodeModels.Input.BoolSelector`
+    - `DSCoreNodesUI.Input.DateTime` is now `CoreNodeModels.Input.DateTime`
+    - `DSCoreNodesUI.Input.Double` is now `CoreNodeModels.Input.Double`
+    - `DSCoreNodesUI.Input.DoubleSlider` is now `CoreNodeModels.Input.DoubleSlider`
+    - `DSCoreNodesUI.Input.FileSystemBrowser` is now `CoreNodeModels.Input.FileSystemBrowser`
+    - `DSCoreNodesUI.Input.Filename` is now `CoreNodeModels.Input.Filename`
+    - `DSCoreNodesUI.Input.Directory` is now `CoreNodeModels.Input.Directory`
+    - `DSCoreNodesUI.Input.FileSystemObject<T>` is now `CoreNodeModels.Input.FileSystemObject<T>`
+    - `DSCoreNodesUI.Input.FileObject` is now `CoreNodeModels.Input.FileObject`
+    - `DSCoreNodesUI.Input.DirectoryObject` is now `CoreNodeModels.Input.DirectoryObject`
+    - `DSCoreNodesUI.Input.Integer` is now `CoreNodeModels.Input.Integer`
+    - `DSCoreNodesUI.Input.IntegerSlider` is now `CoreNodeModels.Input.IntegerSlider`
+    - `DSCoreNodesUI.Input.SliderBase<T>` is now `CoreNodeModels.Input.SliderBase<T>`
+    - `DSCoreNodesUI.Input.String` is now `CoreNodeModels.Input.String`
+  - The `DSCoreNodesUI.Logic` namespace has been renamed to `CoreNodeModels.Logic`:
+    - `DSCoreNodesUI.Logic.BinaryLogic` is now `CoreNodeModels.Logic.BinaryLogic`
+    - `DSCoreNodesUI.Logic.And` is now `CoreNodeModels.Logic.And`
+    - `DSCoreNodesUI.Logic.Or` is now `CoreNodeModels.Logic.Or`
+    - `DSCoreNodesUI.Logic.If` is now `CoreNodeModels.Logic.If`
+    - `DSCoreNodesUI.Logic.ScopedIf` is now `CoreNodeModels.Logic.ScopedIf`
 
 ###Python  
 ####0.9.0  
