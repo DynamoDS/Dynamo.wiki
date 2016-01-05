@@ -129,7 +129,7 @@ This document details changes to the Dynamo API.
 
 ###CoreNodeModels
 ####0.9.1
-- DSCoreNodesUI assembly is renamed to CoreNodeModels. All classes in the assembly are now in the `CoreNodeModels` namespace
+- DSCoreNodesUI assembly is renamed to CoreNodeModels. All namespaces are renamed correspondingly
   - The `DSCoreNodesUI` namespace has been renamed to `CoreNodeModels`:
     - `DSCoreNodesUI.ColorRange` is now `CoreNodeModels.ColorRange`
     - `DSCoreNodesUI.CreateList` is now `CoreNodeModels.CreateList`
