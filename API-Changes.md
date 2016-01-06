@@ -125,7 +125,7 @@ This document details changes to the Dynamo API.
     - `Dynamo.UpdateManager.DynamoLookUp ` is now `Dynamo.Updates. DynamoLookUp `
     - `Dynamo.UpdateManager.BinaryVersion` is now `Dynamo.Updates.BinaryVersion`
 
-##Libraries  
+##Libraries
 
 ###CoreNodeModels
 ####0.9.1
@@ -194,6 +194,40 @@ This document details changes to the Dynamo API.
     - `DSCoreNodesUI.Logic.Or` is now `CoreNodeModels.Logic.Or`
     - `DSCoreNodesUI.Logic.If` is now `CoreNodeModels.Logic.If`
     - `DSCoreNodesUI.Logic.ScopedIf` is now `CoreNodeModels.Logic.ScopedIf`
+
+###CoreNodeModelsWpf
+- All classes in CoreNodeModelsWpf in  Dynamo.Wpf moved to CoreNodeModelsWpf  namespace
+  - The `Dynamo.Wpf` namespace has been removed to `CoreNodeModelsWpf`
+    - `Dynamo.Wpf.DoubleSliderSettingsControl` is now `CoreNodeModelsWpf.DoubleSliderSettingsControl`
+    - `Dynamo.Wpf.ElementSelectionControl` is now `CoreNodeModelsWpf.ElementSelectionControl`
+    - `Dynamo.Wpf.IntegerSliderSettingsControl` is now `CoreNodeModelsWpf.IntegerSliderSettingsControl`
+    - `Dynamo.Wpf.ConverterViewModel` is now `CoreNodeModelsWpf.ConverterViewModel`
+    - `Dynamo.Wpf.SliderViewModel<T>` is now `CoreNodeModelsWpf.SliderViewModel<T>`
+  - The `Dynamo.Wpf.Controls` namespace has been removed to `CoreNodeModelsWpf.Controls`
+    - `Dynamo.Wpf.Controls.DateTimeInputControl` is now `CoreNodeModelsWpf.Controls.DateTimeInputControl`
+    - `Dynamo.Wpf.Controls.DynamoConverterControl` is now `CoreNodeModelsWpf.Controls.DynamoConverterControl`
+    - `Dynamo.Wpf.Controls.DynamoSlider` is now `CoreNodeModelsWpf.Controls.DynamoSlider`
+  - The `Dynamo.Wpf.Converters` namespace has been removed to `CoreNodeModelsWpf.Converters`
+    - `Dynamo.Wpf.Converters.SelectionButtonContentConverter` is now `CoreNodeModelsWpf.SelectionButtonContentConverter`
+    - `Dynamo.Wpf.Converters.StringToDateTimeConverter` is now `CoreNodeModelsWpf.Converters.StringToDateTimeConverter`
+  - The `Dynamo.Wpf.Nodes` namespace has been removed to `CoreNodeModelsWpf.Nodes`
+    - `Dynamo.Wpf.Nodes.BoolSelectorNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.BoolSelectorNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.ColorRangeNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.ColorRangeNodeViewCustomization`    
+    - `Dynamo.Wpf.Nodes.CreateListNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.CreateListNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.DirectoryNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.DirectoryNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.DoubleInputNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.DoubleInputNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.DropDownNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.DropDownNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.DummyNodeNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.DummyNodeNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.FormulaNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.FormulaNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.SelectionBaseNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.SelectionBaseNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.StringInputNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.StringInputNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.WatchNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.WatchNodeViewCustomization`
+    - `Dynamo.Wpf.Nodes.WatchImageNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.WatchImageNodeViewCustomization`
+  The `Dynamo.Wpf.NodeViewCustomizations` namespace has been removed to `CoreNodeModelsWpf.NodeViewCustomizations`
+    - `Dynamo.Wpf.NodeViewCustomizations.ConverterNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.ConverterNodeViewCustomization`
+    - `Dynamo.Wpf.NodeViewCustomizations.DateTimeNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DateTimeNodeViewCustomization`
+    - `Dynamo.Wpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization`
+    - `Dynamo.Wpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization`
 
 ###Python  
 ####0.9.0  
