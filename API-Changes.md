@@ -223,7 +223,7 @@ This document details changes to the Dynamo API.
     - `Dynamo.Wpf.Nodes.StringInputNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.StringInputNodeViewCustomization`
     - `Dynamo.Wpf.Nodes.WatchNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.WatchNodeViewCustomization`
     - `Dynamo.Wpf.Nodes.WatchImageNodeViewCustomization` is now `CoreNodeModelsWpf.Nodes.WatchImageNodeViewCustomization`
-  The `Dynamo.Wpf.NodeViewCustomizations` namespace has been removed to `CoreNodeModelsWpf.NodeViewCustomizations`
+  - The `Dynamo.Wpf.NodeViewCustomizations` namespace has been removed to `CoreNodeModelsWpf.NodeViewCustomizations`
     - `Dynamo.Wpf.NodeViewCustomizations.ConverterNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.ConverterNodeViewCustomization`
     - `Dynamo.Wpf.NodeViewCustomizations.DateTimeNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DateTimeNodeViewCustomization`
     - `Dynamo.Wpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization`
