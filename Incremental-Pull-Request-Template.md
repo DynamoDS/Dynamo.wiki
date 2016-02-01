@@ -17,6 +17,8 @@ Check these if you believe they are true
 - [ ] The level of testing this PR includes is appropriate
 - [ ] User facing strings, if any, are extracted into `*.resx` files
 - [ ] All tests pass using the self-service CI.
+- [ ] Snapshot of the latest UI if this is a UI change
+ 
 
 ### Reviewers
 
