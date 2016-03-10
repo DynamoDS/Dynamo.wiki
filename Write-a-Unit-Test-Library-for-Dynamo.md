@@ -35,7 +35,17 @@ By default, NuGet will install the latest "stable" version of the package. NuGet
 If your tests create geometry using the Dynamo geometry library, then you'll need to do some additional configuration to ensure that your tests function properly. Typically, the Dynamo application takes care of starting and stopping the geometry library. For unit testing, we won't be using Dynamo, so your tests will need to start and stop the geometry library. Fortunately, we have a testing base class, `GeometricTestBase`, that is built for this purpose. To test geometry, you will need to do the following:
 
 1. Make your test fixture class inherit from `GeometricTestBase`. Be careful not to override the `Setup` or `TearDown` methods, as the implementations of these methods on the base class handle the configuration of the geometry library.
-2. Include
+2. Include a `TestServices.dll.config` file in your build output directory. This file will specify the base directory for Dynamo. A 'TestServices.dll.config` file looks like this:
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+    <add key="DynamoBasePath" value="<Your Dynamo Directory>"/>
+    <add key="RequestedLibraryVersion" value="Version221"/>
+  </appSettings>
+</configuration>
+```
+`<Your Dynamo Directory>` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory, if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
 
 
 
