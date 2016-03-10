@@ -45,8 +45,8 @@ If your tests create geometry using the Dynamo geometry library, then you'll nee
   </appSettings>
 </configuration>
 ```
-`<Your Dynamo Directory>` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory, if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
-
+- `DynamoBasePath` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory, if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
+- `RequestedLibraryVersion` This specifies the version of ASM that the geometry library will load. The acceptable values are `Version220` and `Version221`.
 
 
 
