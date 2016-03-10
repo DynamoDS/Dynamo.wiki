@@ -22,6 +22,7 @@
 * [Build Dynamo on Linux, Mac](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-on-Linux,-Mac)
 * [Efficiently Working With Large Data Sets In Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Efficiently-Working-With-Large-Data-Sets-In-Dynamo)
 * [Run Dynamo from the command line](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface)
+* [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
 
 ## Libraries
 
