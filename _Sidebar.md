@@ -43,4 +43,6 @@
 ## API
 
 * [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes)
-* [Dynamo Node Changes] (https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes)
+
+## Dynamo Nodes
+* [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes)
