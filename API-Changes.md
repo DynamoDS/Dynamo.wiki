@@ -128,7 +128,7 @@ This document details changes to the Dynamo API.
 ##Libraries
 
 ###CoreNodeModels
-###1.0.0
+####1.0.0
 - Changes made to `CoreNodeModels.DynamoDropDownItem`
    - `CoreNodeModels.DynamoDropDowBase.PopulateItems` is now `CoreNodeModels.DynamoDropDownBase.PopulateItemsCore`
 
