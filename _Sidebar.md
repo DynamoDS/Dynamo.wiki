@@ -40,9 +40,7 @@
 * [Dynamo FAQ](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ)
 * [Python FAQ](https://github.com/DynamoDS/Dynamo/wiki/Python-FAQ)
 
-## API
+## API and Dynamo Nodes
 
 * [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes)
-
-## Dynamo Nodes
 * [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes)
