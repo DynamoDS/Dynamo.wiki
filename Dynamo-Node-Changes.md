@@ -4,3 +4,4 @@ This document highlights changes made node names and their parameters.
 - `Geometry`
    - `Vector.AngleBetween(otherVector)` is now `Vector.AngleWithVector(otherVector)`
    - `Vector.AngleBetween(otherVector, rotationAxis)` is now `Vector.AngleAboutAxis(otherVector,rotationAxis)`
+   - `EllipseArc.ByPlaneRadiiStartAngleSweepAngle` is now `EllipseArc.ByPlaneRadiiAngles`
