@@ -131,6 +131,7 @@ This document details changes to the Dynamo API.
 ###1.0.0
 - Changes made to `CoreNodeModels.DynamoDropDownItem`
    - `CoreNodeModels.DynamoDropDowBase.PopulateItems` is now `CoreNodeModels.DynamoDropDownBase.PopulateItemsCore`
+
 ####0.9.1
 - DSCoreNodesUI assembly is renamed to CoreNodeModels. All namespaces are renamed correspondingly
   - The `DSCoreNodesUI` namespace has been renamed to `CoreNodeModels`:
