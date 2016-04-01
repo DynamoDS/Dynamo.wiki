@@ -4,6 +4,7 @@ This document details changes to the Dynamo API.
 - [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libraries)
   - [CoreNodeModels](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodels)
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
+  - [ProtoGeometry](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#protogeometry)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
 
 ##Dynamo Core   
@@ -234,6 +235,10 @@ This document details changes to the Dynamo API.
     - `Dynamo.Wpf.NodeViewCustomizations.DateTimeNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DateTimeNodeViewCustomization`
     - `Dynamo.Wpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization`
     - `Dynamo.Wpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization`
+
+###ProtoGeometry
+####1.0.0
+   - `Vector.AngleBetween` is now `Vector.AngleWithVector`
 
 ###Python  
 ####0.9.0  
