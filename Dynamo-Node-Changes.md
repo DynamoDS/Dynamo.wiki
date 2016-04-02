@@ -1,4 +1,4 @@
-This document highlights changes made node names and their parameters.
+This document highlights changes made to node names and their parameters.
 
 ##1.0.0
 - `Geometry`
