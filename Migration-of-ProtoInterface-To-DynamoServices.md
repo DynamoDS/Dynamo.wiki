@@ -3,11 +3,8 @@ Dynamo no longer supports ProtoInterface. Users need to remove ProtoInterface re
 ##How to Check:
 Under Solution Explorer > Expand Your Project > Expand References, you will see a yellow triangle beside ProtoInterface which indicates that the dll could not be found.
 
-##Solutions:  
-###Local References
-1) Remove the ProtoInterface reference. (Right-click ProtoInterface > Remove References)
-
-2) Add the reference for DynamoServices which can be found in Dynamo\bin\AnyCPU\Release (Right-click References > Add References > Browse > Navigate to local DynamoServices.dll)
-
+##Solution:  
 ###Nuget
-Alternative, if you are using NuGet packages to build your project, you will just need to update them.
+You will need to remove the reference by Right-click on ProtoInterface > Remove Reference. 
+You can download/update the latest DynamoVisualProgramming.ZeroTouchLibrary nuget package. 
+It will automatically download the necessary dll which includes DynamoServices.
