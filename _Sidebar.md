@@ -15,6 +15,7 @@
   * [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
   * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Writing-Unit-Test-Libraries-for-Dynamo)
   * [Add Icons for a Zero Touch Assembly](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly)
+  * [Migration of ProtoInterface to DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices)
 
 * [Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 * [Integrate localized resource files](https://github.com/DynamoDS/Dynamo/wiki/Integrate-localized-resource-files)
@@ -24,7 +25,6 @@
 * [Run Dynamo from the command line](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface)
 * [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
 
-* [Migration of ProtoInterface to DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices)
 ## Libraries
 
 * [Dynamo Revit.](https://github.com/DynamoDS/DynamoRevit)
