@@ -6,6 +6,7 @@ Under Solution Explorer > References, you will see a yellow triangle beside Prot
 ##Solutions:  
 ###Local References
 1) Remove the ProtoInterface reference. (Right-click ProtoInterface > Remove References)
+
 2) Add the reference for DynamoServices which can be found in Dynamo\bin\AnyCPU\Release (Right-click References > Add References > Browse > Navigate to local DynamoServices.dll)
 
 ###Nuget
