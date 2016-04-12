@@ -1,7 +1,7 @@
 Dynamo no longer supports ProtoInterface. Users need to remove ProtoInterface references and include references to DynamoServices. You may experience missing directive or assembly error due to this change.
 
 ##How to Check:
-Under Solution Explorer > Expand Your Project > Expand References, you will see a yellow triangle beside ProtoInterface which indicates that the dll could not be found with the latest Dynamo code.
+Under Solution Explorer > Expand Your Project > Expand References, you will see a yellow triangle beside ProtoInterface which indicates that the dll could not be found.
 
 ##Solutions:  
 ###Local References
