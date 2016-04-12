@@ -5,6 +5,6 @@ Under Solution Explorer > Expand Your Project > Expand References, you will see 
 
 ##Solution:  
 ###Nuget
-You will need to remove the reference by Right-click on ProtoInterface > Remove Reference.
-You can download/update the latest DynamoVisualProgramming.ZeroTouchLibrary nuget package. 
-It will automatically download the necessary binaries which includes DynamoServices.
+You will need to remove the reference by Right-click on ProtoInterface > Remove Reference.<br>
+You can download/update the latest DynamoVisualProgramming.ZeroTouchLibrary nuget package. <br>
+It will automatically download the necessary binaries which includes DynamoServices.<br>
