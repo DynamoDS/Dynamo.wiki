@@ -24,6 +24,7 @@
 * [Run Dynamo from the command line](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface)
 * [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
 
+* [Migration of ProtoInterface to DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices)
 ## Libraries
 
 * [Dynamo Revit.](https://github.com/DynamoDS/DynamoRevit)
