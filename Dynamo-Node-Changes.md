@@ -22,10 +22,10 @@ This document highlights changes made to node names and their parameters.
    - `Curve.ParameterTrimInterior` is now `Curve.TrimInteriorByParameter`
    - `Curve.ParameterTrimSegments` is now `Curve.TrimSegmentsByParameter`
 
-- `Geometry` - Deprecated nodes (old files using these nodes will continue to work):
-
-   - `DivideEqually` (Use `PointsAtEqualSegmentLength` and `SplitByPoints` for equivalent functionality)
-   - `DivideByDistance` (Use `PointsAtEqualChordLength` and `SplitByPoints` for equivalent functionality)
-   - `DivideByLengthFromParameter` (Use `PointsAtSegmentLengthFromPoint` and `SplitByPoints` for equivalent functionality)
-   - `DivideByDistanceFromParameter` (Use `PointsAtChordLengthFromPoint` and `SplitByPoints` for equivalent functionality)
+- `Geometry` - Deprecated nodes:
+Note: Old files using these nodes will continue to work. Use the alternative methods shown here, in sequence for equivalent functionality.
+   - `DivideEqually` (Use `PointsAtEqualSegmentLength` and `SplitByPoints`)
+   - `DivideByDistance` (Use `PointsAtEqualChordLength` and `SplitByPoints`)
+   - `DivideByLengthFromParameter` (Use `PointsAtSegmentLengthFromPoint` and `SplitByPoints`)
+   - `DivideByDistanceFromParameter` (Use `PointsAtChordLengthFromPoint` and `SplitByPoints`)
 
