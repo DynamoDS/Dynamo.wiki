@@ -132,10 +132,11 @@ This document details changes to the Dynamo API.
 ##Libraries
 ###ProtoInterface
 ####1.0.0
-- ProtoInterface.dll has been removed from Dynamo project and some of the common interfaces and Attributes defined inside ProtoInterface.dll are now moved to DynamoServices.dll
+- ProtoInterface.dll has been removed from Dynamo project and some of the common interfaces and Attributes defined inside ProtoInterface.dll are now moved to DynamoServices.dll. [If your library/package was referencing ProtoInterface.dll then it is recommended to update the reference and re-compile your projects with DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices).
 
   - Attributes defined in `Autodesk.DesignScript.Runtime` namespace such as `[SupressImportIntoVM]`, `[IsVisibleInDynamoLibrary(bool)]` and `[MultiReturn(params string[])]` are now part of DynamoServices.dll
   - Graphics visualization related interface and class defined in `Autodesk.DesignScript.Interfaces` namespace are `IRenderPackage`, `IGraphicItem`, `IGraphicDataProvider` and `TessellationParameters`. All the other interfaces defined in `Autodesk.DesignScript.Interfaces` have been made internal or removed and they are no longer supported.
+  - If your application used any of the following `IExtensionApplication` interface from `Autodesk.DesignScript.Interfaces` namespace, then it is recomended to use `Dynamo.Events.ExecutionEvents` and `Dynamo.Events.WorkspaceEvents` class to get execution specific notifications as well as session parameters.
 
 ###DynamoServices
 ####1.0.0
