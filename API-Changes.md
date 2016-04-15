@@ -2,6 +2,8 @@ This document details changes to the Dynamo API.
 
 - [Dynamo Core](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#dynamo-core)
 - [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libraries)
+  - [ProtoInterface](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#protointerface)
+  - [DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#dynamoservices)
   - [CoreNodeModels](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodels)
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
@@ -128,6 +130,17 @@ This document details changes to the Dynamo API.
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
 ##Libraries
+###ProtoInterface
+####1.0.0
+- ProtoInterface.dll has been removed from Dynamo project and some of the common interfaces and Attributes defined inside ProtoInterface.dll are now moved to DynamoServices.dll
+
+  - Attributes defined in `Autodesk.DesignScript.Runtime` namespace such as `[SupressImportIntoVM]`, `[IsVisibleInDynamoLibrary(bool)]` and `[MultiReturn(params string[])]` are now part of DynamoServices.dll
+  - Graphics visualization related interface and class defined in `Autodesk.DesignScript.Interfaces` namespace are `IRenderPackage`, `IGraphicItem`, `IGraphicDataProvider` and `TessellationParameters`. All the other interfaces defined in `Autodesk.DesignScript.Interfaces` have been made internal or removed and they are no longer supported.
+
+###DynamoServices
+####1.0.0
+- ExecutionEvents and WorkspaceEvents have been moved to `Dynamo.Events` namespace from earlier `DynamoServices` namespace.
+   - The `ExecutionStateHandler` delegate is modified to pass session objects of type `IExecutionSession` defined in `Dynamo.Session` namespace. Hence the `GraphPreExecution` and `GraphPostExecution` events on `ExecutionEvents` class are impacted with this change.
 
 ###CoreNodeModels
 ####1.0.0
