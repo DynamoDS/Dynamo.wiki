@@ -1,7 +1,9 @@
 This document highlights changes made to node names and their parameters.
 
 ##1.0.0
-- `Geometry` - Node name changes:
+**- `Geometry` Node name changes:**
+
+Note: Old files using these nodes will automatically migrate to the new node names. Code Block nodes using these methods will however break and will have to be edited manually to use the new method names.
 
    - `Vector.AngleBetween(otherVector)` is now `Vector.AngleWithVector(otherVector)`
    - `Vector.AngleBetween(otherVector, rotationAxis)` is now `Vector.AngleAboutAxis(otherVector,rotationAxis)`
@@ -22,11 +24,10 @@ This document highlights changes made to node names and their parameters.
    - `Curve.ParameterTrimInterior` is now `Curve.TrimInteriorByParameter`
    - `Curve.ParameterTrimSegments` is now `Curve.TrimSegmentsByParameter`
 
-- `Geometry` - Deprecated nodes:
+**- `Geometry` Deprecated nodes:**
 
 Note: Old files using these nodes will continue to work. Use the alternative methods shown here, in sequence for equivalent functionality.
    - `DivideEqually` (Use `PointsAtEqualSegmentLength` and `SplitByPoints`)
    - `DivideByDistance` (Use `PointsAtEqualChordLength` and `SplitByPoints`)
    - `DivideByLengthFromParameter` (Use `PointsAtSegmentLengthFromPoint` and `SplitByPoints`)
    - `DivideByDistanceFromParameter` (Use `PointsAtChordLengthFromPoint` and `SplitByPoints`)
-
