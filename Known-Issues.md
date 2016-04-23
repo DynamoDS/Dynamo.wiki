@@ -1,3 +1,12 @@
+#### 1.0.0
+- Nodes in custom node can still be frozen, but they are executed.  Freezing in custom nodes will not be allowed in future releases. MAGN-9929
+- AdaptiveComponent.ByParametersOnFace and OnCurve creates components that are not hosted. The expectation here is that the resulting Revit component always should be hosted when the source for the placement is a face.  MAGN-9855
+- Why Dynamo Studio has not officially been localized yet, Dynamo Studio installed on non English OS the Studio will automatically launch in partially localized non English.  MAGN-9964
+- Dynamo Studio can crash when opening custom nodes created with ATF FilerLoader and ObjectSelector nodes. MAGN-9926
+- Crash when deleting ObjectSelector node before graph execution is completed. MAGN-9932
+- Introducing a custom node into large graph can slows switching between the node workspace and home space. MAGN-9869
+
+
 #### 0.9.0
 -	Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
