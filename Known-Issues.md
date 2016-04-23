@@ -1,3 +1,11 @@
+#### General
+- Dynamo users who have use Pre-Release builds are encouraged to do complete uninstalls of pre-release builds before installing official Latest Stable builds.
+- Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
+    * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
+-	Passing infinite numbers (for example, 1/0) to some nodes will crash Dynamo.  
+    * WORKAROUND: Don't pass infinite numbers.
+
+
 #### 1.0.0
 - Nodes in custom node can still be frozen, but they are executed.  Freezing in custom nodes will not be allowed in future releases. MAGN-9929
 - AdaptiveComponent.ByParametersOnFace and OnCurve creates components that are not hosted. The expectation here is that the resulting Revit component always should be hosted when the source for the placement is a face.  MAGN-9855
