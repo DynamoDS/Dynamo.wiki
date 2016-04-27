@@ -1,6 +1,14 @@
 It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should_ take far less time. This document will track the proposed changes to this repository and to the Dynamo API to achieve Dynamo 2.0.
 
-### Dynamo Repository
+### Goals for Dynamo 2.0
+
+- A coherent, idiomatic, API. For example, to create a new `DynamoModel` currently, you must call `DynamoModel.Start(...)`. This is not idiomatic c#. The creation of a new `DynamoModel` should be available by calling `new DynamoModel(...)`.
+- Documentation of all APIs with links to code samples where necessary.
+- Strict layering. All functionality not specifically related to the creation or execution of the workspace should be moved to another layer. 
+  - Example: We currently have the methods `DynamoModel.Cut()` and `DynamoModel.Paste()`. Cut and paste functionality should be in the view layer.
+  - Example: Our `RecordableCommand` types wrap method calls for the purpose of enabling command playback. But command playback is only used in the context of an application. The wrapped methods should be made public and the recordable command infrastructure should be moved to a separate assembly.
+
+### Proposed Changes to the Dynamo Repository
 
 The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo Studio and Dynamo for Revit, and all of the node libraries shipped with those products. The focus in Dynamo 2.0 will be in making the repository slimmer, representing only Dynamo's core: the graph and the Design Script language, and not all the bits that are parts of Dynamo-based applications. The Dynamo NuGet packages will be the primary mechanism by which associated projects consume the Dynamo APIs.
 
@@ -15,12 +23,14 @@ The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo
 - Move `DynamoApplications` to a separate assembly.
 - Move all issues associated with specific node libraries or Dynamo for Revit to their respective repositories.
 - Transfer wiki pages as required.
-
-### Dynamo API
 - Create automatic builds of Dynamo NuGets during build.
 - Remove all build errors in `Dynamo.All.sln`
+
+### Proposed Changes to the Dynamo API
+- Make methods called by the `RecordableCommand` types public, where appropriate, and move `RecordableCommands` to a separate assembly.
 - Remove all `InternalsVisibleTo` except for testing projects from `DynamoCore`.
-- Move `EngineController` into `Workspace`
+- Move `EngineController` into `Workspace`.
+- Remove "current" workspace distinction. Enable multiple home workspace support.
 
 #### Interfaces
 There is a half-complete set of interfaces currently available for Dynamo. The goal for 2.0 is to complete these interfaces, and make all existing Dynamo code use these interfaces.
