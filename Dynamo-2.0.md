@@ -1,4 +1,4 @@
-It took nearly 3 years for Dynamo to get to 1.0. It would be great if it could take slightly less to get from 1.0 to 2.0. This document will track the proposed changes to this repository and to the Dynamo API to achieve Dynamo 2.0.
+It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should_ take far less time. This document will track the proposed changes to this repository and to the Dynamo API to achieve Dynamo 2.0.
 
 ### Dynamo Repository
 
@@ -12,6 +12,7 @@ The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo
 - Move the `DynamoPackages` extension to a separate repository.
 - Move `DynamoSandbox` and `DynamoCoreWpf` to a separate repository.
 - Move the `UpdateManager` to a separate assembly, `UpdateManager.dll`
+- Move `DynamoApplications` to a separate assembly.
 - Move all issues associated with specific node libraries or Dynamo for Revit to their respective repositories.
 
 ### Dynamo API
@@ -20,6 +21,7 @@ The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo
 - Remove all `InternalsVisibleTo` except for testing projects from `DynamoCore`.
 
 #### Interfaces
+There is a half-complete set of interfaces currently available for Dynamo. The goal for 2.0 is to complete these interfaces, and make all existing Dynamo code use these interfaces.
 - Rename `DynamoCore` to `Dynamo`
 - Create `Dynamo.Interfaces` assembly. Move interfaces for the model here. Reference `Dynamo.Interfaces` in `Dynamo`
   - `IDynamo`
