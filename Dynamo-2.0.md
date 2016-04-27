@@ -40,7 +40,7 @@ The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo
 - Remove all `InternalsVisibleTo` except for testing projects from `DynamoCore`.
 - Move `EngineController` into `Workspace`.
 - Remove "current" workspace distinction. Enable multiple home workspace support.
-- Relocate or internalize all members not defined in the interfaces.
+- Relocate or internalize all members not defined in `Dynamo.API`.
 
 #### Interfaces
 There is a half-complete set of interfaces currently available for Dynamo. The goal for 2.0 is to complete these interfaces, and make all existing Dynamo code use these interfaces.
