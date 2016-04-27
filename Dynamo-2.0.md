@@ -2,7 +2,7 @@ It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should
 
 ### Dynamo Repository
 
-The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo Studio and Dynamo for Revit, and all of the node libraries shipped with those products. The focus in Dynamo 2.0 will be in making the repository slimmer, representing only Dynamo's core, and not all the bits that are parts of Dynamo-based applications. The Dynamo NuGet packages will be the primary mechanism by which associated projects consume the Dynamo APIs.
+The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo Studio and Dynamo for Revit, and all of the node libraries shipped with those products. The focus in Dynamo 2.0 will be in making the repository slimmer, representing only Dynamo's core: the graph and the Design Script language, and not all the bits that are parts of Dynamo-based applications. The Dynamo NuGet packages will be the primary mechanism by which associated projects consume the Dynamo APIs.
 
 - Remove all node library projects from `Dynamo.All.sln`. 
 - Move all node libraries to package-formatted repositories. Each node library currently residing in core should be moved, along with its testing libraries to individual repositories which are formatted as packages.
