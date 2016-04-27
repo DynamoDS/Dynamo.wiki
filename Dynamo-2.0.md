@@ -7,7 +7,7 @@ It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should
 - Strict layering. All functionality not specifically related to the creation or execution of the workspace should be moved to another layer. 
   - Example: We currently have the methods `DynamoModel.Cut()` and `DynamoModel.Paste()`. Cut and paste functionality should be in the view layer.
   - Example: Our `RecordableCommand` types wrap method calls for the purpose of enabling command playback. But command playback is only used in the context of an application. The wrapped methods should be made public and the recordable command infrastructure should be moved to a separate assembly.
-  - Separate AST generation from the `NodeModel` implementation. By having AST generation on each `NodeModel`, we've coupled Dynamo to one language, Design Script.
+- Separate AST generation from the `NodeModel` implementation. By having AST generation on each `NodeModel`, we've coupled Dynamo to one language, Design Script.
 
 ### Proposed Changes to the Dynamo Repository
 
