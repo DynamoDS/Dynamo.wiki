@@ -4,7 +4,7 @@ Dynamo will continue to be the embedded computation engine in products like Dyna
 
 Dynamo should contain the object model for the visual programming language, the compilation layer which generates suitable ASTs from that object model, and the Design Script virtual machine which executes those ASTs. All other functionality not related to these purposes, should be relocated.
 
-The Dynamo API should be defined in a stand-alone assembly, and be well documented. All changes to the API should adhere to the rules of [semantic versioning](http://semver.org/).
+The Dynamo API should be defined in a stand-alone assembly, `Dynamo.API`, and be well documented. All changes to the API should adhere to the rules of [semantic versioning](http://semver.org/).
 
 ### Goals for Dynamo 2.0
 
