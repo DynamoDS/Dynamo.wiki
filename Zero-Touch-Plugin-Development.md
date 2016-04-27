@@ -192,3 +192,41 @@ With Dispose
     p1.Dispose();
     p2.Dispose();
     return l;
+
+# Can I use Generics ?
+
+So short answer is no, not currently in the zero touch importer, but you can of course use generics in your code, just not in the code that is directly imported where the type is not set.
+
+
+so if you try to write a zero touch node of type `T`, like
+```
+
+ public class SomeGenericClass<T>
+    {
+        public SomeGenericClass()
+        {
+            Console.WriteLine(typeof(T).ToString());
+        }
+        
+    }
+```
+this will NOT be imported - but the rest of the library should be, so you will get missing type exceptions
+
+If you use a generic type with the type set like:
+
+```
+  public class SomeWrapper
+   {
+        public object wrapped;
+        public SomeWrapper(SomeGenericClass<double> someContrainedType)
+    {
+            Console.WriteLine(this.wrapped.GetType().ToString());
+    }
+   }
+```
+
+this second class should import fine. You wouldn’t be able to expose any methods, properties, or classes, that are generic and don’t have the type set.
+
+This constructor would be kind of useless though since you can’t construct the `SomeGenericClass` object - you would need another method that outputs that type.
+
+
