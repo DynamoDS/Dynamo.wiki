@@ -2,7 +2,7 @@ It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should
 
 Dynamo will continue to be the embedded computation engine in products like Dynamo for Revit. At the same time, the API needs to evolve to support future applications where Dynamo is used as a service.
 
-Dynamo should contain the object model for the visual programming language, the compilation layer which generates suitable ASTs from that object model, and the Design Script virtual machine which executes those ASTs. All other functionality not related to these purposed, should be relocated.
+Dynamo should contain the object model for the visual programming language, the compilation layer which generates suitable ASTs from that object model, and the Design Script virtual machine which executes those ASTs. All other functionality not related to these purposes, should be relocated.
 
 ### Goals for Dynamo 2.0
 
