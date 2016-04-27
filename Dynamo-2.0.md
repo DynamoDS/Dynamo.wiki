@@ -14,6 +14,7 @@ The Dynamo repository has grown to include DynamoCore, the WPF UI used in Dynamo
 - Move the `UpdateManager` to a separate assembly, `UpdateManager.dll`
 - Move `DynamoApplications` to a separate assembly.
 - Move all issues associated with specific node libraries or Dynamo for Revit to their respective repositories.
+- Transfer wiki pages as required.
 
 ### Dynamo API
 - Create automatic builds of Dynamo NuGets during build.
