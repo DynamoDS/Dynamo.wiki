@@ -1,4 +1,4 @@
-It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should_ take far less time. This document will track the proposed changes to this repository and to the Dynamo API to achieve Dynamo 2.0. For the foreseeable future, Dynamo will be the engine behind 
+It took nearly 3 years for Dynamo to get to 1.0. Getting from 1.0 to 2.0 _should_ take far less time. This document will track the proposed changes to this repository and to the Dynamo API to achieve Dynamo 2.0. For the foreseeable future, Dynamo will be the embedded computation engine in products like Dynamo for Revit. At the same time, the API needs to evolve to support future applications where Dynamo is used as a service.
 
 ### Goals for Dynamo 2.0
 
