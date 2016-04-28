@@ -176,9 +176,9 @@ Here are two examples:
 
 With using
 
-    using (Point p1 = new Point.ByCoordinates(0, 0, 0))
+    using (Point p1 = Point.ByCoordinates(0, 0, 0))
     {
-        using (Point p2 = new Point.ByCoordinates(10, 10, 0))
+        using (Point p2 = Point.ByCoordinates(10, 10, 0))
         {
             return Line.ByStartPointEndPoint(p1, p2);
         }
@@ -186,8 +186,8 @@ With using
 
 With Dispose
 
-    Point p1 = new Point.ByCoordinates(0, 0, 0);
-    Point p2 = new Point.ByCoordinates(10, 10, 0);
+    Point p1 = Point.ByCoordinates(0, 0, 0);
+    Point p2 = Point.ByCoordinates(10, 10, 0);
     Line l = Line.ByStartPointEndPoint(p1, p2);
     p1.Dispose();
     p2.Dispose();
