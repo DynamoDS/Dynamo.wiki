@@ -33,6 +33,8 @@ Namespaces should adhere to the [Namespace Naming Guidelines](https://msdn.micro
 
 ##Documentation
 
+Where not specified otherwise in this document, you should adhere to the [C# Coding Conventions](https://msdn.microsoft.com/en-us/library/ff926074.aspx).
+
 ####Inline Comments
 
 Use common sense.  If the block of code you're writing is abstruse or does a lot in one line, consider commenting it.  A good example are dense LINQ calls.  
@@ -41,15 +43,15 @@ Use common sense.  If the block of code you're writing is abstruse or does a lot
 
 For each method, provide the following:
 
-* Summary - The summary describes the purpose of the class and basic implementation details.
+* A summary describing the purpose of the class and basic implementation details.
 
 Here's an example
 
 ```csharp
 /// <summary>
-///     Manages instantiation of custom nodes.  All custom nodes known to Dynamo should be stored
-///     with this type.  This object implements late initialization of custom nodes by providing a 
-///     single interface to initialize custom nodes.  
+/// Manages instantiation of custom nodes.  All custom nodes known to Dynamo should be stored
+/// with this type.  This object implements late initialization of custom nodes by providing a 
+/// single interface to initialize custom nodes.  
 /// </summary>
 public class CustomNodeLoader {
 ...
@@ -60,16 +62,15 @@ public class CustomNodeLoader {
 
 For properties, provide the following:
 
-* Summary
+* A summary
 * A description of what the property does
 
 Here's an example:
 
 ```csharp
 /// <summary>
-/// NodeNames property
+/// A dictionary of node ids, keyed by the node names.
 /// </summary>
-/// <value>Maps function names to function ids.</value>
 public ObservableDictionary<string, Guid> NodeNames
 {
     get;
@@ -82,16 +83,16 @@ public ObservableDictionary<string, Guid> NodeNames
 
 For each method, provide the following:
 
-* Summary
-* Descriptions for each parameter
-* If applicable, a description of what the method returns.
+* A summary written in the imperative mood.
+* A descriptions for each parameter
+* A description of what the method returns if applicable.
 
 Here's an example
 
 ```csharp
 /// <summary>
-///     Get a node header (guid, name, category) from a given path.  This path points
-///     usually to a .dyf file.
+/// Get a node header (guid, name, category) from a given path.  This path points
+/// usually to a .dyf file.
 /// </summary>
 /// <param name="path">The path from which to get the header</param>
 /// <param name="guid">A reference to the guid (OUT) Guid.Empty if function returns false. </param>
