@@ -62,8 +62,7 @@ public class CustomNodeLoader {
 
 For properties, provide the following:
 
-* A summary
-* A description of what the property does
+* A summary what the property does.
 
 Here's an example:
 
