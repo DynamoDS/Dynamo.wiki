@@ -15,7 +15,7 @@ The Dynamo API should be defined in a stand-alone assembly, `Dynamo.API`, and be
 - Strict layering. All functionality not specifically related to the creation or execution of the workspace should be moved to another layer. 
   - Example: We currently have the methods `DynamoModel.Cut()` and `DynamoModel.Paste()`. Cut and paste functionality should be in the view layer.
   - Example: Our `RecordableCommand` types wrap method calls for the purpose of enabling command playback. But command playback is only used in the context of an application. The wrapped methods should be made public and the recordable command infrastructure should be moved to a separate assembly.
-
+ - Unification of Custom Nodes and Workspaces. Simplifying the idea of a workspace.
 
 ### Proposed Changes to the Dynamo Repository
 
