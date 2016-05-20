@@ -39,7 +39,7 @@ Currently the default types that are supported are numbers, bools and Strings, l
 
 # Returning multiple values
 
-Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. First step is to reference "ProtoInterface.dll" in your project, found in the Dynamo install location, and add "using Autodesk.DesignScript.Runtime;" to the top of your C# script. The second step is to add the "MultiReturn" attribute to your function. It should contain an array of strings, containing the names of the output ports. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should match the parameter names in your attribute. For example:
+Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. First step is to reference "DynamoServices.dll" in your project, found in the Dynamo install location, and add "using Autodesk.DesignScript.Runtime;" to the top of your C# script. The second step is to add the "MultiReturn" attribute to your function. It should contain an array of strings, containing the names of the output ports. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should match the parameter names in your attribute. For example:
 
     using Autodesk.DesignScript.Runtime;
     
@@ -64,7 +64,7 @@ This creates a new node that outputs two doubles, "add" and "mult" containing th
 
 # Objects
 
-Dynamo doesn't have a "new" keyword, so objects need to be constructed via static constructors. Dynamo uses the "By" prefix to indicate a static method is a constructor, and while this it is optional, using "By" will help your library better fit into the existing Dynamo style.
+Dynamo doesn't have a "new" keyword, so objects need to be constructed via static constructors. Dynamo uses the "By" prefix to indicate a static method is a constructor, and while this is optional, using "By" will help your library better fit into the existing Dynamo style.
 
     namespace ZeroTouchExample
     {
@@ -92,9 +92,8 @@ Dynamo doesn't have a "new" keyword, so objects need to be constructed via stati
 
 # Using Dynamo geometry types
 
-Dynamo libraries can also use native Dynamo geometry types as inputs, and create new geometry as outputs. The first step is to reference both "ProtoGeometry.dll" and "ProtoInterface.dll" in your project, and include "using Autodesk.DesignScript.Interfaces;" and "using Autodesk.DesignScript.Geometry;" in the top of your C# file. Dynamo geometry objects are then used like any other passed object to your functions. For example, we can clean up our MyLine example above by using Dynamo's native geometry types:
+Dynamo libraries can also use native Dynamo geometry types as inputs, and create new geometry as outputs. The first step is to reference "ProtoGeometry.dll" in your project, and include "using Autodesk.DesignScript.Geometry;" at the top of your C# file. Dynamo geometry objects are then used like any other passed object to your functions. For example, we can clean up our MyLine example above by using Dynamo's native geometry types:
 
-    using Autodesk.DesignScript.Interfaces;
     using Autodesk.DesignScript.Geometry;
     
     namespace ZeroTouchExample
@@ -228,5 +227,4 @@ If you use a generic type with the type set like:
 this second class should import fine. You wouldn’t be able to expose any methods, properties, or classes, that are generic and don’t have the type set.
 
 This constructor would be kind of useless though since you can’t construct the `SomeGenericClass` object - you would need another method that outputs that type.
-
 
