@@ -13,6 +13,8 @@ The following nodes have been removed from the geometry library. Older files usi
    - `ExportToSAT(string filePath)`
    - `ExportToSAT(string filePath, double unitsMM)`
 
+**- `Geometry` Deprecated nodes:**
+
 The following nodes have been deprecated and will show a warning when opened in Dynamo but will continue to work. They will throw a compilation warning when compiled in C# code:
 
    - `UnionAll(ISolidEntity[] solids)`
