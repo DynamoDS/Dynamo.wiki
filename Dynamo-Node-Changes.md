@@ -3,7 +3,7 @@ This document highlights changes made to node names and their parameters.
 ##1.1.0
 **- `Geometry` Nodes removed:**
 
-The following nodes have been removed from the geometry library. These methods when used in C# code will continue to work but will throw compilation warnings saying they are deprecated: 
+The following nodes have been removed from the geometry library. Older files using these nodes will automatically migrate to equivalent overloads without any change in behavior. These methods when used in C# code will continue to work but will throw compilation warnings saying they are deprecated: 
 
    - `Join(ICurveEntity curve)` 
    - `Join(ISurfaceEntity otherSurface)` 
