@@ -1,5 +1,22 @@
 This document highlights changes made to node names and their parameters.
 
+##1.1.0
+**- `Geometry` Nodes removed:**
+
+The following nodes have been removed from the geometry library. These methods when used in C# code will throw compilation warnings saying they are deprecated: 
+
+   - `Join(ICurveEntity curve)` 
+   - `Join(ISurfaceEntity otherSurface)` 
+   - `BoundingBoxByGeometry(IGeometryEntity geom)`
+   - `SurfaceByLoft(ICurveEntity[] crossSections, ICurveEntity guideCurve)`
+   - `SolidByLoft(ICurveEntity[] crossSections, ICurveEntity guideCurve)`
+   - `ExportToSAT(string filePath)`
+   - `ExportToSAT(string filePath, double unitsMM)`
+
+The following nodes have been deprecated and will show a warning when opened in Dynamo. They will show a compilation warning when compiled in C# code:
+
+   - `UnionAll(ISolidEntity[] solids)`
+
 ##1.0.0
 **- `Geometry` Node name changes:**
 
