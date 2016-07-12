@@ -4,20 +4,20 @@ This document highlights changes made to node names and their parameters.
 **- `Geometry` Nodes removed:**
 
 The following nodes have been removed from the geometry library. Older files using these nodes will automatically migrate to equivalent overloads without any change in behavior. These methods when used in C# code will continue to work but will throw compilation warnings saying they are deprecated: 
-
-   - `Join(ICurveEntity curve)` 
-   - `Join(ISurfaceEntity otherSurface)` 
-   - `BoundingBoxByGeometry(IGeometryEntity geom)`
-   - `SurfaceByLoft(ICurveEntity[] crossSections, ICurveEntity guideCurve)`
-   - `SolidByLoft(ICurveEntity[] crossSections, ICurveEntity guideCurve)`
-   - `ExportToSAT(string filePath)`
-   - `ExportToSAT(string filePath, double unitsMM)`
+                                           
+   - `Curve.Join(Curve curve)` - Use `Curve.Join(Curve[] curves)` instead
+   - `Surface.Join(Surface otherSurface)` - Use `Surface.Join(Surface[] surfaces)` instead
+   - `BoundingBox.ByGeometry(Geometry geometry)` - Use `BoundingBox.ByGeometry(Geometry[] geometry)` instead
+   - `Surface.ByLoft(Curve[] crossSections, Curve guideCurve)` - Use `Surface.ByLoft(Curve[] crossSections, Curve[] guideCurves)` instead
+   - `Solid.ByLoft(Curve[] crossSections, Curve guideCurve)` - Use `Solid.ByLoft(Curve[] crossSections, Curve[] guideCurves)` instead
+   - `Geometry.ExportToSAT(Geometry geometry, string filePath)` - Use `Geometry.ExportToSAT(Geometry[] geometry, string filePath)` instead
+   - `Geometry.ExportToSAT(string filePath, double unitsMM)` - Use `Geometry.ExportToSAT` UI node instead
 
 **- `Geometry` Deprecated nodes:**
 
 The following nodes have been deprecated and will show a warning when opened in Dynamo but will continue to work. They will throw a compilation warning when compiled in C# code:
 
-   - `UnionAll(ISolidEntity[] solids)`
+   - `Solid.UnionAll(Solid[] solids)` - Now use `Solid.ByUnion(Solid[] solids)`
 
 ##1.0.0
 **- `Geometry` Node name changes:**
