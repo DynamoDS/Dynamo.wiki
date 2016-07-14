@@ -25,6 +25,9 @@
 * [Run Dynamo from the command line](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface)
 * [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
 
+## Dynamo Internals
+* [How Replication and Replication Guide work](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide----Part-1)
+
 ## Libraries
 
 * [Dynamo Revit.](https://github.com/DynamoDS/DynamoRevit)
