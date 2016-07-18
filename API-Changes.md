@@ -9,6 +9,11 @@ This document details changes to the Dynamo API.
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
 
 ##Dynamo Core   
+###1.?.?
+- `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.
+
+###1.1.0
+###1.0.0  
 ###0.9.1  
 - `Dynamo.Visualization`
   - The `Dynamo.Rendering` namespace has been replaced with `Dynamo.Visualization`
