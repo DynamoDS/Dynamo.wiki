@@ -9,8 +9,14 @@ This document details changes to the Dynamo API.
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
 
 ##Dynamo Core   
-###1.?.?
-- `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.
+###1.1.0
+- `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IPreferences` in 2.0
+- `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
+- `Dynamo.Interfaces.IBackgroundPreviewPreference` is added, this interface defines settings about different background previews. This interface should be merged with `IPreferences` in 2.0
+- `PreferenceSettings` now also implements `IPreviewBubblePreference` and `IBackgroundPreviewPreference`
+- `Dynamo.Wpf.ViewModels.Watch3D.IWatchPreferenceProperties` is added which defines a background preview name used to store the background preview state (on or off) for background preview preferences.  This interface should be merged with `IPreferences` in 2.0
+- `DefaultWatch3DViewModel` now also implements `IWatchPreferenceProperties`
+
 
 ###1.1.0
 ###1.0.0  
