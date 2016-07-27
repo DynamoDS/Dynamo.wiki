@@ -1,3 +1,8 @@
+Replication and Replication Guide
+1. [Replication and Replication Guide 1: Replication](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-1)
+2. Replication and Replication Guide 2: Design for Replication
+3. [Replication and Replication Guide 3: Replication Guide](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
+
 In [Replication and Replication Guide Part 1](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide----Part-1) we explain how Replication computation is done. The signature of a node decides Replication behavior. In Dynamo, we have two ways to specify the signature:
 
 1. For custom node, we can specify the expected type in input node:
