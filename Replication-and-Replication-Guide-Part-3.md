@@ -1,4 +1,5 @@
-Replication and Replication Guide
+Replication and Replication Guid
+
 1. [Replication and Replication Guide 1: Replication](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-1)
 2. [Replication and Replication Guide 2: Design for Replication](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
 3. Replication and Replication Guide 3: Replication Guide
