@@ -28,6 +28,7 @@
 ## Dynamo Internals
 * [How Replication and Replication Guide work: Part 1](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-1)
 * [How Replication and Replication Guide work: Part 2](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
+* [How Replication and Replication Guide work: Part 3](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-3)
 
 ## Libraries
 
