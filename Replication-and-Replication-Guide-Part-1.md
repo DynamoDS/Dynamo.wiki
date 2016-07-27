@@ -1,3 +1,8 @@
+Replication and Replication Guide
+1. Replication and Replication Guide 1: Replication
+2. [Replication and Replication Guide 2: Design for Replication](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
+3. [Replication and Replication Guide 3: Replication Guide](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-3)
+
 ## 1. Introduction
 One open problem in visual programming is how to represent iteration. As an iteration normally has condition and iteration body, representing them usually results in a large number of nodes with tangled connections. Researchers on visual programming have come up with a lot of ideas to reduce cognitive overhead, but most solutions are still mimics of WHILE-loop or FOR-loop in normal programming languages. Users have to spent more time on thinking about the details of iteration. In other word, user has to think about “how to do” instead of “what to do”.
 
