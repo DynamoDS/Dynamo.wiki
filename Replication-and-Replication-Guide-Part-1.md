@@ -5,18 +5,18 @@ Replication and Replication Guide
 3. [Replication and Replication Guide 3: Replication Guide](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-3)
 
 ## 1. Introduction
-One open problem in visual programming is how to represent iteration. As an iteration normally has condition and iteration body, representing them usually results in a large number of nodes with tangled connections. Researchers on visual programming have come up with a lot of ideas to reduce cognitive overhead, but most solutions are still mimics of WHILE-loop or FOR-loop in normal programming languages. Users have to spent more time on thinking about the details of iteration. In other word, user has to think about “how to do” instead of “what to do”.
+One open problem in visual programming is how to represent iteration. As an iteration normally has a condition and an iteration body, representing it visually usually results in a large number of nodes with tangled connections. Visual programming researchers have come up with a lot of ideas to reduce cognitive overhead, but most solutions are still mimics of WHILE-loop or FOR-loop in normal programming languages. Users have to spent more time thinking about the details of iteration. In other words, user has to think about “how to do” instead of “what to do”.
 
-For most practical purposes, Dynamo represents data in multidimensional lists. Most nodes in Dynamo (e.g. `+` node) are able to handle single values (e.g. `2 + 3`) as well as multidimensional lists (e.g. `{ 2, 3 } + { 4, 5 }`). In such case, iteration is not necessary. But there is a hidden requirement: one computation outcome shouldn’t affect the outcome of the other computation. This kind of iteration is called *horizontally parallel iteration*. In other words, it is about doing some operation for all elements in a set for a certain number times and each operation is independent. The good thing is most iterations fall in this category.
+For most practical purposes, Dynamo represents data in multidimensional lists. Most nodes in Dynamo (e.g. `+` node) are able to handle single values (e.g. `2 + 3`) as well as multidimensional lists (e.g. `{ 2, 3 } + { 4, 5 }`). In such case, iteration is not necessary. But there is a hidden requirement: one computation outcome shouldn’t affect the outcome of the other computation. This kind of iteration is called *horizontally parallel iteration*. In other words, it is about doing some operation for all elements in a set for a certain number of times where each operation runs independently. The good thing is that most iterations fall in this category.
 
-The concept for a function that accepts single value can also accept array values is not something new. [APL] (https://en.wikipedia.org/wiki/APL_(programming_language)) is one of the earliest [array programming language] (https://en.wikipedia.org/wiki/Array_programming ). For Dynamo, this ability to accept list in place of a single value is called **replication**, and it is built right in the heart of DesignScript -- the programming language that powers Dynamo.
+The concept for a function that accepts single values can also accept array values is not something new. [APL] (https://en.wikipedia.org/wiki/APL_(programming_language)) is one of the earliest [array programming language] (https://en.wikipedia.org/wiki/Array_programming ). For Dynamo, this ability to accept a list in place of a single value is called **replication**, and it is built right in the heart of DesignScript -- the programming language that powers Dynamo.
 
 ## 2. Replication Computation
-Basically, replication is just about unpacking inputs of a node to a series of values that a node expects to work with, so the execution of node will be expanded to a series of execution and all results will be aggregated and returned.
+Basically, replication is the unpacking of inputs of a node to a series of values that a node expects to work with. Therefore, the execution of the node will be expanded to a series of operations where all the results will then be aggregated and returned.
 
-There are two kinds of replication. For a node f with a series of input `xs1, xs2, ..., xsn`,
+There are two kinds of replication modes. For a node f with a series of input `xs1, xs2, ..., xsn`,
 
-1. **Cartesian Replication** is about iterating all elements in an input and for each element, execute the node with that element together with other inputs. Iteration is just for top level elements. For example, if we are going to iterate through `{{{1}, {2}}, {{3}, {4}}}`, we iterate first element `{{1}, {2}}` and then the second element `{{3}, {4}}`. For user who has some Python experience, Cartesian replication be expressed in the following Python list comprehension. Note the enclosing `{}` puts the result back into a list:
+1. **Cartesian Replication** iterates through all the elements in an input. For each element, node is executed with that element together with other inputs. Iteration is just for top level elements. For example, if we are going to iterate through `{{{1}, {2}}, {{3}, {4}}}`, we iterate first element `{{1}, {2}}` and then the second element `{{3}, {4}}`. For users who have some Python experience, Cartesian replication can be expressed in the following Python list comprehension. Note the enclosing `{}` puts the result back into a list:
     ```python
     {
         f(x, xs2, ..., xsn) for x in xs1
@@ -25,7 +25,7 @@ There are two kinds of replication. For a node f with a series of input `xs1, xs
     For example, in the following picture, `Point.ByCoordinates` replicates on input `x`. Note the result is still in a list.
     [[images/cartesian-replication.png]]
 
-2. **Zip Replication** is to iterate two or more inputs simultaneously and to execute the node with these elements together with other inputs. It can expressed in the following Python list comprehension (this case do zip replication on all inputs)
+2. **Zip Replication** iterates through two or more inputs simultaneously and executes the node with these elements together with other inputs. It can expressed in the following Python list comprehension (this case do zip replication on all inputs)
     ```python
     {
         f(x1, x2, ..., xn)
@@ -36,27 +36,27 @@ There are two kinds of replication. For a node f with a series of input `xs1, xs
     For example, in the following picture, `Point.ByCoordinates` does zip replication on inputs of x and y. Note the result is put in a list.
     [[images/zip-replication.png]]
 
-Note replication can be nested. That is, inside a Cartesian Replication we could do another Zip Replication or Cartesian Replication. Each replication creates an extra “layer”, or in Dynamo term, a list.
+Note replication can be nested. That is, inside a Cartesian Replication we could do another Zip Replication or Cartesian Replication. Each replication creates an extra “layer”, or in Dynamo terms, a list.
 
-Now you may ask, how does Dynamo decide whether to do replication or not? If do replication, do Cartesian Replication or do Zip Replication?
+Now you may ask, how does Dynamo decide whether to use replication or not? If replication is used, which of the two modes should be used?
 
 The answer is in the signature of a node:
 
 [[images/function-signature.png]]
 
-In the info bubble, `Point.ByCoordinates(x: double = 0, y: double = 0, z: double = 0): Point` specifies what kinds of inputs that this node expect to work with. Here `x: double` specifies the expected type of input `x` (we call `x` a **parameter**). `double` is a type, means a [double-precision floating-point](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) value like 1.2, 3.14 and so on.
+In the info bubble, `Point.ByCoordinates(x: double = 0, y: double = 0, z: double = 0): Point` specifies the kind of inputs that this node expects to work with. Here `x: double` specifies the expected type of input `x` (we call `x` a **parameter**). `double` is a type, means a [double-precision floating-point](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) value like 1.2, 3.14 and so on.
 
-If a node expects to work with one dimensional list of some type `T` (`T` can be any type like `int`, `bool`, `Point`, `Line`, etc), the type of that parameter would be `T[]`. Similarly, two dimensional list of type `T` is `T[][]`, three dimensional list is `T[][][]` and so on. A special case is arbitrary dimensional list, which is `T[]..[]`. In the dimension of a list, in DesignScript term, we call *rank*. So the rank of `T` is 0, the rank of `T[]` is 1, the rank of `T[][]` is 2, the rank of `T[]..[]` is a special value called *arbitrary rank*.
+If a node expects to work with a one dimensional list of some type `T` (`T` can be any type like `int`, `bool`, `Point`, `Line`, etc), the type of that parameter would be `T[]`. Similarly, a two dimensional list of type `T` is `T[][]`, a three dimensional list is `T[][][]` and so on. A special case is the arbitrary dimensional list, which is `T[]..[]`. In DesignScript terms, we call the dimension of a list its *rank*. So the rank of `T` is 0, the rank of `T[]` is 1, the rank of `T[][]` is 2 and the rank of `T[]..[]` is a special value called *arbitrary rank*.
 
-Similarly, the real input (we call it **argument**) has its rank as well.
+Similarly, the real input (we call it **argument**) has a rank as well.
 
-Replication depends on the difference between the rank of parameter that node expects and the rank of real input (argument). It is computed in the following steps:
+Replication depends on the difference between the rank of parameter that the node expects and the rank of real input (argument). It is computed in the following steps:
 
 1. Compute the *rank delta* `dk = rank of parameter at position k - rank of argument at position k` for each parameter and argument pair but skip those parameters that have arbitrary ranks (that is, `[]..[]`); then we get a list of delta ranks: `{d1, d2, ..., dn}`.
 2. If there are two or more `dk > 0`, do *Zip Replication* on *all those arguments* on the corresponding positions, and reduce `dk` by 1 (that is,  `dk = dk - 1`). Repeat this process until only one or no `dk > 0`.
 3. If there is a `dk > 0`, do *Cartesian Replication* on *that argument* and and reduce `dk` by 1 (that is, `dk = dk - 1`). Repeat this process until no more `dk > 0`.
 
-If you prefer to read code than read text, following pesudo-code shows this process:
+If you prefer to read code than text, the following pesudo-code shows this process:
 
 ```
 while (two or more dk > 0)
