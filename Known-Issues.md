@@ -3,6 +3,10 @@
 - Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
 
+#### 1.1.0
+- Installation of Dynamo 1.1 over an existing version of Dynamo 1.1 WHILE Dynamo 1.1 is still running will result in an automatic reboot.
+- Installing Dynamo 4 Revit 1.1 Will require a reinstallation of Dynamo Studio with Studio 1.1 (1.0 and 1.1 cannot co-habitate).  This issue will not happen in the future, when Future Dynamo Core installation will work with older versions of Products. 
+- Simplification of some overload methods will result in minor changes in behavior.  Please see this document for specific nodes affected: https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes
 
 #### 1.0.0
 - Nodes in custom node can still be frozen, but they are executed.  Freezing in custom nodes will not be allowed in future releases. MAGN-9929
