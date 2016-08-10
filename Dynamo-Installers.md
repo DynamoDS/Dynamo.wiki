@@ -12,6 +12,8 @@ The default location(root folder) for Dynamo Core installation is `C:\Program Fi
 * `libg_locale`: Contains localized resources as libg.po file.
 * `UI`: Contains UI theme related assets.
 
+###How to build installers?
+
 ####Required Frameworks    
 [WIX Toolset](http://wixtoolset.org/)
 
@@ -25,18 +27,18 @@ The following environment variables are all set to defaults in [Install.props](h
 
 The DynamoCore msi installer is created using the WIX Toolset. The .msi installer project is a separate solution so that all developers need not have the WIX toolset installed if they are not interested in generating an installer. But, the .wxproj representing the installer is a proper Visual Studio project and can be edited as such by opening the src\Install.sln solution and editing the DynamoInstall project.
 
-###Build Order  
+####Build Order  
 1. Dynamo.All.sln - Master (Build in Release to get assets Dynamo Core)
 2. Install.sln (Build in Release to generate the msi project)
 
-###Prebuild
+####Prebuild
 The project includes a prebuild step which gets the version info from DynamoCore.dll and sets the version parameters, also harvests the appropriate files and auto-generates .wxs file for different modules such as Release-autogen.wxs
 
-###Install Location   
+####Install Location   
 The .msi installer installs Dynamo by default at following location  
 `C:\Program Files\Dynamo\Dynamo Core\1.1\`.  
 
-###Dynamo Revit installer
+####Dynamo Revit installer
 DynamoRevit.msi is built from installer project at [DynamoForRevit](https://git.autodesk.com/Dynamo/DynamoForRevit) repo. This repo contains some internal assets as required by Autodesk Install Framework. This repo also contains the inno-setup script to create DynamoRevit.exe installer which provides a bootstrap for DynamoCore.msi and DynamoRevit.msi installers.
 
 **CAUTION: The DynamoCore.msi or DynamoRevit.msi installers are only for the purpose of installing Dynamo and its associated content. They do not install pre-requisites like Iron Python.**
