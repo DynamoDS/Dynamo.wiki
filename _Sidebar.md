@@ -38,8 +38,7 @@
 
 ## Installers
 
-* [Signing Installers](https://github.com/DynamoDS/Dynamo/wiki/Signing-and-Uploading-Installers)
-* [Dynamo Installers](https://github.com/DynamoDS/Dynamo/wiki/Generating-the-MSI-Installer)
+* [Dynamo Installers](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Installers)
 
 ## FAQs
 
