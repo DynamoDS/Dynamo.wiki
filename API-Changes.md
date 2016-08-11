@@ -8,7 +8,7 @@ This document details changes to the Dynamo API.
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
 
-Access the Dynamo API Documentation Website [here](http://dynamods.github.io/DynamoAPI)
+You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 ##Dynamo Core   
 ###1.1.0
