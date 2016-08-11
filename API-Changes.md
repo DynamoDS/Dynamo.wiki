@@ -1,4 +1,4 @@
-This document details changes to the Dynamo API.
+This document details changes to the Dynamo API. Access the Dynamo API Documentation Website [here](http://dynamods.github.io/DynamoAPI)
 
 - [Dynamo Core](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#dynamo-core)
 - [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libraries)
