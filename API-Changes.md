@@ -1,4 +1,4 @@
-This document details changes to the Dynamo API. Access the Dynamo API Documentation Website [here](http://dynamods.github.io/DynamoAPI)
+This document details changes to the Dynamo API. 
 
 - [Dynamo Core](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#dynamo-core)
 - [Libraries](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#libraries)
@@ -7,6 +7,8 @@ This document details changes to the Dynamo API. Access the Dynamo API Documenta
   - [CoreNodeModels](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodels)
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
+
+Access the Dynamo API Documentation Website [here](http://dynamods.github.io/DynamoAPI)
 
 ##Dynamo Core   
 ###1.1.0
