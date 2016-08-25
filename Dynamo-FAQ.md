@@ -23,5 +23,5 @@
 `.
 60000 means 60000ms. You can change the backup frequency by modifying this number.
 
-**Q:** I'm working in Dynamo, but nothing is happening in Revit, and I don't seem to have any nodes which work on Revit.
+**Q:** I'm working in Dynamo, but nothing is happening in Revit, and I don't seem to have any nodes which work on Revit.  
 **A:** To use Dynamo on Revit, you'll need to use Dynamo for Revit. As of Revit 2016, Dynamo is now shipped with Revit, and is available in the Addins tab (2016) or the Manage tab (2017). You must open Dynamo from one of these locations in Revit. Although workspaces created in Dynamo Studio are compatible with Dynamo for Revit, you will not be able to communicate with Dynamo for Revit directly from the Dynamo Studio application.
