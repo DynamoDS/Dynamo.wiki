@@ -10,6 +10,11 @@ This document details changes to the Dynamo API.
 
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
+
+##DynamoCoreWPF   
+###1.2?
+- `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
+
 ##Dynamo Core   
 ###1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
