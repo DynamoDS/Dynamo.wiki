@@ -14,6 +14,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ##DynamoCoreWPF   
 ###1.2?
 - `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
+- class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
 ##Dynamo Core   
 ###1.1.0
