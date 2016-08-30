@@ -10,10 +10,14 @@ As an automated process, it would involve adding information to the configuratio
 <string>C:\Users\kronz\AppData\Roaming\Dynamo\Dynamo Revit\1.1</string>
 </CustomPackageFolders>
 
-Adding a custom location would look like:
-`<CustomPackageFolders>`
-`<string>C:\Users\kronz\AppData\Roaming\Dynamo\Dynamo Revit\1.1</string>`
-`<string>N:\OfficeFiles\Dynamo\Packages_Limited</string>`
+Adding a custom location would look like:  
+
+`<CustomPackageFolders>`  
+
+`<string>C:\Users\kronz\AppData\Roaming\Dynamo\Dynamo Revit\1.1</string>`  
+
+`<string>N:\OfficeFiles\Dynamo\Packages_Limited</string>`  
+
 `</CustomPackageFolders>`
 
 
