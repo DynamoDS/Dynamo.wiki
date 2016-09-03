@@ -3,6 +3,10 @@
 - Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
 
+#### 1.2.0
+- FamilyInstance.ByFace node (that takes in Family Type, Surface, Point location and Reference direction as inputs) does not update with update in reference direction. MAGN-10389
+ * WORKAROUND: Disconnect and reconnect the `referenceDirection` input port in order to force the node to re-execute for a change in value of reference direction.
+
 #### 1.1.0
 - Installation of Dynamo For Revit 1.1 over an existing version of Dynamo Studio 1.x WHILE Dynamo Studio 1.x is still running will result in an automatic reboot.  Dynamo for Revit will need to be re-installed after reboot.  Workaround:  make sure all Dynamo applications are closed before installing another Dynamo.
 - Installing Dynamo 4 Revit 1.1 Will require a upgrade of Dynamo Studio 1.0 to Dynamo Studio 1.1 (e.g. 1.0 and 1.1 cannot co-habitate).  This issue will not happen in the future, when future Dynamo Core installation will work with older versions of Products. 
