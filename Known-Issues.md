@@ -2,6 +2,7 @@
 - Dynamo users who have use Pre-Release builds are encouraged to do complete uninstalls of pre-release builds before installing official Latest Stable builds.
 - Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
+- Excel nodes can be rendered non-functional by bad registry data.  To correct this: Go to Start--> Run --> regedit.  Browse to HKEY_CLASSES_ROOT-->TypeLib-->{00020813-0000-0000-C000-000000000046}.  Delete the 1.8 key.
 
 #### 1.2.0
 - FamilyInstance.ByFace node (that takes in Family Type, Surface, Point location and Reference direction as inputs) does not update with update in reference direction. MAGN-10389
