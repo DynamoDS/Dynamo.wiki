@@ -10,7 +10,7 @@ An example Visual Studio 2012 project can be found here:
 # Basics
 
 In most cases, C# static methods and Classes can be imported without modification. If your library only needs to call functions, and not construct new objects, this can be achieved very easily with static methods. When Dynamo loads your DLL, it will strip off the namespace of your classes, and expose all static methods as nodes. For instance, we can create a node that takes a single number and multiplies it by 2 as follows:
-
+```cs
     namespace ZeroTouchExample
     {
         public class ZeroTouchExample
@@ -21,7 +21,7 @@ In most cases, C# static methods and Classes can be imported without modificatio
             }
         }
     }
-
+```
 A node will appear in the Dynamo menu called "MultByTwo" in the "ZeroTouchExample" category. It will have one input, called "inputNumber".
 
 # Default values
@@ -29,18 +29,18 @@ A node will appear in the Dynamo menu called "MultByTwo" in the "ZeroTouchExampl
 Dynamo can support having default values for input ports on the node. These are the values that will be supplied to the node if the ports aren't wired up.
 
 They can be expressed with the C# way of specifying optional arguments (https://msdn.microsoft.com/en-us/library/dd264739.aspx).
-
+```cs
     public static double Pow(double inputNumber, double power = 2.0) 
     {
         return Math.Pow(inputNumber, power);
     }
-
+```
 Currently the default types that are supported are numbers, bools and Strings, like in C#. We're working on expanding the set of support items soon.
 
 # Returning multiple values
 
 Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. First step is to reference "DynamoServices.dll" in your project, found in the Dynamo install location, and add "using Autodesk.DesignScript.Runtime;" to the top of your C# script. The second step is to add the "MultiReturn" attribute to your function. It should contain an array of strings, containing the names of the output ports. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should match the parameter names in your attribute. For example:
-
+```cs
     using Autodesk.DesignScript.Runtime;
     
     namespace ZeroTouchExample
@@ -59,13 +59,13 @@ Accepting multiple inputs into a node is easy: just specify multiple parameters 
             }
         }
     }
-
+```
 This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers. 
 
 # Objects
 
 Dynamo doesn't have a "new" keyword, so objects need to be constructed via static constructors. Dynamo uses the "By" prefix to indicate a static method is a constructor, and while this is optional, using "By" will help your library better fit into the existing Dynamo style.
-
+```cs
     namespace ZeroTouchExample
     {
         public class MyLine
@@ -89,11 +89,11 @@ Dynamo doesn't have a "new" keyword, so objects need to be constructed via stati
             }
         }
     }
-
+```
 # Using Dynamo geometry types
 
 Dynamo libraries can also use native Dynamo geometry types as inputs, and create new geometry as outputs. The first step is to reference "ProtoGeometry.dll" in your project, and include "using Autodesk.DesignScript.Geometry;" at the top of your C# file. Dynamo geometry objects are then used like any other passed object to your functions. For example, we can clean up our MyLine example above by using Dynamo's native geometry types:
-
+```cs
     using Autodesk.DesignScript.Geometry;
     
     namespace ZeroTouchExample
@@ -115,7 +115,7 @@ Dynamo libraries can also use native Dynamo geometry types as inputs, and create
             }
         }
     }
-
+```
 # Documentation, Tooltips, and Search
 
 It's best practice to add documentation to your Dynamo nodes. This is done through XML documentation tags. The main documentation for your node should be in the ```<summary>...</summary>``` XML tags. This will appear as a tooltip over your node in the left search side bar. Documentation on specific input parameters should appear in the ```<param name="inputName">...</param>``` XML tag.
@@ -131,7 +131,7 @@ Control over how your node appears in the Dynamo search results is similarly con
 To get Dynamo to pickup the tags you must enable XML documentation generation through visual studio, this setting is in the Build tab of the project settings.
 
 We can add documentation an search to our original example as follows:
-
+```cs
     namespace ZeroTouchExample
     {
         public class ZeroTouchExample
@@ -151,7 +151,7 @@ We can add documentation an search to our original example as follows:
             }
         }
     }
-
+```
 
 # Migrations
 
@@ -174,7 +174,7 @@ If you are using the Dynamo geometry library in your C# plugins, you'll need to 
 Here are two examples:
 
 With using
-
+```cs
     using (Point p1 = Point.ByCoordinates(0, 0, 0))
     {
         using (Point p2 = Point.ByCoordinates(10, 10, 0))
@@ -182,24 +182,23 @@ With using
             return Line.ByStartPointEndPoint(p1, p2);
         }
     }
-
+```
 With Dispose
-
+```cs
     Point p1 = Point.ByCoordinates(0, 0, 0);
     Point p2 = Point.ByCoordinates(10, 10, 0);
     Line l = Line.ByStartPointEndPoint(p1, p2);
     p1.Dispose();
     p2.Dispose();
     return l;
-
+```
 # Can I use Generics ?
 
 So short answer is no, not currently in the zero touch importer, but you can of course use generics in your code, just not in the code that is directly imported where the type is not set.
 
 
 so if you try to write a zero touch node of type `T`, like
-```
-
+```cs
  public class SomeGenericClass<T>
     {
         public SomeGenericClass()
@@ -213,7 +212,7 @@ this will NOT be imported - but the rest of the library should be, so you will g
 
 If you use a generic type with the type set like:
 
-```
+```cs
   public class SomeWrapper
    {
         public object wrapped;
