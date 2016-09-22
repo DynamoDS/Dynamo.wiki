@@ -72,7 +72,7 @@ On our implementation of `NodeModel`, we need to implement:
 UI is created using WPF elements.  The initial UI is built with c# in the method  **CustomizeView**(ColorRange node, NodeView view). Here you’ll usually add panels, buttons, and dropdowns to the inputgrid element of your node’s view, you can think of this as the root of the node’s UI.
 
 Besides overriding these methods, the other major difference is the constructor, which is no longer static. in and out ports must be defined explicitly, as can be seen below in the constructor **ColorRange**(), which takes no parameters, this is unlike zero touch nodes.
-```
+```cs
     [IsDesignScriptCompatible]
     [NodeName("Color Range")]
     [NodeCategory("Core.Color.Create")]
@@ -89,7 +89,7 @@ Besides overriding these methods, the other major difference is the constructor,
 
 
 This constructor takes no parameters, and defines input ports and output ports explicitly.  It also subscribes an eventhandler that responds to changing properties of the node.  This can be used so that the color gradient that is displayed from this node is updated only when necessary, and can be done on the UI thread.
-```
+```cs
         public ColorRange()
         {
             InPortData.Add(new PortData("start", "The start color."));
@@ -122,7 +122,7 @@ This constructor takes no parameters, and defines input ports and output ports e
 
 Using the AstFactory class a function call is constructed that creates a color node, it calls the function by class.function name, and the arguments are passed as a list.  Then this function call result is set to an output port.  The Function **BuildColorFromRange** is defined on the **Color** class in CoreNodes.
 
-```
+```cs
         public override IEnumerable<AssociativeNode> BuildOutputAst(List<AssociativeNode> inputAstNodes)
         {
             var functionCall = AstFactory.BuildFunctionCall("Color", "BuildColorFromRange", inputAstNodes);
@@ -136,7 +136,7 @@ Using the AstFactory class a function call is constructed that creates a color n
 ```
 **ColorRangeNodeViewCustomization.CustomizeView** is where we can define WPF elements and bindings to data.  It is important to read up on WPF and data bindings if you’re not already familiar.  Most nodes define their UI through c# directly instead of using XAML files.
 
-```
+```cs
         public void CustomizeView(ColorRange model, dynNodeView view)
         {
             var drawPlane = new Image
@@ -152,7 +152,7 @@ Using the AstFactory class a function call is constructed that creates a color n
 ```
 The code to generate a dropdown box and bind it to some list might look like this.  In the code below we bind the combobox’s ItemSouceProperty to a list of items.  Now the combobox dropdown will populate with these items.  We also bind the selected index of the dropdown so we can store the selection.  This combobox could then be added to the inputgrid of the node.
 
-```
+```cs
 var combo = new ComboBox
                         {
                             Width = System.Double.NaN,
@@ -185,7 +185,7 @@ In some cases, the UI you’re building may need to not only accept input, but g
 Our callback for the color needing to be updated is dispatched on the UI thread here.  The code below uses **GetMirror**(), which is method to get the data associated with a specific port on a specific node.  We use the incoming color objects to generate a new gradient bitmap, which is displayed in the UI.
 
 **NOTE GetMirror()** lets you access other nodes in the graph, but this is most likely not safe, you should limit your use of **GetMirror()** to read the input values to the current node, like is done below to generate an image to display in the node UI
-```
+```cs
             RequestChangeColorRange += delegate
             {
                 DispatchOnUIThread(delegate
