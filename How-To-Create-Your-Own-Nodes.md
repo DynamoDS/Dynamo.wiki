@@ -1,11 +1,13 @@
-### So Many Nodes
+# How To Create Your Own Nodes
+
+## So Many Nodes
 Dynamo has a large assortment of core nodes that you can rely on to build pretty much any graph you need, but sometimes a quicker, more elegant, and more easily shared solution is to build your own nodes.  These can be reused among different projects, they make your program clearer and cleaner, and they can be pushed to the package manager and shared.
 
-### So Many Ways
+## So Many Ways
 
 Dynamo also offers three different methods for importing and creating custom nodes.  Each method gives you some more control of how the node interacts with the graph, and they get increasingly complex to build.  For most day to day work you'll probably want to stick with **custom nodes** built directly in dynamo using the UI or **Zero Touch importing**, which lets you import a .dll of c# code that will get turned automatically into a series of nodes.  The last option is to build **explicit custom nodes in c#**.  Nodes built this way have the most flexibility, you can create custom UI's, respond to other nodes, or affect the state of the graph. 
 
-###Custom Nodes
+# Method 1: Custom Nodes
 
 **Custom Node** usually refers to a node that was built in the Dynamo UI and was constructed by nesting other nodes and custom nodes inside of a container.  When this container node is executed in your graph, everything inside it will be executed.  You can even place instances of this same node inside of itself to build recursive custom nodes!
 
@@ -25,9 +27,9 @@ If you want to be able to use "lacing" properties on your nodes, be sure to iden
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-9.55.49-AM.png)
 
-####Use
+##Use
 
-##### Functions!?
+### Functions!?
 In Dynamo, many nodes are functions, this means they have some input, and they produce some output.  Your custom nodes are functions too!  This means you can **map** them over a list, use them to **sort** a list, or **filter** a list, they can even be the function you pass to **reduce**.  These are all built-in nodes that take functions as one of their inputs.
 
 ![](http://dynamobim.org/wp-content/uploads/forum-assets/michaelkirschner/08/01/Screen-Shot-2014-08-01-at-10.24.22-AM.png)
@@ -36,18 +38,21 @@ In Dynamo, many nodes are functions, this means they have some input, and they p
   
 You can tell that a node is acting as a **function** if its title bar is light grey.  This means that one of its input arguments is left blank.  For instance when we **map** this function over a list, we'll execute the custom node once for each item in the list and each time the current item will get set to that input.  Thats the super quick functional programming intro - for more information check out the function passing sample in the help menu of Dynamo.
 
-#### Recursion
+### Recursion
 ...
-####Sharing
+### Sharing
 
 Any set of custom nodes you design and build in the UI can be uploaded to the package manager and shared.  You can supply tags for others to search for it, and you can upload different versions to make fixes and changes.  Any type of node can be shared on the package manager.
 
-### Automatically Generating Nodes From Code
+# Method 2: "Zero Touch" Nodes: Automatically Generating Nodes From Code
+
 This method is internally referred to as **Zero Touch Import**.  The idea is that you can use C# to code a series of types, static methods, and static constructors in your own, seperate project file in an IDE like Visual Studio. You create a new library project (a .dll) and add your code there. When you compile the result is a .dll, a dynamically linked library. As long as your library is .NET-compliant it will get automatically converted into nodes and exposed inside of dynamo when you import the library.  
 
 TODO (Mike/Patrick) Fold in https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development
 
-### Custom Nodes With Custom UI
+# Method 3: Nodes With Custom UI
+
+***NOTE: *** See Matteo Cominetti's custom UI node example at https://github.com/teocomi/HelloDynamo for a more thorough presentation of this material. 
 
 You might want to create a custom UI for displaying an image, building some kind of interactivity, like a slider or dropdown box, or getting some feedback about the state of the node.  
 
@@ -56,6 +61,8 @@ You might want to create a custom UI for displaying an image, building some kind
 The `ColorRange` node is an example of a node that requires a custom UI.  It draws the specified color range gradient into the dynamo graph.    We’ll be looking at this node as an example of a custom UI node.  The portions of code below are pulled directly from the dynamo source code. The src of this node is located at *Dynamo\src\Libraries\CoreNodesUI\ColorRange.cs* and *Dynamo\src\Libraries\CoreNodesUI\UI\ColorRangeNodeViewCustomization.cs*
 
 When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to implement a `NodeModel` class to represent the core logic of the node and provide a class implementing `INodeViewCustomization<ColorRange>`, which handles building the WPF-specific user interface logic.  
+
+If you want to follow along in your own project, you'll want to create a new C# Library project in Visual Studio, and use the NuGet package manager to add the DynamoVisualProgramming.Core and DynamoVisualProgramming.WpfUILibrary packages to your project. Then add new C# Class items `ColorRange.cs` and `ColorRangeNodeViewCustomization.cs`.
 
 On `ColorRangeNodeViewCustomization`, we need to implement: 
 
