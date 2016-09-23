@@ -62,7 +62,7 @@ The `ColorRange` node is an example of a node that requires a custom UI.  It dra
 
 When creating nodes that require custom UI, exposing static constructors and methods won’t work.  We need to implement a `NodeModel` class to represent the core logic of the node and provide a class implementing `INodeViewCustomization<ColorRange>`, which handles building the WPF-specific user interface logic.  
 
-If you want to follow along in your own project, you'll want to create a new C# Library project in Visual Studio, and use the NuGet package manager to add the DynamoVisualProgramming.Core and DynamoVisualProgramming.WpfUILibrary packages to your project. Then add new C# Class items `ColorRange.cs` and `ColorRangeNodeViewCustomization.cs`.
+If you want to follow along in your own project, you'll want to create a new C# Library project in Visual Studio, and use the NuGet package manager to add the [DynamoVisualProgramming.WpfUILibrary](https://www.nuget.org/packages/DynamoVisualProgramming.WpfUILibrary/) package to your project. Then add new C# Class items `ColorRange.cs` and `ColorRangeNodeViewCustomization.cs`. (You can [read more about NuGet here.](https://docs.nuget.org/ndocs/quickstart/use-a-package))
 
 On `ColorRangeNodeViewCustomization`, we need to implement: 
 
