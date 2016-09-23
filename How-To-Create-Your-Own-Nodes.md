@@ -137,7 +137,7 @@ Using the AstFactory class a function call is constructed that creates a color n
 **ColorRangeNodeViewCustomization.CustomizeView** is where we can define WPF elements and bindings to data.  It is important to read up on WPF and data bindings if you’re not already familiar.  Most nodes define their UI through c# directly instead of using XAML files.
 
 ```cs
-        public void CustomizeView(ColorRange model, dynNodeView view)
+        public void CustomizeView(ColorRange model, NodeView view)
         {
             var drawPlane = new Image
             {
