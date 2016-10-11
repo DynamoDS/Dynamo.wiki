@@ -15,7 +15,7 @@ The following rules of thumb will aid you in making the right decisions when dis
 - You **can** add a type, method, or property.
 - You **can** move a type to a different assembly as long as the type's namespace remains the same.
 - You **can** mark a method or property as [obsolete](https://msdn.microsoft.com/en-us/library/22kk2b44(v=vs.90).aspx). When doing so, be sure to provide a message referencing the replacement functionality.
-- For more .Net API breaking changes, you can refer to [this S.O. post](http://stackoverflow.com/questions/1456785/a-definitive-guide-to-api-breaking-changes-in-net)
+- For more .Net API breaking changes, you can refer to [this S.O. post](http://stackoverflow.com/questions/1456785/a-definitive-guide-to-api-breaking-changes-in-net).
 
 ### External Contributors:  
 
