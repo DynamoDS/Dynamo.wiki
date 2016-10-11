@@ -5,6 +5,10 @@
 - Excel nodes can be rendered non-functional by bad registry data.  To correct this: Go to Start--> Run --> regedit.  Browse to HKEY_CLASSES_ROOT-->TypeLib-->{00020813-0000-0000-C000-000000000046}.  Delete the 1.8 key.
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
 
+#### 1.2.1
+- Mod functionion (%) now has same behavior as Google, Excel, and Python.  Example: Old behavior was  "-0.5 % 3 == -0.5"
+New behavior is "-0.5 % 3 == 2.5"
+
 #### 1.2.0
 - FamilyInstance.ByFace node (that takes in Family Type, Surface, Point location and Reference direction as inputs) does not update with update in reference direction. MAGN-10389
  * WORKAROUND: Disconnect and reconnect the `referenceDirection` input port in order to force the node to re-execute for a change in value of reference direction.
