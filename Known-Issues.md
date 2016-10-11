@@ -6,7 +6,7 @@
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
 
 #### 1.2.1
-- Mod functionion (%) now has same behavior as Google, Excel, and Python.  Example: Old behavior was  "-0.5 % 3 == -0.5"
+- Mod function (%) now has same behavior as Google, Excel, and Python.  Example: Old behavior was  "-0.5 % 3 == -0.5"
 New behavior is "-0.5 % 3 == 2.5"
 
 #### 1.2.0
