@@ -14,7 +14,7 @@ New behavior is "-0.5 % 3 == 2.5"
  * WORKAROUND: Disconnect and reconnect the `referenceDirection` input port in order to force the node to re-execute for a change in value of reference direction.
 - Dynamo Studio run on machines without a particular windows component may crash on launch.  Universal C runtime for windows is not available on these systems and it needs to be installed from https://support.microsoft.com/en-us/kb/2999226 to fixes the issue.
 - Some file paths with spaces in the file name may fail.  Fix is in Daily Builds
-Workaround:  change file path to something without a space in it, AND delete the file.path node, make a new one (seems like there is some weird caching going on).
+ * WORKAROUND:  change file path to something without a space in it, AND delete the file.path node, make a new one (seems like there is some weird caching going on).
 
 #### 1.1.0
 - Installation of Dynamo For Revit 1.1 over an existing version of Dynamo Studio 1.x WHILE Dynamo Studio 1.x is still running will result in an automatic reboot.  Dynamo for Revit will need to be re-installed after reboot.  Workaround:  make sure all Dynamo applications are closed before installing another Dynamo.
