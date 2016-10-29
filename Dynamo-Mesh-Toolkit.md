@@ -44,7 +44,11 @@ There are three boolean operations available in this new update. Each operation 
 
 ![](https://drive.google.com/uc?export=view&id=0B6In2bG-lIz7Wng2RkVRZ1BkTlE)
 
-#### CloseCracks
+We have received a few questions in regard to performing boolean operations using a list of tool meshes as the node currently only takes a single target mesh and single tool mesh. While this is definitely on the roadmap for implementation the image above shows a quick work around to do just this. Using just a couple lines of Python we can loop the operation making it easy to boolean multiple objects.
+
+![](https://drive.google.com/uc?export=view&amp;id=0B6In2bG-lIz7WnBWRmctZ2RGR0E)
+
+#### Close Cracks
 
 The CloseCracks method removes internal boundaries on a mesh object. You normally shouldn't have to use this method, unless you have an imported mesh with imported boundaries you would like removed.
 
