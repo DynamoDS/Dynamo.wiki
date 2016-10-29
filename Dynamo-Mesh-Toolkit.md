@@ -46,7 +46,7 @@ There are three boolean operations available in this new update. Each operation 
 
 We have received a few questions in regard to performing boolean operations using a list of tool meshes as the node currently only takes a single target mesh and single tool mesh. While this is definitely on the roadmap for implementation the image above shows a quick work around to do just this. Using just a couple lines of Python we can loop the operation making it easy to boolean multiple objects.
 
-![](https://drive.google.com/uc?export=view&amp;id=0B6In2bG-lIz7WnBWRmctZ2RGR0E)
+![](https://drive.google.com/uc?export=view&id=0B6In2bG-lIz7WnBWRmctZ2RGR0E)
 
 #### Close Cracks
 
@@ -66,7 +66,7 @@ The mesh explode node takes a single mesh and returns a list of each mesh face a
 
 #### Export Meshes
 
-Eports the mesh into a file format. The type of mesh to export is determined by the file name extension; for instance a file name ending in ".stl" will be exported in the STL format. The following formats are supported:
+Exports the mesh into a file format. The type of mesh to export is determined by the file name extension; for instance a file name ending in ".stl" will be exported in the STL format. The following formats are supported:
 * .mix - Meshmixer
 * .obj - Wavefront OBJ
 * .stl - STL format
