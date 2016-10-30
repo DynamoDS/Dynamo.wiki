@@ -53,7 +53,7 @@ The numeric values for replication guides do not necessarily start from 1, negat
 foo(xs<1L><2>, ys<1L><3>, zs<1L><2><2>)
 ```
 
-on level 2 there are replication guides `<2>` for argument `xs`, `<3>` for argument `ys`, `<2>` for argument `zs`. After sorting `<2>`, `<3>`, `<2>` we get unique values `<2>` and `<3>`. For `<2>`, as it appears on `xs` and `ys`, Zip Replication will be applied to `xs` and `ys`; for `<3>`, as it only appears on `zs`, Cartesian Replication will be applied to `zs`.
+on level 2 there are replication guides `<2>` for argument `xs`, `<3>` for argument `ys`, `<2>` for argument `zs`. After sorting `<2>`, `<3>`, `<2>` we get unique values `<2>` and `<3>`. For `<2>`, as it appears on `xs` and `zs`, Zip Replication will be applied to `xs` and `zs`; for `<3>`, as it only appears on `ys`, Cartesian Replication will be applied to `ys`.
 
 By default, if no suffix `L` is appended to all replication guides, **shortest lacing** will be applied to Zip Replication, that is, the length of output list depends on the shortest length of inputs; otherwise **longest lacing** will be applied, that is, if the lengths of multiple inputs are different, the last items of those shorter inputs will be repeated in doing Zip Replication. If all replication guide values are different on that level, we call this case **cross product**. Both Zip Replication and Cartesian Replication *enforce* an iteration, therefore there could be multiple iterations on same levels.
 
