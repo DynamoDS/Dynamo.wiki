@@ -18,7 +18,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
 ##Dynamo Core  
-###2.0
+####2.0
 - The `DynamoModel.AddWorkspace` method has been made public.  
 - The `LibraryServices.GetFunctionDescriptor` method has been made public.  
 - A new constructor was added for `WorkspaceInfo` to facilitate deserialization.  
@@ -30,7 +30,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The `Function.IsCustomNode` and `Function`FunctionUuid` properties have been added to facilitate serialization.  
 - Many properties now include attributes from Json.net.  
 
-###1.1.0
+####1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
 - `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
 - `Dynamo.Interfaces.IBackgroundPreviewPreference` is added, this interface defines settings about different background previews. This interface should be merged with `IPreferences` in 2.0
@@ -38,7 +38,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `Dynamo.Wpf.ViewModels.Watch3D.IWatchPreferenceProperties` is added which defines a background preview name used to store the background preview state (on or off) for background preview preferences.
 - `DefaultWatch3DViewModel` now also implements `IWatchPreferenceProperties`
 
-###0.9.1  
+####0.9.1  
 - `Dynamo.Visualization`
   - The `Dynamo.Rendering` namespace has been replaced with `Dynamo.Visualization`
   - `Dynamo.DefaultRenderPackageFactory` is now `Dynamo.Visualization.DefaultRenderPackageFactory`
@@ -155,7 +155,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
     - `Dynamo.UpdateManager.DynamoLookUp ` is now `Dynamo.Updates. DynamoLookUp `
     - `Dynamo.UpdateManager.BinaryVersion` is now `Dynamo.Updates.BinaryVersion`
 
-###0.9.0  
+####0.9.0  
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
 ###Workspaces
