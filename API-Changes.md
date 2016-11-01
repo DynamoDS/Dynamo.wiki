@@ -158,6 +158,10 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ###0.9.0  
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
+###Workspaces
+####2.0
+  - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
+
 ##Libraries
 ###ProtoInterface
 ####1.0.0
@@ -291,10 +295,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
   - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
   - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
   - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
-
-###Workspaces
-####2.0
-  - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
 
 ###UnitsUI
 ####2.0
