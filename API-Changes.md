@@ -7,16 +7,18 @@ This document details changes to the Dynamo API.
   - [CoreNodeModels](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodels)
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
-
+  - [Workspaces](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#workspaces)
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 
 ##DynamoCoreWPF   
-###1.2?
+###1.2
 - `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
 - class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
-##Dynamo Core   
+##Dynamo Core  
+###2.0
+ 
 ###1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
 - `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
@@ -283,3 +285,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
   - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
   - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
   - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
+
+###Workspaces
+####2.0
+  - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
