@@ -7,6 +7,7 @@ This document details changes to the Dynamo API.
   - [CoreNodeModels](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodels)
   - [CoreNodeModelsWpf](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#corenodemodelswpf)
   - [Python](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#python)
+  - [UnitsUI](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#unitsui)  
 - [Workspaces](https://github.com/DynamoDS/Dynamo/wiki/API-Changes#workspaces)  
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
@@ -18,7 +19,8 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 
 ##Dynamo Core  
 ###2.0
- 
+- The `DynamoModel.AddWorkspace` method has been made public.  
+
 ###1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
 - `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
@@ -168,14 +170,12 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - ExecutionEvents and WorkspaceEvents have been moved to `Dynamo.Events` namespace from earlier `DynamoServices` namespace.
    - The `ExecutionStateHandler` delegate is modified to pass session objects of type `IExecutionSession` defined in `Dynamo.Session` namespace. Hence the `GraphPreExecution` and `GraphPostExecution` events on `ExecutionEvents` class are impacted with this change.
 
-
-
-
-
 ###CoreNodeModels
 ####1.0.0
 - Changes made to `CoreNodeModels.DynamoDropDownItem`
    - `CoreNodeModels.DynamoDropDowBase.PopulateItems` is no longer a `virtual` method, custom population logic should now be implemented in `CoreNodeModels.DynamoDropDownBase.PopulateItemsCore` method instead.
+####2.0.0
+- Public default constructors have been added for `CombinatorNode` types to facilitate serialization.  
 
 ####0.9.1
 - DSCoreNodesUI assembly is renamed to CoreNodeModels. All namespaces are renamed correspondingly
@@ -289,3 +289,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ###Workspaces
 ####2.0
   - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
+
+####UnitsUI
+####2.0
+  - Public constructors have been added to `MeasurementInputBase` to facilitate serialization.
