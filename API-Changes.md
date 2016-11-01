@@ -38,9 +38,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `Dynamo.Wpf.ViewModels.Watch3D.IWatchPreferenceProperties` is added which defines a background preview name used to store the background preview state (on or off) for background preview preferences.
 - `DefaultWatch3DViewModel` now also implements `IWatchPreferenceProperties`
 
-
-###1.1.0
-###1.0.0  
 ###0.9.1  
 - `Dynamo.Visualization`
   - The `Dynamo.Rendering` namespace has been replaced with `Dynamo.Visualization`
