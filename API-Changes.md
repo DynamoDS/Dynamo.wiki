@@ -20,6 +20,15 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ##Dynamo Core  
 ###2.0
 - The `DynamoModel.AddWorkspace` method has been made public.  
+- The `LibraryServices.GetFunctionDescriptor` method has been made public.  
+- A new constructor was added for `WorkspaceInfo` to facilitate deserialization.  
+- A new constructor is added for `HomeWorkspaceModel` to facilitate deserialization.
+- The `DSFunction.FunctionName` property is added to facilitate serialization.  
+- The `VariableInputNode.VariableInputPorts` property is added to facilitate serialization.  
+- Converter classes are added to support serialization and deserialization.
+- Some method parameters have changed names to align with the properties which they set internally. This facilitates deserialization.
+- The `Function.IsCustomNode` and `Function`FunctionUuid` properties have been added to facilitate serialization.  
+- Many properties now include attributes from Json.net.  
 
 ###1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
@@ -290,6 +299,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ####2.0
   - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
 
-####UnitsUI
+###UnitsUI
 ####2.0
   - Public constructors have been added to `MeasurementInputBase` to facilitate serialization.
