@@ -1,3 +1,7 @@
+## Releases
+
+* [Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes)  
+
 ## Contributing
 
 * [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Choosing-a-Pull-Request-Template)
