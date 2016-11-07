@@ -169,7 +169,7 @@ revitUnitsAfterConvert = dynamoUnitsLength * metersToFeet
 revitUnitsLength = someRevitLengthFunction()
 dynamoUnitsLengthAfterConvert = revitUnitsLength * feetToMeters
 ```
-The latest Dynamo Build for Revit no longer uses meters for length units. Instead, Dynamo units are derived from the active Revit file and this is problematic if units other than mm are used since the in the above example the conversion multiplier is hard coded. A simple method for dynamically assigning the correct units conversion can be achieved by using the Revit API `UnitUtils.ConvertFromInternalUnits()` method:
+The latest Dynamo Build (1.+) for Revit no longer uses meters for length units. Instead, Dynamo units are derived from the active Revit file and this is problematic if units other than mm are used since the in the above example the conversion multiplier is hard coded. A simple method for dynamically assigning the correct units conversion can be achieved by using the Revit API `UnitUtils.ConvertFromInternalUnits()` method:
 
 ```
 getDocUnits = doc.GetUnits()
