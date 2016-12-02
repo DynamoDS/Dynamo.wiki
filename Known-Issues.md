@@ -3,6 +3,7 @@
 - Hardware configurations with integrated graphics adapter AND advanced or discrete graphics card may have trouble rendering background geometry
     * WORKAROUND: See [FAQ Section](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ) on graphics and [general information on switchable graphics cards here.](https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/AutoCAD-uses-the-wrong-graphics-card.html):
 - Excel nodes can be rendered non-functional by bad registry data.  To correct this: Go to Start--> Run --> regedit.  Browse to HKEY_CLASSES_ROOT-->TypeLib-->{00020813-0000-0000-C000-000000000046}.  Delete the 1.8 key.
+- We recommend using Excel 2013 or higher.  Excel 2010 works in most cases, but 2007 does not.
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
 
 #### 1.2.1
