@@ -1,3 +1,34 @@
+### 1.2.1 ###
+
+Important Bug Fixes:
+- Full Installation of Dynamo for Revit included in the Revit 2017.1 release will no longer remove Dynamo 1.x installations in previous versions of Revit.  Dynamo for Revit 1.2 will now also be installed for any installation of Revit 2015 or 2016 as well.
+- Dynamo for Revit is now included in Revit 2017.1 network deployments.
+- Dynamo Player no longer takes all of 1 processor when launched.
+
+### 1.2.0 ###
+
+New Functionality : 
+- New out-of-the-box Revit functionality, including FaceBased Family creation, Coordinates, Detail Curves, Dimensions, Filled Region, Filters, Location enhancements, Materials, Parameters, Revisions, Rooms, Tag, Text notes, and Element queries.
+- New list management tools found on node input ports that can greatly simplify many workflows and reduce the need for List.Map and List.Combine in most places.
+- Geometry Preview state of nodes shown in color change
+
+Important Bug Fixes:
+- 4 most common crashes identified through crash error reporting have been fixed.  These failures were a combination of divide by zero and Null reference exception thrown from preview and some issues during initialization with Revit, which account for 30% of all reported crashes in Dynamo 1.1.
+- Graphs with large vertex counts consume 1 processor when program is idle
+- All Elements Of Category fails for Views
+- Package Manager Crash and upload fixes
+- Custom node can only place family instance(s) in isolation. Multiple use of same CN on graph results in 'last node wins'
+- Number from Feet and Inches rounds input text incorrectly and output is confusing
+- Circle.ByBestFitThroughPoints is always horizontal
+- Preview Control Crash when deleting ObjectSelector node before running completed
+- Crashes with adjacent install of some Autodesk products
+- Solid By Sweep 2 Rails incorrect with rotated NURBS curve
+- Opening dyn file whose dyn extension is missing corrupts Dynamo
+- Arc.ByStartPointEndPointStartTangent doesn't work well with all Tangents
+- Graphs with large vertex counts consume whole processor when program is idle
+- CoordinateSystem Scale methods do not work
+- Add option to Curve.ByBlendBetweenCurves to create G2 continuous blend curves
+
 ### 1.1.0 ###
 
 New Functionality : 
