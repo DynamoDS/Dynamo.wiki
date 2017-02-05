@@ -1,16 +1,28 @@
 ###Dynamo Installers:
-From Dynamo 1.0 release onwards, dynamo uses two different MSIs DynamoCore.msi and DynamoRevit.msi to install Dynamo for Revit. The two MSI installers are wrapped inside inno-setup installer together with other pre-requisites such as iron-python, direct3d etc. The DynamoCore.msi includes only core libraries as required by any Dynamo based product such as Dynamo for Revit or Dynamo Studio.
+From Dynamo 1.0 release onwards, dynamo uses two different MSIs `DynamoCore.msi` and `DynamoRevit.msi` to install Dynamo for Revit. The two MSI installers are wrapped inside the `DynamoRevit.exe` installer built using [inno setup.](http://www.jrsoftware.org/isinfo.php) The exe installer also includes other pre-requisites such as `Iron-python`, `Direct3d` etc. The `DynamoCore.msi` includes only core libraries as required by any Dynamo based product such as Dynamo for Revit or Dynamo Studio.
 
-####DynamoCore folder structure:
-The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Core\1.0\`. 
+####DynamoCore MSI folder structure:
+The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Core\1.x\` where x is the minor version of the release. 
 * The root folder contains DynamoCore.dll and other core libraries.
-* `en-Us`: Contains localized resources for specific language. Other such folder are as `de-DE`, `fr-FR` etc.
+* `en-Us`: Contains localized resources for English language. Other such folders are as `de-DE`, `fr-FR` etc. to contain localized resources for the specific languages respectively.
 * `nodes`: Contains UI node libraries.
-* `extensions`: Contains the extension definitions for Dynamo. The definition xml file defines the path of the corresponding extension library.
+* `extensions`: Contains the extension definitions for Dynamo. The definition XML file defines the path of the corresponding extension library.
 * `viewextension`: Contains the view extension definitions for Dynamo. The definition xml file defines the path of corresponding view extension library.
 * `libg_222`: Contains geometry library specific binaries for ASM version 222 as required by Revit 2017. There are other similar libg_xxx folders to support geometry other versions of Revit.
 * `libg_locale`: Contains localized resources as libg.po file.
 * `UI`: Contains UI theme related assets.
+
+####DynamoRevit MSI folder structure:
+The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Revit\1.x\`, where x is the minor version of the release.
+* The root folder contains `DynamoAddInGenerater.exe`, `DynamoInstallDetective.dll`, `RevitAddInUtility.dll` and `DynamoSandbox.exe` libraries. Some of these libraries are used for discovery of Revit and Dynamo core installation and to update the `addin` file appropriately.
+* `Revit_2017`: Contains binaries built for Revit 2017. This folder contains binaries such as `DynamoRevitDS.dll`, `DynamoRevitVersionSelector.dll`, `RevitNodes.dll` etc. `DynamoRevitDS.dll` is the main entry point for Dynamo application on Revit. This folder also contains nodes and language specific folders to contain the UI nodes and localized resources respectively. There are other similar `Revit_20xx` folders to support Dynamo for other versions of Revit.
+* This installer also contains Dynamo Samples and Gallery specific files installed at `C:\ProgramData\Dynamo\Dynamo Revit\1.x` where x is the minor version of the release.
+
+####Deployment:
+The EXE installer can be downloaded from http://dynamobuilds.com/. Users can double click the installer for guided installation. You can also install it silently by using command line option /VERYSILENT as follows.
+> DynamoInstall1.2.1.exe /VERYSILENT
+
+**Note:** Dynamo installation requires administrative privilege and it is installed per-machine basis and it requires an update to HKLM registry.
 
 ###How to build installers?
 
