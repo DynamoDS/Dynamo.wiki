@@ -12,11 +12,6 @@ This document details changes to the Dynamo API.
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 
-##DynamoCoreWPF   
-###1.2
-- `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
-- class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
-
 ##Dynamo Core  
 ####2.0
 - The `DynamoModel.AddWorkspace` method has been made public.  
@@ -170,6 +165,11 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 
 ####0.9.0  
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
+
+##DynamoCoreWPF   
+###1.2
+- `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
+- class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
 ###Workspaces
 ####2.0
