@@ -25,7 +25,7 @@
 
       -h, -H, --help             Get some help
 
-####What
+#### What
 The Command Line Interface (DynamoCLI) is a supplement to DynamoSandbox. it is a dos/terminal command line utility designed to provide the convenience of command line arguments to run Dynamo. In its first implementation it does not run standalone, it must be run from the folder where the Dynamo binaries reside, as it depends on the same core DLLs as the Sandbox. It can not interoperate with other builds of Dynamo.
 
 There are four ways to run CLI: from a Dos prompt, from Dos batch files, and as a Windows desktop shortcut whose path is modified to include the specified command line flags. The Dos filespec can be fully qualified or relative, and mapped drives and url syntax is supported as well. It can also be built with Mono and run on linux or mac from the terminal.
@@ -40,7 +40,7 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
  
  This command will tell Dynamo to open the specificed file at *"C:\someReallyCoolDynamoFile.Dyn"*, without drawing any UI, and then run it. Dynamo will then exit when the graph has completed running. 
 
-####Important Notes
+#### Important Notes
 
 * The preferred method of interacting with DynamoCLI is through a command prompt interface.
 * At this time you will need to run DynamoCLI from its install location inside the Dynamo.8 folder. The CLI needs access to the same .dlls as Dynamo so it should not be moved.
@@ -50,7 +50,7 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
 * currently no std output is provided if no errors are encountered, the CLI will simply exit after the run completes.
  
 
-####Why 
+#### Why 
  You might want to control Dynamo from the command line for various reasons, these might include: 
  
  * Automating many Dynamo runs
@@ -60,7 +60,7 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
  * Writing another program to control and automate the running of Dynamo graphs and do cool things with the results of those computations
  
  
-####How
+#### How
 
 `-o /o` you can open dynamo pointing to a .dyn,  in a headless mode that will run the graph.
 
