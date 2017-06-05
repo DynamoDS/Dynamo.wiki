@@ -12,8 +12,9 @@ This document details changes to the Dynamo API.
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 
-##Dynamo Core  
-####2.0
+## Dynamo Core  
+#### 2.0
+- `X` and `Y` and `Zoom` on `WorkspaceModel` have been made obsolete and should be retrieved via the `WorkspaceViewModel` instead as these are view properties.
 - The `DynamoModel.AddWorkspace` method has been made public.  
 - The `LibraryServices.GetFunctionDescriptor` method has been made public.  
 - A new constructor was added for `WorkspaceInfo` to facilitate deserialization.  
@@ -38,7 +39,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The property `NodeMigrationAttribute.To` has been removed.
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
 
-####1.1.0
+#### 1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
 - `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
 - `Dynamo.Interfaces.IBackgroundPreviewPreference` is added, this interface defines settings about different background previews. This interface should be merged with `IPreferences` in 2.0
@@ -46,7 +47,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `Dynamo.Wpf.ViewModels.Watch3D.IWatchPreferenceProperties` is added which defines a background preview name used to store the background preview state (on or off) for background preview preferences.
 - `DefaultWatch3DViewModel` now also implements `IWatchPreferenceProperties`
 
-####0.9.1  
+#### 0.9.1  
 - `Dynamo.Visualization`
   - The `Dynamo.Rendering` namespace has been replaced with `Dynamo.Visualization`
   - `Dynamo.DefaultRenderPackageFactory` is now `Dynamo.Visualization.DefaultRenderPackageFactory`
@@ -163,44 +164,44 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
     - `Dynamo.UpdateManager.DynamoLookUp ` is now `Dynamo.Updates. DynamoLookUp `
     - `Dynamo.UpdateManager.BinaryVersion` is now `Dynamo.Updates.BinaryVersion`
 
-####0.9.0  
+#### 0.9.0  
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
-##DynamoCoreWPF   
-###1.2
+## DynamoCoreWPF   
+### 1.2
 - `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
 - class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
-###Workspaces
-####2.0
+### Workspaces
+#### 2.0
   - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
 
-##Libraries
-###ProtoInterface
-####1.0.0
+## Libraries
+### ProtoInterface
+#### 1.0.0
 - ProtoInterface.dll has been removed from Dynamo project and some of the common interfaces and Attributes defined inside ProtoInterface.dll are now moved to DynamoServices.dll. [If your library/package was referencing ProtoInterface.dll then it is recommended to update the reference and re-compile your projects with DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices).
 
   - Attributes defined in `Autodesk.DesignScript.Runtime` namespace such as `[SupressImportIntoVM]`, `[IsVisibleInDynamoLibrary(bool)]` and `[MultiReturn(params string[])]` are now part of DynamoServices.dll
   - Graphics visualization related interface and class defined in `Autodesk.DesignScript.Interfaces` namespace are `IRenderPackage`, `IGraphicItem`, `IGraphicDataProvider` and `TessellationParameters`. All the other interfaces defined in `Autodesk.DesignScript.Interfaces` have been made internal or removed and they are no longer supported.
   - If your application used `IExtensionApplication` interface from `Autodesk.DesignScript.Interfaces` namespace or related interfaces, then it is recomended to use `Dynamo.Events.ExecutionEvents` and `Dynamo.Events.WorkspaceEvents` class to get execution specific notifications as well as session parameters.
 
-###DynamoServices
-####1.1
+### DynamoServices
+#### 1.1
 - The `ITransformable` interface has been introduced, this interface can be applied to a render package implemenation to provide users of those render packages with the ability to transform their geometry inside the visualization pipeline. For example, `HelixRenderPackge` as part of Dynamo Studio can make use of Transforms that a node author sets during `tessellation`.
 **Note: this API is still in development and is a new addition post Dynamo 1.0, currently it requires using reflection to make sure it exists to avoid breaking backward compatibility with Dynamo 1.0.** see this entry for more information: [here](https://github.com/DynamoDS/Dynamo/wiki/ITransformable-Interface)
 
-####1.0.0
+#### 1.0.0
 - ExecutionEvents and WorkspaceEvents have been moved to `Dynamo.Events` namespace from earlier `DynamoServices` namespace.
    - The `ExecutionStateHandler` delegate is modified to pass session objects of type `IExecutionSession` defined in `Dynamo.Session` namespace. Hence the `GraphPreExecution` and `GraphPostExecution` events on `ExecutionEvents` class are impacted with this change.
 
-###CoreNodeModels
-####1.0.0
+### CoreNodeModels
+#### 1.0.0
 - Changes made to `CoreNodeModels.DynamoDropDownItem`
    - `CoreNodeModels.DynamoDropDowBase.PopulateItems` is no longer a `virtual` method, custom population logic should now be implemented in `CoreNodeModels.DynamoDropDownBase.PopulateItemsCore` method instead.
-####2.0.0
+#### 2.0.0
 - Public default constructors have been added for `CombinatorNode` types to facilitate serialization.  
 
-####0.9.1
+#### 0.9.1
 - DSCoreNodesUI assembly is renamed to CoreNodeModels. All namespaces are renamed correspondingly
   - The `DSCoreNodesUI` namespace has been renamed to `CoreNodeModels`:
     - `DSCoreNodesUI.ColorRange` is now `CoreNodeModels.ColorRange`
@@ -267,7 +268,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
     - `DSCoreNodesUI.Logic.If` is now `CoreNodeModels.Logic.If`
     - `DSCoreNodesUI.Logic.ScopedIf` is now `CoreNodeModels.Logic.ScopedIf`
 
-###CoreNodeModelsWpf
+### CoreNodeModelsWpf
 - All classes in CoreNodeModelsWpf in  Dynamo.Wpf moved to CoreNodeModelsWpf  namespace
   - The `Dynamo.Wpf` namespace has been removed to `CoreNodeModelsWpf`
     - `Dynamo.Wpf.DoubleSliderSettingsControl` is now `CoreNodeModelsWpf.DoubleSliderSettingsControl`
@@ -301,14 +302,14 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
     - `Dynamo.Wpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.DoubleSliderNodeViewCustomization`
     - `Dynamo.Wpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization`
 
-###Python  
-####0.9.0  
+### Python  
+#### 0.9.0  
   - `DSIronPythonNode.PythonNodeBase` is now `PythonNodeModels.PythonNodeBase`
   - `DSIronPythonNode.PythonNode` is now `PythonNodeModels.PythonNode`
   - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
   - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
   - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
 
-###UnitsUI
-####2.0
+### UnitsUI
+#### 2.0
   - Public constructors have been added to `MeasurementInputBase` to facilitate serialization.
