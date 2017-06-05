@@ -38,6 +38,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `NodeCommands.ValidateConnectionsCommand` has been removed.
 - The property `NodeMigrationAttribute.To` has been removed.
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
+- `AnnotationModel` has been made Obsolete  should be retrieved via the `WorkspaceViewModel` instead.
 - `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
 
 #### 1.1.0
