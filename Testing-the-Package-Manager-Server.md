@@ -4,7 +4,7 @@ When testing the package manager, don't send your test packages to the productio
 
 ### How to use the staging server
 
-In the Dynamo install directory, find a file called **DynamoCore.dll.config**.  It will contain a line like this:
+In the Dynamo install directory, find a file called **DynamoPackages.dll.config**.  It will contain a line like this:
 
 ```
 <add key="packageManagerAddress" value="https://www.dynamopackages.com" />
