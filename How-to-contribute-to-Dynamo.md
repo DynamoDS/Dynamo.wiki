@@ -59,5 +59,5 @@ Also do your best to factor commits appropriately, not too large with unrelated 
 
 Notes
 ---------------
-This guide was based off of [DotNet Core Contributing Guide] (https://github.com/dotnet/coreclr/blob/master/Documentation/project-docs/contributing.md)
+This guide was based off of [DotNet Core Contributing Guide](https://github.com/dotnet/coreclr/blob/master/Documentation/project-docs/contributing.md)
 
