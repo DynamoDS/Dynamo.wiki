@@ -56,3 +56,8 @@ Fix #42
 ```
 
 Also do your best to factor commits appropriately, not too large with unrelated things in the same commit, and not too small with the same small change applied N times in N different commits.
+
+Notes
+---------------
+This guide was based off of [.Net Core Contributing guide] (https://github.com/dotnet/coreclr/blob/master/Documentation/project-docs/contributing.md)
+
