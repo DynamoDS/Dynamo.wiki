@@ -4,7 +4,7 @@
 
 ## Contributing
 
-* [How to contribute to Dynamo](https://github.com/DynamoDS/Dynamo/wiki/how-to-contribute-to-Dynamo)
+* [How to contribute to Dynamo](https://github.com/DynamoDS/Dynamo/blob/master/CONTRIBUTING.md)
 * [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Choosing-a-Pull-Request-Template)
   * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-Pull-Request-Template)
   * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
