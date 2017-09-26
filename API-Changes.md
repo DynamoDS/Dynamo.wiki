@@ -40,6 +40,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
 - `AnnotationModel` has been made Obsolete  should be retrieved via the `WorkspaceViewModel` instead.
 - `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
+- `PresetModel` has been made obsolete.
 
 #### 1.1.0
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
