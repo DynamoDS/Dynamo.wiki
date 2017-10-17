@@ -306,6 +306,11 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
     - `Dynamo.Wpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization` is now `CoreNodeModelsWpf.NodeViewCustomizations.IntegerSliderNodeViewCustomization`
 
 ### Python  
+
+#### 2.0.0
+
+  - `PythonNodeModelsWpf.ScriptEditorWindow` now requires three arguments
+
 #### 0.9.0  
   - `DSIronPythonNode.PythonNodeBase` is now `PythonNodeModels.PythonNodeBase`
   - `DSIronPythonNode.PythonNode` is now `PythonNodeModels.PythonNode`
