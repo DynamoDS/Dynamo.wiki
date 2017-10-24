@@ -1,4 +1,4 @@
-A NodeModel Node is a user defined node inheritted from NodeModel inside Dynamo. Usually you want to make this kind of node when you want to customize UI or Lacing or have some other default behavior for it.
+A NodeModel Node is a user defined node inheritted from `NodeModel` class inside Dynamo. Usually you want to make this kind of node when you want to customize UI, Lacing or interact with the graph from your node.
 
 An example of NodeModel Node would be [Range Node](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/Range.cs):
 ```
