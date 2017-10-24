@@ -1,13 +1,13 @@
 A NodeModel Node is a user defined node inheritted from `NodeModel` class inside Dynamo. Usually you want to make this kind of node when you want to customize UI, Lacing or interact with the graph from your node.
 
 An example of NodeModel Node would be [Range Node](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/Range.cs):
-```
+``` c#
 public class Range : NodeModel
 ```
 
 Starting from Dynamo 2.0 which transit from XML Dyn to Json Dyn file format, you will need a Json Constructor for your node so opening a file containing your node will work.
 A regular constructor looks like this:
-```
+``` c#
         /// <summary>
         /// Default constructor for Range Node
         /// </summary>
@@ -27,7 +27,7 @@ A regular constructor looks like this:
 The complexity of json contructor will be depending on if you are going to add default values for ports.
 
 If you are, you will need to set PortModel.DefaultValue in the Json contructor because the order of how chained constructors are call. 
-```
+``` c#
         /// <summary>
         /// Json Constructor for Range Node
         /// </summary>
@@ -57,7 +57,7 @@ If you are, you will need to set PortModel.DefaultValue in the Json contructor b
 ```
 
 On the other hand, if your Node does not require default values, the json constructor can be as simple as the default constructor adding inPortModels and outPortModels with a JsonConstuctorAttribute `[JsonConstructor]`.
-```
+``` c#
 [JsonConstructor]
         protected ScopedNodeModel(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts) : base(inPorts, outPorts) { }
 ```
