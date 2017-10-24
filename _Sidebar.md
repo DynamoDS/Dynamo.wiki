@@ -16,11 +16,13 @@
 ## How To
 
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
-  ### Zero Touch
+  ### Zero Touch Node
   * [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
   * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Writing-Unit-Test-Libraries-for-Dynamo)
   * [Add Icons for a Zero Touch Assembly](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly)
   * [Migration of ProtoInterface to DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices)
+  ### NodeModel Node
+  * [Write a Json Constructor for a NodeModel Node](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
 
 * [Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 * [Integrate localized resource files](https://github.com/DynamoDS/Dynamo/wiki/Integrate-localized-resource-files)
