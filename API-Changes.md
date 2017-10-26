@@ -33,8 +33,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The `PortModel.Data` property has been removed.
 - The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
 - `PortModel.DefaultValueEnabled` has been removed. Please use `PortModel.DefaultValue == null` to check whether a port has a default value.
-- `PortModel.IsConnected` property is added. This property replaces functionality previously contained in the `NodeModel.HasInput` and `NodeModel.HasConnectedInput` properties.
-- `PortModel.IsConnected` property has been removed.
 - `NodeCommands.ValidateConnectionsCommand` has been removed.
 - The property `NodeMigrationAttribute.To` has been removed.
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
