@@ -27,8 +27,8 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - Many properties now include attributes from Json.net.  
 - `NodeModel.HasInput(...)` has been removed. Use `PortModel.IsConnected` instead.
 - `NodeModel.ValidateConnections()` has been removed.
-- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`
-- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`
+- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterInputPorts` is deprecated. Please use the InPortNamesAttribute, InPortDescriptionsAttribute, and InPortTypesAttribute instead.
+- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterOutputPorts()` is deprecated. Please use the OutPortNamesAttribute, OutPortDescriptionsAttribute, and OutPortTypesAttribute instead.
 - `NodeModel.AddPort(...)` has been removed. Ports can now be added using `NodeModel.InPorts.Add(...)` and `NodeModel.OutPorts.Add(...)`
 - The `PortModel.Data` property has been removed.
 - The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
