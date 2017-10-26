@@ -14,7 +14,9 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 
 ## Dynamo Core  
 #### 2.0
-- `X` and `Y` and `Zoom` on `WorkspaceModel` have been made obsolete and should be retrieved via the `WorkspaceViewModel` instead as these are view properties.
+- `X` and `Y`, `Zoom`, `Height`, `Width` on `WorkspaceModel` have been made obsolete and should be retrieved via the `WorkspaceViewModel` instead as these are view properties.
+- `X` and `Y` and `Zoom` on `NodeModel` have been made obsolete and should be retrieved via the `NodeViewModel` instead as these are view properties.
+- `CanUndo` and `CanRedo` removed from `WorkspaceModel.cs`
 - The `DynamoModel.AddWorkspace` method has been made public.  
 - The `LibraryServices.GetFunctionDescriptor` method has been made public.  
 - A new constructor was added for `WorkspaceInfo` to facilitate deserialization.  
@@ -43,6 +45,53 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
 - `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
 - `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
+- `PythonTemplateFilePath` property is added to `PathManager.cs`
+- `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
+- `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
+- `CompilationServices(..)` takes `LibraryServices' instead of `ProtoCore.Core`.
+- `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
+- `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
+- `TextMaxWidth` property is added to `AnnotationModel.cs`
+- `ConnectorModel(PortModel start, PortModel end, Guid guid)` constructor is added to `ConnectorModel.cs`.
+- `ShouldSerializeX()` and `ShouldSerializeY()` added to `ModelBase.cs`. `Guid` property in `ModelBase.cs` is now virtual.
+- `UpdatePortsForUnresolved(..)` method added to `Function.cs`. constructor `Symbol(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts, TypedParameter parameter)` and `Output(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts)` added to `Function.cs`
+- constructor `DummyNode(..)` added to `DummyNode.cs`. This function creates DummyNode with specified number of ports
+- `OriginalNodeContent` in `DummyNode.cs` returns `object` instead of `XMLElement`.
+- `NickName` is changed to `Name` in `FunctionCallNodeController.cs`.
+- `NodeInputData.cs` class is added to Nodes.
+- `IsUpstreamVisible`, `OverrideNameWithNickName` are removed from `NodeModel.cs`. `DictionaryLink` property added to `NodeModel.cs`.
+- `SetNickNameFromAttribute()` changed to `SetNameFromNodeNameAttribute()` in `NodeModel.cs`.
+- `ClearRuntimeError()` changed to `ClearErrorsAndWarnings()` in `NodeModel.cs`.
+- `ValidateConnections()` is removed from `NodeModel.cs`.
+- `PortName` property is now `Name` property in `PortModel.cs`.
+- `ToolTipContent` property is now `ToolTip` in `PortModel.cs`.
+- `ShouldKeepListStructure` is now `KeepListStructure` in `PortModel.cs`.
+- `FunctionSignature` property is added to `DSFunction.cs` and `DSVarArgFunction.cs`. Also, `DSVarArgFunction.cs` has `FunctionType` property added.
+- constructor `HomeWorkspaceModel(...)` added to `HomeWorkspaceModel.cs`
+- `LayoutExtensions.cs` class is added to Workspaces. This contains methods for organizing graphs.
+- `NodeReadConverter`, `WorkspaceReadConverter`,  `WorkspaceWriteConverter`, `DummyNodeWriteConverter`, `ConnectorConverter`, `IdToGuidConverter`, `TypedParameterConverter `, `IdReferenceResolver ` are added to the new class `SerializationConverters.cs`.
+- `SerializationExtensions.cs` class is added to facilitate serializing a WorkspaceModel to json
+- `UndoRedo.cs` class is added to `WorkspaceModel`.
+- `WorkspaceInfo(..)` constructor added to `WorkspaceInfo.cs`.
+- `ScaleFactor` property added to `WorkspaceInfo.cs`.
+- `ExtraWorkspaceViewInfo` , `ExtraNodeViewInfo` `ExtraNoteViewInfo `, `ExtraAnnotationViewInfo ` class  added to `WorkspaceModel.cs`. This is a Non view-specific container for additional view information required to fully construct a WorkspaceModel from JSON
+- `Dependencies` property is added to `WorkspaceModel.cs`. This gathers the direct workspace dependencies of this workspace
+- `Annotations` is obsolete in `WorkspaceModel.cs`. please use Annotations on the WorkspaceViewModel.
+- `FromJson(...)` added to `WorkspaceModel.cs`. This loads a WorkspaceModel from json
+- `UpdateWithExtraWorkspaceViewInfo(..)` method added to `WorkspaceModel.cs`. This Updates a workspace model with extra view information
+- `DeleteModel(..)`, `CreateModel(..)`, `ReloadModel(..)`, `GetModelForElement(..)` `GetModelInternal(..)` methods removed from `WorkspaceModel.cs. 
+- `IsLacingDisabled` property added to `FunctionDescriptor.cs`.
+
+
+
+
+
+
+
+
+
+
+
 
 
 #### 1.1.0
