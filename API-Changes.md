@@ -42,6 +42,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `WorkspaceModel.save` now returns void.
 - `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
 - `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
+- `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
 
 
 #### 1.1.0
