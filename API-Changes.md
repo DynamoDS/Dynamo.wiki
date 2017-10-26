@@ -41,6 +41,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `PresetModel` has been made obsolete.
 - `WorkspaceModel.save` now returns void.
 - `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
+- `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
 
 
 #### 1.1.0
