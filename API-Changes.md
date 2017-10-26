@@ -40,6 +40,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
 - `PresetModel` has been made obsolete.
 - `WorkspaceModel.save` now returns void.
+- `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
 
 
 #### 1.1.0
