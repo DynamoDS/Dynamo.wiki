@@ -25,12 +25,12 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The `VariableInputNode.VariableInputPorts` property is added to facilitate serialization.  
 - Converter classes are added to support serialization and deserialization.
 - Some method parameters have changed names to align with the properties which they set internally. This facilitates deserialization.
-- The `Function.IsCustomNode` and `Function`FunctionUuid` properties have been added to facilitate serialization.  
+- The `Function.IsCustomNode` and `Function.FunctionUuid` properties have been added to facilitate serialization.  
 - Many properties now include attributes from Json.net.  
 - `NodeModel.HasInput(...)` has been removed. Use `PortModel.IsConnected` instead.
 - `NodeModel.ValidateConnections()` has been removed.
-- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterInputPorts` is deprecated. Please use the InPortNamesAttribute, InPortDescriptionsAttribute, and InPortTypesAttribute instead.
-- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterOutputPorts()` is deprecated. Please use the OutPortNamesAttribute, OutPortDescriptionsAttribute, and OutPortTypesAttribute instead.
+- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterInputPorts` is deprecated. Please use the `InPortNamesAttribute`, `InPortDescriptionsAttribute`, and `InPortTypesAttribute` instead.
+- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterOutputPorts()` is deprecated. Please use the `OutPortNamesAttribute`, `OutPortDescriptionsAttribute`, and `OutPortTypesAttribute` instead.
 - `NodeModel.AddPort(...)` has been removed. Ports can now be added using `NodeModel.InPorts.Add(...)` and `NodeModel.OutPorts.Add(...)`
 - The `PortModel.Data` property has been removed.
 - The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
@@ -48,7 +48,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `PythonTemplateFilePath` property is added to `PathManager.cs`
 - `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
 - `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
-- `CompilationServices(..)` takes `LibraryServices' instead of `ProtoCore.Core`.
+- `CompilationServices(..)` takes `LibraryServices` instead of `ProtoCore.Core`.
 - `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
 - `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
 - `TextMaxWidth` property is added to `AnnotationModel.cs`
