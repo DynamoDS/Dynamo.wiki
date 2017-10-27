@@ -81,6 +81,16 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `UpdateWithExtraWorkspaceViewInfo(..)` method added to `WorkspaceModel.cs`. This Updates a workspace model with extra view information
 - `DeleteModel(..)`, `CreateModel(..)`, `ReloadModel(..)`, `GetModelForElement(..)` `GetModelInternal(..)` methods removed from `WorkspaceModel.cs. 
 - `IsLacingDisabled` property added to `FunctionDescriptor.cs`.
+- `GetFunctionDescriptor(..` is added to `LibraryServices.cs`.
+- `GetPriorNames()` added to `LibraryServices.cs`. This returns a dictionary of old names vs. new names for node migration
+- `GetAllFunctionDescriptors()` added to `LibraryServices.cs`. This returns a list of function descriptors associated with the function name.
+- `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
+- `DynamoPreferencesData` class is added to `DynamoModel.cs`. This class contains the extra Dynamo-specific preferences data
+- `RequestWorkspaceBackUpSave` event added to `DynamoModel.cs`. This event occurs when a workspace is scheduled to be saved to a backup file
+- `WorkspaceOpening` event in `DynamoModel.cs` takes `object` instead of `XMLElement`.
+- `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
+- `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
+- `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
 
 
 
