@@ -2,7 +2,10 @@ In this article we describe how to add icons to a Zero Touch node library.
 
 This article is based on the `PeriodicUpdateExample` class in the [Dynamo Samples](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryZeroTouch/Examples/PeriodicUpdateExample.cs) repository.
 
-1. In Visual Studio, add a resource file by right clicking on the project name, selecting Add->New Item->Visual C# Items->Resources file. I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly.  
+1. In Visual Studio, add a resource file by right clicking on the project name, selecting Add->New Item->Visual C# Items->Resources file. I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly. 
+
+ **For best results name the .resx `<AssemblyName>Images.resx`**
+
 
 2. Add a `Resources` folder to your project directory. This folder will contain the images to be imported as resources into our project. 
   - Add two images to the resources folder:  
@@ -38,6 +41,8 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
     <AL TargetType="library" EmbedResources="$(ProjectDir)\Resources\SampleLibraryZeroTouchImages.resources" OutputAssembly="$(OutDir)SampleLibraryZeroTouch.customization.dll" Version="%(AssemblyInfo.Version)" />
   </Target>
 ```  
+ **It's important that the intermediate resources file is named with `<AssemblyName>Images`.resources** To get to the resources in your .resx, Dynamo will look for `<AssemblyName>Images` as the root key for your icons.
+
 This code will compile the `.customization.dll` file that will be required for Dynamo to find your images. _NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
 
 9. Rebuild your solution. In output folder you should have a `.customization.dll` assembly which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
