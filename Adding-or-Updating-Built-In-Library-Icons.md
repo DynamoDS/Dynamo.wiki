@@ -1,5 +1,5 @@
 ## Background 
-This Wiki walks through adding or replacing icons for out-of-the-box Dynamo nodes.  If you are looking for information on adding icons to ZeroTouch or NodeModel derived nodes please see [this Wiki](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly) instead. To skip the additional background start [here](https://github.com/DynamoDS/Dynamo/wiki/Create-An-Icon-for-A-Node/_edit#step-1-add-icons-to-resources).
+This Wiki walks through adding or replacing icons for out-of-the-box Dynamo nodes.  If you are looking for information on adding icons to ZeroTouch or NodeModel derived nodes please see [this Wiki](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly) instead. To skip the additional background information start [here](https://github.com/DynamoDS/Dynamo/wiki/Create-An-Icon-for-A-Node/_edit#step-1-add-icons-to-resources).
 
 ## Requirements
 [[/images/icons.jpg]]
