@@ -73,7 +73,7 @@ Drag and drop your small and large icons on the `.resx` file within Visual Studi
 
 Rebuild and launch Dynamo to verify your icons are properly displayed.
 
-## Step 4: Delete Resource Folder in VS
+## Step 4: Delete Resources Folder in VS
 
 *(This step only applies if you are adding new icons and shouldn't be necessary for renaming existing icons)* <br />
 
