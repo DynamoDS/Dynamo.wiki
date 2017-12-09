@@ -77,7 +77,7 @@ Rebuild and launch Dynamo to verify your icons are properly displayed.
 
 *(This step only applies if you are adding new icons and shouldn't be necessary for renaming existing icons)* <br />
 
-After the icons have been embedded you need to delete the additional resources folder that gets created in the `.csproj` your are making modifications to. This will not remove them from `C:\...\Dynamo\src\Resources\..` but will prevent you from committing unnecessary changes to the project file.
+After the icons have been embedded you need to delete the additional resources folder that gets created in the `.csproj` when you drag and drop new icons into the `.resx`. This will not remove them from `C:\...\Dynamo\src\Resources\..` but will prevent you from committing unnecessary changes to the project file.
 
 [[/images/resources.jpg]]  
 
