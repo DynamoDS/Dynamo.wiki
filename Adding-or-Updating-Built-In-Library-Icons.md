@@ -81,6 +81,10 @@ After the icons have been embedded you need to delete the additional resources f
 
 [[/images/resources.jpg]]  
 
+## Step 5: Update Testing Resources
 
+When adding, modifying, or removing icons to the Library you need to make sure you update the `libraryItems.json` file with any changes.  If you do not do this the `ViewExtensionLibraryTests.DynamoLibraryItemsTests.VerifyIconsForLibraryItems` test will fail! This will also ensure any new icons are appropriately covered in testing.  The properties shown in the image below should correspond with the naming conventions used above in adding the icon.
+
+[[/images/libraryItemsJSON.png]]
 
 
