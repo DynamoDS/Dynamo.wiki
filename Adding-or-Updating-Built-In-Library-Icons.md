@@ -9,7 +9,7 @@ Small icons are a 32px X 32px images used in the library next to a nodes name. <
 Ex: `DSCore.IO.FileSystem.AppendText.Small.png` 
 
 ### Large Icon
-Large icons are 128px X 128px images visible when hovering a node in the library via a separate pop-up window displaying a nodes description <br />
+Large icons are 96px X 96px images visible when hovering a node in the library via a separate pop-up window displaying a nodes description <br />
 Ex: `DSCore.IO.FileSystem.AppendText.Large.png` <br />
 
 ### Naming
@@ -72,6 +72,14 @@ Drag and drop your small and large icons on the `.resx` file within Visual Studi
 ## Step 3: Build
 
 Rebuild and launch Dynamo to verify your icons are properly displayed.
+
+## Step 4: Delete Resources Folder in VS
+
+*(This step only applies if you are adding new icons and shouldn't be necessary for renaming existing icons)* <br />
+
+After the icons have been embedded you need to delete the additional resources folder that gets created in the `.csproj` when you drag and drop new icons into the `.resx`. This will not remove them from `C:\...\Dynamo\src\Resources\..` but will prevent you from committing unnecessary changes to the project file.
+
+[[/images/resources.jpg]]  
 
 
 
