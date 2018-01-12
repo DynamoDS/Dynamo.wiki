@@ -91,6 +91,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
 - `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
 - `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
+- `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
 
 
 
