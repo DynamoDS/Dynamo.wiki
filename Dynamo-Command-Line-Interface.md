@@ -10,14 +10,6 @@
 
       -l, -L=VALUE               Running Dynamo under a different locale
                                setting
- 
-      -p, -P=VALUE               PresetFile, Instruct Dynamo to import the
-                               presets at this path into the opened .dyn
-
-      -s, -S=VALUE               PresetStateID, Instruct Dynamo to set the graph
-                               to the specified preset by name,this can be set
-                               to a statename or 'all', which will evaluate all
-                               states in the .dyn
 
       -v, -V=VALUE               Verbose, Instruct Dynamo to output all
                                evalautions it performs to an xml file at this
@@ -36,14 +28,14 @@ In preliminary testing the CLI utility supports localized versions of Windows an
 
 The CLI can be accessed through the DynamoCLI.exe application. This application lets a user or another application interact with the Dynamo evaluation model by invoking DynamoCLI.exe with a command string. This might look something like:
  
-    C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn"
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn"
  
  This command will tell Dynamo to open the specificed file at *"C:\someReallyCoolDynamoFile.Dyn"*, without drawing any UI, and then run it. Dynamo will then exit when the graph has completed running. 
 
 #### Important Notes
 
 * The preferred method of interacting with DynamoCLI is through a command prompt interface.
-* At this time you will need to run DynamoCLI from its install location inside the Dynamo.8 folder. The CLI needs access to the same .dlls as Dynamo so it should not be moved.
+* At this time you will need to run DynamoCLI from its install location inside the Dynamo 2.0 folder. The CLI needs access to the same .dlls as Dynamo so it should not be moved.
 * You should be able to execute graphs that are currently open in Dynamo, but this may cause unintended side effects.
 * All file paths are fully dos compliant so relative and fully qualified paths should work, but be sure to enclose your paths in quotes *"C:path\to\file.dyn"* 
 * DynamoCLI is new functionality and currently in flux: the **CLI loads only a subset** of standard Dynamo libraries at this time, note this if a graph does not execute correctly. These libraries are specified [here](https://github.com/DynamoDS/Dynamo/blob/master/src/DynamoApplications/PathResolvers.cs) 
@@ -64,65 +56,11 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
 
 `-o /o` you can open dynamo pointing to a .dyn,  in a headless mode that will run the graph.
 
-    C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn"
-    
-`-p /p` can point to a “presets file” or another .dyn that has an presets in it, this will append states from the specified presets source file to the opened destination file so many states do not need to be stored in the original .dyn.
-    
-        C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn"
-
-In the example above `someReallyCoolDynamoFile.Dyn` is the destination file, as this is the file we have instructed the CLI to open. `aFileWithPresetsInIt.dyn` is the source file, which we are extracting presets out of.  We then import these presets into the destination file.
-
-A presets file is an xml file with nothing in it but a presets element, it might look something like this:
-```xml
-<Workspace Version="0.8.2.1605" X="0" Y="0" zoom="1" Name="Home" RunType="Automatic" RunPeriod="1000" HasRunWithoutCrash="True">
-<Presets>
-    <PresetModel Name="state1" Description="10" guid="be5146ea-806e-42a2-be42-45130b9c8ec0">
-      <Dynamo.Nodes.CodeBlockNodeModel guid="2ef55ca9-1342-43d5-b5e1-44abb09fb2f5" type="Dynamo.Nodes.CodeBlockNodeModel" nickname="Code Block" x="216.146596858639" y="69.8848167539266" isVisible="true" isUpstreamVisible="true" lacing="Disabled" CodeText="5;" ShouldFocus="false" />
-      <Dynamo.Nodes.DoubleInput guid="c67de4ff-96ab-4386-94ba-5a680688e8f8" type="Dynamo.Nodes.DoubleInput" nickname="Number" x="216.523560209424" y="242.659685863874" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double value="2" />
-      </Dynamo.Nodes.DoubleInput>
-      <DSCoreNodesUI.Input.DoubleSlider guid="aeb94820-ee65-428c-932c-929948eb680b" type="DSCoreNodesUI.Input.DoubleSlider" nickname="Number Slider" x="51.6649214659685" y="358.261780104712" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double>0</System.Double>
-        <Range min="0" max="100" step="0.1" />
-      </DSCoreNodesUI.Input.DoubleSlider>
-    </PresetModel>
-    <PresetModel Name="state2" Description="31" guid="1190406a-ef14-4963-9c53-cba5518da8ac">
-      <Dynamo.Nodes.CodeBlockNodeModel guid="2ef55ca9-1342-43d5-b5e1-44abb09fb2f5" type="Dynamo.Nodes.CodeBlockNodeModel" nickname="Code Block" x="216.146596858639" y="69.8848167539266" isVisible="true" isUpstreamVisible="true" lacing="Disabled" CodeText="6;" ShouldFocus="false" />
-      <Dynamo.Nodes.DoubleInput guid="c67de4ff-96ab-4386-94ba-5a680688e8f8" type="Dynamo.Nodes.DoubleInput" nickname="Number" x="216.523560209424" y="242.659685863874" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double value="1" />
-      </Dynamo.Nodes.DoubleInput>
-      <DSCoreNodesUI.Input.DoubleSlider guid="aeb94820-ee65-428c-932c-929948eb680b" type="DSCoreNodesUI.Input.DoubleSlider" nickname="Number Slider" x="51.6649214659685" y="358.261780104712" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double>25</System.Double>
-        <Range min="0" max="100" step="0.1" />
-      </DSCoreNodesUI.Input.DoubleSlider>
-    </PresetModel>
-    <PresetModel Name="state3" Description="20" guid="f3f9fe5e-a203-4db7-860a-44f445397740">
-      <Dynamo.Nodes.CodeBlockNodeModel guid="2ef55ca9-1342-43d5-b5e1-44abb09fb2f5" type="Dynamo.Nodes.CodeBlockNodeModel" nickname="Code Block" x="216.146596858639" y="69.8848167539266" isVisible="true" isUpstreamVisible="true" lacing="Disabled" CodeText="0.5;" ShouldFocus="false" />
-      <Dynamo.Nodes.DoubleInput guid="c67de4ff-96ab-4386-94ba-5a680688e8f8" type="Dynamo.Nodes.DoubleInput" nickname="Number" x="216.523560209424" y="242.659685863874" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double value="0" />
-      </Dynamo.Nodes.DoubleInput>
-      <DSCoreNodesUI.Input.DoubleSlider guid="aeb94820-ee65-428c-932c-929948eb680b" type="DSCoreNodesUI.Input.DoubleSlider" nickname="Number Slider" x="51.6649214659685" y="358.261780104712" isVisible="true" isUpstreamVisible="true" lacing="Disabled">
-        <System.Double>20</System.Double>
-        <Range min="0" max="20" step="0.1" />
-      </DSCoreNodesUI.Input.DoubleSlider>
-    </PresetModel>
-  </Presets>
-</Workspace>
-```
-
-This presets file or another .dyn with presets embedded is considered the source, the presetModels here will be imported into the destination file, the file we instructed Dynamo to open with `-o`.
-
-`-s /s` can either be set to the preset name or `“all”`, this will cause dynamo to iterate through all the currently loaded presets, and then run the graph for each preset.
-
-     C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "state1"
-     
-    or
-     
-          C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "all"
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn"
 
 `-v /v` can be used when Dynamo is running in a headless mode (when we have used `-o` to open a file), this flag will iterate all nodes in the graph and dump their output values to a simple xml file. Because the `/s` flag can force Dynamo to run multiple graph evaluations, the output file will hold values for each evaluation that occurs.
     
-        C:\program files\Dynamo 0.8\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "all" /v "C:\output.xml"
+        C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "all" /v "C:\output.xml"
         
 The xml output file would have the form:
 ```xml
@@ -159,6 +97,6 @@ You can use this file to lookup a node's output values by its ID. For example, i
 
 `-h /h` use this to get a list of the possible options
 
-    C:\program files\Dynamo 0.8\DynamoCLI.exe -h
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -h
    
      
