@@ -356,15 +356,15 @@ Hardware Acceleration in Revit 2015
 - Many small geometry improvements/fixes
 
 
-###0.7.2 ###
+### 0.7.2 ###
 
-####Incremental Release with:####
+#### Incremental Release with: ####
 - Significant Stability Improvements
 - More robust interaction with Revit elements
 - Fixes to many small geometry tools
 - Installer overhaul
 
-####Some specifics####
+#### Some specifics ####
 - Preview Geometry in Revit (2015 Sundial Release only)
 - Smaller download
 - Directly open Samples folder from Help menu
@@ -402,12 +402,12 @@ Hardware Acceleration in Revit 2015
 - Fixes to multi-output nodes (Raybounce node and others)
 - For more fixes, see https://github.com/DynamoDS/Dynamo/issues?q=is%3Aclosed+is%3Aissue+sort%3Aupdated-desc
 
-####Back office Improvements:####
+#### Back office Improvements: ####
 - Installer can now run silently for custom deployments
 - MVVM refactoring: Standard Code separation and formatting for greater legibility and code reusability
 - Separation from Revit dependencies for easier porting of Dynamo to new applications
 - Recursion:  ScopeIf node for use in recursive custom node workflows (experimental)
 
 
-###Older Releases###
+### Older Releases ###
 [Archive of Release Fixes and Improvements](https://github.com/DynamoDS/Dynamo/wiki/Archive-of-Release-Fixes-and-Improvements)
