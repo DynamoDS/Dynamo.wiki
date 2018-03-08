@@ -13,10 +13,10 @@ From Dynamo 2.0 release onwards, The default location(root folder) for Dynamo Co
 * `UI`: Contains UI theme related assets.
 
 #### DynamoRevit MSI folder structure:
-The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Revit\1.x\`, where x is the minor version of the release.
+The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Revit\x\`, where x is the major version of the release.
 * The root folder contains `DynamoAddInGenerater.exe`, `DynamoInstallDetective.dll`, `RevitAddInUtility.dll` and `DynamoSandbox.exe` libraries. Some of these libraries are used for discovery of Revit and Dynamo core installation and to update the `addin` file appropriately.
 * `Revit_2017`: Contains binaries built for Revit 2017. This folder contains binaries such as `DynamoRevitDS.dll`, `DynamoRevitVersionSelector.dll`, `RevitNodes.dll` etc. `DynamoRevitDS.dll` is the main entry point for Dynamo application on Revit. This folder also contains nodes and language specific folders to contain the UI nodes and localized resources respectively. There are other similar `Revit_20xx` folders to support Dynamo for other versions of Revit.
-* This installer also contains Dynamo Samples and Gallery specific files installed at `C:\ProgramData\Dynamo\Dynamo Revit\1.x` where x is the minor version of the release.
+* This installer also contains Dynamo Samples and Gallery specific files installed at `C:\ProgramData\Dynamo\Dynamo Revit\x` where x is the major version of the release.
 
 #### Deployment:
 The EXE installer can be downloaded from http://dynamobuilds.com/. Users can double click the installer for guided installation. You can also install it silently by using command line option /VERYSILENT as follows.
