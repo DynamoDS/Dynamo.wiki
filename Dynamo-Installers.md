@@ -2,7 +2,7 @@
 From Dynamo 1.0 release onwards, dynamo uses two different MSIs `DynamoCore.msi` and `DynamoRevit.msi` to install Dynamo for Revit. The two MSI installers are wrapped inside the `DynamoRevit.exe` installer built using [inno setup.](http://www.jrsoftware.org/isinfo.php) The exe installer also includes other pre-requisites such as `Iron-python`, `Direct3d` etc. The `DynamoCore.msi` includes only core libraries as required by any Dynamo based product such as Dynamo for Revit or Dynamo Studio.
 
 #### DynamoCore MSI folder structure:
-The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Core\1.x\` where x is the minor version of the release. 
+From Dynamo 2.0 release onwards, The default location(root folder) for Dynamo Core installation is `C:\Program Files\Dynamo\Dynamo Core\x\` where x is the major version of the release. 
 * The root folder contains DynamoCore.dll and other core libraries.
 * `en-Us`: Contains localized resources for English language. Other such folders are as `de-DE`, `fr-FR` etc. to contain localized resources for the specific languages respectively.
 * `nodes`: Contains UI node libraries.
@@ -48,7 +48,7 @@ The project includes a prebuild step which gets the version info from DynamoCore
 
 #### Install Location   
 The .msi installer installs Dynamo by default at following location  
-`C:\Program Files\Dynamo\Dynamo Core\1.1\`.  
+`C:\Program Files\Dynamo\Dynamo Core\2\`.  
 
 #### Dynamo Revit installer
 DynamoRevit.msi is built from installer project at [DynamoForRevit](https://git.autodesk.com/Dynamo/DynamoForRevit) repo. This repo contains some internal assets as required by Autodesk Install Framework. This repo also contains the inno-setup script to create DynamoRevit.exe installer which provides a bootstrap for DynamoCore.msi and DynamoRevit.msi installers.
