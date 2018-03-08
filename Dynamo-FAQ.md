@@ -33,3 +33,38 @@ If anyone else has tried to point Dynamo to their nVidia/AMD card without avail,
 
 **Q:** I'm working in Dynamo, but nothing is happening in Revit, and I don't seem to have any nodes which work on Revit.  
 **A:** To use Dynamo on Revit, you'll need to use Dynamo for Revit. As of Revit 2016, Dynamo is now shipped with Revit, and is available in the Addins tab (2016) or the Manage tab (2017). You must open Dynamo from one of these locations in Revit. Although workspaces created in Dynamo Studio are compatible with Dynamo for Revit, you will not be able to communicate with Dynamo for Revit directly from the Dynamo Studio application.
+
+**Q:** How do I get Dynamo's Python functionality to work again, and use other applications which rely on IronPython?
+
+![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/dynamoError.png)
+![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/pythonError.png)
+
+
+**A:** 
+#### whats going on? 
+Dynamo installs IronPython 2.7.3 into the GAC or (Global Assembly Cache). Other applications which rely on IronPython,like Rhino6 may use a different version of ironPython, but instead they find the version Dynamo installed, and this causes problems.
+
+#### How to fix it:
+* To fix this problem you'll want to remove IronPython 2.7.3 from the GAC.
+Depending on your Dynamo version the fix is slightly different.
+
+* An alternative solution that is reported to work, but is not tested is to install ironPython 2.7.4. (with GAC install enabled) - This is reported to work with Dynamo 1.x and Rhino 6.
+
+#### Dynamo 2.0:
+* Navigate to ControlPanel -> **Programs and Features**
+
+
+![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/uninstall.png)
+
+* Find IronPython 2.7.3
+* Right Click on it and Select **Change**
+* Click the **Change button** and disable the **GAC Assemblies** feature.
+
+![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/GAC3.png)
+
+This will remove ironPython 2.7.3 from the GAC. Dynamo and Rhino will now use their local versions instead.
+
+#### Dynamo 1.x:
+ The process is mostly the same for 1.x, but there is one additional step.
+
+* Copy the File `ironPython.Modules.dll` from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directory so it sits alongside the other DynamoCore .dlls. This is usually: `C:\Program Files\Dynamo\Dynamo Core\1.x`
