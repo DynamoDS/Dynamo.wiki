@@ -76,4 +76,4 @@ IronPython.dll
 Microsoft.Scripting.dll
 Microsoft.Dynamic.dll
 ```
-from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directory so it sits alongside the other DynamoCore .dlls. This is usually: `C:\Program Files\Dynamo\Dynamo Core\1.x`
+from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directory so they sit alongside the other DynamoCore .dlls. This is usually: `C:\Program Files\Dynamo\Dynamo Core\1.x`
