@@ -71,10 +71,9 @@ This will remove ironPython 2.7.3 from the GAC. Dynamo and Rhino will now use th
 Copy the Files: 
 
 ``` 
-ironPython.Modules.dll 
-ironPython.dll
+IronPython.Modules.dll 
+IronPython.dll
 Microsoft.Scripting.dll
-Microsoft.Scripting.MetaData.dll
 Microsoft.Dynamic.dll
 ```
 from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directory so it sits alongside the other DynamoCore .dlls. This is usually: `C:\Program Files\Dynamo\Dynamo Core\1.x`
