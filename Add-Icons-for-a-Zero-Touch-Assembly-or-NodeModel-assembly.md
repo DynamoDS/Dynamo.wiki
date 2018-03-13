@@ -5,6 +5,7 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 1. In Visual Studio, add a resource file by right clicking on the project name, selecting Add->New Item->Visual C# Items->Resources file. I've named the new resources file `SampleLibraryZeroTouchImages.resx` where `SampleLibraryZeroTouch` is the name of my assembly. 
 
  **For best results name the .resx `<AssemblyName>Images.resx`**
+ **The .resx file name cannot contain any special character, including periods. So if your AssemblyName has any you should remove them, for instance instead of `Company.MyPackageImages.resx` use `CompanyMyPackageImages.resx`**
 
 
 2. Add a `Resources` folder to your project directory. This folder will contain the images to be imported as resources into our project. 
