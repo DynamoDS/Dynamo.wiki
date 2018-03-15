@@ -35,7 +35,7 @@ If anyone else has tried to point Dynamo to their nVidia/AMD card without avail,
 **A:** To use Dynamo on Revit, you'll need to use Dynamo for Revit. As of Revit 2016, Dynamo is now shipped with Revit, and is available in the Addins tab (2016) or the Manage tab (2017). You must open Dynamo from one of these locations in Revit. Although workspaces created in Dynamo Studio are compatible with Dynamo for Revit, you will not be able to communicate with Dynamo for Revit directly from the Dynamo Studio application.
 
 
-#### ironPython
+## ironPython
 **Q:** How do I get Dynamo's Python functionality to work again, and use other applications which rely on IronPython?
 
 ![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/dynamoError.png)
