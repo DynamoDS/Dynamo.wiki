@@ -42,16 +42,16 @@ If anyone else has tried to point Dynamo to their nVidia/AMD card without avail,
 ![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/pythonError.png)
 
 **A:** 
-#### whats going on? 
+### whats going on? 
 Dynamo installs IronPython 2.7.3 into the GAC or (Global Assembly Cache). Other applications which rely on IronPython,like Rhino6 may use a different version of ironPython, but instead they find the version Dynamo installed, and this causes problems.
 
-#### How to fix it:
+### How to fix it:
 * To fix this problem you'll want to remove IronPython 2.7.3 from the GAC.
 Depending on your Dynamo version the fix is slightly different.
 
 * An alternative solution that is reported to work via the forums, but is not tested is to install ironPython 2.7.4. or ironPython 2.7.5 (with GAC install enabled) - This is reported to work with Dynamo 1.x and Rhino 6. You will likely need to uninstall ironPython 2.7.3 first.
 
-#### Dynamo 2.0:
+#### In Dynamo 2.0:
 * Navigate to ControlPanel -> **Programs and Features**
 
 
@@ -65,7 +65,7 @@ Depending on your Dynamo version the fix is slightly different.
 
 This will remove ironPython 2.7.3 from the GAC. Dynamo and Rhino will now use their local versions instead.
 
-#### Dynamo 1.x:
+#### In Dynamo 1.x:
  The process is mostly the same for 1.x, but there is one additional step.
 
 Copy the Files: 
