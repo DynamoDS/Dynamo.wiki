@@ -51,24 +51,22 @@ Depending on your Dynamo version the fix is slightly different.
 
 * An alternative solution that is reported to work via the forums, but is not tested is to install ironPython 2.7.4. or ironPython 2.7.5 (with GAC install enabled) - This is reported to work with Dynamo 1.x and Rhino 6. You will likely need to uninstall ironPython 2.7.3 first.
 
-* #### In Dynamo 2.0:
-** Navigate to ControlPanel -> **Programs and Features**
+#### In Dynamo 2.0:
+Navigate to ControlPanel -> **Programs and Features**
 
 
 ![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/uninstall.png)
 
-** Find IronPython 2.7.3
-** Right Click on it and Select **Change**
-** Click the **Change button** and disable the **GAC Assemblies** feature.
+Find IronPython 2.7.3
+Right Click on it and Select **Change**
+Click the **Change button** and disable the **GAC Assemblies** feature.
 
 ![alt text](http://dynamobim.org/wp-content/uploads/forum-assets/michael-kirschnerautodesk-com/03/05/GAC3.png)
 
 This will remove ironPython 2.7.3 from the GAC. Dynamo and Rhino will now use their local versions instead.
 
-* #### In Dynamo 1.x:
- **The process is mostly the same for 1.x, but there is one additional step.
-
-**Copy the Files: 
+#### In Dynamo 1.x: ** The process is mostly the same for 1.x, but there is one additional step.
+Copy the Files: 
 
 ``` 
 IronPython.Modules.dll 
