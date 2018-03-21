@@ -5,6 +5,9 @@
 - Excel nodes can be rendered non-functional by bad registry data.  To correct this: Go to Start--> Run --> regedit.  Browse to HKEY_CLASSES_ROOT-->TypeLib-->{00020813-0000-0000-C000-000000000046}.  Delete the 1.8 key.
 - We recommend using Excel 2013 or higher.  Excel 2010 works in most cases, but 2007 does not.
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
+#### 2.0
+- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of P&ID Modeler resulting in the library/browser now showing.  This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2.  If you want to use 2.0 with Revit 2018.2, you will need to remove the the manifest file  
+C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
 
 #### 1.2.1
 - Mod function (%) now has same behavior as Google, Excel, and Python.  Example: Old behavior was  "-0.5 % 3 == -0.5"
