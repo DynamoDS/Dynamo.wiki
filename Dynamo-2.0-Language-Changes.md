@@ -5,8 +5,8 @@
 2. Implement Int and Double types in TS to align with Dynamo types
 
 3. Don't allow overloaded functions where arguments only differ by cardinality
-*Old graphs that use overloads that have been removed should default to the higher ranked overloads.
-*Motivation: Remove ambiguity about which specific function is being executed
+* Old graphs that use overloads that have been removed should default to the higher ranked overloads.
+* Motivation: Remove ambiguity about which specific function is being executed
 
 4. Disabling array promotion with replication guides
 
