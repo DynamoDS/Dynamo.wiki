@@ -1,6 +1,6 @@
 1. Change list@level syntax from -1 to 1L
 * New syntax for list@level, to use list@L1 instead of list@-1
-*Motivation:  Aligning Code Syntax with preview/UI, user testing shows this new Syntax is more comprehensible
+* Motivation:  Aligning Code Syntax with preview/UI, user testing shows this new Syntax is more comprehensible
 
 2. Implement Int and Double types in TS to align with Dynamo types
 
