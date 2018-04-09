@@ -23,9 +23,24 @@ FooNode(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts) : base(
 
 Any user logic which existed in the class constructor that involve initialization of specific data that is serialized into the .dyn file (for example setting Port registration, lacing strategy, etc) are not required to be repeated in this constructor.  Other user logic however must be duplicated in the Json constructor (for example, initializing event handlers for the node).
 
+
 Examples can be found here in the DynamoSamples repo -> [ButtonCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/ButtonCustomNodeModel.cs#L156), [DropDown](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/DropDown.cs#L23), or [SliderCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/SliderCustomNodeModel.cs#L123)
 
 
+### Input and Output Port APIs
+
+One common occurrence in NodeModel nodes affected by 2.0 API changes is port registration in the node constructor.  Looking at examples in the Dynamo or DynamoSamples repo you previously will have found use of the `InPortData.Add()` or `OutPortData.Add()` methods.  Previously in the Dynamo API the `InPort` and `OutPort` public properties were marked as deprecated.  In 2.0 these properties have been removed.  Developers should now use `InPorts.Add()` and `OutPorts.Add()`.  Additionally these two `Add()` methods have slightly different signatures:
+
+`InPortData.Add(new PortData("Port Name", "Port Description")); //Old version valid in 1.3 but now deprecated`
+
+vs
+
+`InPorts.Add(new PortModel(PortType.Input, this, new PortData("Port Name", "Port Description"))); //Recommended 2.0` 
+
+Examples of converted code can be found here in the Dynamo Repo -> [DynamoConvert.cs](https://github.com/DynamoDS/Dynamo/blob/RC2.0.0_master/src/Libraries/CoreNodeModels/DynamoConvert.cs#L142), or [FileSystem.cs](https://github.com/DynamoDS/Dynamo/blob/RC2.0.0_master/src/Libraries/CoreNodeModels/Input/FileSystem.cs#L281)
+
+
+The other common use case that is affected by the 2.0 API changes is in the methods commonly used in the `BuildAst()` method to determine node behavior based on the presence or absence of port connectors.  Previously `HasConnectedInput(index)` was used to validate a connected port state.  Developers should now use the `InPorts[0].IsConnected` property to check the port connection state.  An example of the this con be found in [ColorRange.cs](https://github.com/DynamoDS/Dynamo/blob/RC2.0.0_master/src/Libraries/CoreNodeModels/ColorRange.cs#L83) in the Dynamo Repo.
 
 
 # Package Organization
