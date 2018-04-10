@@ -27,6 +27,26 @@ Any user logic which existed in the class constructor that involve initializatio
 Examples can be found here in the DynamoSamples repo -> [ButtonCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/ButtonCustomNodeModel.cs#L156), [DropDown](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/DropDown.cs#L23), or [SliderCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/SliderCustomNodeModel.cs#L123)
 
 
+
+### Public Properties and Serialization
+
+Previously a developer could serialize and specific model data to the xml document via the `SerializeCore` and `DeserializeCore` data.  These methods still exist in the API but will be deprecated in future releases of Dynamo (an example can be found [here](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/Input/DoubleSlider.cs#L140)). With Json.NET implementation now `public` properties on the NodeModel derived class can be serialized to the .Dyn file directly.  Json.Net provide multiple attributes to control how the property is serialized.
+
+This example which specifies a `PropertyName` from the Dynamo repo is found [here](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/Input/ColorPalette.cs#L38).
+
+`[JsonProperty(PropertyName = "InputValue")]`
+
+`public DSColor DsColor {...`
+
+
+This example also specifies a serialization method to convert the property to a string from the Dynamo repo is found [here](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/DynamoConvert.cs#L66).
+
+`[JsonProperty("MeasurementType"), JsonConverter(typeof(StringEnumConverter))]`
+        
+`public ConversionMetricUnit SelectedMetricConversion{...`
+
+
+
 ### Input and Output Port APIs
 
 One common occurrence in NodeModel nodes affected by 2.0 API changes is port registration in the node constructor.  Looking at examples in the Dynamo or DynamoSamples repo you previously will have found use of the `InPortData.Add()` or `OutPortData.Add()` methods.  Previously in the Dynamo API the `InPort` and `OutPort` public properties were marked as deprecated.  In 2.0 these properties have been removed.  Developers should now use `InPorts.Add()` and `OutPorts.Add()`.  Additionally these two `Add()` methods have slightly different signatures:
