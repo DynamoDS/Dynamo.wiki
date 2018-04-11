@@ -1,9 +1,17 @@
+### 1.3.3 ###
+New Functionality: 
+
+Compatibility with Revit 2019
+
+Known Issues:
+- Keyboard Shortcuts do not work for all Dynamo versions in Revit 2019
+
 ### 1.3 ###
 See http://dynamobim.org/dynamo-1-3-release/ for a full report
 
 New Functionality
 
-Core
+Core:
 - Geometry Working Range, a solution that adjusts numerical precision to accommodate these large numbers.
 - Isolate Selected Geometry 
 - A direct link to the Dynamo Dictionary is added at the bottom of help menu popup window for each node. Definitions are currently  available for the out-of-the-box core Dynamo nodes, and we are actively working on Revit nodes.
@@ -19,7 +27,7 @@ Dynamo for Revit:
 - Preview Bubbles enabled for Revit Selection nodes
 - New Revit nodes: a number of Creation methods for System Families, added access to Global Parameters, and exposed file auditing tools with the Performance Advisor. 
 
-Bug Fixes
+Bug Fixes:
 - Fixed line break issue in for group titles, increased group titles font size
 - Convert between units now gives correct Hectares for Area conversion
 - Fixed File Paths with spaces sometimes converting paths to escaped URI path
