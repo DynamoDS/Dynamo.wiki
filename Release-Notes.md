@@ -1,7 +1,7 @@
 ### 1.3.3 ###
 New Functionality: 
 
-Compatibility with Revit 2019
+- Compatibility with Revit 2019
 
 Known Issues:
 - Keyboard Shortcuts do not work for all Dynamo versions in Revit 2019
