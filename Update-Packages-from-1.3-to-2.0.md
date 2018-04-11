@@ -46,6 +46,8 @@ This example also specifies a serialization method to convert the property to a 
 `public ConversionMetricUnit SelectedMetricConversion{...`
 
 
+Finally `public` properties that are not meant for serialization need to have the `[JsonIgnore]` attribute added.  When the nodes is saved to the Dyn file this insures this data is ignored by the serialization mechanism and will not cause unexpected consequences when the graph is opened again.  An example of this can be [here](https://github.com/DynamoDS/Dynamo/blob/master/src/Libraries/CoreNodeModels/DynamoConvert.cs#L45) in the Dynamo repo.
+
 
 ### Input and Output Port APIs
 
