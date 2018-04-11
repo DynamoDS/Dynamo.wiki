@@ -8,7 +8,7 @@ Known Issues: A coinciding custom node name and category name at the same level 
 # Node Model Nodes
 
 ### Json Constructor
-The most common change required for updating nodes derived from the `NodeModel` base class (or related ie `DSDropDownBase`) is the need to add a Json constructors to your class.  Your original constructor will still handle initializing a new node that is created within dynamo (via the library for example).  The Json constructor is required to initial I node that is deserialized form a saved .dyn file.   The Json constructor differs from the base constructor in that it has `PortModel` parameters for the inPorts and outPorts which are provided by the Json deserialization logic.  The user logic to register the Ports for the node is not required as the data exists in the .dyn file.  An example of the Json looks like this:
+The most common change required for updating nodes derived from the `NodeModel` base class (or related, ie `DSDropDownBase`) is the need to add a Json constructor to your class.  Your original constructor will still handle initializing a new node that is created within dynamo (via the library for example).  The Json constructor is required to initial I node that is deserialized form a saved .dyn file.   The Json constructor differs from the base constructor in that it has `PortModel` parameters for the inPorts and outPorts which are provided by the Json deserialization logic.  The user logic to register the Ports for the node is not required as the data exists in the .dyn file.  An example of the Json looks like this:
 
 
 `using Newtonsoft.Json; //New dependency for Json`
