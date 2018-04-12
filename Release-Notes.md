@@ -28,18 +28,22 @@ Deprecated Functionality:
 - NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
 - Custom nodes cannot be located in among core, out-of-the-box nodes and categories
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
+- Dynamo Sandbox delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
 
 Dynamo for Revit:
 - Dynamo Selected Revit Model Curves, Detail curves, Tags, and Text notes no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
 
-
-Bug Fixes:
-
 For Package Developers"
 - Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
 
-Known Issues:
+Bug Fixes:
+- Previous version of Dynamo accumulated at least 10 mb of memory on open of each graph
+- Volume conversion fixed in "Convert Between Units" node
 
+Known Issues:
+- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of PnID Modeler resulting in the library/browser now showing. This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2. If you want to use 2.0 with Revit 2018.2, you will need to remove the the manifest file C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
+- If the network drive pointed to by “Manage Node and Package paths” is > 1TB in size loading Dynamo may take a minute or more, irrespective of actual package size. We recommend drive size of 100MB or smaller.
+- Toggling the freeze state can cause a node to be executed twice after editing a Code Block Node.
 
 ### 1.3.3 ###
 New Functionality: 
