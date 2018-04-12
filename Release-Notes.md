@@ -4,15 +4,34 @@ New Functionality:
 - A new web-compatible node library that can be reused in other contexts has been introduced
 -- Custom nodes and packages will now appear separately from out-of-the-box nodes in the Add-ons section of the library
 -- Out-of-the-box nodes have be reorganized in the library to allow for easier browsing
-- Redundant nodes have been consolidated. For example, instead of List.Flatten and Flatten, or List.Count and Count, there is simply List.Flatten and List.Count
-- Overload nodes that had inputs that varied in rank only have been consolidated.
 - Nodes without DesignScript equivalents have been renamed without the misleading "dot" notation, e.g., "List.Create" is now "List Create"
 - Several DesignScript changes have been made to simplify the language for easier maintenance and increasing legibility. See https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes for a list of changes.
 - A new Dictionary data type has been introduced to DesignScript, allowing users to index collections of data with Strings (instead of integers) and pass them around as compact custom data objects identified by a “key value”. 
 -- The introduction of this new data type also introduces new initialization syntax for for both dictionaries and lists. Dictionaries use the following syntax {key:value}; Lists use the following syntax [value,value,value]
+- Python editor improvements including multiple editor window support, re-execution capability from the window, and custom template loading.
+- Addition and update of nodes including:
+-- Added Color Picker node
+-- Added File.AppendText
+-- Added GetDirectory Contents with recursive access to subfolders
+-- ImportExcel node now has an option to launch an Excel window
+-- Modulo operator (%) now follows the standard behavior of Python, Excel, and Google calculator, returning a modulo which follows the sign of the divisor.
+- Introduced new "Auto" lacing option 
+- Method resolution errors are more succinct and contextually relevant
 
+Deprecated Functionality:
+- Redundant nodes have been consolidated. For example, instead of List.Flatten and Flatten, or List.Count and Count, there is simply List.Flatten and List.Count
+- Overload nodes that had inputs that varied in rank only have been consolidated.
+- Drag and drop of nodes from the library to specific locations in the canvas is no longer supported
+- Presets
+- Preview Upstream
+- Saved pin state
+- NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
+- Custom nodes cannot be located in among core, out-of-the-box nodes and categories
+- Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
 
 Dynamo for Revit:
+- Dynamo Selected Revit Model Curves, Detail curves, Tags, and Text notes no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
+
 
 Bug Fixes:
 
