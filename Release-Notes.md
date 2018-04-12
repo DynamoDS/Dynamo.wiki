@@ -37,7 +37,7 @@ Dynamo for Revit issues:
 
 For Package Developers:
 - Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
-- Introduction of new dictionary and list syntax may cause issues with ZeroTouch and NodeModel inputs and outputs. 
+- Introduction of new dictionary and list syntax may cause issues with ZeroTouch inputs. Migration of 1.x lists to new 2.0 syntax will be done for all cases except for default argument attributes in ZeroTouch nodes.
 
 Bug Fixes:
 - Previous version of Dynamo accumulated at least 10 mb of memory on open of each graph
