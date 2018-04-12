@@ -52,6 +52,7 @@ Known Issues:
 - Packages that deliver DynamoServices.dll may have corrupted multi-output port nodes; instead of multiple output ports, they will be collapsed into a single output port
 - Some JSON graphs may open and erroneously appears to have unsaved changes as shown by the asterisks in the workspace tab 
 - If your workstation contains multiple major versions of Dynamo, e.g, Dynamo 1.x and Dynamo 2.x, Dynamo Player will start with whichever version you select for Dynamo for that session.   
+- Custom nodes libraries that contain the same category and node names result in unexpected library organization.
 
 ### 1.3.3 ###
 New Functionality: 
