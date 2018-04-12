@@ -5,7 +5,7 @@ New Functionality:
 -- Custom nodes and packages will now appear separately from out-of-the-box nodes in the Add-ons section of the library
 -- Out-of-the-box nodes have be reorganized in the library to allow for easier browsing
 - Nodes without DesignScript equivalents have been renamed without the misleading "dot" notation, e.g., "List.Create" is now "List Create"
-- Several DesignScript changes have been made to simplify the language for easier maintenance and increasing legibility. See https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes for a list of changes.
+- Several DesignScript changes have been made to simplify the language for easier maintenance and increasing legibility. See the [the wiki](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes) for a list of changes.
 - A new Dictionary data type has been introduced to DesignScript, allowing users to index collections of data with Strings (instead of integers) and pass them around as compact custom data objects identified by a “key value”. 
 -- The introduction of this new data type also introduces new initialization syntax for for both dictionaries and lists. Dictionaries use the following syntax {key:value}; Lists use the following syntax [value,value,value]
 - Python editor improvements including multiple editor window support, re-execution capability from the window, and custom template loading.
