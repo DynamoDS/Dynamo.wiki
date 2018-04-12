@@ -9,6 +9,7 @@ New Functionality:
 - A new Dictionary data type has been introduced to DesignScript, allowing users to index collections of data with Strings (instead of integers) and pass them around as compact custom data objects identified by a “key value”. 
     - The introduction of this new data type also introduces new initialization syntax for for both dictionaries and lists. Dictionaries use the following syntax {key:value}; Lists use the following syntax [value,value,value]
 - Python editor improvements including multiple editor window support, re-execution capability from the window, and custom template loading.
+- Integer data type promoted to 64 bit
 - Addition and update of nodes including:
     - Color Picker node 
     - File.AppendText
