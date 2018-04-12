@@ -31,13 +31,13 @@ Deprecated Functionality:
 - Dynamo Sandbox is delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
 
 Dynamo for Revit issues:
-- Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
-- Due to conflicts with Chromium Embedded Framework (CEF) component found in Revit 2019, library can scroll erratically
-- Some keyboard shortcuts do not work in Dynamo for Revit 2019. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste. 
+- Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
+- Due to conflicts with the Chromium Embedded Framework (CEF) component found in Revit 2019, the library can scroll erratically.
+- Some keyboard shortcuts do not work in Dynamo for Revit 2019.0. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste. 
 
 For Package Developers:
 - Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
-- Introduction of new dictionary and list syntax may cause issues with ZeroTouch inputs. Migration of 1.x lists to new 2.0 syntax will be done for all cases except for default argument attributes in ZeroTouch nodes.
+- Introduction of new dictionary and list syntax may cause issues with ZeroTouch inputs, specifically for default arguments. When opening graphs, migration of 1.x lists to new 2.0 syntax will be done for all cases except for default argument attributes in ZeroTouch nodes.
 
 Bug Fixes:
 - Previous version of Dynamo accumulated at least 10 mb of memory on open of each graph
@@ -45,14 +45,14 @@ Bug Fixes:
 
 Known Issues:
 - Using dot-notation in node Names or Categories will result in additional nested sub-categories. The "." will work as a delimiter to determine the additional hierarchy. This is new behavior in the library for Dynamo 2.0.
-- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of PnID Modeler resulting in the library/browser now showing. This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2. If you want to use 2.0 with Revit 2018.2, you will need to remove the the manifest file C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
+- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of PnID Modeler resulting in a blank library browser pane. This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2. If you want to use 2.0 with Revit 2018.2, you will need to remove the the manifest file C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
 - If the network drive pointed to by “Manage Node and Package paths” is > 1TB in size loading Dynamo may take a minute or more, irrespective of actual package size. We recommend drive size of 100MB or smaller.
 - Toggling the freeze state can cause a node to be executed twice after editing a Code Block Node.
 - Installers fail to prompt for missing VC++ components which causes Dynamo to silently crash at load time
-- Packages that deliver DynamoServices.dll may have corrupted multi-output port nodes; instead of multiple output ports, they will be collapsed into a single output port
-- Some JSON graphs may open and erroneously appears to have unsaved changes as shown by the asterisks in the workspace tab 
+- Packages that deliver DynamoServices.dll may have corrupted multi-output port nodes; instead of multiple output ports, they will be collapsed into a single output port.
+- Some JSON graphs may open and erroneously appears to have unsaved changes as shown by the asterisks in the workspace tab.
 - If your workstation contains multiple major versions of Dynamo, e.g, Dynamo 1.x and Dynamo 2.x, Dynamo Player will start with whichever version you select for Dynamo for that session.   
-- Custom nodes libraries that contain the same category and node names result in unexpected library organization.
+- Custom node libraries that contain the same category and node names result in unexpected library organization.
 
 ### 1.3.3 ###
 New Functionality: 
