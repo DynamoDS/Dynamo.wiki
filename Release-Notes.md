@@ -1,8 +1,18 @@
 ### 2.0 ###
 New Functionality: 
+- Change from XML based file format to JSON to facilitate future use and reuse of Dynamo graphs in non-Windows, web-friendly environemnts. With the exception of some deprecated functionality as noted below, all information in 1.x files will be preserved and migrated to the new 2.0 format. To prevent data loss, a copy of the 1.x file will be saved in the specified backup location as [original_Name]_xml.dyn.
+- A new web-compatible node library that can be reused in other contexts has been introduced
+-- Out of the box nodes and 
+
 Dynamo for Revit:
+
 Bug Fixes:
+
+For Package Developers"
+- Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
+
 Known Issues:
+
 
 ### 1.3.3 ###
 New Functionality: 
