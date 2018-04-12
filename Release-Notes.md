@@ -32,6 +32,7 @@ Deprecated Functionality:
 
 Dynamo for Revit:
 - Dynamo Selected Revit Model Curves, Detail curves, Tags, and Text notes no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
+- Due to conflicts with Revit CEF component, library can scroll erratically
 
 For Package Developers"
 - Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
