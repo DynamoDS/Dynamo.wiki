@@ -10,10 +10,10 @@ New Functionality:
     - The introduction of this new data type also introduces new initialization syntax for for both dictionaries and lists. Dictionaries use the following syntax {key:value}; Lists use the following syntax [value,value,value]
 - Python editor improvements including multiple editor window support, re-execution capability from the window, and custom template loading.
 - Addition and update of nodes including:
-    - Added Color Picker node 
-    - Added File.AppendText
-    - Added GetDirectory Contents with recursive access to subfolders
-    - ImportExcel node now has an option to launch an Excel window
+    - Color Picker node 
+    - File.AppendText
+    - GetDirectory Contents with recursive access to subfolders
+    - Updated ImportExcel node to suppress launching of Excel window
     - Modulo operator (%) now follows the standard behavior of Python, Excel, and Google calculator, returning a modulo which follows the sign of the divisor.
 - Introduced new "Auto" lacing option 
 - Method resolution errors are more succinct and contextually relevant
@@ -24,14 +24,14 @@ Deprecated Functionality:
 - Drag and drop of nodes from the library to specific locations in the canvas is no longer supported
 - Presets
 - Preview Upstream
-- Saved pin state
+- Saved pin state of the preview bubble
 - NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
-- Custom nodes cannot be located in among core, out-of-the-box nodes and categories
+- Custom nodes cannot be located among out-of-the-box nodes and categories
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
-- Dynamo Sandbox delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
+- Dynamo Sandbox is delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
 
 Dynamo for Revit issues:
-- Dynamo Selected Revit Model Curves, Detail curves, Tags, and Text notes no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
+- Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically render in geometry previews.  This is by design to make consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
 - Due to conflicts with Chromium Embedded Framework (CEF) component found in Revit 2019, library can scroll erratically
 - Some keyboard shortcuts do not work in Dynamo for Revit 2019. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste. 
 
