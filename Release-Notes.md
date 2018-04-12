@@ -60,7 +60,7 @@ New Functionality:
 - Compatibility with Revit 2019
 
 Known Issues:
-- Some keyboard shortcuts do not work in Dynamo for Revit 2019. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste.
+- Some keyboard shortcuts do not work in Dynamo for Revit 2019.0. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste.
 
 ### 1.3 ###
 See http://dynamobim.org/dynamo-1-3-release/ for a full report
