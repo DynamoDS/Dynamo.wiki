@@ -2,7 +2,15 @@
 New Functionality: 
 - Change from XML based file format to JSON to facilitate future use and reuse of Dynamo graphs in non-Windows, web-friendly environemnts. With the exception of some deprecated functionality as noted below, all information in 1.x files will be preserved and migrated to the new 2.0 format. To prevent data loss, a copy of the 1.x file will be saved in the specified backup location as [original_Name]_xml.dyn.
 - A new web-compatible node library that can be reused in other contexts has been introduced
--- Out of the box nodes and 
+-- Custom nodes and packages will now appear separately from out-of-the-box nodes in the Add-ons section of the library
+-- Out-of-the-box nodes have be reorganized in the library to allow for easier browsing
+- Redundant nodes have been consolidated. For example, instead of List.Flatten and Flatten, or List.Count and Count, there is simply List.Flatten and List.Count
+- Overload nodes that had inputs that varied in rank only have been consolidated.
+- Nodes without DesignScript equivalents have been renamed without the misleading "dot" notation, e.g., "List.Create" is now "List Create"
+- Several DesignScript changes have been made to simplify the language for easier maintenance and increasing legibility. See https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes for a list of changes.
+- A new Dictionary data type has been introduced to DesignScript, allowing users to index collections of data with Strings (instead of integers) and pass them around as compact custom data objects identified by a “key value”. 
+-- The introduction of this new data type also introduces new initialization syntax for for both dictionaries and lists. Dictionaries use the following syntax {key:value}; Lists use the following syntax [value,value,value]
+
 
 Dynamo for Revit:
 
