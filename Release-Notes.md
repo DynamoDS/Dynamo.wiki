@@ -16,7 +16,7 @@ New Functionality:
     - GetDirectory Contents with recursive access to subfolders
     - Updated ImportExcel node to suppress launching of Excel window
     - Modulo operator (%) now follows the standard behavior of Python, Excel, and Google calculator, returning a modulo which follows the sign of the divisor.
-- Introduced new "Auto" lacing option 
+- Introduced new "Auto" lacing option on nodes. Nodes set to "Shortest" lacing in 1.x graphs will automatically be migrated to have "Auto" lacing in 2.0.
 - Method resolution errors are more succinct and contextually relevant
 
 Deprecated Functionality:
