@@ -32,7 +32,7 @@ Deprecated Functionality:
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
 
 Dynamo for Revit issues:
-- Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
+- Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves. Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
 - Due to conflicts with the Chromium Embedded Framework (CEF) component found in Revit 2019, the library can scroll erratically.
 - Some keyboard shortcuts do not work in Dynamo for Revit 2019.0. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste. 
 
