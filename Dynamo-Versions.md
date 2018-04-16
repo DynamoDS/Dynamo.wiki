@@ -1,8 +1,8 @@
 As of Dynamo 1.0, Dynamo has gone to [semantic versioning](http://semver.org/). This will enable us to guarantee the following:
 
-- Zero touch libraries created for version X.0 will continue to work in X.y.y.
-- NodeModel implementations created for version X.0 will continue to work in X.y.y.
-- Extensions created for X.0 will continue to work in X.y.y.
+- Zero touch libraries created for version X.0 will continue to work in X.y.z.
+- NodeModel implementations created for version X.0 will continue to work in X.y.z.
+- Extensions created for X.0 will continue to work in X.y.z.
 - Our dependency versioning is consistent with NuGet.
 
 The following rules of thumb will aid you in making the right decisions when discussing and developing new functionality and refactoring.
