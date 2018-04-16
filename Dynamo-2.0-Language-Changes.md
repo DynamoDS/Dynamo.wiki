@@ -1,4 +1,4 @@
-1. Change list@level syntax from -1 to 1L
+1. Change list@level syntax from "@-1" to "@L1"
 * New syntax for list@level, to use list@L1 instead of list@-1
 * Motivation:  Aligning Code Syntax with preview/UI, user testing shows this new Syntax is more comprehensible
 
