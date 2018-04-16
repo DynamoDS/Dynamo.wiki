@@ -18,6 +18,7 @@ New Functionality:
     - Modulo operator (%) now follows the standard behavior of Python, Excel, and Google calculator, returning a modulo which follows the sign of the divisor.
 - Introduced new "Auto" lacing option on nodes. Nodes set to "Shortest" lacing in 1.x graphs will automatically be migrated to have "Auto" lacing in 2.0.
 - Method resolution errors are more succinct and contextually relevant
+- Dynamo Sandbox is delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
 
 Deprecated Functionality:
 - Redundant nodes have been consolidated. For example, instead of List.Flatten and Flatten, or List.Count and Count, there is simply List.Flatten and List.Count
@@ -29,7 +30,6 @@ Deprecated Functionality:
 - NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
 - Custom nodes cannot be located among out-of-the-box nodes and categories
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
-- Dynamo Sandbox is delivered with 2.0 installer in "Program Files\Dynamo\Dynamo Core\2"
 
 Dynamo for Revit issues:
 - Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves, Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
