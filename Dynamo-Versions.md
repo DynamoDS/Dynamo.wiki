@@ -1,8 +1,8 @@
 As of Dynamo 1.0, Dynamo has gone to [semantic versioning](http://semver.org/). This will enable us to guarantee the following:
 
-- Zero touch libraries created for version 1.0 will continue to work in 1.x.x.
-- NodeModel implementations created for version 1.0 will continue to work in 1.x.x.
-- Extensions created for 1.0 will continue to work in 1.x.x.
+- Zero touch libraries created for version X.0 will continue to work in X.y.y.
+- NodeModel implementations created for version X.0 will continue to work in X.y.y.
+- Extensions created for X.0 will continue to work in X.y.y.
 - Our dependency versioning is consistent with NuGet.
 
 The following rules of thumb will aid you in making the right decisions when discussing and developing new functionality and refactoring.
@@ -19,7 +19,7 @@ The following rules of thumb will aid you in making the right decisions when dis
 
 ### External Contributors:  
 
-- You can choose to develop only against x.0.0 releases which have a stable API. This guarantees compatibility with the version of Dynamo that you advertise, but does not allow you to access APIs introduced in 1.x.x releases.
+- You can choose to develop only against X.0.0 releases which have a stable API. This guarantees compatibility with the version of Dynamo that you advertise, but does not allow you to access APIs introduced in later releases.
 - If a new API is available, you can use reflection to test whether the API exists. You can then implement conditional logic to call the new API if it is available, or call the stable API. This will ensure that your code works with the new API AND the old API.
 
 
