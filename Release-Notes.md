@@ -35,6 +35,7 @@ Dynamo for Revit issues:
 - Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves. Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
 - Due to conflicts with the Chromium Embedded Framework (CEF) component found in Revit 2019, the library can scroll erratically.
 - Some keyboard shortcuts do not work in Dynamo for Revit 2019.0. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste. 
+- When upgrading with the Green Cloud in Revit, two dialogs will appear. In order for the update to occur, you must close Revit before closing the second dialog.
 
 For Package Developers:
 - Please consult the list of API changes for any ZeroTouch or NodeModel migrations that will be necessary to implement: https://github.com/DynamoDS/Dynamo/wiki/APIChanges. Additionally, you can utilize this guide to help you with the transition from 1.x to 2.0: https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0.
@@ -54,6 +55,7 @@ Known Issues:
 - Some JSON graphs may open and erroneously appears to have unsaved changes as shown by the asterisks in the workspace tab.
 - If your workstation contains multiple major versions of Dynamo, e.g, Dynamo 1.x and Dynamo 2.x, Dynamo Player will start with whichever version you select for Dynamo for that session.   
 - Custom node libraries that contain the same category and node names result in unexpected library organization.
+- Special characters are ignored in the Library Search.
 
 ### 1.3.3 ###
 New Functionality: 
