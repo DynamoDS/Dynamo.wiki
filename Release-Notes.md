@@ -56,7 +56,7 @@ Known Issues:
 - If your workstation contains multiple major versions of Dynamo, e.g, Dynamo 1.x and Dynamo 2.x, Dynamo Player will start with whichever version you select for Dynamo for that session.   
 - Custom node libraries that contain the same category and node names result in unexpected library organization.
 - Special characters are ignored in the Library Search.
-- Namespace conflicts in Imperative Blocks cause unexpected input ports to appear. To get around this, define the function outside of the Imperative Block like this:
+- Namespace conflicts in Imperative Blocks cause unexpected input ports to appear. See the [Github issue](https://github.com/DynamoDS/Dynamo/issues/8796) for more info. To get around this, define the function outside of the Imperative Block like this:
 ```
 pnt = Autodesk.Point.ByCoordinates;
 lne = Autodesk.Line.ByStartPointEndPoint;
