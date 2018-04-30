@@ -24,3 +24,20 @@
 * Many nodes have been renamed to increase legibility and placement in Library browser User Interface
 
 10. List as dictionary cleanup
+
+----
+Known issues:
+- Namespace conflicts in Imperative Blocks cause unexpected input ports to appear. See the [Github issue](https://github.com/DynamoDS/Dynamo/issues/8796) for more info. To get around this, define the function outside of the Imperative Block like this:
+```
+pnt = Autodesk.Point.ByCoordinates;
+lne = Autodesk.Line.ByStartPointEndPoint;
+
+[Imperative]
+{
+    x = 1;
+    start = pnt(0,0,0);
+    end = pnt(x,x,x);
+    line = lne(start,end);
+    return = line;
+};
+```
