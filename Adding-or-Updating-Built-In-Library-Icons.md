@@ -40,12 +40,20 @@ CoordinateSystem.ByOrigin Examples:
 `Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.double-double.Small.png`
 `Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.double-double-double.Small.png`
 
-If you have array of incoming parameters, simply replace `[]` with `1` or `[][]` with `2`, etc.
+If you have array of incoming parameters, simply replace `[]` with `1` or `[][]` with `2`, etc. <br />
+If you are working with arbitrary arrays replace `[]..[]` with `N`.
 
-Example:
-
-`Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry.SmallIcon.png`
-`Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry1.SmallIcon.png`
+Examples:
+```C#
+// Geometry Object
+Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry.Small.png
+// 1 Dimensional Array of Geometry Objects
+Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry1.Small.png
+// 2 Dimensional Array of Geometry Objects
+Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.Geometry2.Small.png
+// Arbitrary Array of Geometry Objects
+Autodesk.DesignScript.Geometry.BoundingBox.ByGeometry.GeometryN.Small.png
+```
 
 ## Step 1: Add Icons to Resources
 Once you have your icons they should be stored in the `Resources` folder in your Dynamo repo within the appropriate namespace sub-folder. <br />
