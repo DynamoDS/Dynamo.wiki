@@ -48,7 +48,7 @@ This code will compile the `.customization.dll` file that will be required for D
 
 You may also need to update the .NETFramework version to your current version.
 
-If an AfterBuild section is not yet available in the .csproj, copy the above code and place just before the closing </Project> tag. Also, operate using the above using the .csproj and not the Post-Build event command line available in the Project Properties > Build Events.
+If an AfterBuild section is not yet available in the .csproj, copy the above code and place just before the closing `</Project>` tag. Also, operate using the above using the .csproj and not the Post-Build event command line available in the Project Properties > Build Events.
 
 9. Rebuild your solution. In output folder you should have a `.customization.dll` assembly which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
 
