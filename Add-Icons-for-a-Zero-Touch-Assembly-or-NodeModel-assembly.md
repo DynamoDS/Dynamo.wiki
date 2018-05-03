@@ -20,9 +20,9 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 
 4. In Visual Studio, double click your `.resx` file to enter the resources designer.  
 
-5. Drag and drop your image files into the resources designer.  
+5. Drag and drop your image files into the resources designer .resx file.  
 
-6. For each image now imported in your project, right click on the image in the Solution Explorer, open its properties, and change "Persistence" to "Embedded in .rsx"  
+6. For each image now in the .resx file, right click on the image in the .resx. In the Properties palate, change the "Persistence" property from "Linked at compile time" to "Embedded in .rsx"  
 
 7. For the next step, you'll need to edit the .csproj file that outputs your assembly. Right click on the project in the Solution Explorer and select "Unload Project". Once the project is unloaded, right click on the project in the Solution Explorer and select "Edit ...csproj".  
 
@@ -47,6 +47,8 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
 This code will compile the `.customization.dll` file that will be required for Dynamo to find your images. _NOTE: Replace references in the above xml to `SampleLibraryZeroTouch` with the name of your assembly._
 
 You may also need to update the .NETFramework version to your current version.
+
+If an AfterBuild section is not yet available in the .csproj, copy the above code and place just before the closing </Project> tag. Also, operate using the above using the .csproj and not the Post-Build event command line available in the Project Properties > Build Events.
 
 9. Rebuild your solution. In output folder you should have a `.customization.dll` assembly which matches the names of your assembly. For this example it's `SampleLibraryZeroTouch.customization.dll`.  
 
