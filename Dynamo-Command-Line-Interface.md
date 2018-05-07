@@ -100,12 +100,6 @@ The json geometry file would have the form:
 ```
  Work in progress
 ```
-
-
-You can use this file to lookup a node's output values by its ID. For example, in the above output file, we can see that one node has changed its value from "C:\Users\Dale\state1.txt" to 
-"C:\Users\Dale\state2.txt".
-
-
 `-h /h` use this to get a list of the possible options
 
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -h
