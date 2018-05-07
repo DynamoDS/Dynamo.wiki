@@ -19,17 +19,6 @@ Form ByLoftCrossSections(Curve[][], Boolean)
 ```
 respectively.
 
-In addition the following `AdaptiveComponents` nodes have been made obsolete:
-```
-[Obsolete] AdaptiveComponent[] ByParametersOnFace(Double[][][], ElementFaceReference, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnFace(UV[][], ElementFaceReference, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnFace(Double[][][], Surface, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnCurveReference(Double[][], Element, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnCurveReference(Double[][], ElementCurveReference, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnFace(UV[][], Surface, FamilyType)
-[Obsolete] AdaptiveComponent[] ByParametersOnCurveReference(Double[][], Curve, FamilyType)
-```
-
 ## 1.1.0
 **- `Geometry` Nodes removed:**
 
