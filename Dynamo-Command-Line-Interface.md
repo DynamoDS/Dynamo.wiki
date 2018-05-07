@@ -98,7 +98,7 @@ The xml output file would have the form:
         
 The json geometry file would have the form:
 ```
- Work in progress
+ TBD - Work in progress
 ```
 `-h /h` use this to get a list of the possible options
 
