@@ -92,6 +92,14 @@ The xml output file would have the form:
         </evaluation1>
     </evaluations>
 ```
+`-g /g` can be used when Dynamo is running in a headless mode (when we have used `-o` to open a file), this flag will generate the graph and then dump the resulting geometry in to a json file. 
+    
+        C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoWPFCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /g "C:\geometry.json"
+        
+The json geometry file would have the form:
+```
+ Work in progress
+```
 
 
 You can use this file to lookup a node's output values by its ID. For example, in the above output file, we can see that one node has changed its value from "C:\Users\Dale\state1.txt" to 
