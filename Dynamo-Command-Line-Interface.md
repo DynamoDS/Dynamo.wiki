@@ -33,6 +33,8 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
  
  This command will tell Dynamo to open the specificed file at *"C:\someReallyCoolDynamoFile.Dyn"*, without drawing any UI, and then run it. Dynamo will then exit when the graph has completed running. 
 
+New in version 2.1: The DynamoWPFCLI.exe application. This application supports everything that the DynamoCLI.exe application supports with the addition of the Geometry (-g) option. The DynamoWPFCLI.exe application is windows only.
+
 #### Important Notes
 
 * The preferred method of interacting with DynamoCLI is through a command prompt interface.
