@@ -8,7 +8,7 @@ Known Issues: A coinciding custom node name and category name at the same level 
 # Node Model Nodes
 
 ### Json Constructor
-The most common change required for updating nodes derived from the `NodeModel` base class (or related, ie `DSDropDownBase`) is the need to add a Json constructor to your class.  Your original constructor will still handle initializing a new node that is created within dynamo (via the library for example).  The Json constructor is required to initialize a node that is deserialized form a saved .dyn file.   The Json constructor differs from the base constructor in that it has `PortModel` parameters for the inPorts and outPorts which are provided by the Json deserialization logic.  The user logic to register the Ports for the node is not required as the data exists in the .dyn file.  An example of the Json constructor looks like this:
+The most common change required for updating nodes derived from the `NodeModel` base class (or related, ie `DSDropDownBase`) is the need to add a Json constructor to your class.  Your original constructor will still handle initializing a new node that is created within dynamo (via the library for example).  The Json constructor is required to initialize a node that is deserialized (loaded) from a saved .dyn or .dyf file.   The Json constructor differs from the base constructor in that it has `PortModel` parameters for the inPorts and outPorts which are provided by the Json deserialization logic.  The user logic to register the Ports for the node is not required as the data exists in the .dyn file.  An example of the Json constructor looks like this:
 
 
 `using Newtonsoft.Json; //New dependency for Json`
@@ -22,12 +22,12 @@ The most common change required for updating nodes derived from the `NodeModel` 
 `FooNode(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts) : base(inPorts, outPorts) { }` 
 
 
-Any user logic which existed in the class constructor that involve initialization of specific data that is serialized into the .dyn file (for example setting Port registration, lacing strategy, etc) are not required to be repeated in this constructor.  Other user logic however must be duplicated in the Json constructor (for example, initializing event handlers for the node).
+Any user logic that existed in the class constructor that involves initialization of specific data that is serialized into the .dyn file (for example setting Port registration, lacing strategy, etc) are not required to be repeated in this constructor. This is the major difference between the Json constructor and non Json constructors for your nodeModels. Json constructors are invoked when loading from a file and are passed deserialized data.  Other user logic however must be duplicated in the Json constructor (for example, initializing event handlers for the node).
 
 
 Examples can be found here in the DynamoSamples repo -> [ButtonCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/ButtonCustomNodeModel.cs#L156), [DropDown](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/DropDown.cs#L23), or [SliderCustomNodeModel](https://github.com/DynamoDS/DynamoSamples/blob/master/src/SampleLibraryUI/Examples/SliderCustomNodeModel.cs#L123)
 
-
+If possible do not distribute dynamo core dlls or json.net with your package - these dlls will be available as dynamo will have loaded them. If for some reason you need to distribute json.net make sure to use the same version dynamo depends on.
 
 ### Public Properties and Serialization
 
