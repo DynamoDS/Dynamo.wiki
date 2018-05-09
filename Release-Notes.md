@@ -30,7 +30,7 @@ Deprecated Functionality:
 - NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
 - Custom nodes cannot be located among out-of-the-box nodes and categories
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
-- Number nodes no longer support range syntax.
+- Number nodes no longer support range syntax. [Note: 1.x graphs containing number nodes with range syntax will automatically be migrated to code block nodes in 2.0.](https://github.com/DynamoDS/Dynamo/pull/7279)
 
 
 Dynamo for Revit issues:
