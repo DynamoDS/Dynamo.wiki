@@ -30,6 +30,8 @@ Deprecated Functionality:
 - NewtonRootFind1DNoDeriv and NewtonRootFind1DWithDeriv 
 - Custom nodes cannot be located among out-of-the-box nodes and categories
 - Package library locations on disk are no longer automatically migrated from earlier versions to 2.0 package locations.
+- Number nodes no longer support range syntax.
+
 
 Dynamo for Revit issues:
 - Revit Model Curves, Detail curves, Tags, and Text notes that are selected are no longer automatically rendered in geometry previews.  This is by design to make them consistent with other Revit elements and prevent certain crashes.  Users can still use Element.Geometry and Element.Curve to visualize the curves. Tags and Text notes do not have real geometry to visualize, as they are View specific elements.
