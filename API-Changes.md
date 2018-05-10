@@ -12,31 +12,36 @@ This document details changes to the Dynamo API.
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 
+## ProtoCore
+#### 2.0
+- `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
+
+
 ## Dynamo Core  
 #### 2.0
 
-#### Dynamo.Configuration
+##### Dynamo.Configuration
 - `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
 
 
-#### Dynamo.Search
+##### Dynamo.Search
 - `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
 - `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
 
-#### Dynamo.Library
+##### Dynamo.Library
 - `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
 
 
-#### Dynamo.Models
+##### Dynamo.Models
 - `NodeCommands.ValidateConnectionsCommand` has been removed.
 
 
-#### Dynamo.Core
+##### Dynamo.Core
 - `PythonTemplateFilePath` property is added to `PathManager.cs`
 - `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
 - `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
 
-#### Dynamo.Migration
+##### Dynamo.Migration
 - The property `NodeMigrationAttribute.To` has been removed.
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
 
@@ -45,7 +50,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `Dynamo.Extensions.IExtensionSource` was added - this interface backs objects which can load other extensions.
 - `Dynamo.Extensions.ReadyParams.StartupParams` was added.
 
-#### Dynamo.Engine
+##### Dynamo.Engine
 - The `LibraryServices.GetFunctionDescriptor` method has been made public.
 - `CompilationServices(..)` takes `LibraryServices` instead of `ProtoCore.Core`.
 - `IsLacingDisabled` property added to `FunctionDescriptor.cs`.
@@ -89,7 +94,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
 - `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
 
-- `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
 - `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
 - `TextMaxWidth` property is added to `AnnotationModel.cs`
 - `ConnectorModel(PortModel start, PortModel end, Guid guid)` constructor is added to `ConnectorModel.cs`.
