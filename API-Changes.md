@@ -12,6 +12,14 @@ This document details changes to the Dynamo API.
 You can also take a look at [documentation of the Dynamo API](http://dynamods.github.io/DynamoAPI) with a searchable index of public API calls for core functionality. This will be expanded to include regular nodes and Revit functionality. 
 
 
+## DynamoPackagesWpf
+#### 2.0
+`DynamoPackagesWpf.dll` is added to Dynamo 2.0 to facilitate view extensions.
+
+## DesignscriptBuiltin
+#### 2.0
+`DesignscriptBuiltin.dll` is added to Dynamo 2.0 and contains `Dictionary` methods.
+
 ## ProtoCore
 #### 2.0
 - `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
@@ -287,12 +295,36 @@ ____
 #### 0.9.0  
 - All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
-## DynamoCoreWPF   
-### 1.2
+## DynamoCoreWPF  
+
+#### 2.0
+- `DynamoView.LibraryCollapsed` is added.
+- `DynamoView.GetUniqueAddOnCategories` is added.
+- `ShowHideConsoleMenuConverter` is removed.
+- `SHowHidePreviewBubblesConverter` is removed.
+
+- `DefaultWatchHandler.Process` and `ProcessThing` now accept a new parameter -  a preferred Dictionary ordering of keys names.
+- `IWatchHandler` interface is updated with new process signature.
+- `GenerateWatchViewModelForData()` is updated with new signature accepting preferred ordering of keys.
+- `WatchHandlerCallback` `invoke` and `beginInvoke` updated with new signature accepting preferred ordering of keys.
+
+- `DynamoViewModel.TogglePreviewBubbleShowingCommand` is removed.
+- `NodeViewModel.IsOuput` is added.
+- `NodeViewModel.IsSetAsOutput` is added.
+
+- `Dynamo.Wpf.Extensions.IViewExtensionSource ` is added.
+- `Dynamo.Wpf.Extensions.ViewExtensionLoader.ExtensionLoading` event is added.
+- `Dynamo.wpf.Extensions.ViewLoadedParams.ViewStartupParams` is added.
+
+- `Dynamo.Wpf.ViewModels.Watch3d.CameraData.Equals` is added.
+- `Dynamo.Wpf.ViewModesl.Watch3d.IWatchPreferenceProperties` folded into `Dynamo.Wpf.ViewModels.Watch3d.IWatch3dViewModel.PreferenceWatchName`.
+
+ 
+#### 1.2
 - `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
 - class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
 
-### Workspaces
+## Workspaces
 #### 2.0
   - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
 
