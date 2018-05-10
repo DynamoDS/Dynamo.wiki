@@ -21,7 +21,12 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 #### 2.0
 
 ##### Dynamo.Configuration
-- `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
+- `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`.
+- `IPreviewBubblePreference` is removed.
+- `IBackGroundPreviewPreference` is removed.
+- `BackgroundPreviews` is added to `IPreferences` interface.
+- `ShowPreviewBubbles` is added to `IPreferences` interface.
+- `GetIsBackGroundPreviewActive(string)` is added to `IPreferences` interface.
 
 ___
 ##### Dynamo.Search
@@ -30,10 +35,17 @@ ___
 ___
 ##### Dynamo.Library
 - `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
+- `Dynamo.Library.TypedParameter.ToCommentNameString` replaces `ToNameString`.
+- `Dynamo.Library.TypedParameter` constructor is changed to take an optional summary string.
 ___
 
 ##### Dynamo.Models
 - `NodeCommands.ValidateConnectionsCommand` has been removed.
+- `DynamoModel.DynamoReady` event is added.
+- `DynamoPreferencesData` class is added to `DynamoModel.cs`. This class contains the extra Dynamo-specific preferences data
+- `RequestWorkspaceBackUpSave` event added to `DynamoModel.cs`. This event occurs when a workspace is scheduled to be saved to a backup file
+- `WorkspaceOpening` event in `DynamoModel.cs` takes `object` instead of `XMLElement`.
+- `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
 
 ___
 ##### Dynamo.Core
@@ -106,6 +118,11 @@ ___
 - The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
 - `PortModel.DefaultValueEnabled` has been removed. Please use `PortModel.DefaultValue == null` to check whether a port has a default value.
 - `NodeInputData.cs` class is added to Nodes.
+- `NodeOutputData.cs` class is added to Nodes.
+- `NodeOutPutTypes` enum is added for supported output data types.
+- `Statement.GetDefinedVariableNames` has a boolean parameter removed.
+- `Variable.NameWithIndex` was added.
+
 - `IsUpstreamVisible`, `OverrideNameWithNickName` are removed from `NodeModel.cs`. `DictionaryLink` property added to `NodeModel.cs`.
 - `SetNickNameFromAttribute()` changed to `SetNameFromNodeNameAttribute()` in `NodeModel.cs`.
 - `ClearRuntimeError()` changed to `ClearErrorsAndWarnings()` in `NodeModel.cs`.
@@ -113,6 +130,9 @@ ___
 - `PortName` property is now `Name` property in `PortModel.cs`.
 - `ToolTipContent` property is now `ToolTip` in `PortModel.cs`.
 - `ShouldKeepListStructure` is now `KeepListStructure` in `PortModel.cs`.
+- `IsOutPutNode` and `IsSetAsOutput` are added to `NodeModel`
+- `OutputData` is added to `NodeModel`
+
 
 `Other Models`:
 ____
@@ -131,13 +151,11 @@ ____
 - `FunctionSignature` property is added to `DSFunction.cs` and `DSVarArgFunction.cs`. Also, `DSVarArgFunction.cs` has `FunctionType` property added.
 - `LayoutExtensions.cs` class is added to Workspaces. This contains methods for organizing graphs.
 - `NodeReadConverter`, `WorkspaceReadConverter`,  `WorkspaceWriteConverter`, `DummyNodeWriteConverter`, `ConnectorConverter`, `IdToGuidConverter`, `TypedParameterConverter `, `IdReferenceResolver ` are added to the new class `SerializationConverters.cs`.
+- `CodeBlockNodeModel.TempVariables` and `IsTempIdentifer` are removed.
+- `CodeBlockNodeModel.LoadAndCreateConnectors` signature has changed to accept a `SaveContext` parameter.
+- `Dynamo.Updates.IHostManager` folded into `IUpdateManager`.
 
 
-
-- `DynamoPreferencesData` class is added to `DynamoModel.cs`. This class contains the extra Dynamo-specific preferences data
-- `RequestWorkspaceBackUpSave` event added to `DynamoModel.cs`. This event occurs when a workspace is scheduled to be saved to a backup file
-- `WorkspaceOpening` event in `DynamoModel.cs` takes `object` instead of `XMLElement`.
-- `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
 
 
 
