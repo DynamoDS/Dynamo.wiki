@@ -36,7 +36,7 @@ This can occur because:
 
 * There were two versions of Json.net loaded into the same process at the same time causing .net runtime failure so that the `[JsonConstructor]` attribute could not be used correctly to mark the constructor.
 
-* dynamoServices.dll with a different version than the current dynamo version has been bundled with the package and is causing the .net runtime to fail to identify the [MultiReturn] attribute so zero touch nodes marked with various attributes will fail to have them applied. You might find that a node returns a single dictionary output instead of multiple ports.
+* dynamoServices.dll with a different version than the current dynamo version has been bundled with the package and is causing the .net runtime to fail to identify the `[MultiReturn]` attribute so zero touch nodes marked with various attributes will fail to have them applied. You might find that a node returns a single dictionary output instead of multiple ports.
 
 ___
 2. Nodes are completely missing upon loading the graph with some errors in the console.
@@ -61,7 +61,7 @@ ___
 * In Dynamo 2.0 List and Dictionary types have been split and the syntax for creating Lists and Dictionaries has been changed. Lists are initialized using `[]` while dictionaries use `{}`.
 If you were previously using the `DefaultArgument` attribute to mark parameters on your zero touch nodes and used list syntax to default to a specific list like `someFunc([DefaultArgument("{0,1,2}")])` - this will no longer be valid, and you will need to modify the designscript snippet to use the new initialization syntax for lists.
 
-* As noted above do not distribute dynamo dlls with your packages. (`DynamoCore, DynamoServices etc).
+* As noted above do not distribute dynamo dlls with your packages. (`DynamoCore`, `DynamoServices` etc).
 ___
 
 ## Node Model Nodes 1.3 -> 2.0
