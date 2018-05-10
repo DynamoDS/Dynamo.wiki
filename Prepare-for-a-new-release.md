@@ -48,4 +48,4 @@ Then cherry-pick bug fixes targeted for this branch and closing corresponding gi
 
 Next step, bump up build version in thew new RC branch so the new RC branch is now distinguishable to the old RC branch.
 
-Finally, you will need to upload nuget which are not built to `beta`. You can refer to https://github.com/DynamoDS/Dynamo/pull/8723 and https://github.com/DynamoDS/Dynamo/pull/8744 for how to upload official RC Nugets during release.
+Finally, you will need to upload nuget which are not built to `beta`. You can refer to https://github.com/DynamoDS/Dynamo/pull/8723 and https://github.com/DynamoDS/Dynamo/pull/8744 for how to upload official RC Nugets during release. TODO: Add Jenkins documentation on how to upload Dynamo Nugets after build.
