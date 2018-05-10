@@ -12,7 +12,7 @@
 * [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
 * [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
-* [Prepare for a new release](https://github.com/DynamoDS/Dynamo/wiki/Create-a-new-Release-Candidate-branch)
+* [Prepare for a new release](https://github.com/DynamoDS/Dynamo/wiki/Prepare-for-a-new-release)
 
 ## How To
 
