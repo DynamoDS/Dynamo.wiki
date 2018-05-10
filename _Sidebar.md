@@ -23,8 +23,8 @@
   * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Writing-Unit-Test-Libraries-for-Dynamo)
   * [Add Icons for a Zero Touch Assembly](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly)
   * [Migration of ProtoInterface to DynamoServices](https://github.com/DynamoDS/Dynamo/wiki/Migration-of-ProtoInterface-To-DynamoServices)
-  ### NodeModel Node
-  * [Write a Json Constructor for a NodeModel Node](https://github.com/DynamoDS/Dynamo/wiki/Write-a-Json-Constructor-for-a-NodeModel-Node)
+  ### NodeModel Nodes
+  * [Dynamo 2.0 NodeModels](https://github.com/DynamoDS/Dynamo/wiki/Update-Packages-from-1.3-to-2.0)
 
 * [Integrate Dynamo with another host](https://github.com/DynamoDS/Dynamo/wiki/Integration-Guide)
 * [Integrate localized resource files](https://github.com/DynamoDS/Dynamo/wiki/Integrate-localized-resource-files)
