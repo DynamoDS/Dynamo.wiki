@@ -23,33 +23,35 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ##### Dynamo.Configuration
 - `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
 
-
+___
 ##### Dynamo.Search
 - `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
 - `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
-
+___
 ##### Dynamo.Library
 - `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
-
+___
 
 ##### Dynamo.Models
 - `NodeCommands.ValidateConnectionsCommand` has been removed.
 
-
+___
 ##### Dynamo.Core
 - `PythonTemplateFilePath` property is added to `PathManager.cs`
 - `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
 - `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
-
+___
 ##### Dynamo.Migration
 - The property `NodeMigrationAttribute.To` has been removed.
 - The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
-
+___
 ##### Dynamo.Extensions
 - `ExtensionLoader.ExtensionLoading` event was added.
 - `Dynamo.Extensions.IExtensionSource` was added - this interface backs objects which can load other extensions.
 - `Dynamo.Extensions.ReadyParams.StartupParams` was added.
+- `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
 
+___
 ##### Dynamo.Engine
 - The `LibraryServices.GetFunctionDescriptor` method has been made public.
 - `CompilationServices(..)` takes `LibraryServices` instead of `ProtoCore.Core`.
@@ -58,12 +60,13 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `GetPriorNames()` added to `LibraryServices.cs`. This returns a dictionary of old names vs. new names for node migration
 - `GetAllFunctionDescriptors()` added to `LibraryServices.cs`. This returns a list of function descriptors associated with the function name.
 
-
+___
 ##### Dynamo.Graph
 
 - `Dynamo.Graph.SaveContext.None` was added.
-
 - `UndoRedoRecorder.RecordModelAsOffTrack(Guid)` was removed.
+___
+- `Workspace`:
 
 - `X` and `Y`, `Zoom`, `Height`, `Width` on `WorkspaceModel` have been made obsolete and should be retrieved via the `WorkspaceViewModel` instead as these are view properties.
 - `X` and `Y` and `Zoom` on `NodeModel` have been made obsolete and should be retrieved via the `NodeViewModel` instead as these are view properties.
@@ -76,44 +79,8 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - Converter classes are added to support serialization and deserialization.
 - Some method parameters have changed names to align with the properties which they set internally. This facilitates deserialization.
 - The `Function.IsCustomNode` and `Function.FunctionUuid` properties have been added to facilitate serialization.  
-- Many properties now include attributes from Json.net.  
-- `NodeModel.HasInput(...)` has been removed. Use `PortModel.IsConnected` instead.
-- `NodeModel.ValidateConnections()` has been removed.
-- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterInputPorts` is deprecated. Please use the `InPortNamesAttribute`, `InPortDescriptionsAttribute`, and `InPortTypesAttribute` instead.
-- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterOutputPorts()` is deprecated. Please use the `OutPortNamesAttribute`, `OutPortDescriptionsAttribute`, and `OutPortTypesAttribute` instead.
-- `NodeModel.AddPort(...)` has been removed. Ports can now be added using `NodeModel.InPorts.Add(...)` and `NodeModel.OutPorts.Add(...)`
-- The `PortModel.Data` property has been removed.
-- The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
-- `PortModel.DefaultValueEnabled` has been removed. Please use `PortModel.DefaultValue == null` to check whether a port has a default value.
-
-- `AnnotationModel` has been made Obsolete  should be retrieved via the `WorkspaceViewModel` instead.
-- `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
-- `PresetModel` has been made obsolete.
 - `WorkspaceModel.save` now returns void.
-- `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
-- `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
-- `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
-
-- `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
-- `TextMaxWidth` property is added to `AnnotationModel.cs`
-- `ConnectorModel(PortModel start, PortModel end, Guid guid)` constructor is added to `ConnectorModel.cs`.
-- `ShouldSerializeX()` and `ShouldSerializeY()` added to `ModelBase.cs`. `Guid` property in `ModelBase.cs` is now virtual.
-- `UpdatePortsForUnresolved(..)` method added to `Function.cs`. constructor `Symbol(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts, TypedParameter parameter)` and `Output(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts)` added to `Function.cs`
-- constructor `DummyNode(..)` added to `DummyNode.cs`. This function creates DummyNode with specified number of ports
-- `OriginalNodeContent` in `DummyNode.cs` returns `object` instead of `XMLElement`.
-- `NickName` is changed to `Name` in `FunctionCallNodeController.cs`.
-- `NodeInputData.cs` class is added to Nodes.
-- `IsUpstreamVisible`, `OverrideNameWithNickName` are removed from `NodeModel.cs`. `DictionaryLink` property added to `NodeModel.cs`.
-- `SetNickNameFromAttribute()` changed to `SetNameFromNodeNameAttribute()` in `NodeModel.cs`.
-- `ClearRuntimeError()` changed to `ClearErrorsAndWarnings()` in `NodeModel.cs`.
-- `ValidateConnections()` is removed from `NodeModel.cs`.
-- `PortName` property is now `Name` property in `PortModel.cs`.
-- `ToolTipContent` property is now `ToolTip` in `PortModel.cs`.
-- `ShouldKeepListStructure` is now `KeepListStructure` in `PortModel.cs`.
-- `FunctionSignature` property is added to `DSFunction.cs` and `DSVarArgFunction.cs`. Also, `DSVarArgFunction.cs` has `FunctionType` property added.
 - constructor `HomeWorkspaceModel(...)` added to `HomeWorkspaceModel.cs`
-- `LayoutExtensions.cs` class is added to Workspaces. This contains methods for organizing graphs.
-- `NodeReadConverter`, `WorkspaceReadConverter`,  `WorkspaceWriteConverter`, `DummyNodeWriteConverter`, `ConnectorConverter`, `IdToGuidConverter`, `TypedParameterConverter `, `IdReferenceResolver ` are added to the new class `SerializationConverters.cs`.
 - `SerializationExtensions.cs` class is added to facilitate serializing a WorkspaceModel to json
 - `UndoRedo.cs` class is added to `WorkspaceModel`.
 - `WorkspaceInfo(..)` constructor added to `WorkspaceInfo.cs`.
@@ -123,23 +90,54 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `Annotations` is obsolete in `WorkspaceModel.cs`. please use Annotations on the WorkspaceViewModel.
 - `FromJson(...)` added to `WorkspaceModel.cs`. This loads a WorkspaceModel from json
 - `UpdateWithExtraWorkspaceViewInfo(..)` method added to `WorkspaceModel.cs`. This Updates a workspace model with extra view information
-- `DeleteModel(..)`, `CreateModel(..)`, `ReloadModel(..)`, `GetModelForElement(..)` `GetModelInternal(..)` methods removed from `WorkspaceModel.cs. 
+- `DeleteModel(..)`, `CreateModel(..)`, `ReloadModel(..)`, `GetModelForElement(..)` `GetModelInternal(..)` methods removed from `WorkspaceModel.cs.
+- `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
+- `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
+- `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
+
+`NodeModel`:
+___
+- `NodeModel.HasInput(...)` has been removed. Use `PortModel.IsConnected` instead.
+- `NodeModel.ValidateConnections()` has been removed.
+- `NodeModel.RegisterInputPorts()` is now `NodeModel.RegisterInputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterInputPorts` is deprecated. Please use the `InPortNamesAttribute`, `InPortDescriptionsAttribute`, and `InPortTypesAttribute` instead.
+- `NodeModel.RegisterOutputPorts()` is now `NodeModel.RegisterOutputPorts(IEnumerable<PortData> portDatas)`. But `NodeModel.RegisterOutputPorts()` is deprecated. Please use the `OutPortNamesAttribute`, `OutPortDescriptionsAttribute`, and `OutPortTypesAttribute` instead.
+- `NodeModel.AddPort(...)` has been removed. Ports can now be added using `NodeModel.InPorts.Add(...)` and `NodeModel.OutPorts.Add(...)`
+- The `PortModel.Data` property has been removed.
+- The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
+- `PortModel.DefaultValueEnabled` has been removed. Please use `PortModel.DefaultValue == null` to check whether a port has a default value.
+- `NodeInputData.cs` class is added to Nodes.
+- `IsUpstreamVisible`, `OverrideNameWithNickName` are removed from `NodeModel.cs`. `DictionaryLink` property added to `NodeModel.cs`.
+- `SetNickNameFromAttribute()` changed to `SetNameFromNodeNameAttribute()` in `NodeModel.cs`.
+- `ClearRuntimeError()` changed to `ClearErrorsAndWarnings()` in `NodeModel.cs`.
+- `ValidateConnections()` is removed from `NodeModel.cs`.
+- `PortName` property is now `Name` property in `PortModel.cs`.
+- `ToolTipContent` property is now `ToolTip` in `PortModel.cs`.
+- `ShouldKeepListStructure` is now `KeepListStructure` in `PortModel.cs`.
+
+`Other Models`:
+____
+- Many properties now include attributes from Json.net.
+- `AnnotationModel` has been made Obsolete  should be retrieved via the `WorkspaceViewModel` instead.
+- `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
+- `PresetModel` has been made obsolete.
+
+- `TextMaxWidth` property is added to `AnnotationModel.cs`
+- `ConnectorModel(PortModel start, PortModel end, Guid guid)` constructor is added to `ConnectorModel.cs`.
+- `ShouldSerializeX()` and `ShouldSerializeY()` added to `ModelBase.cs`. `Guid` property in `ModelBase.cs` is now virtual.
+- `UpdatePortsForUnresolved(..)` method added to `Function.cs`. constructor `Symbol(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts, TypedParameter parameter)` and `Output(IEnumerable<PortModel> inPorts, IEnumerable<PortModel> outPorts)` added to `Function.cs`
+- constructor `DummyNode(..)` added to `DummyNode.cs`. This function creates DummyNode with specified number of ports
+- `OriginalNodeContent` in `DummyNode.cs` returns `object` instead of `XMLElement`.
+- `NickName` is changed to `Name` in `FunctionCallNodeController.cs`.
+- `FunctionSignature` property is added to `DSFunction.cs` and `DSVarArgFunction.cs`. Also, `DSVarArgFunction.cs` has `FunctionType` property added.
+- `LayoutExtensions.cs` class is added to Workspaces. This contains methods for organizing graphs.
+- `NodeReadConverter`, `WorkspaceReadConverter`,  `WorkspaceWriteConverter`, `DummyNodeWriteConverter`, `ConnectorConverter`, `IdToGuidConverter`, `TypedParameterConverter `, `IdReferenceResolver ` are added to the new class `SerializationConverters.cs`.
+
+
 
 - `DynamoPreferencesData` class is added to `DynamoModel.cs`. This class contains the extra Dynamo-specific preferences data
 - `RequestWorkspaceBackUpSave` event added to `DynamoModel.cs`. This event occurs when a workspace is scheduled to be saved to a backup file
 - `WorkspaceOpening` event in `DynamoModel.cs` takes `object` instead of `XMLElement`.
 - `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
-
-
-
-
-
-
-
-
-
-
-
 
 
 
