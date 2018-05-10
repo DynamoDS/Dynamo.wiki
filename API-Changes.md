@@ -14,11 +14,56 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 
 ## Dynamo Core  
 #### 2.0
+
+#### Dynamo.Configuration
+- `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
+
+
+#### Dynamo.Search
+- `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
+- `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
+
+#### Dynamo.Library
+- `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
+
+
+#### Dynamo.Models
+- `NodeCommands.ValidateConnectionsCommand` has been removed.
+
+
+#### Dynamo.Core
+- `PythonTemplateFilePath` property is added to `PathManager.cs`
+- `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
+- `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
+
+#### Dynamo.Migration
+- The property `NodeMigrationAttribute.To` has been removed.
+- The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
+
+##### Dynamo.Extensions
+- `ExtensionLoader.ExtensionLoading` event was added.
+- `Dynamo.Extensions.IExtensionSource` was added - this interface backs objects which can load other extensions.
+- `Dynamo.Extensions.ReadyParams.StartupParams` was added.
+
+#### Dynamo.Engine
+- The `LibraryServices.GetFunctionDescriptor` method has been made public.
+- `CompilationServices(..)` takes `LibraryServices` instead of `ProtoCore.Core`.
+- `IsLacingDisabled` property added to `FunctionDescriptor.cs`.
+- `GetFunctionDescriptor(..` is added to `LibraryServices.cs`.
+- `GetPriorNames()` added to `LibraryServices.cs`. This returns a dictionary of old names vs. new names for node migration
+- `GetAllFunctionDescriptors()` added to `LibraryServices.cs`. This returns a list of function descriptors associated with the function name.
+
+
+##### Dynamo.Graph
+
+- `Dynamo.Graph.SaveContext.None` was added.
+
+- `UndoRedoRecorder.RecordModelAsOffTrack(Guid)` was removed.
+
 - `X` and `Y`, `Zoom`, `Height`, `Width` on `WorkspaceModel` have been made obsolete and should be retrieved via the `WorkspaceViewModel` instead as these are view properties.
 - `X` and `Y` and `Zoom` on `NodeModel` have been made obsolete and should be retrieved via the `NodeViewModel` instead as these are view properties.
 - `CanUndo` and `CanRedo` removed from `WorkspaceModel.cs`
 - The `DynamoModel.AddWorkspace` method has been made public.  
-- The `LibraryServices.GetFunctionDescriptor` method has been made public.  
 - A new constructor was added for `WorkspaceInfo` to facilitate deserialization.  
 - A new constructor is added for `HomeWorkspaceModel` to facilitate deserialization.
 - The `DSFunction.FunctionName` property is added to facilitate serialization.  
@@ -35,9 +80,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - The `PortModel.Data` property has been removed.
 - The `PortModel.ToolTipContent` property is now `PortModel.ToolTip`.
 - `PortModel.DefaultValueEnabled` has been removed. Please use `PortModel.DefaultValue == null` to check whether a port has a default value.
-- `NodeCommands.ValidateConnectionsCommand` has been removed.
-- The property `NodeMigrationAttribute.To` has been removed.
-- The property `NodeMigrationAttribute.From` has been renamed to `NodeMigrationAttribute.Version`.
+
 - `AnnotationModel` has been made Obsolete  should be retrieved via the `WorkspaceViewModel` instead.
 - `AnnotationModel.SelectedModels` is changed to `AnnotationModel.Nodes`
 - `PresetModel` has been made obsolete.
@@ -45,10 +88,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `DynamoModel.SaveWorkspace` is removed. Use `WorkspaceModel.Save` instead.
 - `WorkspaceModel.WorkspaceSaved` event is now `WorkspaceModel.Saved`
 - `SerializationExtensions class` has been added to provide the `WorkspaceModel.ToJson(...)` extension method
-- `PythonTemplateFilePath` property is added to `PathManager.cs`
-- `CustomNodeManager(..)` has `LibraryServices libraryServices` as an option. ex: `CustomNodeManager(NodeFactory nodeFactory, MigrationManager migrationManager, LibraryServices libraryServices)`
-- `TryGetCustomNodeData(..)`, `CreateCustomNodeInstance(..)` are added to `CustomNodeManager.cs`
-- `CompilationServices(..)` takes `LibraryServices` instead of `ProtoCore.Core`.
+
 - `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
 - `ExtensionManager class` has new methods - `RegisterService(), UnregisterService(), GetService(..)`
 - `TextMaxWidth` property is added to `AnnotationModel.cs`
@@ -80,18 +120,12 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `FromJson(...)` added to `WorkspaceModel.cs`. This loads a WorkspaceModel from json
 - `UpdateWithExtraWorkspaceViewInfo(..)` method added to `WorkspaceModel.cs`. This Updates a workspace model with extra view information
 - `DeleteModel(..)`, `CreateModel(..)`, `ReloadModel(..)`, `GetModelForElement(..)` `GetModelInternal(..)` methods removed from `WorkspaceModel.cs. 
-- `IsLacingDisabled` property added to `FunctionDescriptor.cs`.
-- `GetFunctionDescriptor(..` is added to `LibraryServices.cs`.
-- `GetPriorNames()` added to `LibraryServices.cs`. This returns a dictionary of old names vs. new names for node migration
-- `GetAllFunctionDescriptors()` added to `LibraryServices.cs`. This returns a list of function descriptors associated with the function name.
-- `DefaultValueString` property added to `TypedParameter.cs`. Use this to get string representation of AST node
+
 - `DynamoPreferencesData` class is added to `DynamoModel.cs`. This class contains the extra Dynamo-specific preferences data
 - `RequestWorkspaceBackUpSave` event added to `DynamoModel.cs`. This event occurs when a workspace is scheduled to be saved to a backup file
 - `WorkspaceOpening` event in `DynamoModel.cs` takes `object` instead of `XMLElement`.
 - `HostVersion` and `HostName` properties added to `DynamoModel.cs`.
-- `CreationName` property added to `CustomNodeSearchElement.cs`. This returns a name using which this node can be created
-- `FullName` property in `NodeSearchElement.cs` is `virtual property` now.
-- `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`
+
 
 
 
@@ -261,11 +295,15 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
    - The `ExecutionStateHandler` delegate is modified to pass session objects of type `IExecutionSession` defined in `Dynamo.Session` namespace. Hence the `GraphPreExecution` and `GraphPostExecution` events on `ExecutionEvents` class are impacted with this change.
 
 ### CoreNodeModels
+
+#### 2.0.0
+- Public default constructors have been added for `CombinatorNode` types to facilitate serialization.  
+
+
 #### 1.0.0
 - Changes made to `CoreNodeModels.DynamoDropDownItem`
    - `CoreNodeModels.DynamoDropDowBase.PopulateItems` is no longer a `virtual` method, custom population logic should now be implemented in `CoreNodeModels.DynamoDropDownBase.PopulateItemsCore` method instead.
-#### 2.0.0
-- Public default constructors have been added for `CombinatorNode` types to facilitate serialization.  
+
 
 #### 0.9.1
 - DSCoreNodesUI assembly is renamed to CoreNodeModels. All namespaces are renamed correspondingly
