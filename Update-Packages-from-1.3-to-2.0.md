@@ -29,7 +29,7 @@ ___
 
 The common root cause is because the node was created using a constructor that recreated the ports. Instead a constructor which loaded the ports should have been used. These constructors are usually marked `[JsonConstructor]` _see below for examples_
 
-![](blob:https://legacy.gitbook.com/84c88081-d173-4048-9565-e0fc4af09d2b)
+![](https://discourse-cdn-sjc1.com/business6/uploads/dynamobim/original/3X/d/c/dc450b2a6e2d55f76903f40ce30f986b642124ab.png)
 
 This can occur because:
 
