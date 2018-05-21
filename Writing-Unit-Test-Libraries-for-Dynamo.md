@@ -1,4 +1,4 @@
-This article provides all the information you need to create unit tests for your Dynamo library. Dynamo uses the [NUnit framework](http://www.nunit.org/) for all of its unit testing. Additionally, the [Revit Test Framework](https://github.com/DynamoDS/RevitTestFramework) has been developed to enable unit testing on top of Revit.
+This article provides all the information you need to create unit tests for your Dynamo library. Dynamo uses the [NUnit framework](http://www.nunit.org/) version 2 for all of its unit testing. Additionally, the [Revit Test Framework](https://github.com/DynamoDS/RevitTestFramework) has been developed to enable unit testing on top of Revit.
 
 There are two types of tests that you will find in the Dynamo project, and which you might want to make for your library, unit tests and system tests. Unit tests test small "units" of code, like methods, while system tests test the entire system similar to the way in which a user would use it. System tests typically create a Dynamo session, open a Dynamo file, evaluate it, and ensure that the returned results are what you'd expect.
 
@@ -20,6 +20,8 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 
 ### Setting Up Your Dynamo Package for Testing in Visual Studio
 
+Before you write your unit tests for Dynamo, make sure you've installed the [NUnit 2 Visual Studio adapter](https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnitTestAdapter), which is the preferred way to run the unit tests. Note NUnit adapter version 3 will not work.
+
 Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The preferred route for testing packages is to use the DynamoVisualProgramming.Tests NuGet package. This package contains the necessary assemblies to support unit and system testing. This package is available on nuget.org. To install it in Visual Studio 2015:
 
 1. Open the Solution Explorer in Visual Studio
@@ -28,6 +30,7 @@ Because your tests will rely on Dynamo libraries, you'll need to reference Dynam
 4. Select "Browse".
 5. In the search field, type "DynamoVisualProgramming". The Dynamo NuGets will appear.
 6. Select "DynamoVisualProgramming.Tests" and click the "Install" button.
+7. Check that the NUnit package has also installed and is version 2.6.3 and not 3.x .
 
 By default, NuGet will install the latest "stable" version of the package. NuGet package versions correspond to versions of Dynamo. **Be sure to pick the NuGet packages with the version that corresponds to the version of Dynamo against which you want to test.**
 
@@ -45,10 +48,5 @@ If your tests create geometry using the Dynamo geometry library, then you'll nee
   </appSettings>
 </configuration>
 ```
-- `DynamoBasePath` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory, if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
-- `RequestedLibraryVersion` This specifies the version of ASM that the geometry library will load. The acceptable values are `Version220` and `Version221`.
-
-
-
-
-
+- `DynamoBasePath` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
+- `RequestedLibraryVersion` This specifies the version of ASM that the geometry library will load. The acceptable values are `Version220`, `Version221` and `Version223` (for Dynamo 2.0 only).
