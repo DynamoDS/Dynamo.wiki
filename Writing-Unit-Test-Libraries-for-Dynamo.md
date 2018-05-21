@@ -4,13 +4,13 @@ There are two types of tests that you will find in the Dynamo project, and which
 
 There are thousands of tests available in the Dynamo source if you need to see how to write a test. For example, CoreNodesTests contains unit tests for Dynamo's core node library. WorkflowTests contains unit tests for some of Dynamo's samples.
 
-###Test Libraries
+### Test Libraries
 Several libraries are provided with Dynamo which contain base classes and utility methods to facilitate testing.
 
 - TestServices - Contains the base class for Dynamo unit tests.
 - SystemTestServices - Contains the base class for Dynamo system tests.
 
-###Base Classes
+### Base Classes
 Several base classes are provided to facilitate writing tests for Dynamo. Using these base classes means you don't have to worry about things like initializing Dynamo and its geometry library for units tests, or providing access to the Dynamo workspace in system tests.
 
 - GeometricTestBase - For unit tests that can use the geometry library.
@@ -18,7 +18,7 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 - RevitNodeTestBase - For unit tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 - RevitSystemTestBase - For system tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 
-###Setting Up Your Dynamo Package for Testing in Visual Studio
+### Setting Up Your Dynamo Package for Testing in Visual Studio
 
 Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The preferred route for testing packages is to use the DynamoVisualProgramming.Tests NuGet package. This package contains the necessary assemblies to support unit and system testing. This package is available on nuget.org. To install it in Visual Studio 2015:
 
@@ -31,7 +31,7 @@ Because your tests will rely on Dynamo libraries, you'll need to reference Dynam
 
 By default, NuGet will install the latest "stable" version of the package. NuGet package versions correspond to versions of Dynamo. **Be sure to pick the NuGet packages with the version that corresponds to the version of Dynamo against which you want to test.**
 
-###Geometry Testing
+### Geometry Testing
 If your tests create geometry using the Dynamo geometry library, then you'll need to do some additional configuration to ensure that your tests function properly. Typically, the Dynamo application takes care of starting and stopping the geometry library. For unit testing, we won't be using Dynamo, so your tests will need to start and stop the geometry library. Fortunately, we have a testing base class, `GeometricTestBase`, that is built for this purpose. To test geometry, you will need to do the following:
 
 1. Make your test fixture class inherit from `GeometricTestBase`. Be careful not to override the `Setup` or `TearDown` methods, as the implementations of these methods on the base class handle the configuration of the geometry library.
