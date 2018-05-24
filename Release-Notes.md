@@ -4,7 +4,7 @@ Bug Fixes:
 - The library now functions when other Windows services are running. For example, antivirus software no longer has conflicts with the library and performs as expected.
 - Comments for Input nodes in custom nodes are now saved to JSON.
 - View blocks in custom nodes are correctly serialized after editing and saving custom node properties.
-- PolyCurve.ByJoinedCurves continues to work in 2.0. This node has also been updated with a new tolerance parameter.
+- PolyCurve.ByJoinedCurves works as it did in 1.x. This node has also been updated with a new tolerance parameter.
 - File Path node is now compatible with Dynamo Player inputs.
 
 Known Issues:
