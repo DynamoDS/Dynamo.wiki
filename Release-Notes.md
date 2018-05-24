@@ -1,6 +1,6 @@
 ### 2.0.1 ###
 Bug Fixes: 
-- Search works when special characters are used.
+- Library Search works when special characters are used.
 - The library now functions when other Windows services are running. For example, antivirus software no longer has conflicts with the library and performs as expected.
 - Comments for Input nodes in custom nodes are now saved to JSON
 - View blocks in custom nodes are correctly serialized after editing and saving custom node properties.
