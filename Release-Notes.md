@@ -1,3 +1,15 @@
+### 2.0.1 ###
+Bug Fixes: 
+- Search works when special characters are used
+- Library communicates with browser when other Windows services are running
+- Comments for Input nodes in custom nodes are now saved to JSON
+- View blocks in custom nodes are correctly serialized after editing and saving custom node properties
+- PolyCurve.ByJoinedCurves continues to work in 2.0. This node has also been updated with a new tolerance parameter.
+- File Path node is now compatible with Dynamo Player inputs.
+
+Known Issues:
+- pyRevit conflicts with ironPython in Dynamo and causes python nodes to fail. Workaround: remove pyRevit from your machine to make python nodes work again.
+
 ### 2.0 ###
 New Functionality: 
 - Change from XML based file format to JSON to facilitate future use and reuse of Dynamo graphs in non-Windows, web-friendly environemnts. With the exception of some deprecated functionality as noted below, all information in 1.x files will be preserved and migrated to the new 2.0 format. To prevent data loss, a copy of the 1.x file will be saved in the specified backup location as [original_Name]_xml.dyn.
