@@ -1,14 +1,15 @@
 ### 2.0.1 ###
 Bug Fixes: 
-- Search works when special characters are used
-- Library communicates with browser when other Windows services are running
+- Search works when special characters are used.
+- The library now functions when other Windows services are running. For example, antivirus software no longer has conflicts with the library and performs as expected.
 - Comments for Input nodes in custom nodes are now saved to JSON
-- View blocks in custom nodes are correctly serialized after editing and saving custom node properties
+- View blocks in custom nodes are correctly serialized after editing and saving custom node properties.
 - PolyCurve.ByJoinedCurves continues to work in 2.0. This node has also been updated with a new tolerance parameter.
 - File Path node is now compatible with Dynamo Player inputs.
 
 Known Issues:
-- pyRevit conflicts with ironPython in Dynamo and causes python nodes to fail. Workaround: remove pyRevit from your machine to make python nodes work again.
+- pyRevit installs can conflict with ICSharpCode.AvalonEdit.dll in Dynamo 2.0 and cause python nodes to fail. Workaround: Remove pyRevit or update to the latest pyRevit version (4.5) on your machine to make python nodes work again.
+- Reverting to Dynamo 2.0 requires registry updates. Please follow the same update instructions found here: http://dynamobim.org/working-with-dynamo-in-revit-2016-and-revit-2019-simultaneously/ 
 
 ### 2.0 ###
 New Functionality: 
