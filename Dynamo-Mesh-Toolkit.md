@@ -103,7 +103,7 @@ This method intersects the mesh with an input Plane, returning a PolyCurve. This
 
 ![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
 
-####Make Hollow
+#### Make Hollow
 
 The make hollow node can be used to hollow out a mesh object in preparation for 3D printing and is particularly useful in powder based printing methods. Hollowing a mesh model significantly reduces the amount of print material required and reduces overall printing time and cost. Escape holes are generated in the hollowed mesh to allow excess material to be removed during the printing process. The input parameters operate in the following way...
 
