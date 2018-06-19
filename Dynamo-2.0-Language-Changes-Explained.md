@@ -1,5 +1,3 @@
-# Dynamo 2.0 Language Changes Explained
-
 A number of improvements have been made to the language for the Dynamo 2.0 release. The primary motivations for doing so were to simplify the language. The emphasis has been on making DesignScript more understandable and simple to use in favor of making it more powerful and flexible with the aim to improve end-user comprehensibility.
 
 The following is the list of changes in 2.0 explained:
