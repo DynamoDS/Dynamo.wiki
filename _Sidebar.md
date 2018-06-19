@@ -35,6 +35,7 @@
 * [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
 
 ## Dynamo Internals
+* [Dynamo 2.0 Language Changes Explained](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes-Explained)
 * [How Replication and Replication Guide work: Part 1](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-1)
 * [How Replication and Replication Guide work: Part 2](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
 * [How Replication and Replication Guide work: Part 3](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-3)
