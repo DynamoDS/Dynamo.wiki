@@ -353,7 +353,7 @@ In Dynamo 1.x, Lists and Dictionaries were represented by a single, unified cont
 |                           | `a[false] = 23;`            |                                          |
 |                           | `a[point] = 12;`            |                                          |
 
-### New ‘[]’ List Syntax
+### New `[]` List Syntax
 The list initialization syntax has been changed from curly braces `{}` to square bracket, `[]` in 2.0. All 1.x scripts are automatically migrated to the new syntax when opened in 2.0. 
 
 **Note on Default Argument Attributes on Zero Touch nodes:**
