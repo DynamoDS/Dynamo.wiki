@@ -20,7 +20,8 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 
 ### Setting Up Your Dynamo Package for Testing in Visual Studio
 
-Before you write your unit tests for Dynamo, make sure you've installed the [NUnit 2 Visual Studio adapter](https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnitTestAdapter), which is the preferred way to run the unit tests. Note NUnit adapter version 3 will not work.
+⚠️ 
+Before you write your unit tests for Dynamo, make sure you've installed the [NUnit 2 Visual Studio adapter](https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnitTestAdapter), which is the preferred way to run the unit tests. Note NUnit adapter version 3 will not work. Make sure to set the adapter runtime to **x64**
 
 Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The preferred route for testing packages is to use the DynamoVisualProgramming.Tests NuGet package. This package contains the necessary assemblies to support unit and system testing. This package is available on nuget.org. To install it in Visual Studio 2015:
 
@@ -50,3 +51,4 @@ If your tests create geometry using the Dynamo geometry library, then you'll nee
 ```
 - `DynamoBasePath` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
 - `RequestedLibraryVersion` This specifies the version of ASM that the geometry library will load. The acceptable values are `Version220`, `Version221` and `Version223` (for Dynamo 2.0 only).
+
