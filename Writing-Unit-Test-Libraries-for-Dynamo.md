@@ -23,6 +23,9 @@ Several base classes are provided to facilitate writing tests for Dynamo. Using 
 ⚠️ 
 Before you write your unit tests for Dynamo, make sure you've installed the [NUnit 2 Visual Studio adapter](https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnitTestAdapter), which is the preferred way to run the unit tests. Note NUnit adapter version 3 will not work. Make sure to set the adapter runtime to **x64**
 
+![screen shot 2018-07-18 at 11 13 46 am](https://user-images.githubusercontent.com/508936/42891207-cbc0d688-8a7c-11e8-9686-90cd33e72cbb.png)
+
+
 Because your tests will rely on Dynamo libraries, you'll need to reference Dynamo libraries in your project. The preferred route for testing packages is to use the DynamoVisualProgramming.Tests NuGet package. This package contains the necessary assemblies to support unit and system testing. This package is available on nuget.org. To install it in Visual Studio 2015:
 
 1. Open the Solution Explorer in Visual Studio
