@@ -12,7 +12,8 @@ This article is based on the `PeriodicUpdateExample` class in the [Dynamo Sample
   - Add two images to the resources folder:  
     - `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Small.png` is a 32px x 32px image which will be the icon used in the library view.  
     - `SampleLibraryZeroTouch.Examples.PeriodicUpdateExample.PointField.Large.png` is a 128px x 128px image which will be used in the help bubble.  
-    - _NOTE: Image names must mirror the full name of the class, including the namespace._  
+    - _NOTE: Image names must mirror the full name of the class, including the namespace._
+    - _NOTE2: Depending on your setup, you may need to avoid adding the assembly name on your file names:_ `Examples.PeriodicUpdateExample.PointField.Small.png`
 
 3. Before adding the images to our resources file, we need to disable the "strong typing" in our Resource file, because it will change our resource images names if we leave it on, causing our efforts to fail without warning.  
   -  With your `.resx` file selected, go to the Properties panel and clear the "Custom Tool" field.  
