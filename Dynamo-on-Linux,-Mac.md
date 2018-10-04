@@ -20,7 +20,7 @@ Mono JIT compiler version **3.2.8**.  Newer versions should work as well.
 Install homebrew from [brew.sh](http://brew.sh)
 
 ```
-# brew install mono
+# brew install mono mono-libgdiplus
 ```
 
 ### Building Dynamo
