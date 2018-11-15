@@ -1,7 +1,7 @@
-### 2.0.2 ### (In progress)
+### 2.0.2 ### (Upcoming)
 New Functionality: 
-- Add Refinery support
-- Add Revit2019.2 compatibility
+- Add Refinery support. More details can be found at https://beta.autodesk.com/key/refinery
+- Compatibility with Revit 2019.2
 
 Bug Fixes:
 - Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums
@@ -12,6 +12,17 @@ Bug Fixes:
 - Fix Dynamo rendering precision
 - Fix AST creation for partial multi-outport custom nodes
 - Fix so that library searching using special character escaping
+
+Enhancements:
+- Compatibility with Transport Layer Security protocol 1.2
+
+### 1.3.4 ### (Upcoming)
+New Functionality: 
+- Compatibility with Revit 2019.2
+
+Enhancements:
+- Compatibility with Transport Layer Security protocol 1.2
+- RTF tests stability
 
 ### 2.0.1 ###
 Bug Fixes: 
