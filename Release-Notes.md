@@ -1,3 +1,18 @@
+### 2.0.2 ### (In progress)
+New Functionality: 
+- Add Refinery support
+- Add Revit2019.2 compatibility
+
+Bug Fixes:
+- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums
+- Fix exception stack trace reporting
+- Fix the bug when opening a customNode's viewblock don't add already existing notes/annotations
+- Fix List.MaximumItem for mixed types
+- Fix Dictionary preview in CodeBlock Node
+- Fix Dynamo rendering precision
+- Fix AST creation for partial multi-outport custom nodes
+- Fix so that library searching using special character escaping
+
 ### 2.0.1 ###
 Bug Fixes: 
 - Library search works when special characters are used.
