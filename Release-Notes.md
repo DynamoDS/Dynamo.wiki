@@ -12,6 +12,7 @@ Bug Fixes:
 - Fix Dynamo rendering precision
 - Fix AST creation for partial multi-outport custom nodes
 - Fix so that library searching using special character escaping
+- Fix Unzipping of malformed package uploads
 
 Enhancements:
 - Compatibility with Transport Layer Security protocol 1.2
@@ -19,6 +20,9 @@ Enhancements:
 ### 1.3.4 (Upcoming)
 New Functionality: 
 - Compatibility with Revit 2019.2
+
+Bug Fixes:
+- Fix Unzipping of malformed package uploads
 
 Enhancements:
 - Compatibility with Transport Layer Security protocol 1.2
