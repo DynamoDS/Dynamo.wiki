@@ -1,4 +1,4 @@
-### 2.0.2 ### (Upcoming)
+### 2.0.2 (Upcoming)
 New Functionality: 
 - Add Refinery support. More details can be found at https://beta.autodesk.com/key/refinery
 - Compatibility with Revit 2019.2
@@ -16,7 +16,7 @@ Bug Fixes:
 Enhancements:
 - Compatibility with Transport Layer Security protocol 1.2
 
-### 1.3.4 ### (Upcoming)
+### 1.3.4 (Upcoming)
 New Functionality: 
 - Compatibility with Revit 2019.2
 
