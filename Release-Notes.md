@@ -1,7 +1,6 @@
 ### 2.0.2 (Upcoming)
 New Functionality: 
 - Add Refinery support. More details can be found at https://beta.autodesk.com/key/refinery
-- Compatibility with Revit 2019.2
 
 Bug Fixes:
 - Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums
