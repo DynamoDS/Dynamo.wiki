@@ -18,8 +18,6 @@ Enhancements:
 - Compatibility with Transport Layer Security protocol 1.2
 
 ### 1.3.4 (Upcoming)
-New Functionality: 
-- Compatibility with Revit 2019.2
 
 Bug Fixes:
 - Fix Unzipping of malformed package uploads
