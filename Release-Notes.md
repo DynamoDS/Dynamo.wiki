@@ -25,6 +25,9 @@ Enhancements:
 - Compatibility with Transport Layer Security protocol 1.2
 - RTF tests stability
 
+Known Issues:
+- Green Cloud update won't work for 1.3.4 as we already have a version (2.0.1) that's higher than this version. Please go to dynamobuilds.com to download and install 1.3.4 
+
 ### 2.0.1 ###
 Bug Fixes: 
 - Library search works when special characters are used.
