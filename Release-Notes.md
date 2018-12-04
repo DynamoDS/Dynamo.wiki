@@ -3,26 +3,26 @@ New Functionality:
 - Add Refinery support. More details can be found at https://beta.autodesk.com/key/refinery
 
 Bug Fixes:
-- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums
-- Fix exception stack trace reporting
-- Fix the bug when opening a customNode's viewblock don't add already existing notes/annotations
-- Fix List.MaximumItem for mixed types
-- Fix Dictionary preview in CodeBlock Node
-- Fix Dynamo rendering precision
-- Fix AST creation for partial multi-outport custom nodes
-- Fix so that library searching using special character escaping
-- Fix Unzipping of malformed package uploads
+- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums, where UI node would not be hidden properly in the Library browser https://github.com/DynamoDS/Dynamo/issues/8789
+- Fix the bug which created duplicate annotations and notes in custom nodes, resulting in file bloat https://github.com/DynamoDS/Dynamo/issues/9114
+- Fix List.MaximumItem erroring with mixed types https://github.com/DynamoDS/Dynamo/issues/9009
+- Dictionary preview now works properly in CodeBlock Nodes
+- Fix for incorrect warning displayed with partial multi-output custom node https://github.com/DynamoDS/Dynamo/pull/8928
+- Fix so that library searching now used spaces and special characters properly https://github.com/DynamoDS/Dynamo/pull/8776
+- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. https://github.com/DynamoDS/Dynamo/issues/8982
 
 Enhancements:
-- Compatibility with Transport Layer Security protocol 1.2
+- Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
+- Dynamo rendering precision now allows for much lower resolution faceting for faster graphics https://github.com/DynamoDS/Dynamo/pull/8929
+
 
 ### 1.3.4
 
 Bug Fixes:
-- Fix Unzipping of malformed package uploads
+- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. https://github.com/DynamoDS/Dynamo/issues/8982
 
 Enhancements:
-- Compatibility with Transport Layer Security protocol 1.2
+- Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
 - RTF tests stability
 
 Known Issues:
