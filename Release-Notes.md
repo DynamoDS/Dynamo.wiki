@@ -1,9 +1,9 @@
 ### 2.0.2
 New Functionality: 
-- Add Refinery support. More details can be found at [link] (https://beta.autodesk.com/key/refinery)
+- Add Refinery support. More details can be found at [link](https://beta.autodesk.com/key/refinery)
 
 Bug Fixes:
-- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums, where UI node would not be hidden properly in the Library browser [Github Issue] (https://github.com/DynamoDS/Dynamo/issues/8789)
+- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums, where UI node would not be hidden properly in the Library browser [Github Issue](https://github.com/DynamoDS/Dynamo/issues/8789)
 - Fix the bug which created duplicate annotations and notes in custom nodes, resulting in file bloat [Github Issue](https://github.com/DynamoDS/Dynamo/issues/9114)
 - Fix List.MaximumItem erroring with mixed types [Github Issue](https://github.com/DynamoDS/Dynamo/issues/9009)
 - Dictionary preview now works properly in CodeBlock Nodes
