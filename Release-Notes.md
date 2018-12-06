@@ -1,29 +1,28 @@
 ### 2.0.2
 New Functionality: 
-- Add Refinery support. More details can be found at https://beta.autodesk.com/key/refinery
+- Add Refinery support. More details can be found at [link] (https://beta.autodesk.com/key/refinery)
 
 Bug Fixes:
-- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums, where UI node would not be hidden properly in the Library browser https://github.com/DynamoDS/Dynamo/issues/8789
-- Fix the bug which created duplicate annotations and notes in custom nodes, resulting in file bloat https://github.com/DynamoDS/Dynamo/issues/9114
-- Fix List.MaximumItem erroring with mixed types https://github.com/DynamoDS/Dynamo/issues/9009
+- Fix broken behavior of [IsVisibleInDynamoLibrary] attribute with interface and enums, where UI node would not be hidden properly in the Library browser [Github Issue] (https://github.com/DynamoDS/Dynamo/issues/8789)
+- Fix the bug which created duplicate annotations and notes in custom nodes, resulting in file bloat [Github Issue](https://github.com/DynamoDS/Dynamo/issues/9114)
+- Fix List.MaximumItem erroring with mixed types [Github Issue](https://github.com/DynamoDS/Dynamo/issues/9009)
 - Dictionary preview now works properly in CodeBlock Nodes
-- Fix for incorrect warning displayed with partial multi-output custom node https://github.com/DynamoDS/Dynamo/pull/8928
-- Fix so that library searching now used spaces and special characters properly https://github.com/DynamoDS/Dynamo/pull/8776
-- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. https://github.com/DynamoDS/Dynamo/issues/8982
+- Fix for incorrect warning displayed with partial multi-output custom node [Github PR](https://github.com/DynamoDS/Dynamo/pull/8928)
+- Fix so that library searching now used spaces and special characters properly [Github PR](https://github.com/DynamoDS/Dynamo/pull/8776)
+- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. [Github Issue](https://github.com/DynamoDS/Dynamo/issues/8982)
 
 Enhancements:
 - Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
-- Dynamo rendering precision now allows for much lower resolution faceting for faster graphics https://github.com/DynamoDS/Dynamo/pull/8929
+- Dynamo rendering precision now allows for much lower resolution faceting for faster graphics [Github PR](https://github.com/DynamoDS/Dynamo/pull/8929)
 
 
 ### 1.3.4
 
 Bug Fixes:
-- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. https://github.com/DynamoDS/Dynamo/issues/8982
+- Fix "bad read of entry . . ." error when downloading some packages, such as Lunchbox. [Github Issue](https://github.com/DynamoDS/Dynamo/issues/8982)
 
 Enhancements:
 - Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
-- RTF tests stability
 
 Known Issues:
 - Green Cloud update won't work for 1.3.4 as we already have a version (2.0.1) that's higher than this version. Please go to dynamobuilds.com to download and install 1.3.4 
