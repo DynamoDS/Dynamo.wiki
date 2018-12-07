@@ -1,9 +1,9 @@
 This document highlights changes made to node names and their parameters.
 
 ## 1.3.4 & 2.0.2
-The following T-Splines geometry nodes have been deprecated and are no longer available in the node library. They will continue to work if opened from older graphs or used in code block nodes, however, it is recommended to use the new nodes. 
+The following T-Splines geometry nodes have been deprecated and are no longer available in the node library. They will continue to work if opened from older graphs or used in code block nodes, however, it is recommended to use the following new nodes instead. 
 
-Note: The new `TSplineSurface.BuildPipes` node has a few new inputs however these inputs will be ignored in order to guarantee the same behavior as the deprecated node with the exception of ASM version 224.4 (which is used in Revit 2019.2). The new inputs will take effect in the new node when running Dynamo with ASM 224.4/Revit 2019.2.
+Note: The new `TSplineSurface.BuildPipes` node has a few new inputs however these inputs will be ignored in order to guarantee the same behavior as the deprecated node with the exception of ASM version 224.4 (which is used in Revit 2019.2). The new inputs will take effect in the new node when running Dynamo with ASM 224.4/Revit 2019.2 and upwards.
 
 The new `TSplineSurface.CreateMatch` nodes have just a single `scale` parameter that serves as a tangent scale for G1 and curvature scale for G2 `continuity`. It is ignored if continuity is G0.
 
