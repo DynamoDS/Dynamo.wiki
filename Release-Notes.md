@@ -15,6 +15,8 @@ Enhancements:
 - Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
 - Dynamo rendering precision now allows for much lower resolution faceting for faster graphics [Github PR](https://github.com/DynamoDS/Dynamo/pull/8929)
 
+Geometry:
+- Three T-Splines geometry nodes have been deprecated in favor of new ones. Refer to the [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes#134--202) Wiki page for details.
 
 ### 1.3.4
 
@@ -23,6 +25,9 @@ Bug Fixes:
 
 Enhancements:
 - Improved security for Package Manager interactions (Compatibility with Transport Layer Security protocol 1.2)
+
+Geometry:
+- Three T-Splines geometry nodes have been deprecated in favor of new ones. Refer to the [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes#134--202) Wiki page for details.
 
 Known Issues:
 - Green Cloud update won't work for 1.3.4 as we already have a version (2.0.1) that's higher than this version. Please go to dynamobuilds.com to download and install 1.3.4 
