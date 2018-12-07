@@ -10,21 +10,36 @@ The new `TSplineSurface.CreateMatch` nodes have just a single `scale` parameter 
 The following nodes have been deprecated:
 
 ```
-TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, int[] segmentsCount, double[] endRotations, double[] endRadii, double[] endPercentage, bool inSmoothMode)
+TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, 
+int[] segmentsCount, double[] endRotations, double[] endRadii, double[] endPercentage, 
+bool inSmoothMode)
 
-TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, bool flipSourceTargetAlignment)
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, 
+bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, 
+bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, 
+bool flipSourceTargetAlignment)
 
-TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, bool flipSourceTargetAlignment)
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, 
+bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, 
+bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, 
+bool flipSourceTargetAlignment)
 ```
 
 in favor of:
 
 ```
-TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, int[] segmentsCount, bool autoHandleStart, bool autoHandleEnd, double[] startRotations, double[] endRotations, double[] startRadii, double[] endRadii, double[] startPositions, double[] endPositions, bool inSmoothMode)
+TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, 
+int[] segmentsCount, bool autoHandleStart, bool autoHandleEnd, double[] startRotations, 
+double[] endRotations, double[] startRadii, double[] endRadii, double[] startPositions, 
+double[] endPositions, bool inSmoothMode)
 
-TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, 
+bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, 
+bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
 
-TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, 
+bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, 
+bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
 ```
 
 ## 2.0.0
