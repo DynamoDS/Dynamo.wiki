@@ -1,5 +1,32 @@
 This document highlights changes made to node names and their parameters.
 
+## 1.3.4 & 2.0.2
+The following T-Splines geometry nodes have been deprecated and are no longer available in the node library. They will continue to work if opened from older graphs or used in code block nodes, however, it is recommended to use the new nodes. 
+
+Note: The new `TSplineSurface.BuildPipes` node has a few new inputs however these inputs will be ignored in order to guarantee the same behavior as the deprecated node with the exception of ASM version 224.4 (which is used in Revit 2019.2). The new inputs will take effect in the new node when running Dynamo with ASM 224.4/Revit 2019.2.
+
+The new `TSplineSurface.CreateMatch` nodes have just a single `scale` parameter that serves as a tangent scale for G1 and curvature scale for G2 `continuity`. It is ignored if continuity is G0.
+
+The following nodes have been deprecated:
+
+```
+TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, int[] segmentsCount, double[] endRotations, double[] endRadii, double[] endPercentage, bool inSmoothMode)
+
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, bool flipSourceTargetAlignment)
+
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double tangentScale, double curvParamWeight, bool flipSourceTargetAlignment)
+```
+
+in favor of:
+
+```
+TSplineSurface BuildPipes(Curve[] curves, double defaultRadius, double snappingTolerance, int[] segmentsCount, bool autoHandleStart, bool autoHandleEnd, double[] startRotations, double[] endRotations, double[] startRadii, double[] endRadii, double[] startPositions, double[] endPositions, bool inSmoothMode)
+
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Curve[] curves, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
+
+TSplineSurface CreateMatch(TSplineEdge[] tsEdges, Edge[] brepEdges, int continuity, bool useArclength, bool useRefinement, int numRefinementSteps, double refinementTolerance, bool usePropagation, double widthOfPropagation, double scale, bool flipSourceTargetAlignment)
+```
+
 ## 2.0.0
 Dynamo 2.0 doesn't support methods overloads that differs only in parameter ranks. Now, the first overload found will be used. That is why we have audited all OOTB nodes wherever possible in Dynamo (including Dynamo_Revit nodes) and removed all lower ranking methods. The reason is that if a lower ranking overload is used with a higher ranking input, replication will take place and the lower ranking overload will be called multiple times. This is obviously not the desired outcome and can be overcome by always using the higher ranking overload.
 
