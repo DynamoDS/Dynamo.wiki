@@ -1,3 +1,8 @@
+### 2.1 (WIP)
+
+Designscript:
+- Nested associative blocks inside of imperative blocks causes a crash 
+
 ### 2.0.2
 New Functionality: 
 - Add Refinery support. More details can be found at [link](https://beta.autodesk.com/key/refinery)
