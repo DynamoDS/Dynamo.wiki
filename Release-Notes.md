@@ -1,7 +1,10 @@
 ### 2.1 (WIP)
 
-Designscript:
-- Nested associative blocks inside of imperative blocks causes a crash 
+Known Issues:
+- Nodes
+  - Dictionary links for individual nodes may be broken and link to 1.x versions
+- DesignScript
+  - Nested associative blocks inside of imperative blocks causes a crash 
 
 ### 2.0.2
 New Functionality: 
