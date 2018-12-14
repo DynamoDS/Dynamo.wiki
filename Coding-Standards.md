@@ -1,9 +1,9 @@
 Coding Standards
 =========
 
-##Formatting
+## Formatting
 
-####Conditional Blocks
+#### Conditional Blocks
 - All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
 ```csharp
 // Acceptable...
@@ -19,27 +19,27 @@ if(something)
   return;
 ```
 
-####Const
+#### Const
 - [Magic numbers](http://en.wikipedia.org/wiki/Magic_number_%28programming%29) should be avoided. Mark values as `const` and name them according to the [MSDN Capitalization Conventions](https://msdn.microsoft.com/en-us/library/vstudio/ms229043(v=vs.90).aspx)
 
-##Mutation
+## Mutation
 
-####Class Properties
+#### Class Properties
 
 Class property getters and setters should minimize side effects. Although possible, it's particularly dangerous to mutate other properties in a property setter.
 
-##Namespaces
+## Namespaces
 Namespaces should adhere to the [Namespace Naming Guidelines](https://msdn.microsoft.com/en-us/library/893ke618(v=vs.71).aspx) provided by Microsoft. Project sub-folder organization in Visual Studio should reflect the namespace structure.
 
-##Documentation
+## Documentation
 
 Where not specified otherwise in this document, you should adhere to the [C# Coding Conventions](https://msdn.microsoft.com/en-us/library/ff926074.aspx).
 
-####Inline Comments
+#### Inline Comments
 
 Use common sense.  If the block of code you're writing is abstruse or does a lot in one line, consider commenting it.  A good example are dense LINQ calls.  
 
-####Class definition
+#### Class definition
 
 For each method, provide the following:
 
@@ -58,7 +58,7 @@ public class CustomNodeLoader {
 }
 ```
 
-####Class Properties
+#### Class Properties
 
 For properties, provide the following:
 
@@ -78,7 +78,7 @@ public ObservableDictionary<string, Guid> NodeNames
 ```
 
 
-####Class methods
+#### Class methods
 
 For each method, provide the following:
 
@@ -105,19 +105,19 @@ public static bool GetHeaderFromPath(string path, out Guid guid, out string name
 
 For zero-touch methods, it is highly recommended that you include the names of the output ports. This is discussed in more depth [here](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development).
 
-##Testing
+## Testing
 
 
 For all new pieces of functionality, provide unit tests. 
 
-####Framework
+#### Framework
 
 The Dynamo project uses NUnit for testing. Using ReSharper allows you to run unit tests directly from Visual Studio. If you don't have ReSharper, you probably should get it.  Otherwise, get yourself a copy of NUnit - it's free.  
 
-####Naming
+#### Naming
 
 Unit tests should be placed in a separate assembly from the one you are testing and named by appending "Tests" to the project name.  For example, for the "DynamoCore" project the unit test assembly is called "DynamoCoreTests."  Putting unit tests in a separate assemblies allows us to omit unit tests when shipping and naming them as such allows us to easily identify those assemblies.
 
-####Design considerations for unit-testing
+#### Design considerations for unit-testing
 
 If applicable, design your classes such that they can be unit-tested without needing to instantiate a large amount of other infrastructure (particularly user interfaces).  This is all obvious good OOP. If you are passing `DynamoModel` as a reference to a method or class, you're probably doing something bad.  
