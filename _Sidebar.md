@@ -17,7 +17,7 @@
 ## How To
 
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
-* [Organize your nodes in the Add-on's section of the Library](https://github.com/DynamoDS/Dynamo/wiki/Library-2.0-Add-Ons-Organization)
+* [Organizing and Migrating Packaged Nodes in the Library](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Package-Organization-and-Migration)
   ### Zero Touch Node
   * [Write a Library with ZeroTouch](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development)
   * [Write unit tests for your Dynamo library](https://github.com/DynamoDS/Dynamo/wiki/Writing-Unit-Test-Libraries-for-Dynamo)
