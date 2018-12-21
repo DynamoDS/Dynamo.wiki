@@ -1,5 +1,9 @@
 ### 2.1 (WIP)
 
+Enhancements:
+- CEF component in Dynamo Library updated to v65 to align with Revit version, user should see interaction like scrolling more fluent there
+- IronPython updated to v2.7.8
+
 Known Issues:
 - Nodes
   - Dictionary links for individual nodes may be broken and link to 1.x versions
