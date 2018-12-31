@@ -7,10 +7,10 @@ Replication and Replication Guid
 ## 1. Replication Guide
 
 In [Part 2](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2) we listed some problems that Replication is not able to solve. We need a way to:
-* enforce iteration even no replication will happen.
+* enforce iteration even when no replication will happen.
 * have a better control of Zip Replication.
 
-**Replication Guide** is introduced for this purpose. Each argument could be appended one or more Replication Guides in the syntax of `<n>` or `<nL>` where `n` is an integer value and an optional suffix `L` is for *Longest Lacing*. We will talk about different lacing strategies later. Following is an example of using replication guides, where argument `xs` has two replication guides `<1L>` and `<2>`; `ys` has two replication guides `<1L>` and `<3>` and `zs` has three replication guides `<1L>`, `<1>` and `<2>`:
+**Replication Guide** is introduced for this purpose. Each argument could be appended with one or more Replication Guides in the syntax of `<n>` or `<nL>` where `n` is an integer value and an optional suffix `L` is for *Longest Lacing*. We will talk about different lacing strategies later. Following is an example of using replication guides, where argument `xs` has two replication guides `<1L>` and `<2>`; `ys` has two replication guides `<1L>` and `<3>` and `zs` has three replication guides `<1L>`, `<2>` and `<2>`:
 
 ```python
 foo(xs<1L><2>, ys<1L><3>, zs<1L><2><2>)
