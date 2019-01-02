@@ -3,6 +3,10 @@ Coding Standards
 
 ## Formatting
 
+#### Usings
+- All system usings should go before custom usings
+- No unused usings should be introduced to the code base
+
 #### Conditional Blocks
 - All conditional blocks should be enclosed in curly brackets. If a block is a one word statement, such as `return`, it can be placed on the same line.
 ```csharp
