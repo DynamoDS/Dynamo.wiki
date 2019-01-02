@@ -4,7 +4,7 @@ Coding Standards
 ## Formatting
 
 #### Usings
-- All system usings should go before custom usings
+- All system usings should go before custom usings, both usings block should be sorted
 - No unused usings should be introduced to the code base
 
 #### Conditional Blocks
