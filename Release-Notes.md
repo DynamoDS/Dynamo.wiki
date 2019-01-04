@@ -8,7 +8,9 @@ Known Issues:
 - Nodes
   - Dictionary links for individual nodes may be broken and link to 1.x versions
 - DesignScript
-  - Nested associative blocks inside of imperative blocks causes a crash 
+  - Nested associative blocks inside of imperative blocks causes a crash
+- .Net 4.7
+  - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug in which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.  
 
 ### 2.0.2
 New Functionality: 
