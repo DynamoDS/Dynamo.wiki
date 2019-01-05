@@ -9,6 +9,7 @@ Known Issues:
   - Dictionary links for individual nodes may be broken and link to 1.x versions
 - DesignScript
   - Nested associative blocks inside of imperative blocks causes a crash
+  - DesignScript continues to not support syntax for string literals. Refer to the "Bug Fixes" section of 1.3 release notes for an explanation of escape character behavior and character escape sequences. 
 - .Net 4.7
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.  
 
@@ -186,7 +187,7 @@ Now there are only certain characters that can be escaped and that qualify as va
 ```
 Other character escape sequences may have worked in 1.2 but they were really bugs as they were inconsistent with standard escape character rules. 
 
-String node is recommended for the purpose of using string literals as DesignScript doesn't have anything for string literals in its syntax. 
+String node is recommended for the purpose of using string literals as DesignScript doesn't have any native syntax for string literals. 
 
 ### 1.2.1 ###
 
