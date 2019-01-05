@@ -168,6 +168,25 @@ Bug Fixes:
 - Convert between units now gives correct Hectares for Area conversion
 - Fixed File Paths with spaces sometimes converting paths to escaped URI path
 - Fixes to Arc.ByCenterPointRadiusAngle, Arc.StartAngle, and Arc.EndAngle
+- Fixes to escape character (`\`) behavior and character escape sequences that are similar to C#:
+Now there are only certain characters that can be escaped and that qualify as valid syntax. All other character escape sequences are not valid and will result in syntax errors when used in strings in a code block node.
+```
+\' – single quote, needed for character literals 
+\" – double quote, needed for string literals
+\\ – backslash
+\0 – Unicode character 0
+\a – Alert 
+\b – Backspace 
+\f – Form feed 
+\n – New line 
+\r – Carriage return 
+\t – Horizontal tab 
+\v – Vertical quote 
+\uxxxx – Unicode escape sequence for character with hex value xxxx
+```
+Other character escape sequences may have worked in 1.2 but they were really bugs as they were inconsistent with standard escape character rules. 
+
+String node is recommended for the purpose of using string literals as DesignScript doesn't have anything for string literals in its syntax. 
 
 ### 1.2.1 ###
 
