@@ -79,5 +79,4 @@ from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directo
 
 **Q:** How do I transfer ownership of or delete a package from the Package Manager?   
 **A:** Currently, transfer of package ownership is not permitted.  You have the option of deploying a new package under a new account.  However, you can deprecate or request deletion of the original package.  To deprecate a package, the author of the package can use the Package Manager UI.
-
 If you wish to submit a deletion request, please send an email to dynamoteam@dynamobim.org  with the subject line ‘Package Deletion Request’ and make sure to provide the package name.  Upon receiving the request a confirmation email will be sent to the package author’s email associated with the package.  Once the author has approved the request deletion will occur within 30 days.  If the author does not respond within 30 days a new deletion request is required.
