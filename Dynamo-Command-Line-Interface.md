@@ -109,5 +109,6 @@ The json geometry file would have the form:
 
 the -i flag can be used multiple times to import multiple assemblies which the graph you are trying to open requires to run.
 ```
-C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" -i"a.dll" -i"aSecond.dll"
+C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" 
+-i"a.dll" -i"aSecond.dll"
 ```
