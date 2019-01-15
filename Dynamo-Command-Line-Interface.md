@@ -17,6 +17,9 @@
       -g, -G=VALUE            Geometry, Instruct Dynamo to output geometry
                                from all evaluations to a json file at this path
       -h, -H, --help             Get some help
+ 
+      -i, -I, --Import imports some zero touch node assembly before running the graph.
+
 
 #### What
 The Command Line Interface (DynamoCLI) is a supplement to DynamoSandbox. it is a dos/terminal command line utility designed to provide the convenience of command line arguments to run Dynamo. In its first implementation it does not run standalone, it must be run from the folder where the Dynamo binaries reside, as it depends on the same core DLLs as the Sandbox. It can not interoperate with other builds of Dynamo.
@@ -103,5 +106,8 @@ The json geometry file would have the form:
 `-h /h` use this to get a list of the possible options
 
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -h
-   
-     
+
+the -i flag can be used multiple times to import multiple assemblies which the graph you are trying to open requires to run.
+```
+C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" -i"a.dll" -i"aSecond.dll"
+```
