@@ -9,7 +9,8 @@ Known Issues:
   - Dictionary links for individual nodes may be broken and link to 1.x versions
 - DesignScript
   - Nested associative blocks inside of imperative blocks causes a crash
-  - DesignScript continues to not support syntax for string literals. This is by design and the use of String node is recommended for string literals for now. Refer to the "Bug Fixes" section of [1.3 Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes#13) for an explanation of escape characters and character escape sequences. 
+  - DesignScript does not support syntax for string literals. This is by design and the use of String node is recommended for string literals for now. Refer to the "Bug Fixes" section of [1.3 Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes#13) for an explanation of escape characters and character escape sequences. 
+  - There are existing bugs with nodes not replicating properly over nested lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. 
 - .Net 4.7
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.  
 
