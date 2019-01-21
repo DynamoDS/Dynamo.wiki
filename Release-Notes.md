@@ -1,18 +1,27 @@
 ### 2.1 (WIP)
 
 Enhancements:
+- Library search performance improvements. ([Issue](https://github.com/DynamoDS/Dynamo/issues/5540), [PR1](https://github.com/DynamoDS/Dynamo/pull/9301), [PR2](https://github.com/DynamoDS/Dynamo/pull/9271), [PR3](https://github.com/DynamoDS/Dynamo/pull/9312))
+1. Search keywords spl
 - CEF component in Dynamo Library updated to v65 to align with Revit version, user should see interaction like scrolling more fluent there
-- IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180)
+- IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180). Also note that IronPython is now installed inside DynamoCore folder instead of being system-wise.
+- DynamoCore finished necessary geometry library update to support newer version of host integration clients, e.g. Revit 2020, Civil 3D 2020
+- Any node produce dictionary as output can now connect to Python node, vice versa ([Issue](https://github.com/DynamoDS/Dynamo/issues/3100), [PR](https://github.com/DynamoDS/Dynamo/pull/9296))
+- Dynamo CLI clients now can specify ZeroTouch dependencies before running a graph. ([PR](https://github.com/DynamoDS/Dynamo/pull/9366))
 
 Known Issues:
 - Nodes
-  - Dictionary links for individual nodes may be broken and link to 1.x versions
+  - Dictionary links for individual nodes are removed from each node, user can still access Dictionary using the links on startup page
 - DesignScript
   - Nested associative blocks inside of imperative blocks causes a crash
   - DesignScript does not support syntax for string literals. This is by design and the use of String node is recommended for string literals for now. Refer to the "Bug Fixes" section of [1.3 Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes#13) for an explanation of escape characters and character escape sequences. 
   - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). 
 - .Net 4.7
-  - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.  
+  - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.
+- DynamoRaaS package AKA Dynamo Daylighting Workflows package is no longer supported in DynamoCore by default.
+
+Bug Fixes:
+- Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use Dynamo independently. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
 
 ### 2.0.2
 New Functionality: 
