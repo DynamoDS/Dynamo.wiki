@@ -1,4 +1,4 @@
-### 2.1 (WIP)
+### 2.1
 
 Enhancements:
 - Library search performance improvements in general leading to faster search and more accurate key words matching. ([Issue](https://github.com/DynamoDS/Dynamo/issues/5540), [PR1](https://github.com/DynamoDS/Dynamo/pull/9301), [PR2](https://github.com/DynamoDS/Dynamo/pull/9271), [PR3](https://github.com/DynamoDS/Dynamo/pull/9312))
