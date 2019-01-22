@@ -6,9 +6,11 @@ Enhancements:
 - IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180). Also note that IronPython is now installed inside DynamoCore folder instead of being system-wise.
 - DynamoCore finished necessary geometry library update to support newer version of host integration clients, e.g. Revit 2020, Civil 3D 2020
 - Any node produce dictionary as output can now connect to Python node, vice versa ([Issue](https://github.com/DynamoDS/Dynamo/issues/3100), [PR](https://github.com/DynamoDS/Dynamo/pull/9296))
+- Any node produce dictionary as output can now connect to Zerotouch node accepting IDictionary. ([PR](https://github.com/DynamoDS/Dynamo/pull/9023))
 - Dynamo CLI clients now can specify ZeroTouch dependencies before running a graph. ([PR](https://github.com/DynamoDS/Dynamo/pull/9366))
 - User will now get a dialog asking them to not use special characters when creating custom nodes, thus prevent crashes in that case. ([PR](https://github.com/DynamoDS/Dynamo/pull/9287))
 - Package node migration for Dynamo 2.0+ graphs enabled. ([PR](https://github.com/DynamoDS/Dynamo/pull/9306))
+- 
 
 Known Issues:
 - Nodes
@@ -19,6 +21,7 @@ Known Issues:
   - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). 
 - .Net 4.7
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.
+  - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will need to update their project reference settings to continue being able to build.
 - DynamoRaaS package AKA Dynamo Daylighting Workflows package is no longer supported in DynamoCore by default.
 
 Bug Fixes:
@@ -29,9 +32,15 @@ Bug Fixes:
 - Fixed a bug that DynamoRevit 2.x Categories dropdown produces inconsistent results between Revit versions. ([Issue](https://github.com/DynamoDS/DynamoRevit/issues/2281), [PR](https://github.com/DynamoDS/Dynamo/pull/9367))
 - Fixed a bug so that now Dynamo supports namespace conflict resolution inside imperative blocks. ([Issue](https://github.com/DynamoDS/Dynamo/issues/7697), [Forum Issue](https://forum.dynamobim.com/t/dynamo-revit-vs-dynamo-sandbox-studio/13191), [PR](https://github.com/DynamoDS/Dynamo/pull/9252))
 - Fixed a bug so that Dynamo no longer crashes on Node2Code of a node having namespace conflicts. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8981), [PR1](https://github.com/DynamoDS/Dynamo/pull/9255), [PR2](https://github.com/DynamoDS/Dynamo/pull/9269))
-
-
-
+- Fixed a bug so that putting [IsVisibleInDynamoLibrary] in Dynamo Nodes code still hide node properly in Library. ([Issue1](https://github.com/DynamoDS/Dynamo/issues/8789), [Issue2](https://github.com/DynamoDS/Dynamo/issues/8790). [PR](https://github.com/DynamoDS/Dynamo/pull/9242))
+- Fixed a bug so that string indexing re-enabled in Dynamo 2.X. ([Issue](https://github.com/DynamoDS/Dynamo/issues/9383), [PR](https://github.com/DynamoDS/Dynamo/pull/9388))
+- Fixed a bug so that Dynamo avoids namespace collisions when collapsing graph to custom node. ([PR](https://github.com/DynamoDS/Dynamo/pull/9330))
+- Fixed a bug so that Image.pixels node now read full image without offset. ([Issue](https://github.com/DynamoDS/DynamoRevit/issues/2212), [PR](https://github.com/DynamoDS/Dynamo/pull/9181))
+- Fixed a bug so that Keep List Structure selection on node context menu is respected again. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8962), [PR](https://github.com/DynamoDS/Dynamo/pull/9182https://github.com/DynamoDS/Dynamo/pull/9182))
+- Fixed a bug so that state changes for the IsOutput and IsInput node will set the graph "needs save" flag. ([Issue](https://github.com/DynamoDS/DynamoRevit/issues/2058), [PR](https://github.com/DynamoDS/Dynamo/pull/9257))
+- Fixed a bug so that IsOutput flag and InitialValue are now serialized correctly for Integer Sliders with Dynamo 2.1. ([PR](https://github.com/DynamoDS/Dynamo/pull/8810))
+- Fixed a bug so that node preview of CBN with multi output port will now expand with Dictionary output. ([PR](https://github.com/DynamoDS/Dynamo/pull/9020))
+- Fixed a bug so that Upstream Geometry Preview enable/disable options are removed in right click context menu as well as other places. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8795), [PR](https://github.com/DynamoDS/Dynamo/pull/9294))
 
 ### 2.0.2
 New Functionality: 
