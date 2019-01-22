@@ -364,15 +364,16 @@ Note that the auto-migration will not work with the old syntax used in default a
 
 The new indexing behavior has changed in certain cases. Indexing into a list/dictionary with an arbitrary list of indices/keys using the `[]` operator, now preserves the list structure of the input list of indices/keys. Previously it would always return a 1D list of values:
 ```
-1.x:
-
+Given:
 a = {“foo” : 1, “bar” : 2};
-b = a[{“foo”, {“bar”}];
-returns {1,2}
+
+1.x:
+b = a[{“foo”, {“bar”}}];
+returns {1, 2}
 
 2.0:
-
-returns {1, {2}};
+b = a[[“foo”, [“bar”]]];
+returns [1, [2]];
 ```
 
 ### Dictionary Initialization Syntax:
