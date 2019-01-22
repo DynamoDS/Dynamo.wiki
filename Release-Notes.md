@@ -40,6 +40,7 @@ Bug Fixes:
 - Fixed a bug so that IsOutput flag and InitialValue are now serialized correctly for Integer Sliders with Dynamo 2.1. ([PR](https://github.com/DynamoDS/Dynamo/pull/8810))
 - Fixed a bug so that node preview of CBN with multi output port will now expand with Dictionary output. ([PR](https://github.com/DynamoDS/Dynamo/pull/9020))
 - Fixed a bug so that Upstream Geometry Preview enable/disable options are removed in right click context menu as well as other places. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8795), [PR](https://github.com/DynamoDS/Dynamo/pull/9294))
+- Fixed a bug so that when Dynamo Player continuously open a graph for edit, view information will stay up-to-date. ([PR](https://github.com/DynamoDS/Dynamo/pull/9443))
 
 ### 2.0.2
 New Functionality: 
