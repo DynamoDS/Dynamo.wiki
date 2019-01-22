@@ -1,16 +1,15 @@
 ### 2.1 (WIP)
 
 Enhancements:
-- Library search performance improvements. ([Issue](https://github.com/DynamoDS/Dynamo/issues/5540), [PR1](https://github.com/DynamoDS/Dynamo/pull/9301), [PR2](https://github.com/DynamoDS/Dynamo/pull/9271), [PR3](https://github.com/DynamoDS/Dynamo/pull/9312))
+- Library search performance improvements in general leading to faster search and more accurate key words matching. ([Issue](https://github.com/DynamoDS/Dynamo/issues/5540), [PR1](https://github.com/DynamoDS/Dynamo/pull/9301), [PR2](https://github.com/DynamoDS/Dynamo/pull/9271), [PR3](https://github.com/DynamoDS/Dynamo/pull/9312))
 - CEF component in Dynamo Library updated to v65 to align with Revit version, user should see interaction like scrolling more fluent there
-- IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180). Also note that IronPython is now installed inside DynamoCore folder instead of being system-wise.
+- IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180). Also note that IronPython is now installed inside DynamoCore folder instead of being system-wise installed.
 - DynamoCore finished necessary geometry library update to support newer version of host integration clients, e.g. Revit 2020, Civil 3D 2020
 - Any node produce dictionary as output can now connect to Python node, vice versa ([Issue](https://github.com/DynamoDS/Dynamo/issues/3100), [PR](https://github.com/DynamoDS/Dynamo/pull/9296))
 - Any node produce dictionary as output can now connect to Zerotouch node accepting IDictionary. ([PR](https://github.com/DynamoDS/Dynamo/pull/9023))
 - Dynamo CLI clients now can specify ZeroTouch dependencies before running a graph. ([PR](https://github.com/DynamoDS/Dynamo/pull/9366))
 - User will now get a dialog asking them to not use special characters when creating custom nodes, thus prevent crashes in that case. ([PR](https://github.com/DynamoDS/Dynamo/pull/9287))
 - Package node migration for Dynamo 2.0+ graphs enabled. ([PR](https://github.com/DynamoDS/Dynamo/pull/9306))
-- 
 
 Known Issues:
 - Nodes
@@ -21,11 +20,11 @@ Known Issues:
   - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). 
 - .Net 4.7
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.
-  - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will need to update their project reference settings to continue being able to build.
+  - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will most likely need to update their project reference settings to continue building the project.
 - DynamoRaaS package AKA Dynamo Daylighting Workflows package is no longer supported in DynamoCore by default.
 
 Bug Fixes:
-- Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use Dynamo independently. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
+- Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use DynamoSandbox independently, although geometry nodes are still depending on other Autodesk products being installed for now. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
 - Node Surface.Join obsoleted, user will be forwarded to use PolySurface.ByJoinedSurface. ([PR](https://github.com/DynamoDS/Dynamo/pull/9399))
 - Fixed a bug causing graph with Heterogeneous list update end up hanging Dynamo session. ([PR1](https://github.com/DynamoDS/Dynamo/pull/9408), [PR2](https://github.com/DynamoDS/Dynamo/pull/9334))
 - Fixed a bug when entering three dots into a code block node inside a custom node workspace would crash Dynamo. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8911), [PR](https://github.com/DynamoDS/Dynamo/pull/9258))
