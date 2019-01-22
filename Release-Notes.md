@@ -2,6 +2,7 @@
 
 Enhancements:
 - Library search performance improvements in general leading to faster search and more accurate key words matching. ([Issue](https://github.com/DynamoDS/Dynamo/issues/5540), [PR1](https://github.com/DynamoDS/Dynamo/pull/9301), [PR2](https://github.com/DynamoDS/Dynamo/pull/9271), [PR3](https://github.com/DynamoDS/Dynamo/pull/9312))
+- There is a new Dynamo public nuget available for those who want easy access to localized Dynamo Samples. Please check out [DynamoVisualProgramming.DynamoSamples](https://www.nuget.org/packages/DynamoVisualProgramming.DynamoSamples/)
 - CEF component in Dynamo Library updated to v65 to align with Revit version, user should see interaction like scrolling more fluent there
 - IronPython updated to v2.7.8, please check out details at [link](https://github.com/DynamoDS/Dynamo/pull/9180). Also note that IronPython is now installed inside DynamoCore folder instead of being system-wise installed.
 - DynamoCore finished necessary geometry library update to support newer version of host integration clients, e.g. Revit 2020, Civil 3D 2020
