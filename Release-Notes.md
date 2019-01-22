@@ -25,6 +25,12 @@ Bug Fixes:
 - Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use Dynamo independently. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
 - Node Surface.Join obsoleted, user will be forwarded to use PolySurface.ByJoinedSurface. ([PR](https://github.com/DynamoDS/Dynamo/pull/9399))
 - Fixed a bug causing graph with Heterogeneous list update end up hanging Dynamo session. ([PR1](https://github.com/DynamoDS/Dynamo/pull/9408), [PR2](https://github.com/DynamoDS/Dynamo/pull/9334))
+- Fixed a bug when entering three dots into a code block node inside a custom node workspace would crash Dynamo. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8911), [PR](https://github.com/DynamoDS/Dynamo/pull/9258))
+- Fixed a bug that DynamoRevit 2.x Categories dropdown produces inconsistent results between Revit versions. ([Issue](https://github.com/DynamoDS/DynamoRevit/issues/2281), [PR](https://github.com/DynamoDS/Dynamo/pull/9367))
+- Fixed a bug so that now Dynamo supports namespace conflict resolution inside imperative blocks. ([Issue](https://github.com/DynamoDS/Dynamo/issues/7697), [Forum Issue](https://forum.dynamobim.com/t/dynamo-revit-vs-dynamo-sandbox-studio/13191), [PR](https://github.com/DynamoDS/Dynamo/pull/9252))
+- Fixed a bug so that Dynamo no longer crashes on Node2Code of a node having namespace conflicts. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8981), [PR1](https://github.com/DynamoDS/Dynamo/pull/9255), [PR2](https://github.com/DynamoDS/Dynamo/pull/9269))
+
+
 
 
 ### 2.0.2
