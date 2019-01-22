@@ -7,6 +7,8 @@ Enhancements:
 - DynamoCore finished necessary geometry library update to support newer version of host integration clients, e.g. Revit 2020, Civil 3D 2020
 - Any node produce dictionary as output can now connect to Python node, vice versa ([Issue](https://github.com/DynamoDS/Dynamo/issues/3100), [PR](https://github.com/DynamoDS/Dynamo/pull/9296))
 - Dynamo CLI clients now can specify ZeroTouch dependencies before running a graph. ([PR](https://github.com/DynamoDS/Dynamo/pull/9366))
+- User will now get a dialog asking them to not use special characters when creating custom nodes, thus prevent crashes in that case. ([PR](https://github.com/DynamoDS/Dynamo/pull/9287))
+- Package node migration for Dynamo 2.0+ graphs enabled. ([PR](https://github.com/DynamoDS/Dynamo/pull/9306))
 
 Known Issues:
 - Nodes
@@ -21,6 +23,9 @@ Known Issues:
 
 Bug Fixes:
 - Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use Dynamo independently. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
+- Node Surface.Join obsoleted, user will be forwarded to use PolySurface.ByJoinedSurface. ([PR](https://github.com/DynamoDS/Dynamo/pull/9399))
+- Fixed a bug causing graph with Heterogeneous list update end up hanging Dynamo session. ([PR1](https://github.com/DynamoDS/Dynamo/pull/9408), [PR2](https://github.com/DynamoDS/Dynamo/pull/9334))
+
 
 ### 2.0.2
 New Functionality: 
