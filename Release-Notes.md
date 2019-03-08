@@ -11,7 +11,7 @@ API Changes:
  
 Bug Fixes:
 - Untranslated strings in some geometry nodes were fixed.
-- `AllowRankReductionAttribute` was enabled on properties of ZeroTouch nodes.
+- `AllowRankReductionAttribute` was enabled on properties of ZeroTouch classes.
 
 
 ### 2.1.0
