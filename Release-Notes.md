@@ -1,3 +1,19 @@
+### 2.2.0 (WIP)
+User Enhancements:
+- Crash reporting dialog is more clear.
+- The render precision preference is now saved between dynamo sessions.
+- Performance improvement related to loading element binding data. Graphs that create lots of elements should run much faster on load than they did before (2 -10x) depending on number of elements created. 
+- Image capture functionality now creates uniquely named image files.
+
+API Changes:
+- Python template can be set at Dynamo startup via the API.
+- Removed support for older versions of Geometry library.
+ 
+Bug Fixes:
+- Untranslated strings in some geometry nodes were fixed.
+- `AllowRankReductionAttribute` was enabled on properties of ZeroTouch nodes.
+
+
 ### 2.1.0
 
 Enhancements:
