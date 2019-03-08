@@ -5,13 +5,18 @@ User Enhancements:
 - Performance improvement related to loading element binding data. Graphs that create lots of elements should run much faster on load than they did before (2 -10x) depending on number of elements created. 
 - Image capture functionality now creates uniquely named image files.
 
+
 API Changes:
 - Python template can be set at Dynamo startup via the API.
 - Removed support for older versions of Geometry library.
+- New custom node inputs no longer support spaces in their names. This unifies the parsing of identifier names. 
+- `GetGeometeryFactoryPath` will fallback to find older versions of geometry library.
  
 Bug Fixes:
 - Untranslated strings in some geometry nodes were fixed.
 - `AllowRankReductionAttribute` was enabled on properties of ZeroTouch classes.
+- Fixed dropdown nodes failing to load correctly when selected item names contained special characters.
+- IronPython auto complete is faster and provides better hints.
 
 
 ### 2.1.0
