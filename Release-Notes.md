@@ -39,7 +39,8 @@ Known Issues:
 - DesignScript
   - Nested associative blocks inside of imperative blocks causes a crash
   - DesignScript does not support syntax for string literals. This is by design and the use of String node is recommended for string literals for now. Refer to the "Bug Fixes" section of [1.3 Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes#13) for an explanation of escape characters and character escape sequences. 
-  - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). 
+  - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). For example, A nested list containing a list of integers and a list of points would not replicate properly (`[[1,2,3],[p1,p2,p3]]`).
+
   - There is a known issue with replication failing when the first item in nested list data structure is `[null]` or an `empty list`.  These issues can manifest as replication failing to pass the correct data to nodes, and an error suggesting the correct method cannot be found.
     - _workaround_: use `list.clean` to remove the null or empty lists from your data structure.
 ![image](https://user-images.githubusercontent.com/508936/54702415-2e99cc00-4b0d-11e9-876c-da38ea338fd4.png)
