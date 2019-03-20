@@ -40,6 +40,10 @@ Known Issues:
   - Nested associative blocks inside of imperative blocks causes a crash
   - DesignScript does not support syntax for string literals. This is by design and the use of String node is recommended for string literals for now. Refer to the "Bug Fixes" section of [1.3 Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes#13) for an explanation of escape characters and character escape sequences. 
   - There are existing bugs with nodes not replicating properly over nested homogeneous lists with the first element having a rank (dimensionality) smaller than the rank of the element(s) following it. There is also an existing bug with nodes not replicating properly over nested heterogeneous lists (with each element having rank greater than or equal to zero). 
+  - There is a known issue with replication failing when the first item in nested list data structure is `[null]` or an `empty list`.  These issues can manifest as replication failing to pass the correct data to nodes, and an error suggesting the correct method cannot be found.
+    - _workaround_: use `list.clean` to remove the null or empty lists from your data structure.
+![image](https://user-images.githubusercontent.com/508936/54702415-2e99cc00-4b0d-11e9-876c-da38ea338fd4.png)
+
 - .Net 4.7
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.
   - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will most likely need to update their project reference settings to continue building the project.
