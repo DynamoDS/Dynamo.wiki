@@ -45,7 +45,7 @@ Known Issues:
 ![image](https://user-images.githubusercontent.com/508936/54702415-2e99cc00-4b0d-11e9-876c-da38ea338fd4.png)
 
 - .Net 4.7
-  - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue.
+  - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue. In the meantime we have rolled back to some WPF 4.5 algorithms to avoid the issue.
   - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will most likely need to update their project reference settings to continue building the project.
 - DynamoRaaS package AKA Dynamo Daylighting Workflows package is no longer supported in DynamoCore by default.
 
