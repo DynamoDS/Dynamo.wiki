@@ -49,7 +49,7 @@
 
 ## Installers
 
-* [Dynamo Installers](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Installers)
+* [Dynamo Installers (Obsoleted)](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Installers)
 
 ## FAQs
 
