@@ -16,7 +16,7 @@
 
 ## How To
 
-* [Utilize Dynamo Daily Build]()
+* [Utilize Dynamo Build](https://github.com/DynamoDS/Dynamo/wiki/How-to-Utilize-Dynamo-Build)
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
 * [Organize and Migrate Packaged Nodes in the Dynamo Library](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Package-Organization-and-Migration)
   ### Zero Touch Node
