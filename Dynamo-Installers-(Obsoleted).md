@@ -1,3 +1,5 @@
+# This page is obsoleted because our team no longer deliver installer as public build
+
 ### Dynamo Installers:
 From Dynamo 1.0 release onwards, dynamo uses two different MSIs `DynamoCore.msi` and `DynamoRevit.msi` to install Dynamo for Revit. The two MSI installers are wrapped inside the `DynamoRevit.exe` installer built using [inno setup.](http://www.jrsoftware.org/isinfo.php) The exe installer also includes other pre-requisites such as `Iron-python`, `Direct3d` etc. The `DynamoCore.msi` includes only core libraries as required by any Dynamo based product such as Dynamo for Revit or Dynamo Studio.
 
