@@ -47,7 +47,7 @@ https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ
 
 In general you will likely need to force high performance GPU mode for your graphics card when using the DynamoSandbox.exe
 
-Image result for high performance nvidia control panel
+_example nvidia control panel:_
 ![Control Panel](http://alteredqualia.com/texts/optimus/nvidia-control-panel-program-settings.png)
 
 # Dynamo Builds Location
