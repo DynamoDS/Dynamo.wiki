@@ -24,23 +24,22 @@ Using the following screenshot as an example, unzipping our build on a clean Win
 
 ![image2019-2-21_17-18-48](https://user-images.githubusercontent.com/3942418/54828071-c290a280-4c89-11e9-8c8e-779694e1adf9.png)
 
-Installing DirectX
+### Installing DirectX
 Please follow the Microsoft instructions here to check if you have DirectX installed already. If not, you can open DXSETUP.exe in our Dynamo Github Repository [here](https://github.com/DynamoDS/Dynamo/tree/master/tools/install/Extra/DirectX). Once you see the dialog below, feel free to hit next to install DirectX to the default location.
 
 ![image2019-2-22_13-45-26](https://user-images.githubusercontent.com/3942418/54828346-5c584f80-4c8a-11e9-8494-25ecf2584d31.png)
 
-Installing Microsoft Visual C++ 2015 Redistributable
+### Installing Microsoft Visual C++ 2015 Redistributable
 Please follow the Microsoft instructions to download latest [here](https://www.microsoft.com/en-us/download/details.aspx?id=53840). Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
 
 ![image2019-2-22_14-43-15](https://user-images.githubusercontent.com/3942418/54828375-6da15c00-4c8a-11e9-8aa3-c75fa9866788.png)
-
 
 
 After installing both required components from the link above, re-launch DynamoSandbox.exe, you should see the following result:
 
 ![image2019-2-21_17-51-54](https://user-images.githubusercontent.com/3942418/54828196-0edbe280-4c8a-11e9-8520-1c97284970c6.png)
 
-Missing 3d graphics. 
+### Missing 3d graphics. 
 
 You may also run into graphics issues running sandbox for the fist time, you can follow the standard graphics issues FAQ here:
 
@@ -59,4 +58,5 @@ https://dynamobim.org/download/
 https://github.com/DynamoDS/Dynamo/releases
 
 Daily Builds and Stable Releases
+
 http://dynamobuilds.com/
