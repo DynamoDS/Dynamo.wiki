@@ -10,9 +10,9 @@ The DynamoCoreRuntime zip build is a snapshot of DynamoCore binaries which is ma
 You should be able to launch DynamoSandbox.exe in the extracted folder to use Dynamo with minimal setup.
 
 ## Required components
-### Microsoft DirectX which is also available publicly in our Dynamo Github Repo (link)
+### Microsoft DirectX which is also available publicly in our Dynamo Github Repo [here](https://github.com/DynamoDS/Dynamo/tree/master/tools/install/Extra/DirectX)
 
-### Microsoft Visual C++ 2015 Redistributable (link)
+### Microsoft Visual C++ 2015 Redistributable [link](https://www.microsoft.com/en-us/download/details.aspx?id=53840)
 
 ### Optional components
 Geometry Library ( It will only be available with particular Autodesk modeling tools like Revit, Civil 3D, Advanced Steel, etc)
