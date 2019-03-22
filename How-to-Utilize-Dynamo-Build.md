@@ -22,23 +22,23 @@ If you are missing any of the required components, you may encounter problems us
 
 Using the following screenshot as an example, unzipping our build on a clean Windows 10 VM without GPU, the machine is missing both required components. This is indicated in the Dynamo Console.
 
-AEC Compute > Dynamo Builds > image2019-2-21_17-18-48.png
+![image2019-2-21_17-18-48](https://user-images.githubusercontent.com/3942418/54828071-c290a280-4c89-11e9-8c8e-779694e1adf9.png)
 
 Installing DirectX
-Please follow the Microsoft instructions here to check if you have DirectX installed already. If not, you can open DXSETUP.exe in our Dynamo Github Repo (link). Once you see the dialog below, feel free to hit next to install DirectX to the default location.
+Please follow the Microsoft instructions here to check if you have DirectX installed already. If not, you can open DXSETUP.exe in our Dynamo Github Repository [here](https://github.com/DynamoDS/Dynamo/tree/master/tools/install/Extra/DirectX). Once you see the dialog below, feel free to hit next to install DirectX to the default location.
 
-AEC Compute > Dynamo Builds > image2019-2-22_14-27-34.png
+![image2019-2-22_13-45-26](https://user-images.githubusercontent.com/3942418/54828346-5c584f80-4c8a-11e9-8494-25ecf2584d31.png)
 
 Installing Microsoft Visual C++ 2015 Redistributable
-Please follow the Microsoft instructions to download latest here. Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
+Please follow the Microsoft instructions to download latest [here](https://www.microsoft.com/en-us/download/details.aspx?id=53840). Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
 
-AEC Compute > Dynamo Builds > image2019-2-22_14-43-15.png
+![image2019-2-22_14-43-15](https://user-images.githubusercontent.com/3942418/54828375-6da15c00-4c8a-11e9-8aa3-c75fa9866788.png)
 
 
 
 After installing both required components from the link above, re-launch DynamoSandbox.exe, you should see the following result:
 
-AEC Compute > Dynamo Builds > image2019-2-21_17-51-54.png
+![image2019-2-21_17-51-54](https://user-images.githubusercontent.com/3942418/54828196-0edbe280-4c8a-11e9-8520-1c97284970c6.png)
 
 Missing 3d graphics. 
 
@@ -49,6 +49,7 @@ https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ
 In general you will likely need to force high performance GPU mode for your graphics card when using the DynamoSandbox.exe
 
 Image result for high performance nvidia control panel
+![Control Panel](http://alteredqualia.com/texts/optimus/nvidia-control-panel-program-settings.png)
 
 # Dynamo Builds Location
 Stable Releases
