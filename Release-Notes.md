@@ -4,7 +4,7 @@ User Enhancements:
 - The render precision preference is now saved between dynamo sessions.([PR](https://github.com/DynamoDS/Dynamo/pull/9562/files))
 - Performance improvement related to loading element binding data. Graphs that create lots of elements should run much faster on load than they did before (2 -10x) depending on number of elements created. ([PR](https://github.com/DynamoDS/Dynamo/pull/9465))
 - Image capture functionality now creates uniquely named image files.([PR](https://github.com/DynamoDS/Dynamo/pull/9546))
-- 
+
 
 API Changes:
 - Python template can be set at Dynamo startup via the API.([PR](https://github.com/DynamoDS/Dynamo/pull/9533))
