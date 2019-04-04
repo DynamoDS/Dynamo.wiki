@@ -1,22 +1,24 @@
 ### 2.2.0 (WIP)
 User Enhancements:
-- Crash reporting dialog is more clear.
-- The render precision preference is now saved between dynamo sessions.
-- Performance improvement related to loading element binding data. Graphs that create lots of elements should run much faster on load than they did before (2 -10x) depending on number of elements created. 
-- Image capture functionality now creates uniquely named image files.
-
+- Crash reporting dialog does not automatically populate stack trace.([PR](https://github.com/DynamoDS/Dynamo/pull/9523))
+- The render precision preference is now saved between dynamo sessions.([PR](https://github.com/DynamoDS/Dynamo/pull/9562/files))
+- Performance improvement related to loading element binding data. Graphs that create lots of elements should run much faster on load than they did before (2 -10x) depending on number of elements created. ([PR](https://github.com/DynamoDS/Dynamo/pull/9465))
+- Image capture functionality now creates uniquely named image files.([PR](https://github.com/DynamoDS/Dynamo/pull/9546))
+- 
 
 API Changes:
-- Python template can be set at Dynamo startup via the API.
-- Removed support for older versions of Geometry library.
+- Python template can be set at Dynamo startup via the API.([PR](https://github.com/DynamoDS/Dynamo/pull/9533))
+- Removed support for older versions of Geometry library.([PR](https://github.com/DynamoDS/Dynamo/pull/9518))
 - New custom node inputs no longer support spaces in their names. This unifies the parsing of identifier names. 
-- `GetGeometeryFactoryPath` will fallback to find older versions of geometry library.
+- `GetGeometeryFactoryPath` will fallback to find older versions of geometry library.([PR](https://github.com/DynamoDS/Dynamo/pull/9387))
+- Start delivering debug symbols of DynamoCore (for developers) ([PR](https://github.com/DynamoDS/Dynamo/pull/9617))
  
 Bug Fixes:
-- Untranslated strings in some geometry nodes were fixed.
-- `AllowRankReductionAttribute` was enabled on properties of ZeroTouch classes.
-- Fixed dropdown nodes failing to load correctly when selected item names contained special characters.
-- IronPython auto complete is faster and provides better hints.
+- Untranslated strings in some geometry nodes were fixed.([PR](https://github.com/DynamoDS/Dynamo/pull/9435))
+- `AllowRankReductionAttribute` was enabled on properties of ZeroTouch classes.([PR](https://github.com/DynamoDS/Dynamo/pull/9542))
+- Fixed dropdown nodes failing to load correctly when selected item names contained special characters.([PR](https://github.com/DynamoDS/Dynamo/pull/9447))
+- IronPython auto complete is faster and provides better hints.([PR](https://github.com/DynamoDS/Dynamo/pull/9402))
+- Fix replication over lists where first item is `null` or `empty list` ([PR](https://github.com/DynamoDS/Dynamo/pull/9578)) 
 
 
 ### 2.1.0
