@@ -1,4 +1,4 @@
-### 2.2.0 (WIP)
+### 2.2.0
 User Enhancements:
 - Crash reporting dialog does not automatically populate stack trace.([PR](https://github.com/DynamoDS/Dynamo/pull/9523))
 - The render precision preference is now saved between dynamo sessions.([PR](https://github.com/DynamoDS/Dynamo/pull/9562/files))
