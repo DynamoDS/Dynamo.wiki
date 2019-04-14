@@ -10,7 +10,7 @@ API Changes:
 - Python template can be set at Dynamo startup via the API.([PR](https://github.com/DynamoDS/Dynamo/pull/9533))
 - Removed support for older versions of Geometry library.([PR](https://github.com/DynamoDS/Dynamo/pull/9518))
 - New custom node inputs no longer support spaces in their names. This unifies the parsing of identifier names. 
-- `GetGeometeryFactoryPath` will fallback to find older versions of geometry library.([PR](https://github.com/DynamoDS/Dynamo/pull/9387))
+- `GetGeometeryFactoryPath` will fallback to find older versions of geometry library.([PR](https://github.com/DynamoDS/Dynamo/pull/9493))
 - Start delivering debug symbols of DynamoCore (for developers) ([PR](https://github.com/DynamoDS/Dynamo/pull/9617))
  
 Bug Fixes:
