@@ -19,6 +19,8 @@ You should be able to launch DynamoSandbox.exe in the extracted folder to use Dy
 Geometry Library ( It will only be available with particular Autodesk modeling tools like Revit, Civil 3D, Advanced Steel, etc)
 
 # Troubleshooting
+If you unzipped the build and could not launch DynamoSandbox.exe at all, please make sure to use [7zip](https://www.7-zip.org/download.html) to unzip the build.
+
 If you are missing any of the required components, you may encounter problems using Dynamo, and certain parts of the UI may fail to load.
 
 Using the following screenshot as an example, unzipping our build on a clean Windows 10 VM without GPU, the machine is missing both required components. This is indicated in the Dynamo Console.
