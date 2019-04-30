@@ -28,7 +28,7 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 ## Dynamo Core
 #### 2.0.2
 ##### Dynamo.Core
-- `InConnected` in `PortModel.cs` is now public instead of internal
+- `IsConnected` in `PortModel.cs` is now public instead of internal
 
 
 #### 2.0
