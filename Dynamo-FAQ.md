@@ -85,3 +85,5 @@ from `C:\Program Files (x86)\IronPython 2.7` to your Dynamo install root directo
 However, you can deprecate or request deletion of the original package.  To deprecate a package, the author of the package can use the Package Manager UI.
 
 If you wish to submit a deletion request, please send an email to dynamoteam@dynamobim.org  with the subject line ‘Package Deletion Request’ and make sure to provide the package name.  Upon receiving the request a confirmation email will be sent to the package author’s email associated with the package.  Once the author has approved the request deletion will occur within 30 days.  If the author does not respond within 30 days a new deletion request is required.
+
+Please note that deleting a package does not free up the package name for reuse by new packages.
