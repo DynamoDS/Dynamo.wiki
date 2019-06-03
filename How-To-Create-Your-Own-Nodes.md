@@ -52,7 +52,7 @@ TODO (Mike/Patrick) Fold in https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-P
 
 # Method 3: Nodes With Custom UI
 
-***NOTE: *** See Matteo Cominetti's custom UI node example at https://github.com/teocomi/HelloDynamo for a more thorough presentation of this material. 
+***NOTE: *** See Matteo Cominetti's custom UI node example at https://github.com/teocomi/HelloDynamo or the [DynamoSamples](https://github.com/DynamoDS/DynamoSamples) repo  for a more thorough presentation of this material. 
 
 You might want to create a custom UI for displaying an image, building some kind of interactivity, like a slider or dropdown box, or getting some feedback about the state of the node.  
 
