@@ -1,3 +1,13 @@
+### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
+- LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
+- Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
+    * Do not allow over indexing of lists
+    * Allow string indexing
+    * Fix a case where replication would fail with nested sublists with `null` or `empty lists` as first item in outer list
+- Maintain imperative for loop behavior allowing iteration over a single item ([PR](https://github.com/DynamoDS/Dynamo/pull/9431))
+### 2.2.1
+ - LibG managed dlls share versioning scheme with Dynamo - ([PR](https://github.com/DynamoDS/Dynamo/pull/9762))
+
 ### 2.2.0
 User Enhancements:
 - Crash reporting dialog does not automatically populate stack trace.([PR](https://github.com/DynamoDS/Dynamo/pull/9523))
