@@ -1,7 +1,7 @@
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
-    * Do not allow over indexing of lists
+    * Do not allow indexing into a list with a [] operator that is greater than the rank of the list
     * Allow string indexing
     * Fix a case where replication would fail with nested sublists with `null` or `empty lists` as first item in outer list
 - Maintain imperative for loop behavior allowing iteration over a single item ([PR](https://github.com/DynamoDS/Dynamo/pull/9431))
