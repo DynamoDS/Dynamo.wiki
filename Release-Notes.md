@@ -1,11 +1,20 @@
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
-    * Do not allow indexing into a list with a [] operator that is greater than the rank of the list
+    * Do not allow indexing into a list or single item with a `[]` operator that is greater than the rank of the list
     * Allow string indexing
     * Fix a case where replication would fail with nested sublists with `null` or `empty lists` as first item in outer list.
     * Lists containing elements of different ranks, but with same type ie. `[[[2]],[1]]` will now replicate correctly. There is still one remaining failing case when the elements are of different types: `[["string"],[1]]`, instead the node will return null.
 - Maintain imperative for loop behavior allowing iteration over a single item ([PR](https://github.com/DynamoDS/Dynamo/pull/9431))
+ 
+#### Note: regarding indexing change for single items.
+For example in Dynamo 2.0.2 the designScript `100[0];` Would return `100`, but this should have thrown an `indexing exception` as it did in Dynamo 1.3.
+
+If you need this behavior you can still use `List.FirstItem `or `List.GetItemAtIndex`
+![image](https://user-images.githubusercontent.com/508936/59789019-04d27b80-929b-11e9-989a-88f6ca0298ae.png)
+
+
+
 ### 2.2.1
  - LibG managed dlls share versioning scheme with Dynamo - ([PR](https://github.com/DynamoDS/Dynamo/pull/9762))
 
