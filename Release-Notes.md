@@ -10,7 +10,7 @@ User Enhancements:
 - SetValue dialog (notes and node name editing) is now resize-able ([PR](https://github.com/DynamoDS/Dynamo/pull/9600))
 - PackageSearch cannot be started unless package data has been returned from package manager. (Thanks Ryan Porter!) ([PR](https://github.com/DynamoDS/Dynamo/pull/9583))
 - Update about box content([PR](https://github.com/DynamoDS/Dynamo/pull/9599))
-- PerformanceTool is now added to DynamoRepo. Watch for a blog post on what you can do with this tool. ([PR](https://github.com/DynamoDS/Dynamo/pull/9604)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9623)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9651)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9703))
+- PerformanceTool is now added to Dynamo Repo. Watch for a blog post on what you can do with this tool. ([PR](https://github.com/DynamoDS/Dynamo/pull/9604)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9623)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9651)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9703))
 - Performance Improvements to the VM up to `20%` in some cases where many functions are replicated over a large list. ([PR](https://github.com/DynamoDS/Dynamo/pull/9665))
 
 API Changes:
