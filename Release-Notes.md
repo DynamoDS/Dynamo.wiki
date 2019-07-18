@@ -4,6 +4,8 @@ User Enhancements:
 - New Surface Boolean nodes added to the geometry library - these provide a substantial performance improvement when performing 2d boolean operations on surfaces, for example trimmed polygon surface union, which previously required creating and differencing solids.([PR](https://github.com/DynamoDS/Dynamo/pull/9777))
 - Prevent packages which contain customNodes which are already loaded in another package from being loaded. This change prevents the case where one package overwrites the contents of another package. ([PR](https://github.com/DynamoDS/Dynamo/pull/9815)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9841))
 - graphs saved in version 2.3 now serialize a the `NodeLibraryDependencies` property which currently contains which packages the graph was using when saved. ([PR](https://github.com/DynamoDS/Dynamo/pull/9723))([PR](https://github.com/DynamoDS/Dynamo/pull/9773))
+- When a graph is opened with missing package dependencies these are shown in the right side panel. ([PR](https://github.com/DynamoDS/Dynamo/pull/9787))
+- PreviewFeature flag with feedback link has been added to make collecting feedback on new experimental features easier and more productive. ([PR](https://github.com/DynamoDS/Dynamo/pull/9822))
 - More advanced connector actions ( `select + shift + click output` moves multiple connectors) and (`ctrl + click inputs` duplicates connectors) ([PR](https://github.com/DynamoDS/Dynamo/pull/9585)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9567))
 - SetValue dialog (notes and node name editing) is now resize-able ([PR](https://github.com/DynamoDS/Dynamo/pull/9600))
 - PackageSearch cannot be started unless package data has been returned from package manager. (Thanks Ryan Porter!) ([PR](https://github.com/DynamoDS/Dynamo/pull/9583))
@@ -27,9 +29,7 @@ Bug Fixes:
 - Fix many cases of Replication over lists with mixed rank and type. (There are still some remaining tracked cases) ([PR](https://github.com/DynamoDS/Dynamo/pull/9578))([PR](https://github.com/DynamoDS/Dynamo/pull/9632))
 - customNode element binding has been improved - the specific case is described in ([PR](https://github.com/DynamoDS/Dynamo/pull/9527)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9609))
 - hide `return_reserved` in codeblock autocomplete ([PR](https://github.com/DynamoDS/Dynamo/pull/9649))
-
-
-
+- Coordinate Systems now display their background preview geometry correctly when the geometry scale factor is changed.
 
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
