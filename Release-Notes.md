@@ -1,3 +1,28 @@
+### 2.3
+- New Surface Boolean nodes added to the geometry library - these provide a substantial performance improvement when performing 2d boolean operations on surfaces, for example trimmed polygon surface union, which previously required creating and differencing solids.([PR](https://github.com/DynamoDS/Dynamo/pull/9777))
+- New ViewExtensions side panel on the right side of the Dynamo UI, API is still experimental.([PR](https://github.com/DynamoDS/Dynamo/pull/9786))
+- Addition of the `ProfilingSession` and `EnableProfiling` APIs for measuring execution time of nodes([PR](https://github.com/DynamoDS/Dynamo/pull/9667))
+- Addition of `NodeExecution` event which is enabled when profiling is enabled - can be used to be notified when each node begins and ends execution. ([PR](https://github.com/DynamoDS/Dynamo/pull/9823))
+- Fix loading of packages which have interdependencies or share ZeroTouch assembly dependencies. ([PR](https://github.com/DynamoDS/Dynamo/pull/9736))
+- Prevent packages which contain customNodes which are already loaded in another package from being loaded. This change prevents the case where one package overwrites the contents of another package. ([PR](https://github.com/DynamoDS/Dynamo/pull/9815)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9841))
+- Dynamo respects the `RunSettings.Enabled` flag when runs are requested.([PR](https://github.com/DynamoDS/Dynamo/pull/9680))
+- graphs saved in version 2.3 now serialize a the `NodeLibraryDependencies` property which currently contains which packages the graph was using when saved. ([PR](https://github.com/DynamoDS/Dynamo/pull/9723))([PR](https://github.com/DynamoDS/Dynamo/pull/9773))
+- More advanced connector actions ( `select + shift + click output` moves multiple connectors) and (`ctrl + click inputs` duplicates connectors) ([PR](https://github.com/DynamoDS/Dynamo/pull/9585)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9567))
+- SetValue dialog (notes and node name editing) is now resize-able ([PR](https://github.com/DynamoDS/Dynamo/pull/9600))
+- PackageSearch cannot be started unless package data has been returned from package manager. (Thanks Ryan Porter!) ([PR](https://github.com/DynamoDS/Dynamo/pull/9583))
+- Auto lacing added to context menu - (Thanks Ryan Porter). ([PR](https://github.com/DynamoDS/Dynamo/pull/9572
+))
+- `stringFromArray` represents lists in Dynamo 2.0 syntax ([PR](https://github.com/DynamoDS/Dynamo/pull/9745))
+- Don't reset the user's preference setting for analytics if they have already set it. ([PR](https://github.com/DynamoDS/Dynamo/pull/9666))
+- Fix a crash that occurred when a codeblock containing a function definition was deleted if that function definition used default arguments. ([PR](https://github.com/DynamoDS/Dynamo/pull/9528))
+- Fix many cases of Replication over lists with mixed rank and type. (There are still some remaining tracked cases) ([PR](https://github.com/DynamoDS/Dynamo/pull/9578))([PR](https://github.com/DynamoDS/Dynamo/pull/9632))
+- customNode element binding has been improved - the specific case is described in ([PR](https://github.com/DynamoDS/Dynamo/pull/9527)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9609))
+- hide `return_reserved` in codeblock autocomplete ([PR](https://github.com/DynamoDS/Dynamo/pull/9649))
+- Update about box content([PR](https://github.com/DynamoDS/Dynamo/pull/9599))
+- PerformanceTool is now added to DynamoRepo. Watch for a blog post on what you can do with this tool. ([PR](https://github.com/DynamoDS/Dynamo/pull/9604)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9623)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9651)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9703))
+- Performance Improvements to the VM up to `20%` in some cases where many functions are replicated over a large list. ([PR](https://github.com/DynamoDS/Dynamo/pull/9665))
+
+
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
