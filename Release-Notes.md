@@ -26,7 +26,7 @@ Bug Fixes:
 ))
 - `stringFromArray` represents lists in Dynamo 2.0 syntax ([PR](https://github.com/DynamoDS/Dynamo/pull/9745))
 - Fix a crash that occurred when a codeblock containing a function definition was deleted if that function definition used default arguments. ([PR](https://github.com/DynamoDS/Dynamo/pull/9528))
-- Fix many cases of Replication over lists with mixed rank and type. (There are still some remaining tracked cases) ([PR](https://github.com/DynamoDS/Dynamo/pull/9578))([PR](https://github.com/DynamoDS/Dynamo/pull/9632))
+- Improve testing cases for replication of mixed type and rank. (There are still some remaining tracked cases) ([PR](https://github.com/DynamoDS/Dynamo/pull/9632))
 - customNode element binding has been improved - the specific case is described in ([PR](https://github.com/DynamoDS/Dynamo/pull/9527)) ([PR](https://github.com/DynamoDS/Dynamo/pull/9609))
 - hide `return_reserved` in codeblock autocomplete ([PR](https://github.com/DynamoDS/Dynamo/pull/9649))
 - Coordinate Systems now display their background preview geometry correctly when the geometry scale factor is changed.
