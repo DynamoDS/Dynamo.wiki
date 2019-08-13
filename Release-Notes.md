@@ -1,4 +1,4 @@
-### 2.3
+### 2.3.0
 
 User Enhancements:
 - New Surface Boolean nodes added to the geometry library - these provide a substantial performance improvement when performing 2d boolean operations on surfaces, for example trimmed polygon surface union, which previously required creating and differencing solids.([PR](https://github.com/DynamoDS/Dynamo/pull/9777))
