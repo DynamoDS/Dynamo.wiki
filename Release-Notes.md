@@ -46,6 +46,8 @@ For example in Dynamo 2.0.2 the designScript `100[0];` Would return `100`, but t
 If you need this behavior you can still use `List.FirstItem `or `List.GetItemAtIndex`
 ![image](https://user-images.githubusercontent.com/508936/59789019-04d27b80-929b-11e9-989a-88f6ca0298ae.png)
 
+#### Known Issues:
+2.0.3 Sandbox will not connect to the package manager after August 3 TLS cut over. Use a newer sandbox available from https://dynamobuilds.com or use Dynamo from an up to date Revit version.
 
 
 ### 2.2.1
