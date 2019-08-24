@@ -595,7 +595,7 @@ Hardware Acceleration in Revit 2015
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
 
 
-###0.7.5 ###
+### 0.7.5 ###
 
 #### New Features
 - SAT files read from disk can be automatically updated in Dynamo graph using Geometry.ImportFromSAT
@@ -615,7 +615,7 @@ Hardware Acceleration in Revit 2015
 #### Known Issues
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
 
-###0.7.4 ###
+### 0.7.4 ###
 
 #### New features
 - Automatic update of Dynamo from changes to files on disk.  Use File.FromPath nodes to drive changes from external files like Excel, images, and text files.  Files being read from disk are not locked, so you can edit them on the fly.
