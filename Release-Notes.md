@@ -1,3 +1,28 @@
+### 2.4.0
+User Enhancements:
+* WIP - Enhance the UI of the workspace dependency viewer, including states, installation directly from the extension view and simple conflict resolution. 
+* Publish packages with a marked external application dependency, and filter packages when searching by this value. For example, you can filter all packages that require Revit.
+* Display these required applications in the package search view.
+* Make numeric comparisons more predictable by using platform comparison. No longer use a fixed tolerance.
+* Better warning messages for over indexing or indexing a null.
+* Update to IronPython 2.7.9
+
+
+API Changes:
+* Core sample files now work complete in sandbox and don't require Revit nodes. Revit specific samples have been created.
+* Add PackageDependencyState API.
+* Add PackageInstaller API to ViewExtensions
+* Sandbox will look for the geometry library in Robot Structural Analysis.
+
+Bug Fixes:
+* Use UICulture correctly to select localized languages more precisely.
+* No longer overwrite localized tooltips with data saved in the .dyn
+* Wrap longer tooltips on ports.
+
+Known Issues:
+* After installing a zero touch package through the workspace dependency viewer, the package will show as `missing` until the graph is reopened.
+* Adding or removing nodes does not currently refresh the dependency viewer - you can reopen the graph or reopen the viewer from the view menu to refresh it manually for now.
+
 ### 2.3.0
 
 User Enhancements:
