@@ -116,4 +116,6 @@ C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynam
 ```
 
 the -gp flag can be used to point DynamoSandbox or CLI to a specific set of ASM binaries - use it like
-`DynamoCLI.exe -gp "\pathToBinaries\"`
+`DynamoCLI.exe -gp "\pathToGeometryBinaries\"`
+or
+`DynamoSandbox.exe -gp "\pathToGeometryBinaries\"`
