@@ -19,6 +19,7 @@
       -h, -H, --help             Get some help
  
       -i, -I, --Import imports some zero touch node assembly before running the graph.
+
       -gp -geometrypath attempts to load the geometryLibrary(ASM) from this directory.
 
 
