@@ -19,6 +19,7 @@
       -h, -H, --help             Get some help
  
       -i, -I, --Import imports some zero touch node assembly before running the graph.
+      -gp -geometrypath attempts to load the geometryLibrary(ASM) from this directory.
 
 
 #### What
@@ -112,3 +113,6 @@ the -i flag can be used multiple times to import multiple assemblies which the g
 C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" 
 -i"a.dll" -i"aSecond.dll"
 ```
+
+the -gp flag can be used to point DynamoSandbox or CLI to a specific set of ASM binaries - use it like
+`DynamoCLI.exe -gp "\pathToBinaries\"`
