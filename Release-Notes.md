@@ -1,23 +1,25 @@
 ### 2.4.0
 User Enhancements:
-* WIP - Enhance the UI of the workspace dependency viewer, including states, installation directly from the extension view and simple conflict resolution. 
-* Publish packages with a marked external application dependency, and filter packages when searching by this value. For example, you can filter all packages that require Revit.
-* Display these required applications in the package search view.
-* Make numeric comparisons more predictable by using platform comparison. No longer use a fixed tolerance.
-* Better warning messages for over indexing or indexing a null.
-* Update to IronPython 2.7.9
+* WIP - Enhance the UI of the workspace dependency viewer, including states, installation directly from the extension view and simple conflict resolution. [PR](https://github.com/DynamoDS/Dynamo/pull/9922)
+* Publish packages with a marked external application dependency, and filter packages when searching by this value. For example, you can filter all packages that require Revit. [PR](https://github.com/DynamoDS/Dynamo/pull/9850)
+* Display these required applications in the package search view. [PR](https://github.com/DynamoDS/Dynamo/pull/9820)
+* Make numeric comparisons more predictable by using platform comparison. No longer use a fixed tolerance. [PR](https://github.com/DynamoDS/Dynamo/pull/9735)
+* Better warning messages for over indexing or indexing a null. [PR](https://github.com/DynamoDS/Dynamo/pull/9861)
+* Update to IronPython 2.7.9 [PR](https://github.com/DynamoDS/Dynamo/pull/9833)
 
 
 API Changes:
-* Core sample files now work complete in sandbox and don't require Revit nodes. Revit specific samples have been created.
-* Add PackageDependencyState API.
-* Add PackageInstaller API to ViewExtensions
-* Sandbox will look for the geometry library in Robot Structural Analysis.
+* Core sample files now work complete in sandbox and don't require Revit nodes. Revit specific samples have been created. [PR](https://github.com/DynamoDS/Dynamo/pull/9879)
+* Add PackageDependencyState API. [PR](https://github.com/DynamoDS/Dynamo/pull/9803)
+* Add PackageInstaller API to ViewExtensions [PR](https://github.com/DynamoDS/Dynamo/pull/9854)
+* Sandbox will look for the geometry library in Robot Structural Analysis. [PR](https://github.com/DynamoDS/Dynamo/pull/9884)
 
 Bug Fixes:
-* Use UICulture correctly to select localized languages more precisely.
-* No longer overwrite localized tooltips with data saved in the .dyn
-* Wrap longer tooltips on ports.
+* Use UICulture correctly to select localized languages more precisely. [PR](https://github.com/DynamoDS/Dynamo/pull/9876)
+* No longer overwrite localized tooltips with data saved in the .dyn [PR](https://github.com/DynamoDS/Dynamo/pull/9907)
+* Wrap longer tooltips on ports. [PR](https://github.com/DynamoDS/Dynamo/pull/9813)
+* Installing a custom node package missing from a currently open workspace, in automatic run mode might cause a crash - [PR](https://github.com/DynamoDS/Dynamo/pull/9951)
+* `Publish Current Workspace` and `Publish Selected Nodes` commands might appear to stop working [PR](https://github.com/DynamoDS/Dynamo/pull/9966)
 
 Known Issues:
 * After installing a zero touch package through the workspace dependency viewer, the package will show as `missing` until the graph is reopened.
