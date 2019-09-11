@@ -52,7 +52,7 @@ Current list of host integrators:
 
 * Advance Steel
 
-* More to come!
+* ... and more to come!
 
   
 
