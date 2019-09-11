@@ -73,7 +73,7 @@ Over the last several months, we have had a strong focus on 3 areas: performance
 Our goal in this next few months is two-fold: 
 
 
-* Make our sharing and performance enhancements more usable with specific graphical interfaces
+* Make our sharing and performance enhancements more usable with specific graphical interfaces.
 
 * Use stability improvements as a basis for teaching and sharing with peers. 
 
