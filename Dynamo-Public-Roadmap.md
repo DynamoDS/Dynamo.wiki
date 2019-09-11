@@ -65,15 +65,17 @@ Current list of host integrators:
 
 # What we are working on right now 
 
-Over the last several months, we have had a strong focus on 3 areas: performance of Dynamo execution, stability of the system, and sharing packages more effectively. 
+Over the last several months, we have had a strong focus on 3 areas: 
 
-  
+* Performance of Dynamo execution
+* Stability of the system
+* Sharing packages more effectively. 
+
 
 Our goal in this next few months is two-fold: 
 
 
 * Make our sharing and performance enhancements more usable with specific graphical interfaces.
-
 * Use stability improvements as a basis for teaching and sharing with peers. 
 
   
