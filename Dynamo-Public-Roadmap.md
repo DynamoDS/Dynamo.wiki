@@ -94,13 +94,13 @@ We want to get rid of this ambiguity and inefficient time spend of the days of o
 
  
 
-We're also working on discoverability inside the Package Manager by adding a **Filter** that showcases what packages depend upon other software outside of Dynamo (Such as Revit, Civil 3D or Photoshop). With Dynamo already being included in Civil 3D, FormIt, Alias, Advance Steel, this will become increasingly important as more dependencies are added and more host applications come online. 
+We're also working on discoverability inside the Package Manager by adding a **Filter** that showcases what packages depend upon other than Dynamo, such as Revit, Civil 3D or Photoshop. With Dynamo already being included in Civil 3D, FormIt, Alias, Advance Steel, this will become increasingly important as more dependencies are added and more host applications come online. 
 
  
 
 ## Standing on Solid Foundations 
 
-We want to improve the overall stability of Dynamo and are actively looking at how to create a more consistent and stable experience for Dynamo graph authors and consumers as Dynamo functions relatively well in many situations and not so well in others, and we are targeting the biggest offenders first.  
+We want to improve the overall stability of Dynamo and are actively looking at how to create a more consistent and stable experience for Dynamo graph authors and consumers as Dynamo functions relatively well in many situations and not so well in others. So we are targeting the biggest offenders first.  
 
  
 
