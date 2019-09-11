@@ -40,19 +40,19 @@ Dynamo Core is made available to host integrators to incorporate into their own 
 
  
 
-`Current list of host integrators:
+`Current list of host integrators:`
 
-* Revit 
+`* Revit `
 
-* Civil 3D
+`* Civil 3D`
 
-* FormIt
+`* FormIt`
 
-* Alias
+`* Alias`
 
-* Advance Steel
+`* Advance Steel`
 
-* More to come! `
+`* More to come! `
 
  
 
