@@ -18,6 +18,7 @@ Which simply means we will do our best to adhere to this roadmap but make no pro
 
  
 
+
 # Setting the tone 
 
  
@@ -61,6 +62,7 @@ Current list of host integrators:
 * ... and more to come!
 
   
+
 
 # What we are working on right now 
 
@@ -135,6 +137,7 @@ So, we are **working on documentation** that helps those who want to integrate D
 To better support the Dynamo community, we will be actively responding to and **pulling into our task backlog all PR's** and **triaging GitHub issues** - targeting a 2-business-day response time. We are also releasing **this public roadmap** as we double down on the Open Source nature of Dynamo and are committed to being transparent in our actions and communication around Dynamo and its future. 
 
  
+
 
 # Where Dynamo is headed next 
 
