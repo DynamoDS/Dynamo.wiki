@@ -22,7 +22,7 @@ Which simply means we will do our best to adhere to this roadmap but make no pro
 
 ### What is a Public Roadmap? 
 
-A roadmap is a statement of where we, the Dynamo team, see Dynamo evolving into the future and a **public roadmap** details to you, the Dynamo community, where we are headed: It will contain some targeted moves we are making in the short term (Over the next three months) and a more aspirational north star of what we want Dynamo to become. 
+A roadmap is a statement of where we, the Dynamo team, see Dynamo evolving into the future and a **public roadmap** details to you, the Dynamo community, where we are headed: It will contain some targeted goals we are making in the short term (Over the next three months) and a more aspirational north star of what we want Dynamo to become. 
 
  
 
