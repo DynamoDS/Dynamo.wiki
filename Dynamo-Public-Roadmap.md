@@ -39,9 +39,13 @@ We’ve heard from many of you that 2018 seemed like a quiet period without many
 
 ### What is Dynamo Core and where can I get it? 
 
-Dynamo Core is a collection of bundled components that consist of the graphical interface, the compute engine, the scripting language DesignScript and the out-of-the-box nodes that are not specific to another program like Revit: It is the core technology that is consistent across all of the flavours of Dynamo.  
+Dynamo Core is a collection of bundled components that consist of:
 
-   
+* The graphical interface
+* The compute engine
+* The scripting language DesignScript
+* The out-of-the-box nodes that are not specific to another program like Revit
+
 
 Dynamo Core is made available to host integrators to incorporate into their own products and will become available on the release of these host products or their updates. You can also access Dynamo’s Core technology through Dynamo Sandbox, a simplified development environment for package developers and other people working with Dynamo code who want to stay up to date with the latest and greatest stuff coming out.   
 
