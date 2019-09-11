@@ -1,6 +1,9 @@
-## Releases
+## Roadmap
 
 * [Dynamo Public Roadmap](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Public-Roadmap)
+
+## Releases
+
 * [Release Notes](https://github.com/DynamoDS/Dynamo/wiki/Release-Notes)  
 
 ## Contributing
