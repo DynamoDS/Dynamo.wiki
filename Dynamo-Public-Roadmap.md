@@ -86,7 +86,7 @@ In addition to this work on Dynamo’s core functionality, we are actively suppo
 
 ## Enhancing the Sharing Experience 
 
-We want you to be able to share you graphs with ease - where a graph you receive of send out comes equipped with all the information it needs to be successful. Currently Dynamo doesn't tell you where to find missing package information when you receive a graph from a colleague, friend, forum and the like. Historically it has been up to you to figure out where those missing packages came from, either through trial and error or a little digging on the forums. 
+We want you to be able to share your graphs with ease - where a graph you receive of send out comes equipped with all the information it needs to be successful. Currently Dynamo doesn't tell you where to find missing package information when you receive a graph from a colleague, friend, forum and the like. Historically it has been up to you to figure out where those missing packages came from, either through trial and error or a little digging on the forums. 
 
  
 
@@ -118,7 +118,7 @@ We want to normalize the performance of Dynamo to have a more linear resource co
 
  
 
-We're going to **automate our performance checks** using the Profiling API we build in the second quarter of this year to benchmark each new build of Dynamo against the previous stable build. This gives us clear information on when and where performance takes a hit - and the ability to fix the problem! 
+We're going to **automate our performance checks** using the Profiling API we built in the second quarter of this year to benchmark each new build of Dynamo against the previous stable build. This gives us clear information on when and where performance takes a hit - and the ability to fix the problem! 
 
  
 
