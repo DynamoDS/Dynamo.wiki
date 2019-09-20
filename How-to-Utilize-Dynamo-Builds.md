@@ -20,6 +20,10 @@ Geometry Library ( It will only be available with particular Autodesk modeling t
 
 # Troubleshooting
 If you unzipped the build and could not launch DynamoSandbox.exe at all, please make sure to use [7zip](https://www.7-zip.org/download.html) to unzip the build.
+You may also manually unblock the .zip archive *before* extracting it - if you have permissions on your machine - for more info on this process see this [msdn blog post](https://blogs.msdn.microsoft.com/delay/p/unblockingdownloadedfile/#targetText=To%20%22unblock%22%20a%20file%2C,before%20their%20contents%20are%20extracted.):
+
+![image](https://user-images.githubusercontent.com/508936/65346729-61e81100-dbab-11e9-84a0-87b18e103517.png)
+
 
 If you are missing any of the required components, you may encounter problems using Dynamo, and certain parts of the UI may fail to load.
 
