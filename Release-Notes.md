@@ -1,3 +1,13 @@
+
+### 2.4.1 (WIP)
+
+
+Bug Fixes:
+* Use invariant culture when parsing hardcoded strings [PR](https://github.com/DynamoDS/Dynamo/pull/10006)
+* Dynamo sandbox might not start with NavisWorks Manage 2020 installed [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
+* Dynamo sandbox should report exception when it crashes, not crash silently [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
+
+
 ### 2.4.0
 User Enhancements:
 * WIP - Enhance the UI of the workspace dependency viewer, including states, installation directly from the extension view and simple conflict resolution. [PR](https://github.com/DynamoDS/Dynamo/pull/9922)
