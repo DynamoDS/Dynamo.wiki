@@ -68,6 +68,10 @@ Bug Fixes:
 - hide `return_reserved` in codeblock autocomplete ([PR](https://github.com/DynamoDS/Dynamo/pull/9649))
 - Coordinate Systems now display their background preview geometry correctly when the geometry scale factor is changed.
 
+Known Issues:
+* Installing a custom node package which contains nodes that are used in the current graph might cause a crash.As a *workaround* put the graph into manual run mode before installing the missing package. This is fixed in 2.4
+* `Publish Current Workspace` and `Publish Selected Nodes` menu and context commands do not work - instead use `Publish` and `Publish a Version` commands and manually add the custom nodes you wish to publish.
+
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
