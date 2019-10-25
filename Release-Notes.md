@@ -1,4 +1,38 @@
 
+
+### 2.5 (WIP)
+
+User Enhancements:
+* Dynamo Integration documentation added to the repo: [here](https://github.com/DynamoDS/Dynamo/blob/master/doc/integration_docs/0_intro.md) (how to add Dynamo to your application)
+* Improved Stability of LibG (Dynamo geometry). Users should no longer see hangs with large amounts of geometry - where memory use does not increase.
+* When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph.
+* UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore.
+* Workspace Dependency Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
+* Cleanup margins and UI rough edges of Workspace Dependency Viewer extension.
+* Add refresh capability to Workspace Dependency Viewer.
+* Remove downvote from PackageManagerClient to reduce confusion.
+
+
+API Changes:
+* LibG no longer requires manual disposal of geometry which goes out of scope in c# or python. This is only required when using threads. See [this forum post](https://forum.dynamobim.com/t/dynamo-geometry-stability-improvements-request-for-feedback/39297) for more info.
+* `-gp` flag to load a specific ASM version - useful for those integrating Dynamo into products.
+* Added `ViewModelCommandExecutive` to expose more ViewModel commands to ViewExtension authors.
+* Add additional equals node with tolerance.
+* Added PerformanceBenchmark CI test failure when performance degrades.
+
+Bug Fixes:
+* Coordinate Systems render with correct colors for each axis.
+* Cleanup many viewModel and view memory leaks.
+* Fix a crash that occurred when users tried to call static functions that did not exist.
+* Fix list node descriptions.
+
+Known Issues:
+
+
+
+
+
+
 ### 2.4.1
 
 
