@@ -117,7 +117,7 @@ The make hollow node can be used to hollow out a mesh object in preparation for 
 
 #### Make Watertight
 
-The MakeWatertight takes a different a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
+The MakeWatertight takes a different approach than repair or close cracks, which is to generate a new watertight mesh by sampling the original mesh object.  This is more suited to mesh objects that have numerous defects or difficult issues such as self-intersections.
 
 This image shows a non-watertight vase, and its watertight equivalent
 
