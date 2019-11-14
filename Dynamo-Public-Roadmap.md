@@ -10,7 +10,7 @@ But first, a quick caveat...
 
 Which simply means we will do our best to adhere to this roadmap but make no promises to do so. 
 
-# What is Dynamo Core and where can I get it? 
+### What is Dynamo Core and where can I get it? 
 
 Dynamo Core is a collection of bundled components that consist of: 
 
