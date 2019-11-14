@@ -25,9 +25,12 @@ Bug Fixes:
 * Cleanup many viewModel and view memory leaks.
 * Fix a crash that occurred when users tried to call static functions that did not exist.
 * Fix list node descriptions.
+*
 
 Known Issues:
 
+Binary Delivery Changes:
+* `+ d3dCompiler_43.dll`
 
 
 
