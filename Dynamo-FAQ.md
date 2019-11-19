@@ -17,19 +17,19 @@ If anyone else has tried to point Dynamo to their nVidia/AMD card without avail,
 
 **Q:** I'm a BIM manager, can I turn off update notifications in Dynamo?  
 **A:** Yes. If you can create an xml file named UpdateManagerConfig.xml with following content, in your Dynamo installation directory, then update manager is disabled. Once this file is deleted, update manager is available again.
-`
+```xml
     <?xml version="1.0"?>
     <UpdateManagerConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
       <InstallerNameBase>DONOTINSTALL</InstallerNameBase>
     </UpdateManagerConfiguration>
-`
+```
 
 **Q:** How to change the backup frequency?  
 **A:** By default, Dynamo files will be automatically backed up every one minute. The frequency can be changed through the file: `"%AppData%/Dynamo/<version number>/DynamoSettings.xml"`. The `<version number>` need to be updated to a proper one. For example, if you are using Dynamo 0.8.2, it is 0.8 and the file is "%AppData%/Dynamo/0.8/DynamoSettings.xml". After you find this file, you can find a place like this in the file:
-`
+```xml
 <BackupInterval>60000</BackupInterval>
-`.
-60000 means 60000ms. You can change the backup frequency by modifying this number.
+```
+60000 above means 60000ms. You can change the backup frequency by modifying this number.
 
 **Q:** I'm working in Dynamo, but nothing is happening in Revit, and I don't seem to have any nodes which work on Revit.  
 **A:** To use Dynamo on Revit, you'll need to use Dynamo for Revit. As of Revit 2016, Dynamo is now shipped with Revit, and is available in the Addins tab (2016) or the Manage tab (2017). You must open Dynamo from one of these locations in Revit. Although workspaces created in Dynamo Studio are compatible with Dynamo for Revit, you will not be able to communicate with Dynamo for Revit directly from the Dynamo Studio application.
