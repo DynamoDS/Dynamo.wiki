@@ -31,7 +31,7 @@ Known Issues:
 
 Binary Delivery Changes:
 * `+ d3dCompiler_43.dll`
-
+* `- system.windows.interactivity.dll`
 
 
 
