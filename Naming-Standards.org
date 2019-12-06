@@ -4,7 +4,7 @@ This document provides standards and guidelines for naming categories, nodes, an
 
 Names of libraries and categories should be capitalized.
 
-Spaces are okay.
+Spaces are *not* okay.
 
 * Subcategories
 /Create subcategory/ contains constructors.  These nodes create the given object from other types of inputs.
