@@ -31,7 +31,9 @@ Known Issues:
 
 Binary Delivery Changes:
 * `+ d3dCompiler_43.dll`
+* `+ LibG_226_0_0 .dlls`
 * `- Microsoft.Office.Interop.Excel.dll`
+* `- LibG_223_0_1 .dlls`
 
 
 
