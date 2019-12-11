@@ -42,7 +42,7 @@ Bug Fixes:
 * Fix regression in ExtensionLibraryLoader API `LoadNodeLibrary` stopped adding ZeroTouch nodes to library - this is fixed.
 * Fixed description of `List.Diagonal` `Left` and `Right`
 * Fix Crash when python editor was used on workspace that had been closed.
-* DesignScript function definitions from previous workspace are no longer accessible when a new workspace is created.
+* DesignScript function definitions from previously closed workspace can no longer be used in a newly created workspace as expected.
 * Memory from previously run workspace is now cleared up when a new workspace is created.
 
 Known Issues:
