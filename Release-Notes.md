@@ -9,8 +9,8 @@ User Enhancements:
 * When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph.
 * UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore.
 * Workspace References Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
-* Cleanup margins and UI rough edges of Workspace Dependency Viewer extension.
-* Add refresh capability to Workspace Dependency Viewer.
+* Cleanup margins and UI rough edges of Workspace References Viewer extension.
+* Add refresh capability to Workspace References Viewer.
 * Remove downvote from PackageManagerClient to reduce confusion.
 * Small performance improvement in preparing data for rendering of geometry.
 * Add text to Filter button in packageManager UI to make finding this functionality easier.
