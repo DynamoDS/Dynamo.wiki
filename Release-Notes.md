@@ -18,7 +18,7 @@ User Enhancements:
 * Deprecate menu item is no longer shown for packages one does not own.
 * Better interoperation with Python int64 types.
 * Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 
-* 
+
 
 API Changes:
 * LibG no longer requires manual disposal of geometry which goes out of scope in c# or python. This is only required when using threads. See [this forum post](https://forum.dynamobim.com/t/dynamo-geometry-stability-improvements-request-for-feedback/39297) for more info.
