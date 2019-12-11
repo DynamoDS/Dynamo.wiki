@@ -1,6 +1,7 @@
 
 
 ### 2.5 (WIP)
+https://github.com/DynamoDS/Dynamo/compare/RC2.4.1_master..RC2.5.0_master?expand=1
 
 User Enhancements:
 * Dynamo Integration documentation added to the repo: [here](https://github.com/DynamoDS/Dynamo/blob/master/doc/integration_docs/0_intro.md) (how to add Dynamo to your application)
@@ -11,7 +12,13 @@ User Enhancements:
 * Cleanup margins and UI rough edges of Workspace Dependency Viewer extension.
 * Add refresh capability to Workspace Dependency Viewer.
 * Remove downvote from PackageManagerClient to reduce confusion.
-
+* Small performance improvement in preparing data for rendering of geometry.
+* Add text to Filter button in packageManager UI to make finding this functionality easier.
+* Deprecate menu item is no longer shown for packages one does not own.
+* `Workspace Dependencies Viewer` renamed to `Workspace References` and tooltips made more clear.
+* Better interoperation with Python int64 types.
+* Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 
+* 
 
 API Changes:
 * LibG no longer requires manual disposal of geometry which goes out of scope in c# or python. This is only required when using threads. See [this forum post](https://forum.dynamobim.com/t/dynamo-geometry-stability-improvements-request-for-feedback/39297) for more info.
@@ -19,13 +26,23 @@ API Changes:
 * Added `ViewModelCommandExecutive` to expose more ViewModel commands to ViewExtension authors.
 * Add additional equals node with tolerance.
 * Added PerformanceBenchmark CI test failure when performance degrades.
+* Support ASM226, drop ASM 223 support.
+* Addition of `DummyNodesReloaded` event to `WorkspaceModel`
+* Update to latest versions of Greg.dll to avoid package upload size limitations and timeouts.
+* transform_all.bat file used for assembly version generation was made more robust on all visual studio versions.
+* XMLtoMarkdown project removed.
+* 
 
 Bug Fixes:
 * Coordinate Systems render with correct colors for each axis.
 * Cleanup many viewModel and view memory leaks.
 * Fix a crash that occurred when users tried to call static functions that did not exist.
 * Fix list node descriptions.
-*
+* Include d3d43Compiler to support background preview of geometry on clean windows 10 installations.
+* Fix regression in ExtensionLibraryLoader API `LoadNodeLibrary` stopped adding ZeroTouch nodes to library - this is fixed.
+* Fixed description of `List.Diagonal` `Left` and `Right`
+* Fix Crash when python editor was used on workspace that had been closed.
+* 
 
 Known Issues:
 
