@@ -8,7 +8,7 @@ User Enhancements:
 * Improved Stability of LibG (Dynamo geometry). Users should no longer see hangs with large amounts of geometry - where memory use does not increase. 🎉 
 * When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph.
 * UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore.
-* Workspace Dependency Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
+* Workspace References Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
 * Cleanup margins and UI rough edges of Workspace Dependency Viewer extension.
 * Add refresh capability to Workspace Dependency Viewer.
 * Remove downvote from PackageManagerClient to reduce confusion.
