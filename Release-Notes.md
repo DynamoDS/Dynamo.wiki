@@ -31,7 +31,7 @@ API Changes:
 * Update to latest versions of Greg.dll to avoid package upload size limitations and timeouts.
 * transform_all.bat file used for assembly version generation was made more robust on all visual studio versions.
 * XMLtoMarkdown project removed.
-* 
+* `Microsoft.Office.Interop.dll` is no longer included in DynamoCore packages.
 
 Bug Fixes:
 * Coordinate Systems render with correct colors for each axis.
