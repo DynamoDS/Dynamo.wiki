@@ -8,6 +8,7 @@ User Enhancements:
 * Improved Stability of LibG (Dynamo geometry). Users should no longer see hangs with large amounts of geometry - where memory use does not increase. 🎉 
 * When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph.
 * UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore.
+* `Workspace Dependencies Viewer` renamed to `Workspace References` and tooltips made more clear.
 * Workspace References Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
 * Cleanup margins and UI rough edges of Workspace References Viewer extension.
 * Add refresh capability to Workspace References Viewer.
@@ -15,7 +16,6 @@ User Enhancements:
 * Small performance improvement in preparing data for rendering of geometry.
 * Add text to Filter button in packageManager UI to make finding this functionality easier.
 * Deprecate menu item is no longer shown for packages one does not own.
-* `Workspace Dependencies Viewer` renamed to `Workspace References` and tooltips made more clear.
 * Better interoperation with Python int64 types.
 * Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 
 * 
