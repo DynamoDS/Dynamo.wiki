@@ -6,6 +6,10 @@ Names of libraries and categories should be capitalized.
 
 Spaces are *not* okay.
 
+* ZeroTouch Libraries 
+Namespaces - use them to avoid conflicts between core Dynamo types, your types, and the types from other node libraries. [[https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/namespaces/][Read more.]]
+ 
+
 * Subcategories
 /Create subcategory/ contains constructors.  These nodes create the given object from other types of inputs.
 These have keyword “By” at the beginning of their name.
