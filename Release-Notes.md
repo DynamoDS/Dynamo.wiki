@@ -4,20 +4,20 @@
 https://github.com/DynamoDS/Dynamo/compare/RC2.4.1_master..RC2.5.0_master?expand=1
 
 User Enhancements:
-* Dynamo Integration documentation added to the repo: [here](https://github.com/DynamoDS/Dynamo/blob/master/doc/integration_docs/0_intro.md) (how to add Dynamo to your application)
+* Dynamo Integration documentation added to the repo: [here](https://github.com/DynamoDS/Dynamo/blob/master/doc/integration_docs/0_intro.md) (how to add Dynamo to your application) [PR](https://github.com/DynamoDS/Dynamo/pull/10003)
 * Improved Stability of LibG (Dynamo geometry). Users should no longer see hangs with large amounts of geometry - where memory use does not increase. 🎉 
-* When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph.
-* UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore.
-* `Workspace Dependencies Viewer` renamed to `Workspace References` and tooltips made more clear.
-* Workspace References Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. 
-* Cleanup margins and UI rough edges of Workspace References Viewer extension.
-* Add refresh capability to Workspace References Viewer.
-* Remove downvote from PackageManagerClient to reduce confusion.
-* Small performance improvement in preparing data for rendering of geometry.
-* Add text to Filter button in packageManager UI to make finding this functionality easier.
-* Deprecate menu item is no longer shown for packages one does not own.
-* Better interoperation with Python int64 types.
-* Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 
+* When a package is installed, ZeroTouch nodes which are unresolved will be resolved without reopening the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/10011) 
+* UnresolvedNode messages are much more helpful, pointing to the real assembly or type name of the missing node instead of DynamoCore. [PR](https://github.com/DynamoDS/Dynamo/pull/10051)
+* `Workspace Dependencies Viewer` renamed to `Workspace References` and tooltips made more clear. [PR](https://github.com/DynamoDS/Dynamo/pull/10155)
+* Workspace References Viewer will raise an alert if Dynamo requires a restart to finish uninstalling a package. [PR](https://github.com/DynamoDS/Dynamo/pull/9982)
+* Cleanup margins and UI rough edges of Workspace References Viewer extension. 
+* Add refresh capability to Workspace References Viewer. [PR](https://github.com/DynamoDS/Dynamo/pull/10046)
+* Remove downvote from PackageManagerClient to reduce confusion. [PR](https://github.com/DynamoDS/Dynamo/pull/9950)
+* Small performance improvement in preparing data for rendering of geometry. [PR](https://github.com/DynamoDS/Dynamo/pull/10143)
+* Add text to Filter button in packageManager UI to make finding this functionality easier. [PR](https://github.com/DynamoDS/Dynamo/pull/10181)
+* Deprecate menu item is no longer shown for packages one does not own. [PR](https://github.com/DynamoDS/Dynamo/pull/10091)
+* Better interoperation with Python int64 types. [PR](https://github.com/DynamoDS/Dynamo/pull/10096)
+* Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 [PR](https://github.com/DynamoDS/Dynamo/pull/10083)
 
 
 API Changes:
