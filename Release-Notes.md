@@ -18,20 +18,24 @@ User Enhancements:
 * Deprecate menu item is no longer shown for packages one does not own. [PR](https://github.com/DynamoDS/Dynamo/pull/10091)
 * Better interoperation with Python int64 types. [PR](https://github.com/DynamoDS/Dynamo/pull/10096)
 * Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 [PR](https://github.com/DynamoDS/Dynamo/pull/10083)
+* 
 
 
 API Changes:
 * LibG no longer requires manual disposal of geometry which goes out of scope in c# or python. This is only required when using threads. See [this forum post](https://forum.dynamobim.com/t/dynamo-geometry-stability-improvements-request-for-feedback/39297) for more info.
 * `-gp` flag to load a specific ASM version - useful for those integrating Dynamo into products.
-* Added `ViewModelCommandExecutive` to expose more ViewModel commands to ViewExtension authors.
+* Added `ViewModelCommandExecutive` to expose more ViewModel commands to ViewExtension authors. [PR](https://github.com/DynamoDS/Dynamo/pull/9944)
 * Add additional equals node with tolerance.
 * Added PerformanceBenchmark CI test failure when performance degrades.
-* Support ASM226, drop ASM 223 support.
+* Support ASM226, drop ASM 223 support. [PR](https://github.com/DynamoDS/Dynamo/pull/10152)
 * Addition of `DummyNodesReloaded` event to `WorkspaceModel`
 * Update to latest versions of Greg.dll to avoid package upload size limitations and timeouts.
-* transform_all.bat file used for assembly version generation was made more robust on all visual studio versions.
+* transform_all.bat file used for assembly version generation was made more robust on all visual studio versions. [PR](https://github.com/DynamoDS/Dynamo/pull/10109)
 * XMLtoMarkdown project removed.
-* `Microsoft.Office.Interop.dll` is no longer included in DynamoCore packages.
+* `Microsoft.Office.Interop.dll` is no longer included in DynamoCore packages. [PR](https://github.com/DynamoDS/Dynamo/pull/10197)
+* A new package load location is added where packages can be installed for all users of a machine - this location requires packages to be signed with a valid certificate. [PR](https://github.com/DynamoDS/Dynamo/pull/10221)
+* Added API for hiding analytics controls. [PR](https://github.com/DynamoDS/Dynamo/pull/10217)
+
 
 Bug Fixes:
 * Coordinate Systems render with correct colors for each axis.
@@ -39,11 +43,12 @@ Bug Fixes:
 * Fix a crash that occurred when users tried to call static functions that did not exist.
 * Fix list node descriptions.
 * Include d3d43Compiler to support background preview of geometry on clean windows 10 installations.
-* Fix regression in ExtensionLibraryLoader API `LoadNodeLibrary` stopped adding ZeroTouch nodes to library - this is fixed.
+* Fix regression in ExtensionLibraryLoader API `LoadNodeLibrary` stopped adding ZeroTouch nodes to library - this is fixed. [PR](https://github.com/DynamoDS/Dynamo/pull/10187)
 * Fixed description of `List.Diagonal` `Left` and `Right`
-* Fix Crash when python editor was used on workspace that had been closed.
-* DesignScript function definitions from previously closed workspace can no longer be used in a newly created workspace as expected.
+* Fix Crash when python editor was used on workspace that had been closed. [PR](https://github.com/DynamoDS/Dynamo/pull/9988)
+* DesignScript function definitions from previously closed workspace can no longer be used in a newly created workspace as expected. [PR](https://github.com/DynamoDS/Dynamo/pull/10113)
 * Memory from previously run workspace is now cleared up when a new workspace is created.
+* Fix a crash that occurred when `DynamoScheduler` thread is aborted before shutdown is called while LibG Geometry still in finalizer queue. [PR](https://github.com/DynamoDS/Dynamo/pull/10229)
 
 Known Issues:
 
