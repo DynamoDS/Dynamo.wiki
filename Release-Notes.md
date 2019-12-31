@@ -17,8 +17,7 @@ User Enhancements:
 * Add text to Filter button in packageManager UI to make finding this functionality easier. [PR](https://github.com/DynamoDS/Dynamo/pull/10181)
 * Deprecate menu item is no longer shown for packages one does not own. [PR](https://github.com/DynamoDS/Dynamo/pull/10091)
 * Better interoperation with Python int64 types. [PR](https://github.com/DynamoDS/Dynamo/pull/10096)
-* Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 [PR](https://github.com/DynamoDS/Dynamo/pull/10083)
-* 
+* Large performance improvement (order of magnitude) when creating elements in Revit when running a large graph. 🎉 [PR](https://github.com/DynamoDS/Dynamo/pull/10083) 
 
 
 API Changes:
