@@ -42,7 +42,7 @@ Over the last several months, we have had a strong focus on 4 areas:
 Our goal in this next few months is three-fold: 
 
 * Keeping the lights on by making sure Dynamo can talk to our Host applications 
-* Delivering on our [TuneUp](https://github.com/DynamoDS/TuneUp) and _Workspace Dependency Viewer_ extensions 
+* Delivering on our [TuneUp](https://github.com/DynamoDS/TuneUp) and _Workspace References Viewer_ extensions 
 * Dive deep into performance of the overall system to better target fixes for users 
 
 You can access all of our latest releases through [Dynamo Sandbox](https://github.com/DynamoDS/Dynamo/releases) (Our core technology environment targeted at the testing of new features, development and feedback) right now, or wait for your favourite host to integrate the newer versions of Dynamo in the near future!   
@@ -80,7 +80,7 @@ Given that these errors will continue to crop up when nodes are used inappropria
 
 ## Ongoing work 
 
-We are wrapping up work on the **Workspace Dependency viewer** - name to be determined (So please sing out if you have a good one!). This viewer will allow a user to understand what packages their graph contains, install any missing packages directly from the extension and resolve any conflicting package states (i.e. where you have a version of the package that is different to the one used in the creation of the graph). 
+We are wrapping up work on the **Workspace References viewer** - name to be determined (So please sing out if you have a good one!). This viewer will allow a user to understand what packages their graph contains, install any missing packages directly from the extension and resolve any conflicting package states (i.e. where you have a version of the package that is different to the one used in the creation of the graph). 
 
 Work is also ongoing with [TuneUp](https://github.com/DynamoDS/TuneUp), with a first release slated for this quarter that will allow you to see how long each node takes to execute in your graph. Initially being released via the _Package Manager_, this view extension will eventually be wrapped up into Dynamo Core after enough time out in the wild to iron out any residual kinks. In order to enable this view extension, we have also **cleaned up our public facing profiling API’s** which will allow you, the community, to also build extensions using this feature! 
 
@@ -209,7 +209,7 @@ We want you to be able to share your graphs with ease - where a graph you receiv
 
  
 
-We want to get rid of this ambiguity and inefficient time spend of the days of old! So, we are adding a **Package Dependency Viewer** that will tell you what packages are missing from your graph, allow you to resolve package conflicts and also allow you to install missing packages directly from a sidebar panel. This will mean you can share your graph and help your peers learn more about packages they may not have discovered yet! 
+We want to get rid of this ambiguity and inefficient time spend of the days of old! So, we are adding a **Workspace References Viewer** that will tell you what packages are missing from your graph, allow you to resolve package conflicts and also allow you to install missing packages directly from a sidebar panel. This will mean you can share your graph and help your peers learn more about packages they may not have discovered yet! 
 
  
 
