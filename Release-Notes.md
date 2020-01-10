@@ -45,8 +45,6 @@ Bug Fixes:
 * Fix regression in ExtensionLibraryLoader API `LoadNodeLibrary` stopped adding ZeroTouch nodes to library - this is fixed. [PR](https://github.com/DynamoDS/Dynamo/pull/10187)
 * Fixed description of `List.Diagonal` `Left` and `Right`
 * Fix Crash when python editor was used on workspace that had been closed. [PR](https://github.com/DynamoDS/Dynamo/pull/9988)
-* DesignScript function definitions from previously closed workspace can no longer be used in a newly created workspace as expected. [PR](https://github.com/DynamoDS/Dynamo/pull/10113)
-* Memory from previously run workspace is now cleared up when a new workspace is created. [PR](https://github.com/DynamoDS/Dynamo/pull/10113)
 * Fix a crash that occurred when `DynamoScheduler` thread is aborted before shutdown is called while LibG Geometry still in finalizer queue. [PR](https://github.com/DynamoDS/Dynamo/pull/10229)
 
 Known Issues:
