@@ -46,6 +46,7 @@ Bug Fixes:
 * Fixed description of `List.Diagonal` `Left` and `Right`
 * Fix Crash when python editor was used on workspace that had been closed. [PR](https://github.com/DynamoDS/Dynamo/pull/9988)
 * Fix a crash that occurred when `DynamoScheduler` thread is aborted before shutdown is called while LibG Geometry still in finalizer queue. [PR](https://github.com/DynamoDS/Dynamo/pull/10229)
+* Signed some binaries which had been missed.
 
 Known Issues:
 
