@@ -4,7 +4,7 @@ Custom nodes, that are the part of package, support icons.
 Open node with Notepad. Find its ID. It will look something like 
      ID="4cdf5500-fe21-402e-acb7-bb9fc1b5a64b"
 
-2) Open Visual Studio. As a template, choose ```Visual C#``` > ```Class Library```. 
+2) Open Visual Studio. As a template, choose ```Visual C#``` > ```Class Library```. If you have options for which type of class library to use, choose the 'NET Framework' library, and specify framework version 2.0 (later versions of Visual Studio).
 
 3) Create in your solution resx file, named `PackageImages.resx`. Right click in Solution Explorer, choose ```Add``` > ```New Item...```. Scroll down to ```Resources File```. 
 
@@ -62,3 +62,21 @@ Small image should be 32x32px while large image works best at 128x128px.
 ##Extracting a large number of node IDs
 If your package contains a large number of nodes you can use this script to automatically extract the IDs of all nodes in a given directory:
 https://raw.githubusercontent.com/CAAD-RWTH/ClockworkForDynamo/master/workflow_samples/0.7.x/ExtractNodeIDs/ExtractNodeIDs.dyn
+
+##Adjustments to the workflow in Visual Studio 2019
+There are some adjustments required to the text block to be added to the .csproj file in step 7. All steps should be followed the same way (although strong typing does not seem to be an issue anymore.
+
+Use the following code instead:
+
+```xml
+  <Target Name="BeforeBuild">
+    <GetReferenceAssemblyPaths TargetFrameworkMoniker=".NETFramework, Version=v2.0">
+      <Output TaskParameter="FullFrameworkReferenceAssemblyPaths" PropertyName="FrameworkAssembliesPath" />
+    </GetReferenceAssemblyPaths>
+	<GenerateResource SdkToolsPath="$(TargetFrameworkSDKToolsDirectory)" UseSourcePath="true" Sources="$(ProjectDir)RevitNodesImages.resx" OutputResources="$(ProjectDir)RevitNodesImages.resources" References="$(FrameworkAssembliesPath)System.Drawing.dll" />
+    <GenerateResource UseSourcePath="true" Sources="$(ProjectDir)PackageImages.resx" OutputResources="$(ProjectDir)PackageImages.resources" References="$(FrameworkAssembliesPath)System.Drawing.dll" />
+    <AL TargetType="library" EmbedResources="$(ProjectDir)PackageImages.resources" OutputAssembly="$(OutDir)Package.customization.dll" />
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+```
