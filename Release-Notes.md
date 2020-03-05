@@ -1,3 +1,6 @@
+### 2.5.2
+* Hotfix release to address a security issue
+
 ### 2.5.1
 * Hotfix release to address an internal issue for AutoCAD vertical integrators
 
