@@ -19,11 +19,14 @@ API Changes:
 Bug Fixes:
 * Update System.Windows.Interactivity to align with Revit to address an issue where the UI would become unresponsive and NodeViews would not load. [PR](https://github.com/DynamoDS/Dynamo/pull/10170)
 * Fix a crash with node2Code [PR](https://github.com/DynamoDS/Dynamo/pull/10305)
-Known Issues:
 * Fix a crash with undo/redo and unresolved nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/10315)
 * Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
 * Fix a crash that could occur if LibG was not loaded.[PR](https://github.com/DynamoDS/Dynamo/pull/10148)
 * Fixed a crash that occurred when drawing curves on lowest precision setting.
+
+
+Known Issues:
+
 
 Binary Delivery Changes:
 
