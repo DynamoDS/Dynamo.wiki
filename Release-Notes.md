@@ -1,4 +1,4 @@
-### 2.6
+### 2.6 (WIP)
 https://github.com/DynamoDS/Dynamo/compare/RC2.5.2_master..master?expand=1
 
 User Enhancements:
