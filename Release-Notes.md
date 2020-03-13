@@ -23,6 +23,7 @@ Known Issues:
 * Fix a crash with undo/redo and unresolved nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/10315)
 * Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
 * Fix a crash that could occur if LibG was not loaded.[PR](https://github.com/DynamoDS/Dynamo/pull/10148)
+* Fixed a crash that occurred when drawing curves on lowest precision setting.
 
 Binary Delivery Changes:
 
