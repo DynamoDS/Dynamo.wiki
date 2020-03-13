@@ -1,3 +1,32 @@
+### 2.6
+https://github.com/DynamoDS/Dynamo/compare/RC2.5.2_master..master?expand=1
+
+User Enhancements:
+* Update DynamoRevit Sample file titles [PR](https://github.com/DynamoDS/Dynamo/pull/10159)
+* Close Workspace References Extension automatically when workspace is closed. [PR](https://github.com/DynamoDS/Dynamo/pull/10280)
+* Add a new version of NodeLibrary extension to Dynamo that does not require CEFSharp [PR](https://github.com/DynamoDS/Dynamo/pull/10241)
+* Default ports now show in italics if enabled. [PR](https://github.com/DynamoDS/Dynamo/pull/10361)
+* CodeBlockNodes show line numbers - there is a global option to disable this behavior. [PR](https://github.com/DynamoDS/Dynamo/pull/10362)
+* Large performance/mem improvement by avoiding memory allocation for CLR objects on the Dynamo VM heap - as this functionality was not used. [PR](https://github.com/DynamoDS/Dynamo/pull/10026)
+
+
+API Changes:
+
+* Obsolete methods on the `HelixRenderPackage` class using Geometry types for setting transforms - in the future this should be done with matrices directly.
+* `HandlingEventTrigger` Obsoleted.
+* `ToggleIsUsageReportingApproved` Obsoleted.
+
+Bug Fixes:
+* Update System.Windows.Interactivity to align with Revit to address an issue where the UI would become unresponsive and NodeViews would not load. [PR](https://github.com/DynamoDS/Dynamo/pull/10170)
+* Fix a crash with node2Code [PR](https://github.com/DynamoDS/Dynamo/pull/10305)
+Known Issues:
+* Fix a crash with undo/redo and unresolved nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/10315)
+* Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
+* Fix a crash that could occur if LibG was not loaded.[PR](https://github.com/DynamoDS/Dynamo/pull/10148)
+
+Binary Delivery Changes:
+
+
 ### 2.5.2
 * Hotfix release to address a security issue
 
