@@ -1,7 +1,7 @@
 
 In this article we describe how to automatically register batch icons for Zero Touch . This is a follow-up article Add Icons for a Zero Touch Assembly or NodeModel assembly.You can find it <a href="https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly" target="_blank">here</a>.
 
-This problem occurs when we start adding more images to the widget and so much that we have to do it again so much time.I asked myself the question on the forum and solved it.To automate this work I will demonstrate how to solve the problem quickly as below : 
+This problem occurs when we start adding more images to the widget and so much that we have to do it again so much time.I asked myself the question on the <a href="https://forum.dynamobim.com/t/problem-with-insert-icon-in-zero-touch-node/48059/2" target="_blank">forum </a> and solved it.To automate this work I will demonstrate how to solve the problem quickly as below : 
 1. Search and download packages with the name QRImage on Dynamo.
 2. Open the Sample.dyn file in the extra directory path.You can also download that file <a href="https://www.mediafire.com/file/ha1m0uq65usgmzz/Sample.dyn/file" target="_blank">here</a> 
 3. All you need to do is modify the dll path and image creation path, with just a click of a button you can create a whole series of images with the required size in accordance with the name that the Zerotouch describes.
