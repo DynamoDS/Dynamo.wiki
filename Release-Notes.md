@@ -7,8 +7,8 @@ User Enhancements:
 * Add a new version of NodeLibrary extension to Dynamo that does not require CEFSharp [PR](https://github.com/DynamoDS/Dynamo/pull/10241)
 * Default ports now show in italics if enabled. [PR](https://github.com/DynamoDS/Dynamo/pull/10361)
 * CodeBlockNodes show line numbers - there is a global option to disable this behavior. [PR](https://github.com/DynamoDS/Dynamo/pull/10362)
-* Large performance/mem improvement by avoiding memory allocation for CLR objects on the Dynamo VM heap - as this functionality was not used. [PR](https://github.com/DynamoDS/Dynamo/pull/10026)
-
+* Large performance/memory improvement by avoiding memory allocation for CLR objects on the Dynamo VM heap - as this functionality was not used. [PR](https://github.com/DynamoDS/Dynamo/pull/10026)
+* Large (up to 100x) performance improvement in PolyCurve intersection specially, and improved performance with PolyCurves in genernal.
 
 API Changes:
 
@@ -29,6 +29,9 @@ Known Issues:
 
 
 Binary Delivery Changes:
+
+### 2.0.4 (Dynamo For Revit)
+* Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
 
 
 ### 2.5.2
