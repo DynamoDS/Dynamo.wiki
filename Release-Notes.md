@@ -23,7 +23,7 @@ Bug Fixes:
 * Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
 * Fix a crash that could occur if LibG was not loaded.[PR](https://github.com/DynamoDS/Dynamo/pull/10148)
 * Fixed a crash that occurred when drawing curves on lowest precision setting.
-
+* Fixed an issue where using the scroll wheel in the node library would stop working.
 
 Known Issues:
 
