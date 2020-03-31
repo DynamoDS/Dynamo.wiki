@@ -10,7 +10,7 @@ User Enhancements:
 * Large performance/memory improvement by avoiding memory allocation for CLR objects on the Dynamo VM heap - as this functionality was not used. [PR](https://github.com/DynamoDS/Dynamo/pull/10026)
 * Large (up to 100x) performance improvement in PolyCurve intersection, and improved performance with PolyCurves in general.
 * Documentation Browser extension is added to core.
-* Noes which were manually renamed display a tag.
+* Nodes which were manually renamed display a tag, and the original name is added to the node description tooltip.
 
 API Changes:
 
