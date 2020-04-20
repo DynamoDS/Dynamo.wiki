@@ -28,7 +28,7 @@ Bug Fixes:
 * Fixed an issue where using the scroll wheel in the node library would stop working.
 
 Known Issues:
-
+* Dummy nodes(unloaded zero touch nodes) and unloaded custom nodes will not have renamed tag displayed. Instead, the tag will be displayed after nodes are resolved.
 
 Binary Delivery Changes:
 
