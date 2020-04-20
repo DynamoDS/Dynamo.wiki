@@ -1,5 +1,4 @@
-### 2.6 (WIP)
-https://github.com/DynamoDS/Dynamo/compare/RC2.5.2_master..master?expand=1
+### 2.6.0
 
 User Enhancements:
 * Update DynamoRevit Sample file titles [PR](https://github.com/DynamoDS/Dynamo/pull/10159)
