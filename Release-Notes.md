@@ -26,7 +26,7 @@ API Changes:
 
 
 Bug Fixes:
-* Fixed a bug where `Surface.FileNormal` lost the trimming edges for the surface. These are correctly retained now.
+* Fixed a bug where `Surface.FlipNormal` lost the trimming edges for the surface. These are correctly retained now.
 * Updated Greg binary using new package manager routes for faster querying of individual package version information during download and UI display.
 
 * Fixed a problem where custom nodes were unresolved after loading a zero touch package[PR](https://github.com/DynamoDS/Dynamo/pull/10591)
