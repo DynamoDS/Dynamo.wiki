@@ -35,7 +35,7 @@ Bug Fixes:
 * Fixed an issue where multiple node entries were added to package contents under manage package dialog.
 * Fixed a crash that occurred when deleting code block nodes using imperative language.
 * Fixed an issue where `AND` and `OR` nodes would cause upstream nodes to return null.
-* Fixed a crash where calling a static method with an instance would crash. ie `Curve.Patch();`
+* Fixed a crash where calling a static method with an instance would crash if the instance was not provided. i.e. `Curve.Patch();`
 * Fixed an issue where an instance method passed a list containing an empty list did not replicate properly. [PR](https://github.com/DynamoDS/Dynamo/pull/10633)
 * Fixed an issue where installing a package could cause a crash.
 * Fixed incorrect warning messsage on unit conversion node.
