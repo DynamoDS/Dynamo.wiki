@@ -1,3 +1,52 @@
+
+### 2.7.0 WIP
+
+User Enhancements:
+* Better autocomplete behavior in codeblocks [PR](https://github.com/DynamoDS/Dynamo/pull/10558)
+* More consistent multiple definition warnings in codeblocks [PR](https://github.com/DynamoDS/Dynamo/pull/10558)
+* More consistent Node2Code in codeblocks for hidden classes [PR](https://github.com/DynamoDS/Dynamo/pull/10558)
+* If Dynamo runs out of memory while trying to draw many 3d meshes, it will not crash, but disable 3d preview.
+* Improved speed of package download via workspace references extension.
+* Improved speed of UI display for manage packages dialog.
+* Improved search speed for package manager.
+* Added a new node `String.ToTitle`
+* Introduces first Python3 interop with Dynamo behind debug flags.
+* 
+
+API Changes:
+* Introduction of Autodesk Analytics into Dynamo Core - not yet enabled.
+* Introduction of DebugModes using config file.
+* Obsoleted `ListRequiredPackageVersions`
+* Obsoleted `PackageUtilities `
+* Obsoleted `FilterFuturePackages`
+* Obsoleted `UpdateCmdLineInterpreter`
+* PythonNodes know have a property `Engine` Be cautious in referencing this as it may change as we iterate on the Python 3 interop.
+* WIP - many changes in DynamoCoreWPF related to Helix/SharpDX version. We have determined that these changes should only effect a small number of extensions and will move forward with these changes to update our aging helix version to a modern one incorporating bug fixes, memory leak fixes, and removing the need for older directX versions on our users machines which are not longer included in ADSK products, or Windows 10.
+
+
+
+Bug Fixes:
+* Fixed a bug where `Surface.FileNormal` lost the trimming edges for the surface. These are correctly retained now.
+* Updated Greg binary using new package manager routes for faster querying of individual package version information during download and UI display.
+
+* Fixed a problem where custom nodes were unresolved after loading a zero touch package[PR](https://github.com/DynamoDS/Dynamo/pull/10591)
+* Fixed a crash that occurred when dependency ids of a package were null.
+* Fixed an issue that could keep a Dynamo process stuck open when extension UI was not cleaned up.
+* Fixed an issue where multiple node entries were added to package contents under manage package dialog.
+* Fixed a crash that occurred when deleting code block nodes using imperative language.
+* Fixed an issue where `AND` and `OR` nodes would cause upstream nodes to return null.
+* Fixed a crash where calling a static method with an instance would crash. ie `Curve.Patch();`
+* Fixed an issue where an instance method passed a list containing an empty list did not replicate properly. [PR](https://github.com/DynamoDS/Dynamo/pull/10633)
+* Fixed an issue where installing a package could cause a crash.
+* Fixed incorrect warning messsage on unit conversion node.
+* Fixed an issue where the geometry library would fail to load if Navisworks or Inventor was installed on the user's machine.
+
+Known Issues:
+
+Binary Delivery Changes:
+Moving up to .Net 4.8 targets to support Python3 ?
+Helix upgade
+
 ### 2.6.0
 
 User Enhancements:
