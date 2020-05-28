@@ -16,13 +16,13 @@ The Dynamo Mesh Toolkit is part of Autodesk's ongoing mesh research, and as such
 
 ByGeometry take as input Dynamo geometry objects, such as Surfaces or Solids. Points and Curves have no mesh representations so are not valid inputs. The number of triangles produced in the conversion is controlled by the two inputs. Tolerance sets an upper bound over the precision of the mesh, meaning the mesh will be at least as close to the base Surface or Solid as specified (sometimes closer). Set this to -1 to let Dynamo choose a sensible tolerance. maxGridLines sets the maximum number of triangles in the U or V direction. This can help you set a loose upper bound on the number of triangles produced.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/sphere.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/sphere.png)
 
 #### By Vertices And Indices
 
 ByVerticesIndices takes a list of Points, representing the corners of the mesh triangles, and a list of indices, representing how the mesh is stitched together, and create a new mesh. The vertices input should be a flat list of sets of three points. The indices input should be a flat list of integers. Each set of three integer designates a triangle in the mesh. The integers specify the index of the point in the point list. The indexes should be 0-indexed, ie the first point of list has index 0, the second point has index 1, etc.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/by_verts_indices.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/by_verts_indices.png)
 
 #### Mesh Primitives
 
@@ -56,7 +56,7 @@ The CloseCracks method removes internal boundaries on a mesh object. You normall
 
 The Vertices, Edges, and Triangles methods return the underlying Points (vertices), Curves (edges), and Surfaces (triangles) of the mesh. The geometry returned from this method is native Dynamo geometry, with all geometry operations supported, such as extrude, trim, thicken, etc.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/vertices_edges_triangles.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/vertices_edges_triangles.png)
 
 #### Explode
 
@@ -75,7 +75,7 @@ Exports the mesh into a file format. The type of mesh to export is determined by
 
 This image shows the conversion of an OBJ mesh into an STL:
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/export.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/export.png)
 
 #### Generate Support
 
@@ -95,13 +95,13 @@ ImportFile takes the name of a file as input. The file can be of the following t
 * .obj - Wavefront OBJ file
 * .mix - Meshmixer file
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/import_file.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/import_file.png)
 
 #### Intersect
 
 This method intersects the mesh with an input Plane, returning a PolyCurve. This is useful for slicing the mesh for fabrication, for instance on a laser cutter, waterjet cutter, or CNC mill.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/intersect.png)
 
 #### Make Hollow
 
@@ -121,7 +121,7 @@ The MakeWatertight takes a different approach than repair or close cracks, which
 
 This image shows a non-watertight vase, and its watertight equivalent
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/watertight.png)
 
 #### Plane Cut
 
@@ -147,7 +147,7 @@ The repair method attempts to rectify mesh defects such as holes and non-manifol
 
 Note how the repaired mesh below differs from the MakeWatertight mesh above. The MakeWatertight method uses a filling operation, while repair uses a simple capping operation.
 
-![](http://dynamobim.com/wp-content/uploads/forum-assets/patricktierney/03/20/repair.png)
+![](https://dynamobim.org/wp-content/uploads/forum-assets/patricktierney/03/20/repair.png)
 
 #### Smooth
 
