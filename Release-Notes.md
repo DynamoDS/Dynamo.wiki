@@ -47,6 +47,11 @@ Binary Delivery Changes:
 Moving up to .Net 4.8 targets to support Python3 ?
 Helix upgade
 
+### 2.6.1
+
+User Enhancements:
+* Obsoleted Google instrumentation and adopt ADP instrumentation which is consistent with rest of Autodesk products
+
 ### 2.6.0
 
 User Enhancements:
