@@ -11,7 +11,7 @@ User Enhancements:
 * Improved search speed for package manager.
 * Added a new node `String.ToTitle`
 * Introduces first Python3 interop with Dynamo behind debug flags.
-* 
+* PythonEngine version label is shown on nodes which execute python.
 
 API Changes:
 * Introduction of Autodesk Analytics into Dynamo Core - not yet enabled.
