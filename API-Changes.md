@@ -162,8 +162,6 @@ ____
 - `CodeBlockNodeModel.LoadAndCreateConnectors` signature has changed to accept a `SaveContext` parameter.
 - `Dynamo.Updates.IHostManager` folded into `IUpdateManager`.
 
-#### 0.9.0  
-- All node attributes, `NodeNameAttribute`, `NodeCategoryAttribute`, `NodeSearchTagAttribute`..., have been moved from the `Dynamo.Models` namespace to the `Dynamo.Nodes` namespace. *This namespace will change again in the next release.*
 
 ## DynamoCoreWPF  
 
@@ -241,12 +239,6 @@ ____
 
   - `PythonNodeModelsWpf.ScriptEditorWindow` now requires three arguments
 
-#### 0.9.0  
-  - `DSIronPythonNode.PythonNodeBase` is now `PythonNodeModels.PythonNodeBase`
-  - `DSIronPythonNode.PythonNode` is now `PythonNodeModels.PythonNode`
-  - `DSIronPythonNode.PythonStringNode` is now `PythonNodeModels.PythonStringNode`.
-  - `DSIronPythonNode.PythonNodeViewCustomization` is now `PythonNodeModelsWpf.PythonNodeViewCustomization`
-  - `DSIronPythonNode.ScriptEditorWindow` is now `PythonNodeModelsWpf.ScriptEditorWindow`
 
 ### UnitsUI
 #### 2.0
