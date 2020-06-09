@@ -19,6 +19,7 @@ This document details changes to the Dynamo API done in the 2.0 release.
 ## ProtoCore
 - `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
 
+## Dynamo Core
 #### Dynamo.Configuration
 - `IsBackgroundPreviewActive` in `PreferenceSettings.cs` is obsolete now. Please use `BackgroundPreviews`.
 - `IPreviewBubblePreference` is removed.
