@@ -6,3 +6,7 @@
 - `PreferenceSettings` now also implements `IPreviewBubblePreference` and `IBackgroundPreviewPreference`
 - `Dynamo.Wpf.ViewModels.Watch3D.IWatchPreferenceProperties` is added which defines a background preview name used to store the background preview state (on or off) for background preview preferences.
 - `DefaultWatch3DViewModel` now also implements `IWatchPreferenceProperties`
+
+## DynamoServices
+- The `ITransformable` interface has been introduced, this interface can be applied to a render package implemenation to provide users of those render packages with the ability to transform their geometry inside the visualization pipeline. For example, `HelixRenderPackge` as part of Dynamo Studio can make use of Transforms that a node author sets during `tessellation`.
+**Note: this API is still in development and is a new addition post Dynamo 1.0, currently it requires using reflection to make sure it exists to avoid breaking backward compatibility with Dynamo 1.0.** see this entry for more information: [here](https://github.com/DynamoDS/Dynamo/wiki/ITransformable-Interface)
