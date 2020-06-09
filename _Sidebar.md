@@ -65,4 +65,5 @@
 * [Dynamo Versions](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Versions)
 * [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes)
   * [2.7](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.7)
+  * [2.0.2](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.0.2)
 * [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes)
