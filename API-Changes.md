@@ -319,11 +319,6 @@ ____
 - `Dynamo.Wpf.ViewModels.Watch3d.CameraData.Equals` is added.
 - `Dynamo.Wpf.ViewModesl.Watch3d.IWatchPreferenceProperties` folded into `Dynamo.Wpf.ViewModels.Watch3d.IWatch3dViewModel.PreferenceWatchName`.
 
- 
-#### 1.2
-- `DynamoViewModel.OpenIfSaveCommand` is added, which wraps a `DynamoModel.OpenFileCommand` but requests a save check and dialog
-- class `ShowHidePreviewBubblesConverter`, method `TogglePreviewBubblesShowing`, DelegateCommand `TogglePreviewBubblesShowingCommand` are obsolete
-
 ## Workspaces
 #### 2.0
   - The Workspaces assembly is added with methods for serializing and deserializing WorkspaceModel objects to json.
