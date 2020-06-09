@@ -25,12 +25,6 @@ You can also take a look at [documentation of the Dynamo API](http://dynamods.gi
 - `VisitIdentifierNode()`, `VisitIdentifierListNode()` new returns `bool`.
 
 
-## Dynamo Core
-#### 2.0.2
-##### Dynamo.Core
-- `IsConnected` in `PortModel.cs` is now public instead of internal
-
-
 #### 2.0
 
 ##### Dynamo.Configuration
