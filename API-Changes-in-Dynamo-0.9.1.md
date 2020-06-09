@@ -1,4 +1,4 @@
-## Proto Core
+## ProtoCore
 - `Dynamo.Visualization`
   - The `Dynamo.Rendering` namespace has been replaced with `Dynamo.Visualization`
   - `Dynamo.DefaultRenderPackageFactory` is now `Dynamo.Visualization.DefaultRenderPackageFactory`
