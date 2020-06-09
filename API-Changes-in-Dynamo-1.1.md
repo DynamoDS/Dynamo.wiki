@@ -1,5 +1,4 @@
 ## ProtoCore
-#### DynamoGraph
 - `Dynamo.Models.DynamoModel` added `IStartConfiguration2` derived from `IStartConfiguration`.  It contains a single property `IsHeadless`.  If the object passed to `DynamoModel.Start` is derived from this new interface, and the `IsHeadless` property is `true`, then update checking and analytics are disabled.  This interface should be merged with `IStartConfiguration` in 2.0
 - `Dynamo.Interfaces.IPreviewBubblePreference` is added, this interface defines a single bool representing if preview bubbles should be on or off. This interface should be merged with `IPreferences` in 2.0
 - `Dynamo.Interfaces.IBackgroundPreviewPreference` is added, this interface defines settings about different background previews. This interface should be merged with `IPreferences` in 2.0
