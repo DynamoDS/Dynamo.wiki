@@ -86,7 +86,18 @@ Known Issues:
 Binary Delivery Changes:
 
 ### 2.0.4 (Dynamo For Revit)
+User Enhancements 
 * Update UI around analytics to make options more clear and better respect user's choices. [PR](https://github.com/DynamoDS/Dynamo/pull/10347)
+* Large performance improvement when graph contains many nodes and creates Revit elements [PR](https://github.com/DynamoDS/Dynamo/pull/10083)
+
+
+Bug Fixes:
+* Fix A crash when entering a syntax error into a code block node inside a custom node. [PR](https://github.com/DynamoDS/Dynamo/pull/10127)
+* Various memory leak improvements in core. [PR](https://github.com/DynamoDS/Dynamo/pull/9993)
+* `KeepListStructure` did not work reliably when set on a node using right click menu. [PR](https://github.com/DynamoDS/Dynamo/pull/9182)
+
+
+
 
 
 ### 2.5.2
