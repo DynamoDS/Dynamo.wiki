@@ -26,3 +26,23 @@ x = 1
 str(x)
 ```
 
+## Certain types cannot be returned from a Python node (Planned 2.8)
+An easy repro of the issue would be to use the following code in a Python node, with the `CPython3` engine:
+```python
+s = { 'hello', 'world' }
+OUT = s
+```
+The previous tried to return a Python `set` from a Python node. That type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
+
+## TypeError: No method matches given arguments (WIP and Planned 2.8)
+This is an error that might be seen from a .NET function call that receives Python types as arguments. One example that reproduced this in Dynamo 2.7 is:
+```python
+import clr
+clr.AddReference('ProtoGeometry')
+from Autodesk.DesignScript.Geometry import *
+
+point = Point.ByCoordinates(0,0,0)
+```
+In this case, the issue was caused by an inability of Python.NET to determine the overload of `Point.ByCoordinates` to be called, when it should have been `Point.ByCoordinates(double x, double y, double z)`. Event though the arguments of type Python `int` with values of `0` could be converted to Python `float` with values of `0.0`, Python.NET did not attempt this and failed with the message in the title.
+
+This specific problem for `int` to `float` conversions was fixed and will be released in 2.8. Unfortunately the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this, please reach out to us with a detailed repro of the issue.
