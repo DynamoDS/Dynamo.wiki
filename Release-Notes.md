@@ -1,5 +1,5 @@
 
-### 2.7.0 WIP
+### 2.7.0
 
 User Enhancements:
 * Better autocomplete behavior in codeblocks [PR](https://github.com/DynamoDS/Dynamo/pull/10558)
@@ -13,6 +13,7 @@ User Enhancements:
 * Introduces first Python3 interop with Dynamo using PythonNet library.[PR](https://github.com/DynamoDS/Dynamo/pull/10682)
 * PythonEngine version label is shown on nodes which execute python. [PR](https://github.com/DynamoDS/Dynamo/pull/10682)
 * PythonEditor now has more clear tooltips. [PR](https://github.com/DynamoDS/Dynamo/pull/10822)
+* Improved 3d graphics performance utilizing updated Helix and Sharp.DX libraries. 
 
 API Changes:
 * Introduction of Autodesk Analytics into Dynamo Core.
