@@ -65,7 +65,7 @@ As we push to extend Dynamo into new hosts and new environments, the complexity 
 
 We hear your pain and want to make sure that Dynamo is as simple and easy to understand as possible, especially for the novice user. We are embarking on this journey with a **Node Autocomplete feature** that will curate potential options to only those with viable types and then offer suggestions from within this smaller set. It will make your graph creation experience less prone to errors by eliminating nodes that cannot possibly work together, allow you to build graphs faster and in a more intuitive way by only showing you only contextually relevant options and automatically wiring your chosen node into the graph! Expect to see a phased release of this feature as we seek to remove frustration from your daily Dynamo use that starts small, gets it out into your hands for testing and is subsequently iterated on and improved as we learn more about what you want to do with it. 
 
-We are also doing some foundational work to express the [Dynamo Dictionary](https://dictionary.dynamobim.com/2/#/) inside Dynamo which will allow you to see each node in context with a sample file to build a greater understanding of how that node fits into the Dynamo ecosystem. In the future, expect to see in context and in depth help around any Core node of your choosing!  
+We are also doing some foundational work to **express the** [Dynamo Dictionary](https://dictionary.dynamobim.com/2/#/) **inside Dynamo** which will allow you to see each node in context with a sample file to build a greater understanding of how that node fits into the Dynamo ecosystem. In the future, expect to see in context and in depth help around any Core node of your choosing!  
 
 ## Unleashing the (pythonic) beast! 
 
