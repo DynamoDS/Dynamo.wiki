@@ -34,7 +34,7 @@ OUT = s
 ```
 The previous tried to return a Python `set` from a Python node. That type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
 
-## TypeError: No method matches given arguments (WIP and Planned 2.8)
+## TypeError : No method matches given arguments (WIP and Planned 2.8)
 This is an error that might be seen from a .NET function call that receives Python types as arguments. One example that reproduced this in Dynamo 2.7 is:
 ```python
 import clr
@@ -46,3 +46,17 @@ point = Point.ByCoordinates(0,0,0)
 In this case, the issue was caused by an inability of Python.NET to determine the overload of `Point.ByCoordinates` to be called, when it should have been `Point.ByCoordinates(double x, double y, double z)`. Event though the arguments of type Python `int` with values of `0` could be converted to Python `float` with values of `0.0`, Python.NET did not attempt this and failed with the message in the title.
 
 This specific problem for `int` to `float` conversions was fixed and will be released in 2.8. Unfortunately the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this, please reach out to us with a detailed repro of the issue.
+
+## No line number on Python errors (Fixed)
+Most often than not, the `CPython3` engine would omit the line number where an error occurred, making it harder to debug long Python scripts. Errors of type `TypeError` would never provide a line number, while others of type `SyntaxError` would.
+
+This was a rather inconvenient omission in Python.NET that was fixed but not yet released.
+
+## Python `with` blocks don't call `Dispose` for wrapped `IDisposable` .NET objects (Not planned)
+The following example shows what this issue is about:
+```python
+with ClassThatImplementsIDisposable() as something:
+  pass
+```
+Iron Python would call `Dispose()` automatically for `something` when exiting the `with` block. This is not the case for Python.NET, so developers should be aware and call `Dispose()` explicitly if required.
+
