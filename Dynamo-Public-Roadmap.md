@@ -85,7 +85,7 @@ Subsequent to this parity play, upgrading _Helix Toolkit_ unlocks the abilit
 
 ## Ongoing work 
 
-We are continuing to deliver work that will **use simpler language and improve the overall performance of Dynamo**. This is in conjunction with a **continual improvement to stability** by increasing our MTBF (Mean-time between failure... a fancy way of saying Dynamo works for longer before crashing) with a strong focus on fixing crashes and critical bugs. Over the past year, we have seen Dynamo become over twice as stable from Dynamo 1.3 to Dynamo 2.5. 
+We are continuing to deliver work that will **use simpler language and improve the overall performance of Dynamo**. This is in conjunction with a **continual improvement to stability** by increasing our MTBF (Mean-time between failure... a fancy way of saying Dynamo works for longer before crashing) with a strong focus on fixing crashes and critical bugs.
 
 Later in the year we will also explore follow-up work on the **Workspace References viewer**, which helps you install missing packages but could do so much more, and **TuneUp** that allows you to check the overall execution time of your graph as well as explore per-node timings. Both of these extensions are slated for deeper and broader functionality. 
 
