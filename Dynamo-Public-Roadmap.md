@@ -113,7 +113,10 @@ This public roadmap is driving us towards a future where Dynamo provides a simpl
 
 The Dynamo Team 
 
-<details><summary>July 2020</summary>
+
+
+
+<details><summary>November 2019</summary>
 <p>
 Hello everyone - As we did last quarter, we are releasing our **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next quarter, where Dynamo is headed and why we chose this path. 
 
