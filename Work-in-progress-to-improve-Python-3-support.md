@@ -60,3 +60,26 @@ with ClassThatImplementsIDisposable() as something:
 ```
 Iron Python would call `Dispose()` automatically for `something` when exiting the `with` block. This is not the case for Python.NET, so developers should be aware and call `Dispose()` explicitly if required.
 
+## Very big integers are not supported (Fixed)
+Python supports through its `int` type integer values of any size. However, taking that value from Python to .NET requires special considerations, because the target type needs to be able to support very large values as well. Iron Python convert to `BigInteger` automatically, so the following code example would work:
+```python
+# That is bigger than what would fit in an Int64
+x = 11111111111111111111
+OUT = x
+```
+Python.NET did not support converting large integers to `BigInteger` out of the box, so additional work was required to make it work.
+
+## Custom Python objects cannot transcend a Python script node (Not planned)
+Iron Python allowed to return objects of custom classes defined in the same Python script node. An example of this would be the following:
+```python
+class Dog:
+  kind = 'canine'
+  
+  def __init__(self, name):
+    self.name = name
+
+OUT = Dog('Rex')
+```
+Even though the output from that node would not be of much use in Dynamo, it could be reused in another Python node, allowing certain degree of code reuse between nodes.
+
+The type of integration that Python.NET provides does not allow to move custom objects out of the scope of a Python node.
