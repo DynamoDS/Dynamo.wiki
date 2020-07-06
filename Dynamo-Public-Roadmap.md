@@ -2,6 +2,8 @@
   <img width="400" height="340" img src="https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/09/11/dynamoPublicRoadmap-square-standard.png">
 </p>
 
+<details><summary>July 2020</summary>
+<p>
 Hello everyone - As we did last quarter, we are releasing our **Public Roadmap** to talk about the awesome new features and developments on Dynamo we're working on right now and into the near future! In this Roadmap you'll find out what we are working on for the next quarter, where Dynamo is headed and why we chose this path. 
 
 But first, a quick caveat... 
@@ -117,7 +119,8 @@ The Dynamo Team
 
 # Previous Roadmaps
 
-
+</p>
+</details>
 <details><summary>September 2019</summary>
 <p>
 
