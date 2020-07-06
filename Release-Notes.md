@@ -39,7 +39,7 @@ Bug Fixes:
 * Fixed an issue that could keep a Dynamo process stuck open when extension UI was not cleaned up. [PR](https://github.com/DynamoDS/Dynamo/pull/10557)
 * Fixed an issue where multiple node entries were added to package contents under manage package dialog.[PR](https://github.com/DynamoDS/Dynamo/pull/10550)
 * Fixed a crash that occurred when deleting code block nodes using imperative language. [PR](https://github.com/DynamoDS/Dynamo/pull/10605)
-* Fixed an issue where `AND` and `OR` nodes would cause upstream nodes to return null. [PR](https://github.com/DynamoDS/Dynamo/pull/10512
+* Fixed an issue where `AND` and `OR` nodes would cause upstream nodes to return null. [PR](https://github.com/DynamoDS/Dynamo/pull/10512)
 * Fixed a crash where calling a static method with an instance would crash if the instance was not provided. i.e. `Curve.Patch();` [PR](https://github.com/DynamoDS/Dynamo/pull/10630)
 * Fixed an issue where an instance method passed a list containing an empty list did not replicate properly. [PR](https://github.com/DynamoDS/Dynamo/pull/10633)
 * Fixed an issue where installing a package could cause a crash.
