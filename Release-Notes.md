@@ -22,19 +22,19 @@ API Changes:
 * Obsoleted `PackageUtilities `
 * Obsoleted `FilterFuturePackages`
 * Obsoleted `UpdateCmdLineInterpreter`
-* PythonNodes know have a property `Engine` Be cautious in referencing this as it may change as we iterate on the Python 3 interop.
-* Many changes in DynamoCoreWPF related to Helix/SharpDX version. We have determined that these changes should only effect a small number of extensions and will move forward with these changes to update our aging helix version to a modern one incorporating bug fixes, memory leak fixes, and removing the need for older directX versions on our users machines which are not longer included in ADSK products, or Windows 10. https://dynamobim.org/dynamo-graphics-updates/
+* PythonNodes now have a property `Engine`. Be cautious in referencing this as it may change as we iterate on the Python 3 interop.
+* Many changes in DynamoCoreWPF related to Helix/SharpDX version. We have determined that these changes should only affect a small number of extensions. We will move forward with these changes to update our aging helix version to a modern one incorporating bug fixes, memory leak fixes, and removing the need for older directX versions on our user's machines which are no longer included in ADSK products, or Windows 10. https://dynamobim.org/dynamo-graphics-updates/
 * `System.Collections.Immutable` now added as nuget package dependency. [PR](https://github.com/DynamoDS/Dynamo/pull/10804)
 * Nugets updated to include .net 4.8 folder. [PR](https://github.com/DynamoDS/Dynamo/pull/10732)
 * Increased testing coverage throughout DynamoCore.
 * Increase performance and unify rendering of point and line visualization using shaders. [PR](https://github.com/DynamoDS/Dynamo/pull/10709)
-* In `TestMode` Dynamo will no longer log to a file, instead logging to std.out. [PR](https://github.com/DynamoDS/Dynamo/pull/10651)
+* In `TestMode` Dynamo will no longer log to a file, instead, we log to std.out. [PR](https://github.com/DynamoDS/Dynamo/pull/10651)
 
 
 Bug Fixes:
 * Fixed a bug where `Surface.FlipNormal` lost the trimming edges for the surface. These are correctly retained now.
 * Updated Greg binary using new package manager routes for faster querying of individual package version information during download and UI display.[PR](https://github.com/DynamoDS/Dynamo/pull/10564)
-* Fixed a problem where custom nodes were unresolved after loading a zero touch package[PR](https://github.com/DynamoDS/Dynamo/pull/10591)
+* Fixed a problem where custom nodes were unresolved after loading a zero-touch package[PR](https://github.com/DynamoDS/Dynamo/pull/10591)
 * Fixed a crash that occurred when dependency ids of a package were null. [PR](https://github.com/DynamoDS/Dynamo/pull/10561)
 * Fixed an issue that could keep a Dynamo process stuck open when extension UI was not cleaned up. [PR](https://github.com/DynamoDS/Dynamo/pull/10557)
 * Fixed an issue where multiple node entries were added to package contents under manage package dialog.[PR](https://github.com/DynamoDS/Dynamo/pull/10550)
@@ -43,7 +43,7 @@ Bug Fixes:
 * Fixed a crash where calling a static method with an instance would crash if the instance was not provided. i.e. `Curve.Patch();` [PR](https://github.com/DynamoDS/Dynamo/pull/10630)
 * Fixed an issue where an instance method passed a list containing an empty list did not replicate properly. [PR](https://github.com/DynamoDS/Dynamo/pull/10633)
 * Fixed an issue where installing a package could cause a crash.
-* Fixed incorrect warning messsage on unit conversion node.
+* Fixed incorrect warning message on unit conversion node.
 * Fixed an issue where the geometry library would fail to load if Navisworks or Inventor was installed on the user's machine. [PR](https://github.com/DynamoDS/Dynamo/pull/10621)
 * Fixed a crash when XML docs were badly formatted. [PR](https://github.com/DynamoDS/Dynamo/pull/10674)
 * Fixed a bug where code block output ports would not update. [PR](https://github.com/DynamoDS/Dynamo/pull/10736)
