@@ -13,23 +13,20 @@ User Enhancements:
 * Introduces first Python3 interop with Dynamo using PythonNet library.[PR](https://github.com/DynamoDS/Dynamo/pull/10682)
 * PythonEngine version label is shown on nodes which execute python. [PR](https://github.com/DynamoDS/Dynamo/pull/10682)
 * PythonEditor now has more clear tooltips. [PR](https://github.com/DynamoDS/Dynamo/pull/10822)
-*
-* 
 
 API Changes:
-* Introduction of Autodesk Analytics into Dynamo Core - not yet enabled.
+* Introduction of Autodesk Analytics into Dynamo Core.
 * Introduction of DebugModes using config file.
 * Obsoleted `ListRequiredPackageVersions`
 * Obsoleted `PackageUtilities `
 * Obsoleted `FilterFuturePackages`
 * Obsoleted `UpdateCmdLineInterpreter`
 * PythonNodes know have a property `Engine` Be cautious in referencing this as it may change as we iterate on the Python 3 interop.
-* WIP - many changes in DynamoCoreWPF related to Helix/SharpDX version. We have determined that these changes should only effect a small number of extensions and will move forward with these changes to update our aging helix version to a modern one incorporating bug fixes, memory leak fixes, and removing the need for older directX versions on our users machines which are not longer included in ADSK products, or Windows 10.
+* Many changes in DynamoCoreWPF related to Helix/SharpDX version. We have determined that these changes should only effect a small number of extensions and will move forward with these changes to update our aging helix version to a modern one incorporating bug fixes, memory leak fixes, and removing the need for older directX versions on our users machines which are not longer included in ADSK products, or Windows 10. https://dynamobim.org/dynamo-graphics-updates/
 * `System.Collections.Immutable` now added as nuget package dependency. [PR](https://github.com/DynamoDS/Dynamo/pull/10804)
 * Nugets updated to include .net 4.8 folder. [PR](https://github.com/DynamoDS/Dynamo/pull/10732)
 * Increased testing coverage throughout DynamoCore.
 * Increase performance and unify rendering of point and line visualization using shaders. [PR](https://github.com/DynamoDS/Dynamo/pull/10709)
-* Helix API changes: https://dynamobim.org/dynamo-graphics-updates/
 * In `TestMode` Dynamo will no longer log to a file, instead logging to std.out. [PR](https://github.com/DynamoDS/Dynamo/pull/10651)
 
 
