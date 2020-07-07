@@ -13,39 +13,40 @@ Migrations from version 2 to 3 are purposely left out from this document, as the
 # Issues
 
 ## Python primitives are not .NET objects (Not planned)
-Iron Python supports doing these kind of things:
+Iron Python supports calling .NET functions on Python objects like this:
 ```python
 x = 1
-x.ToString()
+OUT = x.ToString()
 ```
 That works because for Iron Python `x` is actually a variable in .NET, which happens to have a type that implements `ToString` as expected.
 
-The previous does not work for native Python, because the Python type `int` does not have a `ToString` function. However, in Python you could achieve the same by doing this:
+The previous code does not work for native Python, because the Python type `int` does not have a `ToString` function. However, in Python you could achieve the same result by doing this:
 ```python
 x = 1
-str(x)
+OUT = str(x)
 ```
 
 ## Certain types cannot be returned from a Python node (Planned 2.8)
-An easy repro of the issue would be to use the following code in a Python node, with the `CPython3` engine:
+An easy way to reproduce this issue would be to write the following code in a Python node, with the `CPython3` engine:
 ```python
 s = { 'hello', 'world' }
 OUT = s
 ```
-The previous tried to return a Python `set` from a Python node. That type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
+The previous code tried to return a Python `set` from a Python node. This type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
 
 ## TypeError : No method matches given arguments (WIP and Planned 2.8)
-This is an error that might be seen from a .NET function call that receives Python types as arguments. One example that reproduced this in Dynamo 2.7 is:
+A `TypeError` is an error that might be seen from a .NET function call that receives Python types as arguments. One example that is reproducible in Dynamo 2.7 with the addition of CPython3 is:
 ```python
 import clr
 clr.AddReference('ProtoGeometry')
 from Autodesk.DesignScript.Geometry import *
 
 point = Point.ByCoordinates(0,0,0)
+OUT = point
 ```
-In this case, the issue was caused by an inability of Python.NET to determine the overload of `Point.ByCoordinates` to be called, when it should have been `Point.ByCoordinates(double x, double y, double z)`. Event though the arguments of type Python `int` with values of `0` could be converted to Python `float` with values of `0.0`, Python.NET did not attempt this and failed with the message in the title.
+In this case, the `TypeError` issue was caused by an inability of Python.NET to determine that an overload of `Point.ByCoordinates` should have been called. The overload `Point.ByCoordinates(double x, double y, double z)` could have been called by converting the `int` inputs with values of `0` to `float` inputs with values of `0.0`. However, Python.NET did not attempt this and failed with the `TypeError: No method matches given arguments` message.
 
-This specific problem for `int` to `float` conversions was fixed and will be released in 2.8. Unfortunately the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this, please reach out to us with a detailed repro of the issue.
+This specific problem for `int` to `float` conversions was fixed and will be released in 2.8. Unfortunately, the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this type of error, please reach out to us with detailed information about the issue.
 
 ## No line number on Python errors (Fixed)
 Most often than not, the `CPython3` engine would omit the line number where an error occurred, making it harder to debug long Python scripts. Errors of type `TypeError` would never provide a line number, while others of type `SyntaxError` would.
