@@ -18,8 +18,8 @@
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 * [Prepare for a new release](https://github.com/DynamoDS/Dynamo/wiki/Prepare-for-a-new-release)
 
-## Python Upgrade
-* [Work in Progress](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
+## Python3 Upgrade Work
+* [Work in Progress to Improve Python 3 Support](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
 
 ## How To
 
