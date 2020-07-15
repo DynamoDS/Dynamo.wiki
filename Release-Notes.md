@@ -55,9 +55,15 @@ Bug Fixes:
 Known Issues:
 
 Binary Delivery Changes:
-2.7 introduces dependencies on `PythonNet`, `Python.Included`, `Helix 2.11`, `SharpDx 4.0.2`
-In addition to support `PythonNet` DynamoCore now targets .net framework 4.8.
+2.7 introduces dependencies on 
+* `PythonNet`,
+* `Python.Included`, 
+* `Helix 2.11`,
+* `SharpDx 4.0.2`
+* In addition to support `PythonNet` DynamoCore now targets .net framework 4.8.
 
+* LibG now requires VC2019 c++ redistributables. 
+https://visualstudio.microsoft.com/downloads/ _(scroll down other tools and frameworks)_
 
 ### 2.6.1
 
