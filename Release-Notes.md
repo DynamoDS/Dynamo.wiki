@@ -14,6 +14,7 @@ User Enhancements:
 * PythonEngine version label is shown on nodes which execute python. [PR](https://github.com/DynamoDS/Dynamo/pull/10682)
 * PythonEditor now has more clear tooltips. [PR](https://github.com/DynamoDS/Dynamo/pull/10822)
 * Improved 3d graphics performance utilizing updated Helix and Sharp.DX libraries. 
+* Added the ability to select geometry in the background preview and highlight the corresponding node in the graph view. 
 
 API Changes:
 * Introduction of Autodesk Analytics into Dynamo Core.
