@@ -20,6 +20,7 @@
 
 ## Python3 Upgrade Work
 * [Work in Progress to Improve Python 3 Support](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
+* [How to access Python 3 modules (Workaround)](https://github.com/DynamoDS/Dynamo/wiki/Access-to-Python-3-modules-(Workaround))
 
 ## How To
 
