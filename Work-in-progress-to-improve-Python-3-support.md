@@ -70,7 +70,7 @@ OUT = x
 ```
 Python.NET did not support converting large integers to `BigInteger` out of the box, so additional work was required to make it work.
 
-## Custom Python objects cannot transcend a Python script node (Not planned)
+## Custom Python objects cannot transcend a Python script node (Fixed)
 Iron Python allowed to return objects of custom classes defined in the same Python script node. An example of this would be the following:
 ```python
 class Dog:
@@ -82,5 +82,3 @@ class Dog:
 OUT = Dog('Rex')
 ```
 Even though the output from that node would not be of much use in Dynamo, it could be reused in another Python node, allowing certain degree of code reuse between nodes.
-
-The type of integration that Python.NET provides does not allow to move custom objects out of the scope of a Python node.
