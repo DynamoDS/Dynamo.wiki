@@ -34,7 +34,7 @@ OUT = s
 ```
 The previous code tried to return a Python `set` from a Python node. This type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
 
-## TypeError : No method matches given arguments (WIP and Planned 2.8)
+## TypeError : No method matches given arguments (Fixed)
 A `TypeError` is an error that might be seen from a .NET function call that receives Python types as arguments. One example that is reproducible in Dynamo 2.7 with the addition of CPython3 is:
 ```python
 import clr
