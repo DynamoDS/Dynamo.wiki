@@ -66,6 +66,11 @@ Binary Delivery Changes:
 * LibG now requires VC2019 c++ redistributables. 
 https://visualstudio.microsoft.com/downloads/ _(scroll down other tools and frameworks)_
 
+#### Required Integration Changes
+* If your host application defines a pathResolver with a set of default libraries to load `DSCPython` should be added to it to properly support the new CPython3 engine.
+
+
+
 ### 2.6.1
 
 User Enhancements:
