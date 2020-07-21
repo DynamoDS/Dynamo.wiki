@@ -1,6 +1,6 @@
 # Introduction
 
-This document lists issues we detected related to compatibility between Iron Python 2.7 and CPython 3.8 (via Python NET) engines. Next to each issue we provide a status of it:
+This document lists issues we detected related to compatibility between Iron Python 2.7 and CPython 3.8 (via Python.NET) engines. Next to each issue we provide a status of it:
 
 - Fixed: The issue has been fixed. Either a release version is specified or it can be tested with our latest daily build.
 - Planned: The issue is either being worked on or is planned for a future release.
@@ -8,7 +8,18 @@ This document lists issues we detected related to compatibility between Iron Pyt
 
 We ask the community to provide feedback about these or other issues we might have overlooked.
 
-Migrations from version 2 to 3 are purposely left out from this document, as they will be handled by a Migration Assistant which is currently in development. Documentation about it will be added later. 
+Migrations from version 2 to 3 issues are purposely left out from this document, as they will be handled by a Migration Assistant which is currently in development. Documentation about it will be added later.
+
+# Iron Python and Python.NET
+(If you are already aware of what these libraries are, you may skip this section, but if not, read on.)
+
+Dynamo has supported Python execution through the Iron Python runtime for a long time, even though the `Engine` selector surfaced that only recently. As you may have heard, Iron Python currently supports Python 2, but it doesn't support Python 3. Something else you should know is that Iron Python does not use CPython, which is the standard Python runtime, but instead implements its own runtime over the [.NET Framework](https://dotnet.microsoft.com/). If you are not familiar with .NET, let's just say it is a framework to develop applications. It's pretty popular, even Dynamo and other tools you love are built on top of it :)
+
+The CPython engine, on the other hand, uses the standard Python runtime, also called CPython. Since Dynamo and its libraries are based on .NET, you need somethings that acts like a "glue" to make execution and data flow correctly between the two. This is achieved by using a library called [Python.NET](https://github.com/pythonnet/pythonnet).
+
+So if you can write Python and it will run in any case, you may ask yourself why we bring .NET to the discussion. Basically there are two reasons:
+1. Some of the issues mentioned here deal with incompatibilities around .NET integration when comparing the two engines
+2. It helps to understand what's going on behind the scenes: in one case everything runs in .NET, while in the other execution and data flows between CPython and .NET.
 
 # Issues
 
