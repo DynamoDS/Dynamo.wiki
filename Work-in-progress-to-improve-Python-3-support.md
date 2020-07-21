@@ -13,13 +13,14 @@ Migrations from version 2 to 3 issues are purposely left out from this document,
 # Iron Python and Python.NET
 (If you are already aware of what these libraries are, you may skip this section, but if not, read on.)
 
-Dynamo has supported Python execution through the Iron Python runtime for a long time, even though the `Engine` selector surfaced that only recently. As you may have heard, Iron Python currently supports Python 2, but it doesn't support Python 3. Something else you should know is that Iron Python does not use CPython, which is the standard Python runtime, but instead implements its own runtime over the [.NET Framework](https://dotnet.microsoft.com/). If you are not familiar with .NET, let's just say it is a framework to develop applications. It's pretty popular, even Dynamo and other tools you love are built on top of it :)
+Dynamo has supported Python execution through the Iron Python runtime for a long time, even though the `Engine` selector surfaced that only recently. As you may have heard, Iron Python currently supports Python 2, but it doesn't support Python 3. Something else you should know is that Iron Python does not use CPython, which is the standard Python runtime, but instead implements its own runtime over the [.NET Framework](https://dotnet.microsoft.com/). If you are not familiar with .NET, let's just say it is a framework to develop applications. It's pretty popular, even Dynamo and other tools you love are built on top of it 😄 
 
 The CPython engine, on the other hand, uses the standard Python runtime, also called CPython. Since Dynamo and its libraries are based on .NET, you need somethings that acts like a "glue" to make execution and data flow correctly between the two. This is achieved by using a library called [Python.NET](https://github.com/pythonnet/pythonnet).
 
-So if you can write Python and it will run in any case, you may ask yourself why we bring .NET to the discussion. Basically there are two reasons:
+So if you can write Python and it will run in any case, you may ask yourself why we bring .NET to the discussion. Basically there are three reasons:
 1. Some of the issues mentioned here deal with incompatibilities around .NET integration when comparing the two engines
 2. It helps to understand what's going on behind the scenes: in one case everything runs in .NET, while in the other execution and data flows between CPython and .NET.
+3. Most of your favourite applications here at Autodesk use the .NET framework, so if you want your Python node to be able to do things in these environments (such as talk to the Revit API) then your Python code needs a way to talk to them!
 
 # Issues
 
