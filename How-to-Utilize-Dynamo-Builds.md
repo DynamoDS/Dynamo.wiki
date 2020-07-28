@@ -11,14 +11,16 @@ You should be able to launch DynamoSandbox.exe in the extracted folder to use Dy
 
 
 ## Required components
-### 7zip used for unzipping the package [here](https://www.7-zip.org/download.html)
 
-| Dynamo Verison  |Microsoft Visual C++  | DirectX  |   |   |   |   |
+| Dynamo Version  |Microsoft Visual C++  | DirectX  |   |   |   |   |
 |---|---|---|---|---|---|---|
 |  2.0 - 2.6 |  2015 Redistributable  | 10  |   |   |   |   |
 | 2.7  | 2019 Redistributable  | 11/12 (included with windows 10  |   |   |   |   |
 | 2.8  | 2019 Redistributable  | 11/12 (included with windows 10  |   |   |   |   |
 ### Microsoft DirectX which is also available publicly in our Dynamo Github Repo [here](https://github.com/DynamoDS/Dynamo/tree/master/tools/install/Extra/DirectX)
+
+### 7zip used for unzipping the package [here](https://www.7-zip.org/download.html)
+
 
 ### Microsoft Visual C++ 2015 Redistributable [link](https://www.microsoft.com/en-us/download/details.aspx?id=53840)
 
