@@ -61,7 +61,7 @@ Binary Delivery Changes:
 * `Python.Included`, 
 * `Helix 2.11`,
 * `SharpDx 4.0.2`
-* In addition to support `PythonNet` DynamoCore now targets .net framework 4.8.
+* In addition to support `PythonNet` DynamoCore now targets .net framework 4.8. https://dynamobim.org/dynamo-now-targets-net-4-8/
 
 * LibG now requires VC2019 c++ redistributables. 
 https://visualstudio.microsoft.com/downloads/ _(scroll down other tools and frameworks)_
