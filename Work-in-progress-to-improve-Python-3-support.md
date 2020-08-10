@@ -119,8 +119,8 @@ But what if the author of this class wants the old behavior offered by IronPytho
 
 ``` python
 class iterable:
-    def __dynamoskipconversion__
-        pass:
+    def __dynamoskipconversion__(self):
+        pass
     def __str__(self):
         return 'I don't want to participate in conversion'
     def __iter__(self):
