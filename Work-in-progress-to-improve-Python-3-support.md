@@ -94,3 +94,39 @@ class Dog:
 OUT = Dog('Rex')
 ```
 Even though the output from that node would not be of much use in Dynamo, it could be reused in another Python node, allowing certain degree of code reuse between nodes.
+
+## Custom Python objects which were returned as handles from the IronPythonEngine are now returned as lists from CPython (Fixed API provided)
+IronPython would only convert builtin python types automatically between .net and Python. For example the builtin `bytes` type could be converted automatically to a list.
+
+Custom python classes defined in IronPython were returned as `IronPython.Runtime` types, which act like handles in the Dynamo graph and can be passed around between Python nodes. With the introduction of the CPython engine, this has changed. We now convert types based on python object protocols using the builtin `__` methods that python defines.
+
+For example let's look at a sample python class from our tests:
+
+``` python
+class iterable:
+    def __str__(self):
+        return 'I want to participate in conversion'
+    def __iter__(self):
+        return iter([0,1,2,3])
+    def __getitem__(self,key):
+        return key
+```
+
+This class implement `__iter__` and `__getitem__` - so it's iterable and in python you can iterate over it. Dynamo can use these same attributes to convert the python object to a `list` if this type is returned from a python node.
+
+But what if the author of this class wants the old behavior offered by IronPython and intends to move this object between python nodes. This is still possible using a Dynamo specific attribute.
+`__dynamoskipconverison__`
+
+``` python
+class iterable:
+    def __dynamoskipconversion__
+        pass:
+    def __str__(self):
+        return 'I don't want to participate in conversion'
+    def __iter__(self):
+        return iter([0,1,2,3])
+    def __getitem__(self,key):
+        return key
+```
+
+by including this attribute (it does not need an implementation), Dynamo will return a handle to this type instead of attempting any conversion. 
