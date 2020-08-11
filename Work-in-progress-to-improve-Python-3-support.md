@@ -46,7 +46,7 @@ An easy way to reproduce this issue would be to write the following code in a Py
 s = { 'hello', 'world' }
 OUT = s
 ```
-The previous code tried to return a Python `set` from a Python node. This type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
+The previous code tried to return a Python `set` from a Python node. This type was not supported, and in previous versions also led to a crash due to a bug. Support for Python types has been improved so `set` is now supported along with other collection types.
 
 ## TypeError : No method matches given arguments (Fixed in 2.8)
 A `TypeError` is an error that might be seen from a .NET function call that receives Python types as arguments. One example that is reproducible in Dynamo 2.7 with the addition of CPython3 is:
@@ -76,7 +76,7 @@ with ClassThatImplementsIDisposable() as something:
 Iron Python would call `Dispose()` automatically for `something` when exiting the `with` block. This is not the case for Python.NET, so developers should be aware and call `Dispose()` explicitly if required.
 
 ## Very big integers are not supported (Fixed in 2.8)
-Python supports through its `int` type integer values of any size. However, taking that value from Python to .NET requires special considerations, because the target type needs to be able to support very large values as well. Iron Python convert to `BigInteger` automatically, so the following code example would work:
+Python supports through its `int` type integer values of any size. However, taking that value from Python to .NET requires special considerations, because the target type needs to be able to support very large values as well. Iron Python converts to `BigInteger` automatically, so the following code example would work:
 ```python
 # That is bigger than what would fit in an Int64
 x = 11111111111111111111
@@ -131,3 +131,111 @@ OUT = MyIterable()
 ```
 
 By including this attribute, even with an empty implementation, Dynamo will return this object as-is, instead of attempting any conversion.
+
+## `dir` does not list classes or child namespaces of a .NET namespace (Fixed in 2.8)
+The `dir` function allows to get a list of the attributes defined for a given Python object. Here is an example of how it can be used to get the list of attributes for a .NET namespace:
+
+```python
+import clr
+clr.AddReference('DSCoreNodes')
+
+import DSCore
+
+OUT = dir(DSCore)
+```
+When run with the `IronPython2` engine, the previous code would give as a result the list of classes and namespaces contained in the `DSCore` namespace from Dynamo. However, with the `CPython3` engine, the result would be mostly empty, only including some internal attributes. This was fixed by enabling the preload of modules in Python .NET.
+
+## `getattr` returns `AttributeError` for some attributes listed with `dir` (Fixed in 2.8)
+When requesting certain internal attributes using `getattr`, the `CPython3` engine would fail with an `AttributeError` stating that the requested attribute did not exist. This would happen even for attributes obtained from `dir`, which should be guaranteed to exist. Here is an example of a case that failed:
+
+```python
+import clr
+clr.AddReference('DSCoreNodes')
+
+import DSCore
+# This failed with AttributeError!
+getattr(DSCore, '__delattr__')
+```
+
+This was a problem originating in the Python .NET library which should now be fixed.
+
+## Lack of support for extension methods (Fixed in 2.8)
+One nice feature Iron Python provides is the ability to call extension methods similarly to how it is done in .NET. For a quick overview of extension methods, please take a look at [this brief article](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods). What follows is an example of how it could be used in a Python script:
+
+```python
+import clr
+# Calculator is a .NET class implemented in an external library
+# It defines a 'Sum' function to sum two numbers
+clr.AddReference('ExternalLib')
+from ExternalLib import Calculator
+
+# MyExtensions is a library that defines extension methods
+# For Calculator, it defines the 'Sub' extension to subtract two numbers
+clr.AddReference('MyExtensions')
+import MyExtensions
+clr.ImportExtensions(MyExtensions)
+
+calc = Calculator()
+result = calc.Sum(1,2)
+# Note that 'Sub' can be called on the instance, even if it was
+# defined as an extension
+result = calc.Sub(result,3)
+OUT = result
+```
+
+The previous code example would work without issues using the `IronPython2` engine, given the mentioned libraries were loaded in Dynamo. For `CPython3`, on the other hand, several things were missing to make this work.
+
+In order to fix this, the `ImportExtensions` function had to be added to Python .NET, along with other internal changes that were required to allow calling extension methods.
+
+## Extension methods are not listed when using `dir` on the instance (Not planned)
+Related to the previous issue, one thing Iron Python also allows is listing extension methods when using `dir`. Imagine the previous example but changing the final lines like this:
+
+```python
+...
+# The result of 'dir' includes 'Sub' only in Iron Python!
+result = dir(calc)
+OUT = result
+```
+Making the previous code example work correctly in Python .NET would require more involved changes in the library. Currently, we haven't found this to be a blocker for known workflows so we have not planned to work on this yet. If you do happen to be blocked by this, please let us know. 
+
+## Accessing a .NET property or enum named `None` fails with `SyntaxError` (Not planned)
+This is an error that might surface in scripts that use `System.Windows.Forms`, like the following example:
+
+```python
+import clr
+clr.AddReference('System.Windows.Forms')
+from System.Windows.Forms import DockStyle
+
+dockstyle = DockStyle.None
+OUT = dockstyle
+```
+
+The fact that `DockStyle.None` crates a `SyntaxError` when using the `CPython3` engine is due to changes in Python 3 with regards to how the special `None` keyword can be used. This fact makes the problem impossible to fix, although there are workarounds in case you happen to need this, like the follow snippet shows:
+
+```python
+import clr
+clr.AddReference('System.Windows.Forms')
+from System.Windows.Forms import DockStyle
+
+dockstyle = getattr(DockStyle, 'None')
+OUT = dockstyle
+```
+
+## Python classes cannot implement .NET interfaces (Not planned)
+This is probably an advanced usage scenario of Python and interoperability with .NET. Here a Python class is defined in such a way that it implements a .NET interface. The idea behind this is that instances of the class can be created and passed as arguments to methods accepting them. Here is an example of how this could look like:
+
+```python
+import clr
+clr.AddReference('SomeLibrary')
+from SomeLibrary import SomeInterface, SomeClass
+
+class MyClass(SomeInterface):
+  def __init__(self):
+    pass
+
+inst = MyClass()
+result = SomeClass.SomeMethodTakingSomeInterface(inst)
+OUT = result
+```
+
+Given a valid library was provided, the previous code sample would work without issues in the `IronPython2` engine. When using `CPython3`, however, you can get `TypeError : interface takes exactly one argument` or `TypeError : object does not implement SomeInterface`, depending on the interface and method definitions. The required changes in Python .NET to make this work seem big when compared to the relevance we have detected for this use case, so we have decided to not plan this work yet. Please let us know if this is blocking you. 
