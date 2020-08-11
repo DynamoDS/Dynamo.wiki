@@ -101,13 +101,15 @@ Even though the output from that node would not be of much use in Dynamo, it cou
 Related to the previous issue, we have found examples of objects that are subject to conversion in the `CPython3` engine, while they would be passed unconverted using the `IronPython2` engine. To better illustrate this, here is an example of such a class:
 
 ``` python
-class iterable:
+class MyIterable:
     def __str__(self):
         return 'I want to participate in conversion'
     def __iter__(self):
         return iter([0,1,2,3])
     def __getitem__(self,key):
         return key
+
+OUT = MyIterable()
 ```
 
 The `IronPython2` engine would return this object as an `IronPython.Runtime` type, which can be passed around between Python nodes. On the other hand, for the `CPython3` engine, this would be recognized as a collection and converted to a `List`. This is because the class implement `__iter__` and `__getitem__`, which is something only the `CPython3` engine checks for. This check is required to support a wide range of built-in collections, so simply removing it was not an option we cared for.
@@ -115,15 +117,17 @@ The `IronPython2` engine would return this object as an `IronPython.Runtime` typ
 But what if the author of this class wants the old behaviour offered by the `IronPython2` engine and intends to move this object between Python nodes? This is still possible using a Dynamo specific attribute we have introduced: `__dynamoskipconversion__`
 
 ``` python
-class iterable:
+class MyIterable:
     def __dynamoskipconversion__(self):
         pass
     def __str__(self):
-        return 'I don't want to participate in conversion'
+        return "I don't want to participate in conversion"
     def __iter__(self):
         return iter([0,1,2,3])
     def __getitem__(self,key):
         return key
+
+OUT = MyIterable()
 ```
 
 By including this attribute, even with an empty implementation, Dynamo will return this object as-is, instead of attempting any conversion.
