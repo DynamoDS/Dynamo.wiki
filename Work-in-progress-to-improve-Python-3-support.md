@@ -27,6 +27,8 @@ So if you can write Python and it will run in any case, you may ask yourself why
 ## Python primitives are not .NET objects (Not planned)
 Iron Python supports calling .NET functions on Python objects like this:
 ```python
+import clr
+
 x = 1
 OUT = x.ToString()
 ```
@@ -38,7 +40,7 @@ x = 1
 OUT = str(x)
 ```
 
-## Certain types cannot be returned from a Python node (Planned 2.8)
+## Certain types cannot be returned from a Python node (Fixed in 2.8)
 An easy way to reproduce this issue would be to write the following code in a Python node, with the `CPython3` engine:
 ```python
 s = { 'hello', 'world' }
@@ -46,7 +48,7 @@ OUT = s
 ```
 The previous code tried to return a Python `set` from a Python node. This type is not currently supported, and will also lead to a crash due to a bug. Support for Python types is being improved and the crash bug will be fixed soon.
 
-## TypeError : No method matches given arguments (Fixed)
+## TypeError : No method matches given arguments (Fixed in 2.8)
 A `TypeError` is an error that might be seen from a .NET function call that receives Python types as arguments. One example that is reproducible in Dynamo 2.7 with the addition of CPython3 is:
 ```python
 import clr
@@ -58,12 +60,12 @@ OUT = point
 ```
 In this case, the `TypeError` issue was caused by an inability of Python.NET to determine that an overload of `Point.ByCoordinates` should have been called. The overload `Point.ByCoordinates(double x, double y, double z)` could have been called by converting the `int` inputs with values of `0` to `float` inputs with values of `0.0`. However, Python.NET did not attempt this and failed with the `TypeError: No method matches given arguments` message.
 
-This specific problem for `int` to `float` conversions was fixed and will be released in 2.8. Unfortunately, the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this type of error, please reach out to us with detailed information about the issue.
+This specific problem for `int` to `float` conversions was fixed. Unfortunately, the message is quite generic and might describe other failed conversions or scenarios where the method was not found due to being misspelled, for instance. If you run into this type of error, please reach out to us with detailed information about the issue.
 
-## No line number on Python errors (Fixed)
+## No line number on Python errors (Fixed in 2.8)
 Most often than not, the `CPython3` engine would omit the line number where an error occurred, making it harder to debug long Python scripts. Errors of type `TypeError` would never provide a line number, while others of type `SyntaxError` would.
 
-This was a rather inconvenient omission in Python.NET that was fixed but not yet released.
+This was a rather inconvenient omission in Python.NET that was fixed.
 
 ## Python `with` blocks don't call `Dispose` for wrapped `IDisposable` .NET objects (Not planned)
 The following example shows what this issue is about:
@@ -73,7 +75,7 @@ with ClassThatImplementsIDisposable() as something:
 ```
 Iron Python would call `Dispose()` automatically for `something` when exiting the `with` block. This is not the case for Python.NET, so developers should be aware and call `Dispose()` explicitly if required.
 
-## Very big integers are not supported (Fixed)
+## Very big integers are not supported (Fixed in 2.8)
 Python supports through its `int` type integer values of any size. However, taking that value from Python to .NET requires special considerations, because the target type needs to be able to support very large values as well. Iron Python convert to `BigInteger` automatically, so the following code example would work:
 ```python
 # That is bigger than what would fit in an Int64
@@ -82,7 +84,7 @@ OUT = x
 ```
 Python.NET did not support converting large integers to `BigInteger` out of the box, so additional work was required to make it work.
 
-## Custom Python objects cannot transcend a Python script node (Fixed)
+## Custom Python objects cannot transcend a Python script node (Fixed in 2.8)
 Iron Python allowed to return objects of custom classes defined in the same Python script node. An example of this would be the following:
 ```python
 class Dog:
@@ -95,12 +97,8 @@ OUT = Dog('Rex')
 ```
 Even though the output from that node would not be of much use in Dynamo, it could be reused in another Python node, allowing certain degree of code reuse between nodes.
 
-## Custom Python objects which were returned as handles from the IronPythonEngine are now returned as lists from CPython (Fixed API provided)
-IronPython would only convert builtin python types automatically between .net and Python. For example the builtin `bytes` type could be converted automatically to a list.
-
-Custom python classes defined in IronPython were returned as `IronPython.Runtime` types, which act like handles in the Dynamo graph and can be passed around between Python nodes. With the introduction of the CPython engine, this has changed. We now convert types based on python object protocols using the builtin `__` methods that python defines.
-
-For example let's look at a sample python class from our tests:
+## Conversion differences between engines for custom objects that are iterable (Fixed in 2.8)
+Related to the previous issue, we have found examples of objects that are subject to conversion in the `CPython3` engine, while they would be passed unconverted using the `IronPython2` engine. To better illustrate this, here is an example of such a class:
 
 ``` python
 class iterable:
@@ -112,10 +110,9 @@ class iterable:
         return key
 ```
 
-This class implement `__iter__` and `__getitem__` - so it's iterable and in python you can iterate over it. Dynamo can use these same attributes to convert the python object to a `list` if this type is returned from a python node.
+The `IronPython2` engine would return this object as an `IronPython.Runtime` type, which can be passed around between Python nodes. On the other hand, for the `CPython3` engine, this would be recognized as a collection and converted to a `List`. This is because the class implement `__iter__` and `__getitem__`, which is something only the `CPython3` engine checks for. This check is required to support a wide range of built-in collections, so simply removing it was not an option we cared for.
 
-But what if the author of this class wants the old behavior offered by IronPython and intends to move this object between python nodes. This is still possible using a Dynamo specific attribute.
-`__dynamoskipconverison__`
+But what if the author of this class wants the old behaviour offered by the `IronPython2` engine and intends to move this object between Python nodes? This is still possible using a Dynamo specific attribute we have introduced: `__dynamoskipconversion__`
 
 ``` python
 class iterable:
@@ -129,4 +126,4 @@ class iterable:
         return key
 ```
 
-by including this attribute (it does not need an implementation), Dynamo will return a handle to this type instead of attempting any conversion. 
+By including this attribute, even with an empty implementation, Dynamo will return this object as-is, instead of attempting any conversion.
