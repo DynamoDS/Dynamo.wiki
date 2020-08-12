@@ -239,3 +239,6 @@ OUT = result
 ```
 
 Given a valid library was provided, the previous code sample would work without issues in the `IronPython2` engine. When using `CPython3`, however, you can get `TypeError : interface takes exactly one argument` or `TypeError : object does not implement SomeInterface`, depending on the interface and method definitions. The required changes in Python .NET to make this work seem big when compared to the relevance we have detected for this use case, so we have decided to not plan this work yet. Please let us know if this is blocking you. 
+
+## .NET enums are returned as integers from Python (Not planned)
+While Iron Python preserves type information for enums, Python .NET loses it and deals only with their corresponding integer value. As a consequence of this, returning an enum from a Python script will result in a number when using the `CPython3` engine. While it's possible to convert a number back into the corresponding enum, this difference in behaviour between engines may lead to subtle compatibility issues, so please be aware.
