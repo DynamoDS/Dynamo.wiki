@@ -25,19 +25,35 @@ So if you can write Python and it will run in any case, you may ask yourself why
 # Issues
 
 ## Python primitives are not .NET objects (Not planned)
-Iron Python supports calling .NET functions on Python objects like this:
+Iron Python supports calling .NET functions on Python objects. This can be done for a big variety of classes and functions, what follows are only a few examples:
 ```python
 import clr
 
-x = 1
-OUT = x.ToString()
-```
-That works because for Iron Python `x` is actually a variable in .NET, which happens to have a type that implements `ToString` as expected.
+# Calling 'ToString' on a Python int
+python_int = 1
+my_str = python_int.ToString()
 
-The previous code does not work for native Python, because the Python type `int` does not have a `ToString` function. However, in Python you could achieve the same result by doing this:
+# Calling 'Add' on a Python list
+python_list = ['hello']
+python_list.Add('world')
+
+OUT = my_str, python_list
+```
+Those examples work because for Iron Python every Python object defined is backed up by a .NET object representation. This means a Python `int` also has the behaviour of a .NET `int`, which happens to implement `ToString` as expected. The same thing happens for the other examples.
+
+The previous code does not work for native Python, because the Python native types don't implement these functions. However, in Python you could achieve the same result by doing things differently:
 ```python
-x = 1
-OUT = str(x)
+import clr
+
+# Convert a Python int to a string using plain Python
+python_int = 1
+my_str = str(python_int)
+
+# Adding an element to a list using plain Python
+python_list = ['hello']
+python_list.append('world')
+
+OUT = my_str, python_list
 ```
 
 ## Certain types cannot be returned from a Python node (Fixed in 2.8)
