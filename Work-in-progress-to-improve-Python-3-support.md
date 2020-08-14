@@ -43,8 +43,6 @@ Those examples work because for Iron Python every Python object defined is backe
 
 The previous code does not work for native Python, because the Python native types don't implement these functions. However, in Python you could achieve the same result by doing things differently:
 ```python
-import clr
-
 # Convert a Python int to a string using plain Python
 python_int = 1
 my_str = str(python_int)
