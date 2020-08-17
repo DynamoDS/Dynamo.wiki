@@ -1,5 +1,5 @@
 # Introduction
-Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find an adds some extra considerations when installing packages. This guide will explain how to customize this installation.
+Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
 
 # Where is it?
 Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine. After this, the Python home will be created under `%AppLocalData%\python-3.8.3-embed-amd64` where `%AppLocalData%` most likely is `C:\Users\<YOUR_USER>\AppData\Local`.
@@ -25,4 +25,4 @@ Now that you have `pip`, this part is no different than in any regular Python in
 You might be surprised but no. Installed libraries are already available, you don't need to add anything to `sys.path` or do anything special.
 
 # What about virtual environments?
-Good question! Virtual environments are not supported by the Python Embeddable Package, but you should not need them. Remember this is a special Python installation only for Dynamo, so it acts like its own virtual environment in a way.
+Good question! Virtual environments are not supported by the Python Embeddable Package, probably because, in a way, this is a special Python installation specific for a single application.
