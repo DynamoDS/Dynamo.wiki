@@ -1,0 +1,28 @@
+# Introduction
+Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find an adds some extra considerations when installing packages. This guide will explain how to customize this installation.
+
+# Where is it?
+Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine. After this, the Python home will be created under `%AppLocalData%\python-3.8.3-embed-amd64` where `%AppLocalData%` most likely is `C:\Users\<YOUR_USER>\AppData\Local`.
+
+# Embeddable Package contents
+If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
+- DLL and PYD files are lying in the base folder rather than a subfolder. No big deal.
+- Standard Lib is actually zipped in `python38.zip`. There is no need to extract it or add it to the path to use it, which is pretty amazing!
+- There is no `Scripts` folder and `pip` is nowhere to be found. This is a known caveat but it can be solved.
+
+# Installing PIP
+In order to make `pip` available please follow these steps:
+1. Download [get-pip.py](https://pip.pypa.io/en/stable/installing/) and place it into Dynamo's Python home.
+2. Edit the file named `python38._pth` in Dynamo's Python home, removing the `#` in the last line so that it reads `import site`.
+3. Open a command line, navigate to this folder and run `python get-pip.py`
+
+After doing that you should see the `Scripts` folder, containing `pip`.
+
+# Installing Python packages
+Now that you have `pip`, this part is no different than in any regular Python installation. All you need to do is run `.\Scripts\pip install <ANY_PACKAGE>` and it will get downloaded under the `Lib` folder.
+
+# Anything else?
+You might be surprised but no. Installed libraries are already available, you don't need to add anything to `sys.path` or do anything special.
+
+# What about virtual environments?
+Good question! Virtual environments are not supported by the Python Embeddable Package, but you should not need them. Remember this is a special Python installation only for Dynamo, so it acts like its own virtual environment in a way.
