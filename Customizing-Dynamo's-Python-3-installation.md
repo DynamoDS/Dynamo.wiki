@@ -2,17 +2,20 @@
 Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
 
 # Where is it?
-Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine. After this, the Python home will be created under `%LocalAppData%\python-3.7.3-embed-amd64` where `%LocalAppData%` most likely is `C:\Users\<YOUR_USERNAME>\AppData\Local`.
+Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine.
 
 ![Creating Python Home](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/01-Creating-Python-Home.jpg)
 
-1. Open up a new Dynamo graph, place a single `Python node`, double-click on the Python node to open up the `Python editor`, change the engine dropdown to `CPython3` and run the graph. There is no need to save it.
-2. Open up `Windows Explorer` and type into the navigation bar `%localappdata%`, which will take you to a folder called `AppData\Local` - Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, should also a folder called `python-3.7.3-embed-amd64`.
-3. WARNING: If you have installed other versions of Python in the past, you may also see them here. We need to make sure we use Dynamo's version and can query this using a Dynamo node with two lines of code:
+Open up a new Dynamo graph, place a single `Python node`, double-click on the Python node to open up the `Python editor`, change the engine dropdown to `CPython3` and run the graph. There is no need to save it.
+
+After this, the Python home will be created under your local application data folder. Open up `Windows Explorer` and type into the navigation bar `%localappdata%`, which will take you to it. Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, you should also see a folder called `python-<VERSION>-embed-amd64`. What `<VERSION>` you see will depend on the version of Python Dynamo is using:
+- For 2.7, this is `3.7.3`
+- For 2.8, this is `3.8.3`
+- For other versions or if you are in doubt which is the right one, you can always run this code in a Python node to ask Dynamo 😄 
 
 ```
 import sys
-OUT = sys.path
+OUT = sys.version
 ```
 
 # Embeddable Package contents
