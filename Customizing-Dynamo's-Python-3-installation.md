@@ -13,7 +13,7 @@ After this, the Python home will be created under your local application data fo
 - For 2.8, this is `3.8.3`
 - For other versions or if you are in doubt which is the right one, you can always run this code in a Python node to ask Dynamo 😄 **[3]**
 
-```
+```python
 import sys
 OUT = sys.version
 ```
