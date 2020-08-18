@@ -6,12 +6,12 @@ Dynamo creates the Python home dynamically, so first of all you'll need to run a
 
 ![Creating Python Home](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/01-Creating-Python-Home.jpg)
 
-Open up a new Dynamo graph, place a single `Python node`, double-click on the Python node to open up the `Python editor`, change the engine dropdown to `CPython3` and run the graph. There is no need to save it.
+Open up a new Dynamo graph, place a single `Python node`, double-click on the Python node to open up the `Python editor`, change the engine dropdown to `CPython3` and run the graph **[1]**. There is no need to save it.
 
-After this, the Python home will be created under your local application data folder. Open up `Windows Explorer` and type into the navigation bar `%localappdata%`, which will take you to it. Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, you should also see a folder called `python-<VERSION>-embed-amd64`. What `<VERSION>` you see will depend on the version of Python Dynamo is using:
+After this, the Python home will be created under your local application data folder. Open up `Windows Explorer` and type into the navigation bar `%localappdata%`, which will take you to it **[2]**. Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, you should also see a folder called `python-<VERSION>-embed-amd64`. What `<VERSION>` you see will depend on the version of Python Dynamo is using:
 - For 2.7, this is `3.7.3`
 - For 2.8, this is `3.8.3`
-- For other versions or if you are in doubt which is the right one, you can always run this code in a Python node to ask Dynamo 😄 
+- For other versions or if you are in doubt which is the right one, you can always run this code in a Python node to ask Dynamo 😄 **[3]**
 
 ```
 import sys
