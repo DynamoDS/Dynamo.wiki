@@ -11,6 +11,7 @@ Dynamo creates the Python home dynamically, so first of all you'll need to run a
 3. WARNING: If you have installed other versions of Python in the past, you may also see them here. We need to make sure we use Dynamo's version and can query this using a Dynamo node with two lines of code:
 
 `import sys
+
 OUT = sys.path`
 
 # Embeddable Package contents
