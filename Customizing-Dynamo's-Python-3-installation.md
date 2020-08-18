@@ -2,7 +2,8 @@
 Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
 
 # Where is it?
-Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine. After this, the Python home will be created under `%AppLocalData%\python-3.8.3-embed-amd64` where `%AppLocalData%` most likely is `C:\Users\<YOUR_USER>\AppData\Local`.
+Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine. After this, the Python home will be created under `%LocalAppData%\python-3.7.3-embed-amd64` where `%LocalAppData%` most likely is `C:\Users\<YOUR_USERNAME>\AppData\Local`.
+![Creating Python Home](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/01-Creating-Python-Home.jpg)
 
 # Embeddable Package contents
 If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
