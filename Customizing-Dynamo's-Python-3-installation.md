@@ -10,8 +10,10 @@ Dynamo creates the Python home dynamically, so first of all you'll need to run a
 2. Open up `Windows Explorer` and type into the navigation bar `%localappdata%`, which will take you to a hidden folder called `AppData\Local` - Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, should also a folder called `python-3.7.3-embed-amd64`.
 3. WARNING: If you have installed other versions of Python in the past, you may also see them here. We need to make sure we use Dynamo's version and can query this using a Dynamo node with two lines of code:
 
-    `import sys`
-    `OUT = sys.path`
+```
+import sys
+OUT = sys.path
+```
 
 # Embeddable Package contents
 If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
