@@ -1,5 +1,5 @@
 # Introduction
-Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand, this also makes it harder to find and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
+Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand this also makes it harder to find, and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
 
 # Where is it?
 Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine.
