@@ -62,7 +62,10 @@ Now that you have `pip` installed, our installation is no different than in any 
 If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\` and just run `pip install <PACKAGE>` directly. 
 
 # Anything else?
-You might be surprised but no. Installed libraries are already available for `import`, you don't need to add anything to `sys.path` or do anything special. Simply import any of your installed libraries as normal! 
+
+![Using an Imported Library](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/10-Using-an-Installed-Library.jpg)
+
+You might be surprised but no. Installed libraries are already available for `import` **[21]**, you don't need to add anything to `sys.path` or do anything special. Simply import any of your installed libraries as normal! 
 
 ```python
 import pandas as pd
