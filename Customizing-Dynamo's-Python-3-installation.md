@@ -33,7 +33,7 @@ If you are familiar with a regular Python installation, you'll notice the struct
 - There is no `Scripts` folder and `pip` is nowhere to be found **[7]**. This is a known caveat but it can be solved.
 
 # Installing PIP
-Dynamo is using the [Python Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package), which by default does not have `pip` (Python's version of a Package Manager). 
+Dynamo is using the [Python Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package), which by default does not have `pip` (Python's version of a Package Manager). As we are currently using this embeddable package, we need to customize it to enable the use of `pip`.
 
 ![Download Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/04-Downloading-Pip.jpg)
 
