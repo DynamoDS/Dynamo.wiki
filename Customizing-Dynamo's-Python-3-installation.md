@@ -22,6 +22,9 @@ OUT = sys.version
 ```
 
 # Embeddable Package contents
+
+![New Python Environment](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/03-New-Python-Environment.jpg)
+
 If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
 - DLL and PYD files are lying in the base folder rather than a subfolder. No big deal.
 - Standard Lib is actually zipped in `python38.zip`. There is no need to extract it or add it to the path to use it, which is pretty amazing!
