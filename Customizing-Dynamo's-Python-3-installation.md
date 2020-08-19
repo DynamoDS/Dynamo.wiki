@@ -39,7 +39,7 @@ If you are familiar with a regular Python installation, you'll notice the struct
 In order to make `pip` available please follow these steps:
 1. Download [get-pip.py](https://pip.pypa.io/en/stable/installing/) **[8]** and place it into Dynamo's Python home **[9][10]**.
 2. Edit the file named `python38._pth` **[11]** in Dynamo's Python home, removing the `#` in the last line so that it reads `import site` **[12]**.
-3. Open up the `Command prompt` application, navigate to this folder **[13]** by typing into the `Command prompt` the path of where your Python version lives. Remember you can find the Python path with the above reference **[2]**. This will look like `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64` where you have your own username and the applicable Python version inside this path.
+3. Open up the `Command prompt` application, navigate to this folder **[13]** by typing into the `Command prompt` the path of where your Python version lives. Remember you can find the Python path with the above reference **[2]**. This will look like `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64` **[14]** where you have your own username and the applicable Python version inside this path.
 4. Run `python get-pip.py` by 
 
 After doing that you should see the `Scripts` folder, containing `pip`.
