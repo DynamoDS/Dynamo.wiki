@@ -41,7 +41,7 @@ In order to make `pip` available please follow these steps:
 
 ![Fixing Pip Path](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/05-Fixing-Pip-Path.jpg)
 
-2. Edit the file named `python38._pth` **[11]** in Dynamo's Python home, removing the `#` in the last line so that it reads `import site` **[12]**.
+2. Edit the file named `python38._pth` **[11]** in Dynamo's Python home by opening with Notepad, removing the `#` in the last line so that it reads `import site` **[12]**.
 
 ![Command Prompt](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/06-Command-Prompt.jpg)
 
