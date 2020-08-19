@@ -43,13 +43,15 @@ In order to make `pip` available please follow these steps:
 
 ![Command Prompt](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/06-Command-Prompt.jpg)
 
-3. Navigate to your Python home **[13]** and copy the path. Inside the `Command prompt` application navigate to your Python version folder by typing into the `Command prompt` the path of where your Python version lives. It should look something like this: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64`**[14]** where `cd` is a call to `change directory to` your path.
+3. Navigate to your Python home **[13]** and copy the path. Inside the `Command prompt` application navigate to your Python version folder by typing into the `Command prompt` the path of where your Python version lives. It should look something like this: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64`**[14]** where `cd` is a call to `change directory to` your chosen path.
 
 ![Get Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/07-Install-Pip.jpg)
 
-4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**, as will any warnings. 
+4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**, as will any warnings. '
 
-After doing that you should see the `Scripts` folder, containing `pip`.
+![Pip installed](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/08-Pip-installed.jpg)
+
+After doing that you should see the `Scripts` folder, containing `pip` **[17]**.
 
 # Installing Python packages
 Now that you have `pip`, this part is no different than in any regular Python installation. All you need to do is run `.\Scripts\pip install <ANY_PACKAGE>` and it will get downloaded under the `Lib` folder.
