@@ -49,7 +49,7 @@ In order to make `pip` available please follow these steps:
 
 ![Get Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/07-Install-Pip.jpg)
 
-4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**, as will any warnings. '
+4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**. Don't worry about the warnings related to the `PATH`, as Dynamo does not need that. 
 
 ![Pip installed](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/08-Pip-installed.jpg)
 
@@ -59,9 +59,9 @@ After doing that you should see the `Scripts` folder, containing `pip` **[17]**.
 
 ![Install Python Libraries](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/09-Install-Python3-Libraries_.jpg)
 
-Now that you have `pip` installed, our installation is no different than in any regular Python installation. You can run `.\Scripts\pip install <ANY_PACKAGE>` **[18]** if you are still in the same `Command prompt` (It simply takes the current directory you are in and the `.` allows you to temporarily move into a sub-folder) and your chosen package, in our case `Numpy` **[19]**, will get downloaded under the `Lib` folder **[20]**. 
+Now that you have `pip` installed, our installation is no different than any regular Python installation. You can run `.\Scripts\pip install <ANY_PACKAGE>` **[18]** if you are still in the same `Command prompt` (It simply takes the current directory you are in and the `.` allows you to temporarily move into a sub-folder) and your chosen package, in our case `Numpy` **[19]**, will get downloaded under the `Lib` folder **[20]**. 
 
-If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\` and just run `pip install <PACKAGE>` directly. 
+If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata%` again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\` and just run `pip install <PACKAGE>` directly. 
 
 # Anything else?
 
