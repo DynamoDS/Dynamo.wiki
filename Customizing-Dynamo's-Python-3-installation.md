@@ -62,7 +62,27 @@ Now that you have `pip` installed, our installation is no different than in any 
 If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\` and just run `pip install <PACKAGE>` directly. 
 
 # Anything else?
-You might be surprised but no. Installed libraries are already available for `import`, you don't need to add anything to `sys.path` or do anything special.
+You might be surprised but no. Installed libraries are already available for `import`, you don't need to add anything to `sys.path` or do anything special. Simply import any of your installed libraries as normal! 
+
+```python
+import pandas as pd
+
+dataFrame = pd.DataFrame({
+	"Name": ["Odinson, Thor",
+		"Maximoff, Wanda",
+		"Banner, Dr. Bruce",
+		"Romanoff, Natasha",
+		"Stark, Tony",
+		"Danvers, Carol ",
+		"Rogers, Steve"],
+	"Age": [1505, 24, 54, 39, 53, 65, 38],
+	"Sex": ["male","female","male",
+		"female","male","female",
+		"male"]
+})
+
+OUT = repr(dataFrame)
+```
 
 # What about virtual environments?
 Good question! Virtual environments are not supported by the Python Embeddable Package, probably because, in a way, this is a special Python installation specific for a single application.
