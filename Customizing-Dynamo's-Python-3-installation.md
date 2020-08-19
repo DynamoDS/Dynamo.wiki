@@ -11,12 +11,12 @@ Open up a new Dynamo graph, place a single `Python node` **[1]**, double-click o
 
 ![Python Home Created](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/02-Python-Home-Created_.jpg)
 
-After this, the Python home will be created under your local application data folder. You can check this by opening up `Windows Explorer` and typing into the navigation bar `%localappdata%`, which will take you to your newly created Python home location **[2]**. Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, you should also see a folder called `python-<VERSION>-embed-amd64` **[6]**. 
+After this, the Python home will be created under your local application data folder. You can check this by opening up `Windows Explorer` and typing into the navigation bar `%localappdata%` **[4]**. Inside this folder, you will see a bunch of things and now, since we ran the Dynamo graph, you should also see a folder called `python-<VERSION>-embed-amd64` **[5]**. 
 
 What `<VERSION>` you see will depend on the version of Python Dynamo is using:
 - For Dynamo 2.7, this is Python version `3.7.3`
 - For Dynamo 2.8, this is Python version `3.8.3`
-- For all other versions of Dynamo, or if you are in doubt which is the correct version, you can always run this code in a Python node to ask Dynamo 😄 **[3]**
+- For all other versions of Dynamo, or if you are in doubt which is the correct version, you can always run this code in a Python node to ask Dynamo 😄
 
 ```python
 import sys
