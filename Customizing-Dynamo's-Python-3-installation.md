@@ -57,7 +57,9 @@ After doing that you should see the `Scripts` folder, containing `pip` **[17]**.
 
 ![Install Python Libraries](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/09-Install-Python3-Libraries_.jpg)
 
-Now that you have `pip` installed, our installation is no different than in any regular Python installation. You can run `.\Scripts\pip install <ANY_PACKAGE>` **[18]** if you are still in the same `Command prompt` (It simply takes the current directory you are in and the `.` allows you to move into a sub-folder) and your chosen package, in our case `Numpy` **[19]**, will get downloaded under the `Lib` folder **[20]**. If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\`. 
+Now that you have `pip` installed, our installation is no different than in any regular Python installation. You can run `.\Scripts\pip install <ANY_PACKAGE>` **[18]** if you are still in the same `Command prompt` (It simply takes the current directory you are in and the `.` allows you to move into a sub-folder) and your chosen package, in our case `Numpy` **[19]**, will get downloaded under the `Lib` folder **[20]**. 
+
+If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\`. 
 
 # Anything else?
 You might be surprised but no. Installed libraries are already available for `import`, you don't need to add anything to `sys.path` or do anything special.
