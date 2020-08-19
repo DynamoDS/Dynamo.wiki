@@ -54,10 +54,13 @@ In order to make `pip` available please follow these steps:
 After doing that you should see the `Scripts` folder, containing `pip` **[17]**.
 
 # Installing Python packages
-Now that you have `pip`, this part is no different than in any regular Python installation. All you need to do is run `.\Scripts\pip install <ANY_PACKAGE>` and it will get downloaded under the `Lib` folder.
+
+![Install Python Libraries](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/09-Install-Python3-Libraries_.jpg)
+
+Now that you have `pip` installed, our installation is no different than in any regular Python installation. You can run `.\Scripts\pip install <ANY_PACKAGE>` **[18]** if you are still in the same `Command prompt` (It simply takes the current directory you are in and the `.` allows you to move into a sub-folder) and your chosen package, in our case `Numpy` **[19]**, will get downloaded under the `Lib` folder **[20]**. If you have closed the `Command prompt`, you will need to navigate to the `Scripts` sub-folder by typing `%localappdata% again. Your path in this case will look similar to: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64\Scripts\`. 
 
 # Anything else?
-You might be surprised but no. Installed libraries are already available, you don't need to add anything to `sys.path` or do anything special.
+You might be surprised but no. Installed libraries are already available for `import`, you don't need to add anything to `sys.path` or do anything special.
 
 # What about virtual environments?
 Good question! Virtual environments are not supported by the Python Embeddable Package, probably because, in a way, this is a special Python installation specific for a single application.
