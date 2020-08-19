@@ -33,14 +33,21 @@ If you are familiar with a regular Python installation, you'll notice the struct
 # Installing PIP
 
 ![Download Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/04-Downloading-Pip.jpg)
-![Fixing Pip Path](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/05-Fixing-Pip-Path.jpg)
-![Command Prompt](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/06-Command-Prompt.jpg)
 
 In order to make `pip` available please follow these steps:
 1. Download [get-pip.py](https://pip.pypa.io/en/stable/installing/) **[8]** and place it into Dynamo's Python home **[9][10]**.
+
+![Fixing Pip Path](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/05-Fixing-Pip-Path.jpg)
+
 2. Edit the file named `python38._pth` **[11]** in Dynamo's Python home, removing the `#` in the last line so that it reads `import site` **[12]**.
+
+![Command Prompt](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/06-Command-Prompt.jpg)
+
 3. Navigate to your Python home **[13]** and copy the path. Inside the `Command prompt` application navigate to your Python version folder by typing into the `Command prompt` the path of where your Python version lives. It should look something like this: `cd C:\Users\<USERNAME>\AppData\Local\python-<VERSION>-embed-amd64`**[14]** where `cd` is a call to `change directory to` your path.
-4. Run `python get-pip.py` by 
+
+![Get Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/07-Install-Pip.jpg)
+
+4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**, as will any warnings. 
 
 After doing that you should see the `Scripts` folder, containing `pip`.
 
