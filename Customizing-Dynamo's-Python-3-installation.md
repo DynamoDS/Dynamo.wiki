@@ -28,7 +28,7 @@ OUT = sys.version
 If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
 - DLL and PYD files are lying in the base folder rather than a subfolder. No big deal.
 - Standard Lib is actually zipped in `python38.zip`. There is no need to extract it or add it to the path to use it, which is pretty amazing!
-- There is no `Scripts` folder and `pip` is nowhere to be found. This is a known caveat but it can be solved.
+- There is no `Scripts` folder and `pip` is nowhere to be found **[7]**. This is a known caveat but it can be solved.
 
 # Installing PIP
 In order to make `pip` available please follow these steps:
