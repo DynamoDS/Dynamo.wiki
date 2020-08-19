@@ -1,5 +1,5 @@
 # Introduction
-Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand this also makes it harder to find, and adds some extra considerations when installing packages. This guide will explain how to customize this installation.
+Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package) of Python. This allows Dynamo to have its own Python home, without requiring users to install Python or adding it to the `PATH`. On the other hand this also makes it harder to find, and adds some extra considerations when installing packages. This guide will explain how to customize this installation. 
 
 # Where is it?
 
@@ -33,6 +33,7 @@ If you are familiar with a regular Python installation, you'll notice the struct
 - There is no `Scripts` folder and `pip` is nowhere to be found **[7]**. This is a known caveat but it can be solved.
 
 # Installing PIP
+Dynamo is using the [Python Embeddable Package](https://docs.python.org/3/using/windows.html#the-embeddable-package), which by default does not have `pip` (Python's version of a Package Manager). 
 
 ![Download Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/04-Downloading-Pip.jpg)
 
