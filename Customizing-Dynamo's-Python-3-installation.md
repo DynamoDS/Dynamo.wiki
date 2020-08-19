@@ -13,6 +13,8 @@ After this, the Python home will be created under your local application data fo
 - For Dynamo 2.8, this is Python version `3.8.3`
 - For all other versions of Dynamo, or if you are in doubt which is the correct version, you can always run this code in a Python node to ask Dynamo 😄 **[3]**
 
+![Python Home Created](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/02-Python-Home-Created.jpg)
+
 ```python
 import sys
 OUT = sys.version
