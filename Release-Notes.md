@@ -1,3 +1,17 @@
+### 2.8.0 (WIP)
+
+User Enhancements:
+* Gallery updates introducing Python3 Engine [PR](https://github.com/DynamoDS/Dynamo/pull/11046) 
+* Added backwards compatibility messaging for Python3 nodes to Gallery and Documentation Browser [PR](https://github.com/DynamoDS/Dynamo/pull/11036)
+* Added Python Migration assistant messaging when no code conversions are required between Python2 and Python 3 [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
+* Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
+* 
+
+Bug Fixes:
+* Fixed broken anti-aliasing in Dynamo 2.7
+* Fixed regression in Dynamo 2.7 in "Isolate Selected Geometry" feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
+* Fixed overlapped "More Info" button in Python Script Editor with certain localized languages
+* 
 
 ### 2.7.0
 
