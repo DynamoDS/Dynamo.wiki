@@ -32,7 +32,6 @@ User Enhancements:
 Bug Fixes:
 * Fixed broken anti-aliasing in Dynamo 2.7
 * Fixed regression in Dynamo 2.7 in "Isolate Selected Geometry" feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
-* Fixed overlapped "More Info" button in Python Script Editor with certain localized languages
 * Fixed crash arising from exception thrown from `ToString` method for a custom type [PR](https://github.com/DynamoDS/Dynamo/pull/10952)
 * Fixed crash when undoing and redoing deleted nodes quickly
 * Fixed issue with node preview hiding when hovering over it when it was wider than the node [PR](https://github.com/DynamoDS/Dynamo/pull/10889)
