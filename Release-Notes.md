@@ -5,6 +5,7 @@ User Enhancements:
 * Added backwards compatibility messaging for Python3 nodes to Gallery and Documentation Browser [PR](https://github.com/DynamoDS/Dynamo/pull/11036)
 * Introduced Python migration assistant to help users migrate their Python2 code to Python3 [PR](https://github.com/DynamoDS/Dynamo/pull/10850)
 * Added Python Migration assistant messaging when no code conversions are required between Python2 and Python 3 [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
+* Added user messaging to fix errors found in IronPython code before proceeding with code migration [PR](https://github.com/DynamoDS/Dynamo/pull/11080)
 * Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
 * Set/frozenset and dictionary view types in Python3 are marshaled out as lists 
 * Convert tabs to spaces automatically when using CPython3 engine in the Python script editor
