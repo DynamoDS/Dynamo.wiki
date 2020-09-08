@@ -23,6 +23,11 @@ User Enhancements:
 * Added support to CPython3 engine to return Python class objects from python node
 * Added `__dynamoskipconversion__` attribute for Python class authors to use to skip marshaling Python objects as lists [PR](https://github.com/DynamoDS/Dynamo/pull/10974)
 * Supported method resolution for an overloaded CLR method in CPython3 when providing mixed `float` and `int` arguments 
+* Added support for .NET BigInteger marshaling in CPython3 engine
+* Added support to CPython3 to decode a .NET IEnumerable or IList from a Python list and a .NET IDictionary from a python dictionary
+* Added support to CPython3 to execute python that references threading and Winforms code
+* Curve.ToNurbsCurve node now supports PolyCurves
+* `PolyCurve.Curves` and few other geometry nodes like `Curve.Offset` now return exact types instead of base types. See https://github.com/DynamoDS/Dynamo/issues/3451
 
 Bug Fixes:
 * Fixed broken anti-aliasing in Dynamo 2.7
@@ -40,6 +45,7 @@ Bug Fixes:
 * Fixed issue where node with preview turned off could not be renamed [PR](https://github.com/DynamoDS/Dynamo/pull/10854)
 * Fixed a regression introduced in 2.7 in the `Isolate Selected Geometry` feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
 * Fixed issue in T-Splines geometry where vertices were unexpectedly cloned using TSplineSurface.PullVertices
+* Fixed an issue with missing line numbers in the error bubble when using CPython3 engine
 
 ### 2.7.0
 
