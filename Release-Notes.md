@@ -18,7 +18,7 @@ User Enhancements:
 * Improved python script editor UI, added tooltips for buttons
 * Ability to turn on or off whitespace character display in the Python editor window [PR](https://github.com/DynamoDS/Dynamo/pull/10948)
 * IronPython engine is now optionally available to Dynamo host integrations and is posted as a separate package on the package manager
-* When missing the IronPython engine package appears as a required dependency that can be installed from Workspace References panel [PR](https://github.com/DynamoDS/Dynamo/pull/10869)
+* When missing, the IronPython engine package appears as a required dependency that can be installed from Workspace References panel [PR](https://github.com/DynamoDS/Dynamo/pull/10869)
 * Implemented Dynamic extension method binding for .NET types called in CPython engine
 * Added support to CPython3 engine to return Python class objects from python node
 * Added `__dynamoskipconversion__` attribute for Python class authors to use to skip marshaling Python objects as lists [PR](https://github.com/DynamoDS/Dynamo/pull/10974)
