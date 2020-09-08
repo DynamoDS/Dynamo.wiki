@@ -1,15 +1,35 @@
-### 2.8.0
+### 2.8.0 (WIP)
 
 User Enhancements:
 * Gallery updates introducing Python3 Engine [PR](https://github.com/DynamoDS/Dynamo/pull/11046) 
 * Added backwards compatibility messaging for Python3 nodes to Gallery and Documentation Browser [PR](https://github.com/DynamoDS/Dynamo/pull/11036)
 * Added Python Migration assistant messaging when no code conversions are required between Python2 and Python 3 [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
 * Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
+* Set/frozenset and dictionary view types in Python3 are marshaled out as lists 
+* Convert tabs to spaces automatically when using CPython3 engine in the Python script editor
+* Ability to set default python engine to either IronPython or CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11088) 
+* `Instance.None` syntax is no longer allowed in python3 but migration assistant offers suggestion on how to fix it [PR](https://github.com/DynamoDS/Dynamo/pull/11026)
+* Python standard `print` function now logs print messages to Dynamo console for both IronPython and CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11000)
+* CPython engine supported added to Dynamo For Revit [PR](https://github.com/DynamoDS/DynamoRevit/pull/2608) 
+* Opening custom nodes that use IronPython2 with the `python2obsolete` debug mode turned on causes the python migration warning and info dialog to appear once for the same custom node
+* Added UI affordance to disable Python dialog warnings as a way to make them less intrusive
+* `dir()` returns the members/attributes of a namespace as expected in CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/10950)
+* Improved python script editor UI, added tooltips for window buttons
+* Ability to turn on or off whitespace character display in the Python editor window [PR](https://github.com/DynamoDS/Dynamo/pull/10948)
+* IronPython engine is now optionally available to Dynamo host integrations and is posted as a separate package on the package manager
 
 Bug Fixes:
 * Fixed broken anti-aliasing in Dynamo 2.7
 * Fixed regression in Dynamo 2.7 in "Isolate Selected Geometry" feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
 * Fixed overlapped "More Info" button in Python Script Editor with certain localized languages
+* Fixed crash arising from exception thrown from `ToString` method for a custom type [PR](https://github.com/DynamoDS/Dynamo/pull/10952)
+* Fixed crash when undoing and redoing deleted nodes quickly
+* Fixed issue with node preview hiding when hovering over it when it was wider than the node [PR](https://github.com/DynamoDS/Dynamo/pull/10889)
+* Fixed resizing issues with annotation box (node groups)
+* Fixed incorrect line number reported for error messages from IronPython nodes
+* Sweep as Solid and Sweep as Surface geometry methods are now more robust
+* Fixed issue with deleting code written following a function definition in Code Block Nodes did not update output ports
+* Appending a path to the `sys.path` environment variable in Python3 now persists only for the scope of the Python node [PR](https://github.com/DynamoDS/Dynamo/pull/10977)
 
 ### 2.7.0
 
