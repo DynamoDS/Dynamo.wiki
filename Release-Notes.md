@@ -3,6 +3,7 @@
 User Enhancements:
 * Gallery updates introducing Python3 Engine [PR](https://github.com/DynamoDS/Dynamo/pull/11046) 
 * Added backwards compatibility messaging for Python3 nodes to Gallery and Documentation Browser [PR](https://github.com/DynamoDS/Dynamo/pull/11036)
+* Introduced Python migration assistant to help users migrate their Python2 code to Python3 [PR](https://github.com/DynamoDS/Dynamo/pull/10850)
 * Added Python Migration assistant messaging when no code conversions are required between Python2 and Python 3 [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
 * Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
 * Set/frozenset and dictionary view types in Python3 are marshaled out as lists 
@@ -11,12 +12,17 @@ User Enhancements:
 * `Instance.None` syntax is no longer allowed in python3 but migration assistant offers suggestion on how to fix it [PR](https://github.com/DynamoDS/Dynamo/pull/11026)
 * Python standard `print` function now logs print messages to Dynamo console for both IronPython and CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11000)
 * CPython engine supported added to Dynamo For Revit [PR](https://github.com/DynamoDS/DynamoRevit/pull/2608) 
-* Opening custom nodes that use IronPython2 with the `python2obsolete` debug mode turned on causes the python migration warning and info dialog to appear once for the same custom node
+* Opening custom nodes that reference IronPython2 with the `python2obsolete` debug mode turned on displays the python migration warning and info dialog 
 * Added UI affordance to disable Python dialog warnings as a way to make them less intrusive
 * `dir()` returns the members/attributes of a namespace as expected in CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/10950)
-* Improved python script editor UI, added tooltips for window buttons
+* Improved python script editor UI, added tooltips for buttons
 * Ability to turn on or off whitespace character display in the Python editor window [PR](https://github.com/DynamoDS/Dynamo/pull/10948)
 * IronPython engine is now optionally available to Dynamo host integrations and is posted as a separate package on the package manager
+* When missing the IronPython engine package appears as a required dependency that can be installed from Workspace References panel [PR](https://github.com/DynamoDS/Dynamo/pull/10869)
+* Implemented Dynamic extension method binding for .NET types called in CPython engine
+* Added support to CPython3 engine to return Python class objects from python node
+* Added `__dynamoskipconversion__` attribute for Python class authors to use to skip marshaling Python objects as lists [PR](https://github.com/DynamoDS/Dynamo/pull/10974)
+* Supported method resolution for an overloaded CLR method in CPython3 when providing mixed `float` and `int` arguments 
 
 Bug Fixes:
 * Fixed broken anti-aliasing in Dynamo 2.7
@@ -30,6 +36,10 @@ Bug Fixes:
 * Sweep as Solid and Sweep as Surface geometry methods are now more robust
 * Fixed issue with deleting code written following a function definition in Code Block Nodes did not update output ports
 * Appending a path to the `sys.path` environment variable in Python3 now persists only for the scope of the Python node [PR](https://github.com/DynamoDS/Dynamo/pull/10977)
+* Added support for undo-redo and copy-paste for some node properties [PR](https://github.com/DynamoDS/Dynamo/pull/11006), (https://github.com/DynamoDS/Dynamo/pull/11023)
+* Fixed issue where node with preview turned off could not be renamed [PR](https://github.com/DynamoDS/Dynamo/pull/10854)
+* Fixed a regression introduced in 2.7 in the `Isolate Selected Geometry` feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
+* Fixed issue in T-Splines geometry where vertices were unexpectedly cloned using TSplineSurface.PullVertices
 
 ### 2.7.0
 
