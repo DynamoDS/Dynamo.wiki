@@ -37,13 +37,13 @@ Bug Fixes:
 * Fixed issue with node preview hiding when hovering over it when it was wider than the node [PR](https://github.com/DynamoDS/Dynamo/pull/10889)
 * Fixed resizing issues with annotation box (node groups)
 * Fixed incorrect line number reported for error messages from IronPython nodes
-* Sweep as Solid and Sweep as Surface geometry methods are now more robust
+* SweepAsSolid and SweepAsSurface geometry methods are now more robust
 * Fixed issue with deleting code written following a function definition in Code Block Nodes did not update output ports
 * Appending a path to the `sys.path` environment variable in Python3 now persists only for the scope of the Python node [PR](https://github.com/DynamoDS/Dynamo/pull/10977)
 * Added support for undo-redo and copy-paste for some node properties [PR](https://github.com/DynamoDS/Dynamo/pull/11006), (https://github.com/DynamoDS/Dynamo/pull/11023)
 * Fixed issue where node with preview turned off could not be renamed [PR](https://github.com/DynamoDS/Dynamo/pull/10854)
 * Fixed a regression introduced in 2.7 in the `Isolate Selected Geometry` feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
-* Fixed issue in T-Splines geometry where vertices were unexpectedly cloned using TSplineSurface.PullVertices
+* Fixed issue in T-Splines geometry where vertices were unexpectedly cloned using `TSplineSurface.PullVertices`
 * Fixed an issue with missing line numbers in the error bubble when using CPython3 engine
 
 ### 2.7.0
