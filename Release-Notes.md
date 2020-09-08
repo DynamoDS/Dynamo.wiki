@@ -40,7 +40,7 @@ Bug Fixes:
 * `Curve.SweepAsSolid` and `Curve.SweepAsSurface` geometry methods are now more robust
 * Fixed issue with deleting code written following a function definition in Code Block Nodes did not update output ports
 * Appending a path to the `sys.path` environment variable in Python3 now persists only for the scope of the Python node [PR](https://github.com/DynamoDS/Dynamo/pull/10977)
-* Added support for undo-redo and copy-paste for some node properties [PR](https://github.com/DynamoDS/Dynamo/pull/11006), (https://github.com/DynamoDS/Dynamo/pull/11023)
+* Added support for undo-redo and copy-paste for some node properties [PR](https://github.com/DynamoDS/Dynamo/pull/11006), and [PR](https://github.com/DynamoDS/Dynamo/pull/11023)
 * Fixed issue where node with preview turned off could not be renamed [PR](https://github.com/DynamoDS/Dynamo/pull/10854)
 * Fixed a regression introduced in 2.7 in the `Isolate Selected Geometry` feature [PR](https://github.com/DynamoDS/Dynamo/pull/11037)
 * Fixed issue in T-Splines geometry where vertices were unexpectedly cloned using `TSplineSurface.PullVertices`
