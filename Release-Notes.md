@@ -37,7 +37,7 @@ Bug Fixes:
 * Fixed issue with node preview hiding when hovering over it when it was wider than the node [PR](https://github.com/DynamoDS/Dynamo/pull/10889)
 * Fixed resizing issues with annotation box (node groups)
 * Fixed incorrect line number reported for error messages from IronPython nodes
-* SweepAsSolid and SweepAsSurface geometry methods are now more robust
+* `Curve.SweepAsSolid` and `Curve.SweepAsSurface` geometry methods are now more robust
 * Fixed issue with deleting code written following a function definition in Code Block Nodes did not update output ports
 * Appending a path to the `sys.path` environment variable in Python3 now persists only for the scope of the Python node [PR](https://github.com/DynamoDS/Dynamo/pull/10977)
 * Added support for undo-redo and copy-paste for some node properties [PR](https://github.com/DynamoDS/Dynamo/pull/11006), (https://github.com/DynamoDS/Dynamo/pull/11023)
