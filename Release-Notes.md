@@ -1,4 +1,4 @@
-### 2.8.0 (WIP)
+### 2.8.0
 
 User Enhancements:
 * Gallery updates introducing Python3 Engine [PR](https://github.com/DynamoDS/Dynamo/pull/11046) 
