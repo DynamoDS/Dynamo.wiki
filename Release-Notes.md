@@ -8,7 +8,7 @@ User Enhancements:
 * Added user messaging to fix errors found in IronPython code before proceeding with code migration [PR](https://github.com/DynamoDS/Dynamo/pull/11080)
 * Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
 * Set/frozenset and dictionary view types in Python3 are marshaled out as lists 
-* Convert tabs to spaces automatically when using CPython3 engine in the Python script editor
+* Convert tabs to spaces automatically when using CPython3 engine in the Python script editor [PR](https://github.com/DynamoDS/Dynamo/pull/11010)
 * Ability to set default python engine to either IronPython or CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11088) 
 * `Instance.None` syntax is no longer allowed in python3 but migration assistant offers suggestion on how to fix it [PR](https://github.com/DynamoDS/Dynamo/pull/11026)
 * Python standard `print` function now logs print messages to Dynamo console for both IronPython and CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11000)
