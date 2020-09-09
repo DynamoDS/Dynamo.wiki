@@ -25,7 +25,7 @@ User Enhancements:
 * Added support to CPython3 engine to return Python class objects from python node
 * Added `__dynamoskipconversion__` attribute for Python class authors to use to skip marshaling Python objects as lists [PR](https://github.com/DynamoDS/Dynamo/pull/10974)
 * Supported method resolution for an overloaded CLR method in CPython3 when providing mixed `float` and `int` arguments 
-* Added support for .NET BigInteger marshaling in CPython3 engine
+* Added support for .NET BigInteger marshaling in CPython3 engine [PR](https://github.com/DynamoDS/Dynamo/pull/10830)
 * Added support to CPython3 to decode a .NET IEnumerable or IList from a Python list and a .NET IDictionary from a python dictionary [PR](https://github.com/DynamoDS/Dynamo/pull/10879) and [PR](https://github.com/DynamoDS/Dynamo/pull/10868)
 * Added support to CPython3 to execute python that references threading and Winforms code
 * Curve.ToNurbsCurve node now supports PolyCurves
