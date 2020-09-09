@@ -7,7 +7,7 @@ User Enhancements:
 * Added Python Migration assistant messaging when no code conversions are required between Python2 and Python 3 [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
 * Added user messaging to fix errors found in IronPython code before proceeding with code migration [PR](https://github.com/DynamoDS/Dynamo/pull/11080)
 * Added Migration Assistant textual support for 'Python Node from String' to sidebar panel [PR](https://github.com/DynamoDS/Dynamo/pull/11055)
-* Set/frozenset and dictionary view types in Python3 are marshaled out as lists 
+* Set/frozenset and dictionary view types in Python3 are marshaled out as lists [PR](https://github.com/DynamoDS/Dynamo/pull/10894)
 * Convert tabs to spaces automatically when using CPython3 engine in the Python script editor [PR](https://github.com/DynamoDS/Dynamo/pull/11010)
 * Perform a reindentation to convert spaces to tabs after migrating Python2 code to Python3 [PR](https://github.com/DynamoDS/Dynamo/pull/10978)
 * Ability to set default python engine to either IronPython or CPython3 [PR](https://github.com/DynamoDS/Dynamo/pull/11088) 
