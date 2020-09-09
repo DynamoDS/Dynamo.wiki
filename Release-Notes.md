@@ -30,7 +30,7 @@ User Enhancements:
 * Added support to CPython3 to execute python that references threading and Winforms code
 * Curve.ToNurbsCurve node now supports PolyCurves
 * `PolyCurve.Curves` and few other geometry nodes like `Curve.Offset` now return exact types instead of base types. See https://github.com/DynamoDS/Dynamo/issues/3451
-* Sweep operations now supported with non-G1 (non-tangent-continuous) curves
+* Sweep operations now supported for non-G1 (non-tangent-continuous) curves
 
 Bug Fixes:
 * Fixed broken anti-aliasing in Dynamo 2.7
