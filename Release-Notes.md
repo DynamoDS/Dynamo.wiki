@@ -51,6 +51,7 @@ Bug Fixes:
 
 Known Issues:
 * Point and curve geometry, when selected in "Isolate Selected Geometry" mode may at times be occluded (stay un-isolated) by overlapping isolated geometry. This is a regression introduced in 2.7 that stays unresolved in 2.8.
+* Python Migration assistant fails to work in Dynamo running in host environments.
 
 
 ### 2.7.0
