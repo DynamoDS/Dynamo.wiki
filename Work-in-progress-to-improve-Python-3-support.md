@@ -256,3 +256,48 @@ Given a valid library was provided, the previous code sample would work without 
 
 ## .NET enums are returned as integers from Python (Not planned)
 While Iron Python preserves type information for enums, Python .NET loses it and deals only with their corresponding integer value. As a consequence of this, returning an enum from a Python script will result in a number when using the `CPython3` engine. While it's possible to convert a number back into the corresponding enum, this difference in behaviour between engines may lead to subtle compatibility issues, so please be aware.
+
+## Parameters using `ref` and `out` work differently (Not planned)
+Calling .NET methods that use parameters with the `ref` and `out` modifiers in Iron Python relies on a special function to create a reference. Here is a code sample showing how this works in Iron Python when calling the `Dictionary.TryGetValue` function:
+```
+import clr
+from System.Collections.Generic import Dictionary
+
+d = {"a": 1, "b": 2}
+dict = Dictionary[str,int](d)
+value = clr.Reference[int]()
+key = "a"
+found = dict.TryGetValue(key,value)
+if found:
+  OUT = value.Value
+else:
+  OUT = -1
+
+```
+Python .NET, on the other hand, does not provide support for `clr.Reference`. However, `ref` and `out` parameters are supported in a different way. They need to be provided when calling the method but they are considered as inputs only. The output is actually obtained from the result of the function call, which is actually a Python tuple. Here is an equivalent code sample using the `CPython3` engine:
+```
+import clr
+from System.Collections.Generic import Dictionary
+
+d = {"a": 1, "b": 2}
+dict = Dictionary[str,int](d)
+dummy = 0
+key = "a"
+found,value = dict.TryGetValue(key,dummy)
+if found:
+  OUT = value
+else:
+  OUT = -1
+```
+In the previous example, `dummy` is used just to comply with the method signature, while `value` is filled with the actual value obtained from the dictionary.
+
+For completeness, here is a code sample showing how to call a method using `ref` parameters, although it works in a very similar fashion:
+```
+import clr
+from System.Threading import Interlocked
+
+original = 1
+replacement = 2
+old,new = Interlocked.Exchange(original, replacement)
+OUT=old,new
+```
