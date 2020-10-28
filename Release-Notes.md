@@ -16,7 +16,7 @@ User Enhancements:
 * New Solid.Separate node introduced new icon [PR](https://github.com/DynamoDS/Dynamo/pull/11135)
 * Equal nodes now have a more precise description [PR](https://github.com/DynamoDS/Dynamo/pull/11123)
 * Transformed surfaces are now supported in operations like Surface.TrimWithEdgeLoops [PR](https://github.com/DynamoDS/Dynamo/pull/11130)
-* Workspace references extension window is not styled to be more consistent with respect to Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/11126)
+* Workspace references extension window is now styled to be more consistent with respect to Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/11126)
 * User can now expect right side extension bar will be visible with the right tab displayed after view extension added [PR](https://github.com/DynamoDS/Dynamo/pull/11168)
 
 Bug Fixes:
