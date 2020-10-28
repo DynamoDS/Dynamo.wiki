@@ -1,7 +1,7 @@
 ### 2.9.0 (WIP)
 User Enhancements:
 * Dynamo now support ASM 227,226,225 which mean users can run DynamoSandbox on top of Revit 2022 Preview, Revit 2021, Revit 2020
-* Dynamo users can now use node autocomplete feature by pressing Alt + left mouse click on any input port to open the node autocomplete UI and look for suggestions to Adopt [PR](https://github.com/DynamoDS/Dynamo/pull/11120)
+* Dynamo users can now use node autocomplete feature by pressing Alt + left mouse click on any input port to open the node autocomplete UI and look for suggestions to adpot [PR](https://github.com/DynamoDS/Dynamo/pull/11120)
   * The node chose from the suggestion list will be placed relative to the initial node [PR](https://github.com/DynamoDS/Dynamo/pull/11177)
   * Node autocomplete UI will be placed relative to the input port [PR](https://github.com/DynamoDS/Dynamo/pull/11190)
   * When algorithm fails to provide a suggestion for user, Dynamo provide built-in inputs as suggestions [PR](https://github.com/DynamoDS/Dynamo/pull/11196)
