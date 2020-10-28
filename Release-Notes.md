@@ -23,7 +23,7 @@ Bug Fixes:
 * Fixed a layout issue that in localized env, run button could display incorrectly [PR](https://github.com/DynamoDS/Dynamo/pull/11042)
 * Fixed a display issue that in localized env, right side panel handle could display incorrectly [PR](https://github.com/DynamoDS/Dynamo/pull/11057)
 * Fixed a display issue that in localized env, certain extension names are not localized [PR](https://github.com/DynamoDS/Dynamo/pull/11066)
-* Fixed a crash due to Helix edge double values including PositiveInfinity, NegativeInfinity and NaN [PR] (https://github.com/DynamoDS/Dynamo/pull/11031)
+* Fixed a crash due to Helix edge double values including PositiveInfinity, NegativeInfinity and NaN [PR](https://github.com/DynamoDS/Dynamo/pull/11031)
 * Fixed a bug where the description of Curve.SplitByParameter in the library would show up a description of an obsoleted overload [PR](https://github.com/DynamoDS/Dynamo/pull/11040)
 * Fixed a bug where tooltip to preview disabled nodes do not display [PR](https://github.com/DynamoDS/Dynamo/pull/11048)
 * Fixed a bug where Dispose() for extensions are called one extra round [PR](https://github.com/DynamoDS/Dynamo/pull/11054)
