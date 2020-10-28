@@ -40,6 +40,7 @@ Bug Fixes:
 
 Known Issues:
 * Node autocomplete do not apply to output port for now
+* Node placed from node autocomplete UI may be misplaced duo to DPI scale value
 * Primitive types are excluded from node autocomplete for now because of complexity [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
 
 ### 2.8.0
