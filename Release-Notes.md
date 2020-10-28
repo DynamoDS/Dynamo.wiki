@@ -13,10 +13,10 @@ User Enhancements:
 * Right side extension panel can now grow without bounds [PR](https://github.com/DynamoDS/Dynamo/pull/11102)
 * New PolyCurve.ByThickeningCurveNormal node introduced with icon [PR](https://github.com/DynamoDS/Dynamo/pull/11101)
 * New Solid.ByRuledLoft node introduced with icon [PR](https://github.com/DynamoDS/Dynamo/pull/11165)
+* New Solid.Separate node introduced new icon [PR](https://github.com/DynamoDS/Dynamo/pull/11135)
 * Equal nodes now have a more precise description [PR](https://github.com/DynamoDS/Dynamo/pull/11123)
 * Transformed surfaces are now supported in operations like Surface.TrimWithEdgeLoops [PR](https://github.com/DynamoDS/Dynamo/pull/11130)
 * Workspace references extension window is not styled to be more consistent with respect to Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/11126)
-* Solid.Separate node has a new icon [PR](https://github.com/DynamoDS/Dynamo/pull/11135)
 * User can now expect right side extension bar will be visible with the right tab displayed after view extension added [PR](https://github.com/DynamoDS/Dynamo/pull/11168)
 
 Bug Fixes:
