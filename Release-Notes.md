@@ -1,21 +1,46 @@
 ### 2.9.0 (WIP)
 User Enhancements:
-* `DynamoPrint` function introduced to Python in Dynamo 2.8.0 is not merged with default Python `print` and print to DynamoConsole [PR](https://github.com/DynamoDS/Dynamo/pull/11000)
-* Updated Python node search term to include IronPython and CPython [PR](https://github.com/DynamoDS/Dynamo/pull/11005)
-* Added `No Changes` state to Python Migration Assistant diff view. [PR](https://github.com/DynamoDS/Dynamo/pull/11001)
-* Node Python engine context menu option now support undo/redo/copy/paste. This fix applied to all options under context menu. [PR] (https://github.com/DynamoDS/Dynamo/pull/11006)
-* Added a system wise default Python engine option under Dynamo setting menu as well as interface for integrators. [PR](https://github.com/DynamoDS/Dynamo/pull/10998)
-* When user editing Python3 code, tab key now inserts space instead of tab. [PR]（https://github.com/DynamoDS/Dynamo/pull/11010）
-* Added Python migration fixer to migrate from instance.None to getattr(instance, 'None') [PR](https://github.com/DynamoDS/Dynamo/pull/11022)
-*
-*
+* Dynamo now support ASM 227,226,225 which mean users can run DynamoSandbox on top of Revit 2022 Preview, Revit 2021, Revit 2020
+* Dynamo users can now use node autocomplete feature by pressing Alt + left mouse click on any input port to open the node autocomplete UI and look for suggestions to Adopt [PR](https://github.com/DynamoDS/Dynamo/pull/11120)
+  * The node chose from the suggestion list will be placed relative to the initial node [PR](https://github.com/DynamoDS/Dynamo/pull/11177)
+  * Node autocomplete UI will be placed relative to the input port [PR](https://github.com/DynamoDS/Dynamo/pull/11190)
+  * When algorithm fails to provide a suggestion for user, Dynamo provide built-in inputs as suggestions [PR](https://github.com/DynamoDS/Dynamo/pull/11196)
+* nodes' names and descriptions are more descriptive for beginners [PR](https://github.com/DynamoDS/Dynamo/pull/11103)
+* Integer slider now support 64bit ints [PR](https://github.com/DynamoDS/Dynamo/pull/10972)
+* Operations that may result in an integer overflow in DesignScript code or core nodes now display a warning when one occurs. Learning content also added in right side panel [PR](https://github.com/DynamoDS/Dynamo/pull/11075)
+* Point.PruneDuplicates node now perform much faster [PR](https://github.com/DynamoDS/Dynamo/pull/11094)
+* Dynamo CLI now support "keepalive" flag to enable loaded extensions to control process lifetime [PR](https://github.com/DynamoDS/Dynamo/pull/11090)
+* Right side extension panel can now grow without bounds [PR](https://github.com/DynamoDS/Dynamo/pull/11102)
+* New PolyCurve.ByThickeningCurveNormal node introduced with icon [PR](https://github.com/DynamoDS/Dynamo/pull/11101)
+* New Solid.ByRuledLoft node introduced with icon [PR](https://github.com/DynamoDS/Dynamo/pull/11165)
+* Equal nodes now have a more precise description [PR](https://github.com/DynamoDS/Dynamo/pull/11123)
+* Transformed surfaces are now supported in operations like Surface.TrimWithEdgeLoops [PR](https://github.com/DynamoDS/Dynamo/pull/11130)
+* Workspace references extension window is not styled to be more consistent with respect to Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/11126)
+* Solid.Separate node has a new icon [PR](https://github.com/DynamoDS/Dynamo/pull/11135)
+* User can now expect right side extension bar will be visible with the right tab displayed after view extension added [PR](https://github.com/DynamoDS/Dynamo/pull/11168)
 
 Bug Fixes:
-* Fixed a crash about undo/redoing nodes deletion [PR](https://github.com/DynamoDS/Dynamo/pull/11021)
-*
+* Fixed a layout issue that in localized env, run button could display incorrectly [PR](https://github.com/DynamoDS/Dynamo/pull/11042)
+* Fixed a display issue that in localized env, right side panel handle could display incorrectly [PR](https://github.com/DynamoDS/Dynamo/pull/11057)
+* Fixed a display issue that in localized env, certain extension names are not localized [PR](https://github.com/DynamoDS/Dynamo/pull/11066)
+* Fixed a crash due to Helix edge double values including PositiveInfinity, NegativeInfinity and NaN [PR] (https://github.com/DynamoDS/Dynamo/pull/11031)
+* Fixed a bug where the description of Curve.SplitByParameter in the library would show up a description of an obsoleted overload [PR](https://github.com/DynamoDS/Dynamo/pull/11040)
+* Fixed a bug where tooltip to preview disabled nodes do not display [PR](https://github.com/DynamoDS/Dynamo/pull/11048)
+* Fixed a bug where Dispose() for extensions are called one extra round [PR](https://github.com/DynamoDS/Dynamo/pull/11054)
+* Fixed a bug where small icons for custom node do not load correctly [PR](https://github.com/DynamoDS/Dynamo/pull/11063)
+* Fixed a crash when weird syntax found in Python code migration [PR](https://github.com/DynamoDS/Dynamo/pull/11080)
+* Fixed a bug where pan/orbit state not reflecting correctly to the current session [PR](https://github.com/DynamoDS/Dynamo/pull/11092)
+* Fixed a bug where unintended node movement happened after using Ctrl+drag to copy a node [PR](https://github.com/DynamoDS/Dynamo/pull/11089)
+* Fixed a bug where long.MinValue in Design Script not parsed correctly [PR](https://github.com/DynamoDS/Dynamo/pull/11122)
+* Fixed a bug where unbounded identifiers were not recognized in some binary expressions [PR](https://github.com/DynamoDS/Dynamo/pull/11125)
+* Fixed a bug where a parser incompatibility with typed parameters in a function signature when these contained a namespace declaration [PR](https://github.com/DynamoDS/Dynamo/pull/11138)
+* Fixed a bug where Python migration assistant not working for integrator who removed IronPython [PR](https://github.com/DynamoDS/Dynamo/pull/11155)
+* Fixed a bug where Python migration assistant can be applied when Python3 engine selected [PR](https://github.com/DynamoDS/Dynamo/pull/11158)
+* Fixed a bug where point-line geometry when selected does not appear when hidden by mesh geometry (solids and surfaces) [PR](https://github.com/DynamoDS/Dynamo/pull/11163)
 
 Known Issues:
-* Python Evaluation events are now obsolete [PR](https://github.com/DynamoDS/Dynamo/pull/11002)
+* Node autocomplete do not apply to output port for now
+* Primitive types are excluded from node autocomplete for now because of complexity [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
 
 ### 2.8.0
 
