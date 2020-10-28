@@ -2,9 +2,9 @@
 User Enhancements:
 * Dynamo now support ASM 227,226,225 which mean users can run DynamoSandbox on top of Revit 2022 Preview, Revit 2021, Revit 2020
 * Dynamo users can now use node autocomplete feature by pressing Alt + left mouse click on any input port to open the node autocomplete UI and look for suggestions to adopt [PR](https://github.com/DynamoDS/Dynamo/pull/11120)
-  * The node chose from the suggestion list will be placed relative to the initial node [PR](https://github.com/DynamoDS/Dynamo/pull/11177)
+  * The node chosen from the suggestion list will be placed relative to the initial node [PR](https://github.com/DynamoDS/Dynamo/pull/11177)
   * Node autocomplete UI will be placed relative to the input port [PR](https://github.com/DynamoDS/Dynamo/pull/11190)
-  * When algorithm fails to provide a suggestion for user, Dynamo provide built-in inputs as suggestions [PR](https://github.com/DynamoDS/Dynamo/pull/11196)
+  * When algorithm fails to provide a suggestion for user, Dynamo will provide built-in inputs as suggestions [PR](https://github.com/DynamoDS/Dynamo/pull/11196)
 * nodes' names and descriptions are more descriptive for beginners [PR](https://github.com/DynamoDS/Dynamo/pull/11103)
 * Integer slider now support 64bit ints [PR](https://github.com/DynamoDS/Dynamo/pull/10972)
 * Operations that may result in an integer overflow in DesignScript code or core nodes now display a warning when one occurs. Learning content also added in right side panel [PR](https://github.com/DynamoDS/Dynamo/pull/11075)
