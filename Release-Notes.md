@@ -6,11 +6,13 @@ User Enhancements:
 * Node Python engine context menu option now support undo/redo/copy/paste. This fix applied to all options under context menu. [PR] (https://github.com/DynamoDS/Dynamo/pull/11006)
 * Added a system wise default Python engine option under Dynamo setting menu as well as interface for integrators. [PR](https://github.com/DynamoDS/Dynamo/pull/10998)
 * When user editing Python3 code, tab key now inserts space instead of tab. [PR]（https://github.com/DynamoDS/Dynamo/pull/11010）
-*
+* Added Python migration fixer to migrate from instance.None to getattr(instance, 'None') [PR](https://github.com/DynamoDS/Dynamo/pull/11022)
 *
 *
 
 Bug Fixes:
+* Fixed a crash about undo/redoing nodes deletion [PR](https://github.com/DynamoDS/Dynamo/pull/11021)
+*
 
 Known Issues:
 * Python Evaluation events are now obsolete [PR](https://github.com/DynamoDS/Dynamo/pull/11002)
