@@ -6,7 +6,7 @@ User Enhancements:
   * Node autocomplete UI will be placed relative to the input port [PR](https://github.com/DynamoDS/Dynamo/pull/11190)
   * When algorithm fails to provide a suggestion for user, Dynamo will provide built-in inputs as suggestions [PR](https://github.com/DynamoDS/Dynamo/pull/11196)
   * User can search through the suggested nodes using the textblock attached to node autocomplete UI [PR](https://github.com/DynamoDS/Dynamo/pull/11192)
-* nodes' names and descriptions are more descriptive for beginners [PR](https://github.com/DynamoDS/Dynamo/pull/11103)
+* Nodes' names and descriptions are more descriptive for beginners [PR](https://github.com/DynamoDS/Dynamo/pull/11103)
 * Integer slider now support 64bit ints [PR](https://github.com/DynamoDS/Dynamo/pull/10972)
 * Operations that may result in an integer overflow in DesignScript code or core nodes now display a warning when one occurs. Learning content also added in right side panel [PR](https://github.com/DynamoDS/Dynamo/pull/11075)
 * Point.PruneDuplicates node now perform much faster [PR](https://github.com/DynamoDS/Dynamo/pull/11094)
