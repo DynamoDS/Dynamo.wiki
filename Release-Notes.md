@@ -9,7 +9,7 @@ User Enhancements:
 * Nodes' names and descriptions are more descriptive for beginners [PR](https://github.com/DynamoDS/Dynamo/pull/11103)
 * Integer slider now support 64bit ints [PR](https://github.com/DynamoDS/Dynamo/pull/10972)
 * Operations that may result in an integer overflow in DesignScript code or core nodes now display a warning when one occurs. Learning content also added in right side panel [PR](https://github.com/DynamoDS/Dynamo/pull/11075)
-* Point.PruneDuplicates node now perform much faster [PR](https://github.com/DynamoDS/Dynamo/pull/11094)
+* Point.PruneDuplicates node now perform much faster [PR](https://github.com/DynamoDS/Dynamo/pull/11094), executing 49x faster on our test graph.
 * Dynamo CLI now support "keepalive" flag to enable loaded extensions to control process lifetime [PR](https://github.com/DynamoDS/Dynamo/pull/11090)
 * Right side extension panel can now grow without bounds [PR](https://github.com/DynamoDS/Dynamo/pull/11102)
 * New PolyCurve.ByThickeningCurveNormal node introduced with icon [PR](https://github.com/DynamoDS/Dynamo/pull/11101)
