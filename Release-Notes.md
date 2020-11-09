@@ -42,6 +42,7 @@ Bug Fixes:
 
 Known Issues:
 * Node autocomplete do not apply to output port for now
+* Node autocomplete do not apply to custom node workspace for now
 * Node placed from node autocomplete UI may be misplaced because of DPI scale value
 * Primitive types are excluded from node autocomplete for now because too many results are returned [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
 
