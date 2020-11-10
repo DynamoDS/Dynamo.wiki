@@ -41,8 +41,8 @@ Bug Fixes:
 * Fixed a bug where point-line geometry when selected does not appear when hidden by mesh geometry (solids and surfaces) [PR](https://github.com/DynamoDS/Dynamo/pull/11163)
 
 Known Issues:
-* Node autocomplete do not apply to output port for now
-* Node autocomplete do not apply to custom node workspace for now
+* Node autocomplete can not applied to output ports for now
+* Node autocomplete can not be used inside custom node workspaces, and activating it inside a custom node workspace can stop the functionality from working for a session.
 * Node placed from node autocomplete UI may be misplaced because of DPI scale value
 * Primitive types are excluded from node autocomplete for now because too many results are returned [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
 
