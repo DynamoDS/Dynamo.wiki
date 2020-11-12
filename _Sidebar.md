@@ -44,6 +44,7 @@
 * [Efficiently Working With Large Data Sets In Dynamo](https://github.com/DynamoDS/Dynamo/wiki/Efficiently-Working-With-Large-Data-Sets-In-Dynamo)
 * [Run Dynamo from the command line](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Command-Line-Interface)
 * [Build A Package for Dynamo with Visual Studio](https://github.com/DynamoDS/Dynamo/wiki/Building-a-Package-for-Dynamo-in-Visual-Studio)
+* [Create and Add Custom Documentation to Nodes](https://github.com/DynamoDS/Dynamo/wiki/Create-and-Add-Custom-Documentation-to-Nodes)
 
 ## Dynamo Internals
 * [Dynamo 2.0 Language Changes Explained](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-2.0-Language-Changes-Explained)
