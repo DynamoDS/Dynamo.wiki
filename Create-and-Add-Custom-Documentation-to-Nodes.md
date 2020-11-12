@@ -1,6 +1,6 @@
 ## Custom node documentation
 Historically, there has been limitations in Dynamo for how package authors could provide documentation for their nodes. Custom Node authors have been restricted to only allowing a short description that displays in the tooltip of the node, or to ship your package with heavily annotated sample graphs.
-<center><img src="images/tooltipDescription.png" alt="Node tooltip description" width="300"></center>
+<center><img src="https://github.com/DynamoDS/Dynamo/blob/master/doc/images/tooltipDescription.png" alt="Node tooltip description" width="300"></center>
 
 ## A new way
 Dynamo now offers an improved system for package authors to provide better and more explanatory documentation for your custom nodes. This new approach utilises the user-friendly Markdown language for text authoring and the Documentation Browser view extension to display the Markdown in Dynamo. Using Markdown gives package authors a wide array of new possibilities when documenting their custom nodes. 
@@ -20,10 +20,10 @@ Adding documentation to your nodes is easy. Follow these few steps to get your M
 
 ### Opening documentation files in Dynamo
 Dynamo uses the Documentation Browser view extension to display nodes documentation. To open a nodes documentation, right click on the node and select help. This will open up the Documentation Browser and display the Markdown associated with that node, if there is any provided.
-<center><img src="images/NoDocumentationProvided.png" alt="Custom Node documentation" width="400"></center>
+<center><img src="https://github.com/DynamoDS/Dynamo/blob/master/doc/images/NoDocumentationProvided.png" alt="Custom Node documentation" width="400"></center>
 
 The documentation displayed in the Documentation Browser is made up of two parts. The first is the `Node Info` section, this is auto generated from the information extracted from the node, such as the inputs/outputs, node category, node name/namespace and the nodes short description. Second part show the custom nodes documentation, which is the Markdown file that is provided to document the node.
-<center><img src="images/CustomNodeDocumentation.png" alt="Custom Node documentation" width="400"></center>
+<center><img src="https://github.com/DynamoDS/Dynamo/blob/master/doc/images/CustomNodeDocumentation.png" alt="Custom Node documentation" width="400"></center>
 
 ### Package doc folder
 To add documentation files to your nodes in Dynamo, create a new folder in your package directory called `/doc`. When your package is loaded, Dynamo will scan this directory and get all of the documentation Markdown files in it.
@@ -36,11 +36,11 @@ This namespace should be the name of your Markdown file for that particular node
 In special cases where you have overloads of your nodes (nodes with same name, but different inputs), you will have to add the input names in `()` after the node namespace. For example the built-in node `Geometry.Translate` has multiple overloads. In this case we would name the Markdown files for below nodes as follows:
 `Autodesk.DesignScript.Geometry.Geometry.Translate(geometry,direction).md`
 `Autodesk.DesignScript.Geometry.Geometry.Translate(geometry,direction,distance).md`
-<center><img src="images/Overloads.png" alt="Overload nodes" width="400"></center>
+<center><img src="https://github.com/DynamoDS/Dynamo/blob/master/doc/images/Overloads.png" alt="Overload nodes" width="400"></center>
 
 ### Modifying Markdown files while open in Dynamo
 To make it easy to modify documentation files, the Documentation Browser implements a File Watcher on the open documentation file. This enables you to make changes to your Markdown file and you will see the changes in Dynamo instantly. 
-<center><img src="images/HotReload.gif" alt="Custom Node documentation" width="400"></center>
+<center><img src="https://github.com/DynamoDS/Dynamo/blob/master/doc/images/HotReload.gif" alt="Custom Node documentation" width="400"></center>
 
 Adding new documentation files can also be done whilst Dynamo is open. Simply add a new Markdown file to the `/doc` folder, with a name that corresponds to the node it documents.
 
