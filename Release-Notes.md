@@ -47,6 +47,7 @@ removal of:
 \bin\stdole.dll
 \bin\en-US\DynamoPython.resources.dll
 \bin\nodes\DSIronPython.dll
+\bin\D3DCompiler_43.dll
 ```
 * Removal of empty python project from the Dynamo.All.sln.
 
