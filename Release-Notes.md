@@ -1,3 +1,56 @@
+### 2.10.0 WIP
+User Enhancements:
+* NodeAutoComplete - primitive types display known list (main branch improves this further) TBD
+* NodeAutoComplete - popup placement is improved
+* NodeAutoComplete - Searching suggested results is now operational.
+* Analytics added for NodeAutoComplete
+* Analytics added for python operations
+* ViewExtensions can be undocked from the extension sidebar.
+* 
+
+API Changes:
+* Addition of new base class for ViewExtensions `ViewExtensionBase` which adds a `Closed` hook that can be used to react when an extension's view is closed.
+* PortModel.DefaultValue setter becomes Public.
+* Obsolete CompleteCodeBlockList and replace it with a Dictionary in both core and executable.
+* Add additional constructors for AllChildrenOfType enum node.
+* Add ASM search API that accepts product install key.
+
+Bug Fixes:
+* Fix a regression in multioutput node preview display.
+* Fixed a crash when deleting codeblocks containg function definitions.
+* Fixed a case where CustomNodes did not bind correctly to trace data while replicating. There are additional cases listed in known issues that will be addressed in future releases.
+* Fixed a crash when calling a hidden static method which should have resulted in a warning instead.
+* Fixed a bug in codeblocknode autocomplete - only show unique class names and hide members which are hidden by others.
+* Fixed a bug when installing python std library multiple times where path var would overflow.
+* Fix a visual bug in python documentation when resizing docs browser.
+* Localize notifications panel.
+* Improve ASM search logic to fallback to using display name of product instead of uninstall key.
+_WIP -LIBG BUG FIXES TBD ON LIBG VERSION_
+
+
+Known Issues:
+* NodeAutoComplete does not function in custom node workspaces, and using it in these contexts may stop it from working until the next session.
+* CustomNode instances which use trace/elementBinding rebind to the same data when replicating. This is not a regression.
+
+Binary Changes:
+removal of: 
+```
+\bin\Assimp32.dll, 
+\bin\Assimp64.dll,
+\bin\AssimpNet.dll
+\bin\Office.dll
+\bin\Python.Runtime.NETStandard.dll
+\bin\SharpDX.Direct3D11.Effects.dll
+\bin\SharpDX.Toolkit.Compiler.dll
+\bin\SharpDX.Toolkit.dll
+\bin\SharpDX.Toolkit.Graphics.dll
+\bin\stdole.dll
+\bin\en-US\DynamoPython.resources.dll
+\bin\nodes\DSIronPython.dll
+```
+* Removal of empty python project from the Dynamo.All.sln.
+
+
 ### 2.9.0
 User Enhancements:
 * Dynamo now support ASM 227,226,225 which mean users can run DynamoSandbox on top of Revit 2022 Preview, Revit 2021, Revit 2020
