@@ -16,7 +16,14 @@ Markdown is very flexible and should provide enough functionality to easily crea
 [basic Markdown syntax](https://www.Markdownguide.org/basic-syntax/).
 
 ## Adding extended documentation to your nodes
-Adding documentation to your nodes is easy. Follow these few steps to get your Markdown files to show inside Dynamo.
+Adding documentation to your nodes is easy. Documentation can be added to all flavors of custom nodes, covering:
+* Out of the Box Dynamo Nodes
+* Custom Nodes (.dyf) - Collections of out of the box and/or other package nodes.
+* Custom C# Pacakge Nodes (Also known as Zerotouch. These custom nodes look like the out-of-the-box nodes)
+* NodeModel Nodes (Nodes that contain special UI features such as drop downs or selection buttons)
+* NodeModel Nodes with Custom UI (Nodes that contain unique UI features such as graphics on the node)
+
+Follow these few steps to get your Markdown files to show inside Dynamo.
 
 ### Opening documentation files in Dynamo
 Dynamo uses the Documentation Browser view extension to display nodes documentation. To open a nodes documentation, right click on the node and select help. This will open up the Documentation Browser and display the Markdown associated with that node, if there is any provided.
