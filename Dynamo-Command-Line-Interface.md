@@ -1,25 +1,25 @@
 
 ***
-      -o, -O=VALUE               OpenFilePath, Instruct Dynamo to open headless and run a dyn file at this path                            
+      -o, -O=VALUE              OpenFilePath, Instruct Dynamo to open headless and run a dyn file at this path
 ***
-      -c, -C=VALUE               CommandFilePath, Instruct Dynamo to open a commandfile and run the commands it contains at 
-                                 this path,this option is only supported when run from DynamoSandbox                       
+      -c, -C=VALUE              CommandFilePath, Instruct Dynamo to open a commandfile and run the commands it contains
+                                at this path,this option is only supported when run from DynamoSandbox                       
 ***
-      -l, -L=VALUE               Running Dynamo under a different locale setting
+      -l, -L=VALUE              Running Dynamo under a different locale setting
 ***
-      -v, -V=VALUE               Verbose, Instruct Dynamo to output all evalautions it performs to an xml file at this path
+      -v, -V=VALUE              Verbose, Instruct Dynamo to output all evalautions it performs to an xml file at this path
 ***                                        
-      -g, -G=VALUE               Geometry, Instruct Dynamo to output geometry from all evaluations to a json file at this path
+      -g, -G=VALUE              Geometry, Instruct Dynamo to output geometry from all evaluations to a json file at this path
 ***
-      -h, -H, --help             Get some help
+      -h, -H, --help            Get some help
 ***
-      -i, -I, --Import           imports some zero touch node assembly before running the graph.
+      -i, -I, --Import          imports some zero touch node assembly before running the graph.
 ***
-      -gp -geometrypath          attempts to load the geometryLibrary(ASM) from this directory.
+      -gp -geometrypath         attempts to load the geometryLibrary(ASM) from this directory.
 ***
-      -k, -K                     Keepalive mode, leave the Dynamo process running until a loaded extension shuts it down.
+      -k, -K                    Keepalive mode, leave the Dynamo process running until a loaded extension shuts it down.
 ***
-      -hn, -HN=VALUE             Identify Dynamo variation associated with host
+      -hn, -HN=VALUE            Identify Dynamo variation associated with host
 
 #### What
 The Command Line Interface (DynamoCLI) is a supplement to DynamoSandbox. it is a dos/terminal command line utility designed to provide the convenience of command line arguments to run Dynamo. In its first implementation it does not run standalone, it must be run from the folder where the Dynamo binaries reside, as it depends on the same core DLLs as the Sandbox. It can not interoperate with other builds of Dynamo.
