@@ -8,9 +8,11 @@
 ***
       -l, -L=VALUE              Running Dynamo under a different locale setting
 ***
-      -v, -V=VALUE              Verbose, Instruct Dynamo to output all evalautions it performs to an xml file at this path
+      -v, -V=VALUE              Verbose, Instruct Dynamo to output all evalautions it performs to 
+                                an xml file at this path
 ***                                        
-      -g, -G=VALUE              Geometry, Instruct Dynamo to output geometry from all evaluations to a json file at this path
+      -g, -G=VALUE              Geometry, Instruct Dynamo to output geometry from all evaluations 
+                                to a json file at this path
 ***
       -h, -H, --help            Get some help
 ***
