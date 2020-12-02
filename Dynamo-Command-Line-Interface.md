@@ -1,27 +1,25 @@
 
-
-      -o, -O=VALUE               OpenFilePath, Instruct Dynamo to open headless
-                               and run a dyn file at this path
-
-      -c, -C=VALUE               CommandFilePath, Instruct Dynamo to open a
-                               commandfile and run the commands it contains at
-                               this path,this option is only supported when run
-                               from DynamoSandbox
-
-      -l, -L=VALUE               Running Dynamo under a different locale
-                               setting
-
-      -v, -V=VALUE               Verbose, Instruct Dynamo to output all
-                               evalautions it performs to an xml file at this
-                               path
-      -g, -G=VALUE            Geometry, Instruct Dynamo to output geometry
-                               from all evaluations to a json file at this path
+***
+      -o, -O=VALUE               OpenFilePath, Instruct Dynamo to open headless and run a dyn file at this path                            
+***
+      -c, -C=VALUE               CommandFilePath, Instruct Dynamo to open a commandfile and run the commands it contains at 
+                                 this path,this option is only supported when run from DynamoSandbox                       
+***
+      -l, -L=VALUE               Running Dynamo under a different locale setting
+***
+      -v, -V=VALUE               Verbose, Instruct Dynamo to output all evalautions it performs to an xml file at this path
+***                                        
+      -g, -G=VALUE               Geometry, Instruct Dynamo to output geometry from all evaluations to a json file at this path
+***
       -h, -H, --help             Get some help
- 
-      -i, -I, --Import imports some zero touch node assembly before running the graph.
-
-      -gp -geometrypath attempts to load the geometryLibrary(ASM) from this directory.
-
+***
+      -i, -I, --Import           imports some zero touch node assembly before running the graph.
+***
+      -gp -geometrypath          attempts to load the geometryLibrary(ASM) from this directory.
+***
+      -k, -K                     Keepalive mode, leave the Dynamo process running until a loaded extension shuts it down.
+***
+      -hn, -HN=VALUE             Identify Dynamo variation associated with host
 
 #### What
 The Command Line Interface (DynamoCLI) is a supplement to DynamoSandbox. it is a dos/terminal command line utility designed to provide the convenience of command line arguments to run Dynamo. In its first implementation it does not run standalone, it must be run from the folder where the Dynamo binaries reside, as it depends on the same core DLLs as the Sandbox. It can not interoperate with other builds of Dynamo.
@@ -63,12 +61,13 @@ The CLI can be accessed through the DynamoCLI.exe application. This application 
 #### How
 
 `-o /o` you can open dynamo pointing to a .dyn,  in a headless mode that will run the graph.
-
+```
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn"
-
+```
 `-v /v` can be used when Dynamo is running in a headless mode (when we have used `-o` to open a file), this flag will iterate all nodes in the graph and dump their output values to a simple xml file. Because the `/s` flag can force Dynamo to run multiple graph evaluations, the output file will hold values for each evaluation that occurs.
-    
-        C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "all" /v "C:\output.xml"
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /p "C:\aFileWithPresetsInIt.dyn" /s "all" /v "C:\output.xml"
+```
         
 The xml output file would have the form:
 ```xml
@@ -98,26 +97,40 @@ The xml output file would have the form:
     </evaluations>
 ```
 `-g /g` can be used when Dynamo is running in a headless mode (when we have used `-o` to open a file), this flag will generate the graph and then dump the resulting geometry in to a json file. 
-    
-        C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoWPFCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /g "C:\geometry.json"
-        
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoWPFCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" /g "C:\geometry.json"
+```  
 The json geometry file would have the form:
 ```
  TBD - Work in progress
 ```
 `-h /h` use this to get a list of the possible options
-
+```
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -h
-
+```
 the -i flag can be used multiple times to import multiple assemblies which the graph you are trying to open requires to run.
 ```
-C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" 
--i"a.dll" -i"aSecond.dll"
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" -i"a.dll" -i"aSecond.dll"
 ```
 
 the -gp flag can be used to point DynamoSandbox or CLI to a specific set of ASM binaries - use it like
-`DynamoCLI.exe -gp "\pathToGeometryBinaries\"`
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoSandbox.exe -gp "\pathToGeometryBinaries\"
+```
 
 or
-
-`DynamoSandbox.exe -gp "\pathToGeometryBinaries\"`
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoSandbox.exe -gp "\pathToGeometryBinaries\"
+```
+the -k flag can be used to leave the Dynamo process running until a loaded extension shuts it down.
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -k
+```
+the -hn flag can be used to identify Dynamo variation associated with host.
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -hn "DynamoFormIt"
+```
+or
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoSandbox.exe -hn "DynamoFormIt"
+```
