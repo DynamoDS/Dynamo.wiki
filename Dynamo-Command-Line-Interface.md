@@ -2,8 +2,9 @@
 ***
       -o, -O=VALUE              OpenFilePath, Instruct Dynamo to open headless and run a dyn file at this path
 ***
-      -c, -C=VALUE              CommandFilePath, Instruct Dynamo to open a commandfile and run the commands it contains
-                                at this path,this option is only supported when run from DynamoSandbox                       
+      -c, -C=VALUE              CommandFilePath, Instruct Dynamo to open a commandfile 
+                                and run the commands it contains at this path,this
+                                option is only supported when run from DynamoSandbox                       
 ***
       -l, -L=VALUE              Running Dynamo under a different locale setting
 ***
