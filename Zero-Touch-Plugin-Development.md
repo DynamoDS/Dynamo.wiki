@@ -63,7 +63,8 @@ Example 1: This creates a new node that outputs two doubles, "add" and "mult" co
     }
 ```
 
-If the node has XML return tags for each returned value including descriptions, the output ports will match the XML returns tags instead. 
+If the node has XML return tags for each returned value including descriptions, the output ports will match the XML returns tags instead.
+ 
 Example 2: This node will display "thing1" and "thing2" in its output ports but it will show "thing 1" and "thing 2" in the node preview.
 ```
         /// <summary>
