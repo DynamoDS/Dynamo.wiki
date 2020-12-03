@@ -39,7 +39,8 @@ Currently the default types that are supported are numbers, bools and Strings, l
 
 # Returning multiple values
 
-Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. The first step is to reference "DynamoServices.dll" in your project, found in the Dynamo install location, and add "using Autodesk.DesignScript.Runtime;" to the top of your C# script. The second step is to add the "MultiReturn" attribute to your function. It should contain an array of strings that map 1-1 with the output ports. The names of the output ports match the attribute string names only if the node **does not** contain XML return tags with descriptions. If the node has XML return tags for each returned value including descriptions, the output ports will match the XML returns tags instead. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should exactly match the strings in your attribute and occur in the same order. The returned Dictionary also dictates how the node preview is displayed. Example 1:
+Accepting multiple inputs into a node is easy: just specify multiple parameters to your C# function. Returning multiple values from a node requires slightly more work. The first step is to reference "DynamoServices.dll" in your project, found in the Dynamo install location, and add `using Autodesk.DesignScript.Runtime;` to the top of your C# script. The second step is to add the `MultiReturn` attribute to your function. It should contain an array of strings that map 1-1 with the output ports. The names of the output ports match the attribute string names only if the node **does not** contain XML return tags with descriptions. Your function should then return a Dictionary<string, object> containing the returned values. The keys to your dictionary should exactly match the strings in your attribute and occur in the same order. The returned Dictionary also dictates how the node preview is displayed. 
+Example 1: This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers. 
 ```cs
     using Autodesk.DesignScript.Runtime;
     
@@ -60,20 +61,17 @@ Accepting multiple inputs into a node is easy: just specify multiple parameters 
         }
     }
 ```
-This creates a new node that outputs two doubles, "add" and "mult" containing the addition and multiplication of the two input numbers. 
 
+If the node has XML return tags for each returned value including descriptions, the output ports will match the XML returns tags instead. 
 Example 2:
 ```
         /// <summary>
-        /// The MultiReturn attribute can be used to specify
-        /// that a node is a multi-out node. This node must return
-        /// a Dictionary with its keys matching the attributes specified in the
-        /// MultiReturn attribute. The names of the output ports  
+        /// The names of the output ports  
         /// match the XML returns tag only if they include descriptions.
         /// Otherwise the output ports will match the attribute names.
         /// The returned dictionary displayed in the node preview is displayed
         /// in the order of its keys as specified in the MultiReturn attribute.
-        /// E.g. this node will display "thing1" and "thing2" in its output ports
+        /// This node will display "thing1" and "thing2" in its output ports
         /// but it will show "thing 1" and "thing 2" in the node preview.
         /// </summary>
         /// <returns name="thing1">thing one</returns>
