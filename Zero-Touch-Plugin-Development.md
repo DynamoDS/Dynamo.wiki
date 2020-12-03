@@ -65,7 +65,7 @@ Example 1: This creates a new node that outputs two doubles, "add" and "mult" co
 
 If the node has XML return tags for each returned value including descriptions, the output ports will match the XML returns tags instead.
  
-Example 2: This node will display "thing1" and "thing2" in its output ports but it will show "thing 1" and "thing 2" in the node preview.
+Example 2: This node will display "thing one" and "thing two" in its output ports but it will show "thing 1" and "thing 2" in the node preview.
 ```
         /// <summary>
         /// The names of the output ports  
@@ -74,8 +74,8 @@ Example 2: This node will display "thing1" and "thing2" in its output ports but 
         /// The returned dictionary displayed in the node preview is displayed
         /// in the order of its keys as specified in the MultiReturn attribute.
         /// </summary>
-        /// <returns name="thing1">thing one</returns>
-        /// <returns name="thing2">thing two</returns>
+        /// <returns name="thing one">first thing</returns>
+        /// <returns name="thing two">second thing</returns>
         [MultiReturn(new[] { "thing 1", "thing 2" })]
         public static Dictionary<string, List<string>> MultiReturnExample2()
         {
