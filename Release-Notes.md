@@ -7,7 +7,7 @@ User Enhancements:
 * Analytics added for python operations.[PR](https://github.com/DynamoDS/Dynamo/pull/11208) 
 * ViewExtensions can be undocked from the extension sidebar. [PR](https://github.com/DynamoDS/Dynamo/pull/11246)
 * ViewExtensions remember their windowed or docked state and position. [PR](https://github.com/DynamoDS/Dynamo/pull/11278)
-* RevitAPI dlls are now excluded from compatibility checks to reduce notification noise for users consuming packages. [PR(https://github.com/DynamoDS/Dynamo/pull/11313)
+* RevitAPI dlls are now excluded from compatibility checks to reduce notification noise for users consuming packages. [PR](https://github.com/DynamoDS/Dynamo/pull/11313)
 * New nodes! `AnyTrue` and `AnyFalse` [PR](https://github.com/DynamoDS/Dynamo/pull/11329)
 
 
