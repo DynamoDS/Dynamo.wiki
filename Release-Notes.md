@@ -33,7 +33,7 @@ Bug Fixes:
 * VariableInputNodes like PythonNode can no longer have their default ports accidentally removed. [PR](https://github.com/DynamoDS/Dynamo/pull/11324)
 * WebRequest node now sets user agent. [PR](https://github.com/DynamoDS/Dynamo/pull/11325)
 * node2Code now escapes string nodes [PR](https://github.com/DynamoDS/Dynamo/pull/11295)
-* nodes that should not lacing disabled set will not have it set when it's modified as a bulk operation. [PR](https://github.com/DynamoDS/Dynamo/pull/11294)
+* nodes that should have lacing disabled will not have lacing activated when it's modified as a bulk operation. [PR](https://github.com/DynamoDS/Dynamo/pull/11294)
 * 
 
 
