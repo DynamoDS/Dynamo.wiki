@@ -1,4 +1,4 @@
-### 2.10.0 WIP
+### 2.10.0
 User Enhancements:
 * NodeAutoComplete - primitive types display known list [PR](https://github.com/DynamoDS/Dynamo/commit/9b39afa785beeee05754d4c8428068d36145c2c7)
 * NodeAutoComplete - popup placement is improved [PR](https://github.com/DynamoDS/Dynamo/commit/650d4924a07f8c112d72ca66405a06b5a4e3a7a8)
@@ -9,7 +9,7 @@ User Enhancements:
 * ViewExtensions remember their windowed or docked state and position. [PR](https://github.com/DynamoDS/Dynamo/pull/11278)
 * RevitAPI dlls are now excluded from compatibility checks to reduce notification noise for users consuming packages. [PR](https://github.com/DynamoDS/Dynamo/pull/11313)
 * New nodes! `AnyTrue` and `AnyFalse` [PR](https://github.com/DynamoDS/Dynamo/pull/11329)
-
+* New `Math.Random` nodes that take a seed input parameter - this lets you create repeatable random data sets.[PR](https://github.com/DynamoDS/Dynamo/commit/6ca1e8d62e69ef38d8fdce9aafe6bf4544e07e3f)
 
 API Changes:
 * Addition of new base class for ViewExtensions `ViewExtensionBase` which adds a `Closed` hook that can be used to react when an extension's view is closed. [PR](https://github.com/DynamoDS/Dynamo/pull/11260)
