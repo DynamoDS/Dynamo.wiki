@@ -1,8 +1,8 @@
 ### 2.10.0
 User Enhancements:
-* NodeAutoComplete - primitive types display known list [PR](https://github.com/DynamoDS/Dynamo/commit/9b39afa785beeee05754d4c8428068d36145c2c7)
+* NodeAutoComplete - primitive types display hardcoded list of suggestions [PR](https://github.com/DynamoDS/Dynamo/commit/9b39afa785beeee05754d4c8428068d36145c2c7)
 * NodeAutoComplete - popup placement is improved [PR](https://github.com/DynamoDS/Dynamo/commit/650d4924a07f8c112d72ca66405a06b5a4e3a7a8)
-* NodeAutoComplete - Searching suggested results is now operational.[PR](https://github.com/DynamoDS/Dynamo/pull/11192)
+* NodeAutoComplete - suggested results can be searched.[PR](https://github.com/DynamoDS/Dynamo/pull/11192)
 * Analytics added for NodeAutoComplete [PR](https://github.com/DynamoDS/Dynamo/pull/11209)
 * Analytics added for python operations.[PR](https://github.com/DynamoDS/Dynamo/pull/11208) 
 * ViewExtensions can be undocked from the extension sidebar. [PR](https://github.com/DynamoDS/Dynamo/pull/11246)
