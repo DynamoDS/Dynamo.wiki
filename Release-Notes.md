@@ -40,7 +40,7 @@ Bug Fixes:
 Geometry Bugs:
 * fix a crash when creating an arc or ellipse when doing a projection to a plane.
 * Improve robustness of parameter at point on curves.
-
+* Fix curve offset for linear curves - fixes https://github.com/DynamoDS/Dynamo/issues/10852, https://github.com/DynamoDS/Dynamo/issues/7876, and https://forum.dynamobim.com/t/curve-offset-direction-is-inconsistent/11385
 
 
 Known Issues:
