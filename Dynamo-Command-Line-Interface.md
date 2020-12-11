@@ -116,6 +116,11 @@ the -i flag can be used multiple times to import multiple assemblies which the g
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" -i"a.dll" -i"aSecond.dll"
 ```
 
+the -l flag can be used to run Dynamo under a different locale setting. But usually locale setting does not affect graph results
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -o "C:\someReallyCoolDynamoFile.Dyn" -l "de-DE"
+```
+
 the -gp flag can be used to point DynamoSandbox or CLI to a specific set of ASM binaries - use it like
 ```
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoSandbox.exe -gp "\pathToGeometryBinaries\"
