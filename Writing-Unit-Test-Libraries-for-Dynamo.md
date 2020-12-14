@@ -48,10 +48,15 @@ If your tests create geometry using the Dynamo geometry library, then you'll nee
 <configuration>
   <appSettings>
     <add key="DynamoBasePath" value="<Your Dynamo Directory>"/>
-    <add key="RequestedLibraryVersion" value="Version221"/>
+    <add key="RequestedLibraryVersion2" value="226.0.0"/>
+   <!-- legacy Dynamo version syntax <add key="RequestedLibraryVersion" value="Version221"/> -->
   </appSettings>
 </configuration>
 ```
 - `DynamoBasePath` corresponds to the location of Dynamo on your machine. This can be any version of Dynamo including Dynamo for Revit or Dynamo Studio, or a build directory if you're building Dynamo from source. This config file is required so that Dynamo can find the geometry library assemblies, which are not included as part of the NuGet.
 - `RequestedLibraryVersion` This specifies the version of ASM that the geometry library will load. The acceptable values are `Version220`, `Version221` and `Version223` (for Dynamo 2.0 only).
+
+- ⚠️, For version 224 and later - you should specify `RequestedLibraryVersion2` as the key, its value should be a version number with major,minor and build components. ie `224.4.0`
+
+
 
