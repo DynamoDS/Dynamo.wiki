@@ -84,6 +84,8 @@ User Enhancements:
 * Transformed surfaces are now supported in operations like Surface.TrimWithEdgeLoops [PR](https://github.com/DynamoDS/Dynamo/pull/11130)
 * Workspace references extension window is now styled to be more consistent with respect to Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/11126)
 * User can now expect right side extension bar will be visible with the right tab displayed after view extension added [PR](https://github.com/DynamoDS/Dynamo/pull/11168)
+* Analytics added for NodeAutoComplete [PR](https://github.com/DynamoDS/Dynamo/pull/11209)
+* Analytics added for python operations.[PR](https://github.com/DynamoDS/Dynamo/pull/11208) 
 
 Bug Fixes:
 * Fixed a layout issue that in localized env, run button could display incorrectly [PR](https://github.com/DynamoDS/Dynamo/pull/11042)
