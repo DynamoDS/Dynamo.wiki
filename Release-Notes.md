@@ -11,7 +11,7 @@ Bug Fixes:
 * Fixed a bug where the output when a dictionary is provided to nodes like `String from Array` and `String from Object` was not meaningful [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
 * Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
 * Fixed a bug where Dynamo crashes when view extension returning random GUIDs and getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
-* Fixed a bug where IDisposable types in Python context manager was not supported [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
+* In the CPython3 engine, `IDisposable` types can now be disposed by using a with statement [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
 
 ### 2.10.0
 User Enhancements:
