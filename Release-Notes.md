@@ -1,3 +1,18 @@
+### 2.10.1
+User Enhancements:
+* Updated to include Revit 2022 sample rvt [PR](https://github.com/DynamoDS/Dynamo/pull/11381)
+* Added package loading analytics support [PR](https://github.com/DynamoDS/Dynamo/pull/11366)
+* Revised icons for AnyTrue and AnyFalse nodes [PR](https://github.com/DynamoDS/Dynamo/pull/11361)
+
+
+Bug Fixes:
+* Fixed a bug where no adsk signature applied to Analytics.Net.ADP.dll [PR](https://github.com/DynamoDS/Dynamo/pull/11434)
+* Fixed a bug where Dynamo hangs the first time evaluating a CPython node in Revit/Civil3D by switching to use sync version of CPython setup/installation method so [PR](https://github.com/DynamoDS/Dynamo/pull/11428)
+* Fixed a bug where the output when a dictionary is provided to nodes like `String from Array` and `String from Object` was not meaningful [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
+* Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
+* Fixed a bug where Dynamo crashes when view extension returning random GUIDs and getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
+* Fixed a bug where IDisposable types in Python context manager was not supported [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
+
 ### 2.10.0
 User Enhancements:
 * NodeAutoComplete - primitive types display hardcoded list of suggestions [PR](https://github.com/DynamoDS/Dynamo/commit/9b39afa785beeee05754d4c8428068d36145c2c7)
