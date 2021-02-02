@@ -2,6 +2,7 @@
 User Enhancements:
 * Updated to include Revit 2022 sample rvt [PR](https://github.com/DynamoDS/Dynamo/pull/11381)
 * Added package loading analytics support [PR](https://github.com/DynamoDS/Dynamo/pull/11366)
+* No longer aggregate node execution in analytics [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
 * Revised icons for AnyTrue and AnyFalse nodes [PR](https://github.com/DynamoDS/Dynamo/pull/11361)
 
 
@@ -10,7 +11,7 @@ Bug Fixes:
 * Fixed a bug where Dynamo hangs the first time evaluating a CPython node in Revit/Civil3D by switching to use sync version of CPython setup/installation method so [PR](https://github.com/DynamoDS/Dynamo/pull/11428)
 * Fixed a bug where the output when a dictionary is provided to nodes like `String from Array` and `String from Object` was not meaningful [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
 * Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
-* Fixed a bug where Dynamo crashes when view extension returning random GUIDs and getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
+* Fixed a bug where Dynamo crashes when any view extension returning random GUIDs is getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
 * In the CPython3 engine, `IDisposable` types can now be disposed by using a with statement [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
 
 ### 2.10.0
