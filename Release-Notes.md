@@ -8,7 +8,7 @@ User Enhancements:
 
 Bug Fixes:
 * Fixed a bug where no adsk signature applied to Analytics.Net.ADP.dll [PR](https://github.com/DynamoDS/Dynamo/pull/11434)
-* Fixed a bug where Dynamo hangs the first time evaluating a CPython node in Revit/Civil3D by switching to use sync version of CPython setup/installation method so [PR](https://github.com/DynamoDS/Dynamo/pull/11428)
+* Fixed a bug where Dynamo hangs the first time evaluating a CPython node in Revit/Civil3D by switching to use sync version of CPython setup/installation method [PR](https://github.com/DynamoDS/Dynamo/pull/11428)
 * Fixed a bug where the output when a dictionary is provided to nodes like `String from Array` and `String from Object` was not meaningful [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
 * Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
 * Fixed a bug where Dynamo crashes when any view extension returning random GUIDs is getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
