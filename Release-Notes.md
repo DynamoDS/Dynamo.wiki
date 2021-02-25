@@ -127,6 +127,7 @@ Known Issues:
 * Node autocomplete can not be used inside custom node workspaces, and activating it inside a custom node workspace can stop the functionality from working for a session.
 * Node placed from node autocomplete UI may be misplaced because of DPI scale value
 * Primitive types are excluded from node autocomplete for now because too many results are returned [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
+* `Point.PruneDuplicates` may crash if passed an empty list `[]`
 
 ### 2.8.0
 
