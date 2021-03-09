@@ -81,7 +81,7 @@ Most often than not, the `CPython3` engine would omit the line number where an e
 
 This was a rather inconvenient omission in Python.NET that was fixed.
 
-## Python `with` blocks don't call `Dispose` for wrapped `IDisposable` .NET objects (Not planned)
+## Python `with` blocks don't call `Dispose` for wrapped `IDisposable` .NET objects (Fixed in 2.11)
 The following example shows what this issue is about:
 ```python
 with ClassThatImplementsIDisposable() as something:
