@@ -1,3 +1,40 @@
+### 2.11.0 WIP
+User Enhancements:
+* Dynamo Dictionary **ToString **is now implemented.
+* Add ExportExcel node with `write as string` option.
+* Revised icons for AnyTrue and AnyFalse nodes.
+* Add analytics for package loading
+* Update Revit sample file to 2022
+* Improve migration.xml lookup for entries without exact signatures.
+* Third party licenses updated.
+* Lots of improved node descriptions, names, and tooltips.
+* Watch Node is now resizable!
+* Multi node graph modifications should be much faster!
+* Improvements for python3 advanced interop: Support for with statements for `IDisposable` types.
+* Improved UI for publishing packages when marking node libraries.
+* Python2/IronPython2 engine warnings will be now be displayed if graphs use IronPython2 or packages which use IronPython2!!
+* Crash reports should include loaded packages when posting to github.
+* Improved performance of undo/redo.
+* Improve layout of new nodes placed by node autocomplete.
+
+API Changes:
+* Add basic standard library support (loading location) for internal use only.
+* Dock and Undocking of view extensions should use static ID and will raise warning otherwise.
+* Extensions now support api for saving and loading data!
+* Add new configuration option to StartupConfiguration to disable analytics for the entire process.
+
+
+Bug Fixes:
+* Improve sanitization of markdown docs.
+* Fix issue where multiple types declared AKA for IntegerSlider
+* Better analytics for node execution.
+* Fix a regression in node2code when converting binary operators.
+* Fix a bug with Python3 engine hanging at startup time in multithreaded environments.
+* Fixed a bug in Python3 engine where properties on base classes could hide derived class methods.
+* Fix a bug where node autocomplete functionality might close by itself.
+* Fix a bug with sandbox geometry library lookup.
+* Fix a bug in Alias where the gallery might be shown on every startup.
+
 ### 2.10.1
 User Enhancements:
 * Updated to include Revit 2022 sample rvt [PR](https://github.com/DynamoDS/Dynamo/pull/11381)
