@@ -1,6 +1,6 @@
 ### 2.11.0 WIP
 User Enhancements:
-* Dynamo Dictionary **ToString** is now implemented.
+* Dynamo Dictionary **ToString** is now implemented, Dictionaries will not have a more sensible representation when converted to strings.
 * Add ExportExcel node with `write as string` option.
 * Revised icons for AnyTrue and AnyFalse nodes.
 * Add analytics for package loading
