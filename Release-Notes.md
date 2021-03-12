@@ -1151,5 +1151,9 @@ Hardware Acceleration in Revit 2015
 </details>
 <details><summary>Older Releases</summary>
 <p>
+
 ### Older Releases
 [Archive of Release Fixes and Improvements](https://github.com/DynamoDS/Dynamo/wiki/Archive-of-Release-Fixes-and-Improvements)
+
+</p>
+</details>
