@@ -1087,6 +1087,11 @@ Hardware Acceleration in Revit 2015
 - Many small geometry improvements/fixes
 
 
+</p>
+</details>
+<details><summary>0.7.2</summary>
+<p>
+
 ### 0.7.2 
 
 #### Incremental Release with: 
@@ -1139,6 +1144,12 @@ Hardware Acceleration in Revit 2015
 - Separation from Revit dependencies for easier porting of Dynamo to new applications
 - Recursion:  ScopeIf node for use in recursive custom node workflows (experimental)
 
+</p>
+</details>
 
+</p>
+</details>
+<details><summary>Older Releases</summary>
+<p>
 ### Older Releases
 [Archive of Release Fixes and Improvements](https://github.com/DynamoDS/Dynamo/wiki/Archive-of-Release-Fixes-and-Improvements)
