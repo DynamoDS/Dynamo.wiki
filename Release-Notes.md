@@ -221,6 +221,10 @@ Known Issues:
 * Point and curve geometry, when selected in "Isolate Selected Geometry" mode may at times be occluded (stay un-isolated) by overlapping isolated geometry. This is a regression introduced in 2.7 that stays unresolved in 2.8.
 * Python Migration assistant fails to work in Dynamo running in host environments.
 
+</p>
+</details>
+<details><summary>2.7.0</summary>
+<p>
 
 ### 2.7.0
 
@@ -292,12 +296,26 @@ https://visualstudio.microsoft.com/downloads/ _(scroll down other tools and fram
 #### Required Integration Changes
 * If your host application defines a pathResolver with a set of default libraries to load `DSCPython` should be added to it to properly support the new CPython3 engine.
 
+</p>
+</details>
 
+</p>
+</details>
+<details><summary>2.6.1</summary>
+<p>
 
 ### 2.6.1
 
 User Enhancements:
 * Obsoleted Google instrumentation and adopt ADP instrumentation which is consistent with rest of Autodesk products
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.6.0</summary>
+<p>
 
 ### 2.6.0
 
@@ -343,15 +361,36 @@ Bug Fixes:
 * Various memory leak improvements in core. [PR](https://github.com/DynamoDS/Dynamo/pull/9993)
 * `KeepListStructure` did not work reliably when set on a node using right click menu. [PR](https://github.com/DynamoDS/Dynamo/pull/9182)
 
+</p>
+</details>
 
-
+</p>
+</details>
+<details><summary>2.5.2</summary>
+<p>
 
 
 ### 2.5.2
 * Hotfix release to address a security issue
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.5.1</summary>
+<p>
+
 ### 2.5.1
 * Hotfix release to address an internal issue for AutoCAD vertical integrators
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.5.0</summary>
+<p>
 
 ### 2.5.0
 https://github.com/DynamoDS/Dynamo/compare/RC2.4.1_master..RC2.5.0_master?expand=1
@@ -409,8 +448,13 @@ Binary Delivery Changes:
 * `- Microsoft.Office.Interop.Excel.dll`
 * `- LibG_223_0_1 .dlls`
 
+</p>
+</details>
 
-
+</p>
+</details>
+<details><summary>2.4.1</summary>
+<p>
 
 ### 2.4.1
 
@@ -420,6 +464,13 @@ Bug Fixes:
 * Dynamo sandbox might not start with NavisWorks Manage 2020 installed [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
 * Dynamo sandbox should report exception when it crashes, not crash silently [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.4.0</summary>
+<p>
 
 ### 2.4.0
 User Enhancements:
@@ -447,6 +498,14 @@ Bug Fixes:
 Known Issues:
 * After installing a zero touch package through the workspace dependency viewer, the package will show as `missing` until the graph is reopened.
 * Adding or removing nodes does not currently refresh the dependency viewer - you can reopen the graph or reopen the viewer from the view menu to refresh it manually for now.
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.3.0</summary>
+<p>
 
 ### 2.3.0
 
@@ -485,6 +544,14 @@ Known Issues:
 * Installing a custom node package which contains nodes that are used in the current graph might cause a crash.As a *workaround* put the graph into manual run mode before installing the missing package. This is fixed in 2.4
 * `Publish Current Workspace` and `Publish Selected Nodes` menu and context commands do not work - instead use `Publish` and `Publish a Version` commands and manually add the custom nodes you wish to publish. This is fixed in 2.4.
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.0.3</summary>
+<p>
+
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
@@ -503,9 +570,24 @@ If you need this behavior you can still use `List.FirstItem `or `List.GetItemAtI
 #### Known Issues:
 2.0.3 Sandbox will not connect to the package manager after August 3 TLS cut over. Use a newer sandbox available from https://dynamobuilds.com or use Dynamo from an up to date Revit version.
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.2.1</summary>
+<p>
 
 ### 2.2.1
  - LibG managed dlls share versioning scheme with Dynamo - ([PR](https://github.com/DynamoDS/Dynamo/pull/9762))
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.2.0</summary>
+<p>
 
 ### 2.2.0
 User Enhancements:
@@ -529,6 +611,13 @@ Bug Fixes:
 - IronPython auto complete is faster and provides better hints.([PR](https://github.com/DynamoDS/Dynamo/pull/9402))
 - Fix replication over lists where first item is `null` or `empty list` ([PR](https://github.com/DynamoDS/Dynamo/pull/9578)) 
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.1.0</summary>
+<p>
 
 ### 2.1.0
 
@@ -580,6 +669,14 @@ Bug Fixes:
 - Fixed a bug so that Upstream Geometry Preview enable/disable options are removed in right click context menu as well as other places. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8795), [PR](https://github.com/DynamoDS/Dynamo/pull/9294))
 - Fixed a bug so that when Dynamo Player continuously open a graph for edit, view information will stay up-to-date. ([PR](https://github.com/DynamoDS/Dynamo/pull/9443))
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.0.2</summary>
+<p>
+
 ### 2.0.2
 New Functionality: 
 - Add Refinery support. More details can be found at [link](https://beta.autodesk.com/key/refinery)
@@ -600,6 +697,14 @@ Enhancements:
 Geometry:
 - Three T-Splines geometry nodes have been deprecated in favor of new ones. Refer to the [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes#134--202) Wiki page for details.
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.3.4</summary>
+<p>
+
 ### 1.3.4
 
 Bug Fixes:
@@ -614,6 +719,14 @@ Geometry:
 Known Issues:
 - Green Cloud update won't work for 1.3.4 as we already have a version (2.0.1) that's higher than this version. Please go to dynamobuilds.com to download and install 1.3.4 
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.0.1</summary>
+<p>
+
 ### 2.0.1 ###
 Bug Fixes: 
 - Library search works when special characters are used.
@@ -626,6 +739,14 @@ Bug Fixes:
 Known Issues:
 - pyRevit installs can conflict with ICSharpCode.AvalonEdit.dll in Dynamo 2.0 and cause python nodes to fail. Workaround: Remove pyRevit or update to the latest pyRevit version (4.5) on your machine to make python nodes work again.
 - Reverting to Dynamo 2.0 requires registry updates. Please follow the same update instructions found here: http://dynamobim.org/working-with-dynamo-in-revit-2016-and-revit-2019-simultaneously/ 
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>2.0.0</summary>
+<p>
 
 ### 2.0 ###
 New Functionality: 
