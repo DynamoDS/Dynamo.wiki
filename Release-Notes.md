@@ -702,6 +702,14 @@ lne = Autodesk.Line.ByStartPointEndPoint;
 };
 ```
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.3.3</summary>
+<p>
+
 ### 1.3.3 ###
 New Functionality: 
 
@@ -709,6 +717,14 @@ New Functionality:
 
 Known Issues:
 - Some keyboard shortcuts do not work in Dynamo for Revit 2019.0. These include Ctrl+Z for Undo and Ctrl+C/Ctrl+V for Copy/Paste.
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.3.0</summary>
+<p>
 
 ### 1.3 ###
 See http://dynamobim.org/dynamo-1-3-release/ for a full report
@@ -756,12 +772,28 @@ Other character escape sequences may have worked in 1.2 but they were really bug
 
 String node is recommended for the purpose of using string literals as DesignScript doesn't have any native syntax for string literals. 
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.2.1</summary>
+<p>
+
 ### 1.2.1 ###
 
 Important Bug Fixes:
 - Full Installation of Dynamo for Revit included in the Revit 2017.1 release will no longer remove Dynamo 1.x installations in previous versions of Revit.  Dynamo for Revit 1.2 will now also be installed for any installation of Revit 2015 or 2016 as well.
 - Dynamo for Revit is now included in Revit 2017.1 network deployments.
 - Dynamo Player no longer takes all of 1 processor when launched.
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.2.0</summary>
+<p>
 
 ### 1.2.0 ###
 
@@ -786,6 +818,14 @@ Important Bug Fixes:
 - Graphs with large vertex counts consume whole processor when program is idle
 - CoordinateSystem Scale methods do not work
 - Add option to Curve.ByBlendBetweenCurves to create G2 continuous blend curves
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.1.0</summary>
+<p>
 
 ### 1.1.0 ###
 
@@ -825,6 +865,14 @@ Known Issues:
 - Installing Dynamo 4 Revit 1.1 Will require a reinstallation of Dynamo Studio with Studio 1.1 (1.0 and 1.1 cannot co-habitate).  This issue will not happen in the future, when Future Dynamo Core installation will work with older versions of Products. 
 - Simplification of some overload methods will result in minor changes in behavior.  Please see this document for specific nodes affected: https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>1.0.0</summary>
+<p>
+
 ### 1.0.0 ###
 
 - API Stabilization:  1.0.0 is a commitment to stable code that allows for smoother and more reliable movements from one version to another.  To more clearly express this, we have been moving to “semantic versioning” to illustrate the nature of changes in each release. We will be using the fairly standard version naming with an x.y.z system, where x incrementing represents breaks to the API (requiring developer refactors), y indicates changes that are still backwards compatible, and z are smaller bug fixes.  Package creators and maintainers are encouraged to assess changes to the previous code, which can be found here  
@@ -847,6 +895,14 @@ Bug Fixes
 
 Known Issues
 - Listed here: https://github.com/DynamoDS/Dynamo/wiki/Known-Issues
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.9.1</summary>
+<p>
 
 ### 0.9.1 ###
 
@@ -876,6 +932,13 @@ Dynamo Studio
 Dynamo for Revit
 - Batch placement of adaptive components : Huge improvements to the speed and reliability of placing large numbers of adaptive components. Note that the nodes now expect lists of lists as inputs, so you may have to update your 9.0 graphs.
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.9.0</summary>
+<p>
 
 ### 0.9.0 ###
 
@@ -901,6 +964,14 @@ Additional Updates and Improvements
 - Improved 'Canvas Snapshot' functionality
 - Move to .NET 4.5
 - Lots of bug fixes
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.8.2</summary>
+<p>
 
 ### 0.8.2 ###
 
@@ -937,6 +1008,13 @@ Package Manager
 Known Issues
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.8.1</summary>
+<p>
 
 ### 0.8.1 ###
 
@@ -978,6 +1056,13 @@ UI
 Known Issues
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.8.0</summary>
+<p>
 
 ### 0.8.0 ###
 
@@ -1023,6 +1108,13 @@ Hardware Acceleration in Revit 2015
 #### Known Issues
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.7.5</summary>
+<p>
 
 ### 0.7.5 ###
 
@@ -1043,6 +1135,14 @@ Hardware Acceleration in Revit 2015
 
 #### Known Issues
 - Current list of [known issues](https://github.com/DynamoDS/Dynamo/wiki/Known-Issues)
+
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.7.4</summary>
+<p>
 
 ### 0.7.4 ###
 
@@ -1072,6 +1172,14 @@ Hardware Acceleration in Revit 2015
 - Curve extraction from surfaces now works on all surfaces
 - Revit element creation and modification improvements, particularly around Views and Levels
 
+</p>
+</details>
+
+</p>
+</details>
+<details><summary>0.7.3</summary>
+<p>
+
 ###0.7.3 ###
 
 #### New features
@@ -1086,6 +1194,8 @@ Hardware Acceleration in Revit 2015
 - clearing and updating error messages
 - Many small geometry improvements/fixes
 
+</p>
+</details>
 
 </p>
 </details>
