@@ -35,6 +35,19 @@ Bug Fixes:
 * Fix a bug with sandbox geometry library lookup.
 * Fix a bug in Alias where the gallery might be shown on every startup.
 
+Geometry Fixes:
+* Significantly reduced memory use/leak when lofting solids.
+* Significantly reduced memory use/leak in polycurve workfflows.
+* Significantly reduced memory leaks when nodes return an exception/warning when failing to create geometry.
+* Fixed bugs when using transformed points as input to point projection and prune methods.
+* Pt/Pt distance calculations are twice as fast in most cases.
+* Updated docs for `ProjectInputOnto` nodes.
+* NurbsSurface operations should return exact types in more cases.
+* Fix crash when passing empty list to point.prune duplicates.
+* Fix issue were scaling a trimmed surface non uniformly would untrim the surface during conversion to nurbssurface.
+* Fix a crash when using non utf-8 characters in paths to geometry library during Dynamo startup.
+
+
 ### 2.10.1
 User Enhancements:
 * Updated to include Revit 2022 sample rvt [PR](https://github.com/DynamoDS/Dynamo/pull/11381)
