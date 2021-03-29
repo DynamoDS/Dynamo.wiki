@@ -1,4 +1,4 @@
-### 2.11.0 WIP
+### 2.11.0
 User Enhancements:
 * Dynamo Dictionary **ToString** is now implemented, Dynamo dictionaries will now have a more sensible representation when converted to strings. [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
 * Add ExportExcel node with `write as string` option. [PR](https://github.com/DynamoDS/Dynamo/pull/11291)
