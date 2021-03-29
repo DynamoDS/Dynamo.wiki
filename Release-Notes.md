@@ -1,23 +1,17 @@
 ### 2.11.0
 User Enhancements:
-* Dynamo Dictionary **ToString** is now implemented, Dynamo dictionaries will now have a more sensible representation when converted to strings. [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
 * Add ExportExcel node with `write as string` option. [PR](https://github.com/DynamoDS/Dynamo/pull/11291)
-* Revised icons for AnyTrue and AnyFalse nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11361)
-* Add analytics for package loading
-* Update Revit sample file to 2022 [PR](https://github.com/DynamoDS/Dynamo/pull/11381)
 * Improve migration.xml lookup for entries without exact signatures. [PR](https://github.com/DynamoDS/Dynamo/pull/11379)
 * Third party licenses updated. [PR](https://github.com/DynamoDS/Dynamo/pull/11408)
 * Lots of improved node descriptions, names, and tooltips.
 * Watch Node is now resizable!
 * Multi node graph modifications should be much faster! [PR](https://github.com/DynamoDS/Dynamo/pull/11230)
-* Improvements for python3 advanced interop: Support for with statements for `IDisposable` types. [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
 * Improved UI for publishing packages when marking node libraries. [PR](https://github.com/DynamoDS/Dynamo/pull/11462)
 * Python2/IronPython2 engine warnings will be now be displayed if graphs use IronPython2 or packages which use IronPython2!!
 * Crash reports should include loaded packages when posting to github. [PR](https://github.com/DynamoDS/Dynamo/pull/11500)
 * Improved performance of undo/redo. [PR](https://github.com/DynamoDS/Dynamo/pull/11519)
 * Improve layout of new nodes placed by node autocomplete. [PR](https://github.com/DynamoDS/Dynamo/pull/11414)
 * Documentation available inside package publish view regarding marking binaries as node binaries. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
-* 
 
 API Changes:
 * Add basic standard library support (loading location) for internal use only. [PR](https://github.com/DynamoDS/Dynamo/pull/11383)
@@ -28,8 +22,6 @@ API Changes:
 
 Bug Fixes:
 * Improve sanitization of markdown docs.
-* Fix issue where multiple types declared AKA for IntegerSlider [PR](https://github.com/DynamoDS/Dynamo/pull/11360)
-* Better analytics for node execution. [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
 * Fix a regression in node2code when converting binary operators. [PR](https://github.com/DynamoDS/Dynamo/pull/11373)
 * Fix a bug with Python3 engine hanging at startup time in multithreaded environments. [PR](https://github.com/DynamoDS/Dynamo/pull/11508)
 * Fixed a bug in Python3 engine where properties on base classes could hide derived class methods.
@@ -64,7 +56,7 @@ Bug Fixes:
 * Fixed a bug where no adsk signature applied to Analytics.Net.ADP.dll [PR](https://github.com/DynamoDS/Dynamo/pull/11434)
 * Fixed a bug where Dynamo hangs the first time evaluating a CPython node in Revit/Civil3D by switching to use sync version of CPython setup/installation method [PR](https://github.com/DynamoDS/Dynamo/pull/11428)
 * Fixed a bug where the output when a dictionary is provided to nodes like `String from Array` and `String from Object` was not meaningful [PR](https://github.com/DynamoDS/Dynamo/pull/11358)
-* Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11356)
+* Fixed a bug where an exception thrown in console about int64 slider was not accurate [PR](https://github.com/DynamoDS/Dynamo/pull/11360)
 * Fixed a bug where Dynamo crashes when any view extension returning random GUIDs is getting undocked [PR](https://github.com/DynamoDS/Dynamo/pull/11394)
 * In the CPython3 engine, `IDisposable` types can now be disposed by using a with statement [PR](https://github.com/DynamoDS/Dynamo/pull/11433)
 
