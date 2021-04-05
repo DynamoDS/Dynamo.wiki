@@ -43,6 +43,8 @@ Geometry Fixes:
 * Fix issue were scaling a trimmed surface non uniformly would untrim the surface during conversion to nurbssurface.
 * Fix a crash when using non utf-8 characters in paths to geometry library during Dynamo startup.
 
+Known Issues:
+* When one or more `NurbsSurface`s are used in a Boolean operation such as Surface.Difference, Geometry.Trim, etc. the resulting surface may have trimming curves. If this surface with the trimming curves is used in a downstream operation (such as Geometry.Explode) it could result back in a NurbsSurface without the trimming curves and therefore lose its trimmed edges. This is a regression in 2.11 and will be fixed in a subsequent update.
 
 ### 2.10.1
 User Enhancements:
