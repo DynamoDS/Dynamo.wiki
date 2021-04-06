@@ -1,3 +1,12 @@
+### 2.11.1 WIP
+Bug Fixes:
+* Address known issue where geometry operations might lose trimming edges. 
+    * As a consequence of this fix - the following improvement has been reverted and delayed:
+        
+    * `NurbsSurface operations should return exact types in more cases.`
+
+
+
 ### 2.11.0
 User Enhancements:
 * Add ExportExcel node with `write as string` option. [PR](https://github.com/DynamoDS/Dynamo/pull/11291)
