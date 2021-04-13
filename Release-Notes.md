@@ -1,4 +1,4 @@
-### 2.11.1 WIP
+### 2.11.1
 Bug Fixes:
 * Address known issue where geometry operations might lose trimming edges. 
     * As a consequence of this fix - the following improvement has been reverted and delayed:
