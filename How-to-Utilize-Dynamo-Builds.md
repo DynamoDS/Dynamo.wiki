@@ -66,6 +66,9 @@ In general you will likely need to force high performance GPU mode for your grap
 _example nvidia control panel:_
 ![Control Panel](http://alteredqualia.com/texts/optimus/nvidia-control-panel-program-settings.png)
 
+### Dynamo Excel Nodes Issues
+You can refer to this [article](https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/Warning-Data-ImportExcel-operation-failed-Could-not-load-file-or-assembly-Microsoft-Office-Interop-Excel-when-running-the-Dynamo-script-in-Revit.html) for diagnostics.
+
 # Dynamo Builds Location
 Stable Releases
 
