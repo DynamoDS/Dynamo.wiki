@@ -1,7 +1,7 @@
 This document is an index to the changes done to the Dynamo API in different releases. If a release is not listed here you can assume there are no API changes in that release.
 
 You can also take a look at [documentation of the Dynamo API on Fuget.org](https://www.fuget.org/packages/DynamoVisualProgramming.Core) with a searchable index of public API calls for core functionality.
-
+- [API changes in Dynamo 2.12](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.12)
 - [API changes in Dynamo 2.11](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.11)
 - [API changes in Dynamo 2.10](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.10)
 - [API changes in Dynamo 2.9](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.9)
