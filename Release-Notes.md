@@ -1,3 +1,11 @@
+### 2.12 WIP
+#### Bug Fixes:
+#### User Enhancements:
+#### API Changes:
+#### Geometry Fixes:
+#### Known Issues:
+
+
 ### 2.11.1
 Bug Fixes:
 * Address known issue where geometry operations might lose trimming edges. 
