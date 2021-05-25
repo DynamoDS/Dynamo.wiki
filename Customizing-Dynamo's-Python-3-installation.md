@@ -92,3 +92,14 @@ OUT = repr(dataFrame)
 
 # What about virtual environments?
 Good question! Virtual environments are not supported by the Python Embeddable Package, probably because, in a way, this is a special Python installation specific for a single application.
+
+# What if I see `Warning: ModuleNotFoundError` even if I followed all the steps above?
+Unfortunately something has gone wrong, but never fear - we have a workaround! Simply append the location of `site packages` to your system path as shown in the code snippet below (Shout-out to [Cyril Poupin](https://forum.dynamobim.com/u/c.poupin) on this one!)
+
+```Python
+import sys
+import clr
+
+sys.path.append(r'C:\Users\<USERNAME>\AppData\Local\python-3.8.3-embed-amd64\Lib\site-packages')
+import numpy as np
+```
