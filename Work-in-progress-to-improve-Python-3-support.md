@@ -309,9 +309,17 @@ https://docs.python.org/3/reference/import.html
 
 When CPython encounters an `import` statement it will check `sys.modules` to see if it has cached that module. If it has, it will simply return the cached module.
 
-We are currently investigating [ways to make this better](https://github.com/DynamoDS/Dynamo/pull/11714) but in general this is a hard problem to solve reliably for all cases, so it's good to know about some tools to take control of module loading/reloading while developing a dynamo graph that uses your own python modules.
+As a first improvement we have added an option to manually [reload certain modules](https://github.com/DynamoDS/Dynamo/pull/11714). Accessible from the python preferences dialog, pressing the `Reset Cypthon` button will currently perform a few process wide steps reset steps.
+Currently it will: 
+* reload modules that have `__file__` attributes that point to `.py` files and where the module name is not `__main__` 
+* attempt to cleanup python objects created using the now out-of-date version of the reloaded module. 
+* mark the graph as needing to be re-executed.
+* the reloaded modules will be logged to the dynamo console for debugging purposes.
 
-The standard python module and function to use to replicate this behavior in CPython3 is `importlib.reload` https://docs.python.org/3/library/importlib.html#importlib.reload. You can use this function to reload a module from python code after previously importing it.
+
+In general this is a hard problem to solve reliably for all cases, so it's good to know about some tools to take control of module loading/reloading while developing a dynamo graph that uses your own python modules.
+
+The standard python function to use to replicate this behavior in CPython3 is `importlib.reload(module)` https://docs.python.org/3/library/importlib.html#importlib.reload. You can use this function to reload a module from python code after previously importing it.
 
 ```
 import mymodule
