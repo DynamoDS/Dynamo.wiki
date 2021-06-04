@@ -309,7 +309,7 @@ https://docs.python.org/3/reference/import.html
 
 When CPython encounters an `import` statement it will check `sys.modules` to see if it has cached that module. If it has, it will simply return the cached module.
 
-As a first improvement we have added an option to manually [reload certain modules](https://github.com/DynamoDS/Dynamo/pull/11714). Accessible from the python preferences dialog, pressing the `Reset Cypthon` button will currently perform a few process wide steps reset steps.
+As a first improvement we have added an option to manually [reload certain modules](https://github.com/DynamoDS/Dynamo/pull/11714). Accessible from the python preferences dialog, pressing the `Reset CPython` button will currently perform a few process wide steps reset steps.
 Currently it will: 
 * reload modules that have `__file__` attributes that point to `.py` files and where the module name is not `__main__` 
 * attempt to cleanup python objects created using the now out-of-date version of the reloaded module. 
