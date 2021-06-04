@@ -309,17 +309,17 @@ https://docs.python.org/3/reference/import.html
 
 When CPython encounters an `import` statement it will check `sys.modules` to see if it has cached that module. If it has, it will simply return the cached module.
 
-As a first improvement we have added an option to manually [reload certain modules](https://github.com/DynamoDS/Dynamo/pull/11714). Accessible from the python preferences dialog, pressing the `Reset CPython` button will currently perform a few process wide steps reset steps.
+As a first improvement we have added an option to manually [reload certain modules](https://github.com/DynamoDS/Dynamo/pull/11714). Accessible from the Python preferences dialog, pressing the `Reset CPython` button will currently perform a few process wide reset steps.
 Currently it will: 
 * reload modules that have `__file__` attributes that point to `.py` files and where the module name is not `__main__` 
-* attempt to cleanup python objects created using the now out-of-date version of the reloaded module. 
+* attempt to cleanup Python objects created using the now out-of-date version of the reloaded module. 
 * mark the graph as needing to be re-executed.
-* the reloaded modules will be logged to the dynamo console for debugging purposes.
+* the reloaded modules will be logged to the Dynamo console for debugging purposes.
 
 
-In general this is a hard problem to solve reliably for all cases, so it's good to know about some tools to take control of module loading/reloading while developing a dynamo graph that uses your own python modules.
+In general this is a hard problem to solve reliably for all cases, so it's good to know about some tools to take control of module loading/reloading while developing a Dynamo graph that uses your own Python modules.
 
-The standard python function to use to replicate this behavior in CPython3 is `importlib.reload(module)` https://docs.python.org/3/library/importlib.html#importlib.reload. You can use this function to reload a module from python code after previously importing it.
+The standard Python function to use to replicate this behavior in CPython3 is `importlib.reload(module)` https://docs.python.org/3/library/importlib.html#importlib.reload. You can use this function to reload a module from Python code after previously importing it.
 
 ```
 import mymodule
@@ -327,9 +327,9 @@ import importlib
 importlib.reload(mymodule)
 ```
 
-This will reload the module into `sys.modules` and other CPython nodes that execute after the reload will have access to it. It's important to understand that `importlib.reload` will *not* modify existing instances of python objects created using code from the outdated module.
+This will reload the module into `sys.modules` and other CPython nodes that execute after the reload will have access to it. It's important to understand that `importlib.reload` will *not* modify existing instances of Python objects created using code from the outdated module.
 For that functionality you'll want to look at something like [autoreload](https://ipython.org/ipython-doc/3/config/extensions/autoreload.html) or [reloadr](https://pypi.org/project/Reloadr/).
 
-⚠️ Besides sometimes confusing behavior where outdated and up to date python types could co-exist, there is also a performance cost to always reloading modules - so while these solutions make development much easier, they should be removed in the final code you deploy if possible. For example, if you publish a package to the Dynamo Package Manager where you used `importlib.reload` to iterate on your module, you can try removing it before publishing and revert back to regular `import` statements to get the best performance possible for your released package.
+⚠️ Besides sometimes confusing behavior where outdated and up to date Python types could co-exist, there is also a performance cost to always reloading modules - so while these solutions make development much easier, they should be removed in the final code you deploy if possible. For example, if you publish a package to the Dynamo Package Manager where you used `importlib.reload` to iterate on your module, you can try removing it before publishing and revert back to regular `import` statements to get the best performance possible for your released package.
 
 This entry will be updated if improvements are merged to Dynamo core for this issue.
