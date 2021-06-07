@@ -96,12 +96,12 @@ Good question! Virtual environments are not supported by the Python Embeddable P
 # What if I see `Warning: ModuleNotFoundError` even if I followed all the steps above?
 Unfortunately something has gone wrong, but never fear - we have a workaround! Simply append the location of `site packages` to your system path as shown in the code snippet below (Shout-out to [Cyril Poupin](https://forum.dynamobim.com/u/c.poupin) on this one!)
 
-Make sure to put your own username in the location of the `<USERNAME>` portion of the system path. 
-
 ```Python
 import sys
 import clr
 
-sys.path.append(r'C:\Users\<USERNAME>\AppData\Local\python-3.8.3-embed-amd64\Lib\site-packages')
+localapp = os.getenv(r'LOCALAPPDATA')
+
+sys.path.append(os.path.join(localapp, r'python-3.8.3-embed-amd64\Lib\site-packages'))
 import numpy as np
 ```
