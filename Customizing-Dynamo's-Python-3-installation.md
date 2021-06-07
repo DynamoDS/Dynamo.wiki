@@ -98,7 +98,7 @@ Unfortunately something has gone wrong, but never fear - we have a workaround! S
 
 ```Python
 import sys
-import clr
+import os
 
 localapp = os.getenv(r'LOCALAPPDATA')
 
