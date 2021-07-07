@@ -5,6 +5,11 @@
 #### Geometry Fixes:
 #### Known Issues:
 
+### 2.11.2 Alias HotFix
+Bug Fixes:
+* Address an issue were some network traffic is still present even with ADP disable flag active. 
+
+
 
 ### 2.11.1
 Bug Fixes:
