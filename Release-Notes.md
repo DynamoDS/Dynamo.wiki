@@ -17,24 +17,31 @@
    * Improve node-autocomplete search so that instead of using only the node name to match the search key, include node's keywords and description as well.[PR](https://github.com/DynamoDS/Dynamo/pull/11613)
    * Node Autocomplete can now be triggered using double left click instead of Alt + left Click. [PR](https://github.com/DynamoDS/Dynamo/pull/11710)
 * Reorganized Dynamo menu UI [PR](https://github.com/DynamoDS/Dynamo/pull/11526) [PR](https://github.com/DynamoDS/Dynamo/pull/11534) [PR](https://github.com/DynamoDS/Dynamo/pull/11541) and more
-    * Remove icons which were inconsistent and only display for certain menu items
-    * Create dedicated **Extensions** top level menu item for extensions related user actions
-    * Create dedicated **Dynamo** top level menu item to host **About**, **Agreement to Collect Usability Data**, **Preferences**, **Exit Dynamo**
-    * Remove **Settings** menu item and create a dedicated Preferences Panel to host Dynamo settings
+   * Remove icons which were inconsistent and only display for certain menu items
+   * Create dedicated **Extensions** top level menu item for extensions related user actions
+   * Create dedicated **Dynamo** top level menu item to host **About**, **Agreement to Collect Usability Data**, **Preferences**, **Exit Dynamo**
+   * Remove **Settings** menu item and create a dedicated Preferences Panel to host Dynamo settings
 * Add a dedicated Preferences Panel to host Dynamo settings
-    * When changes inside the dialog saved, display the last saved time [PR] (https://github.com/DynamoDS/Dynamo/pull/11671)
-    * Controls are grouped by different categories in sub panels and a lot of them are put under expanders
-    * Analytics support for user actions [PR](https://github.com/DynamoDS/Dynamo/pull/11696)
+   * When changes inside the dialog saved, display the last saved time [PR] (https://github.com/DynamoDS/Dynamo/pull/11671)
+   * Controls are grouped by different categories in sub panels and a lot of them are put under expanders
+   * Analytics support for user actions [PR](https://github.com/DynamoDS/Dynamo/pull/11696)
 * Packages management
-    * Add a dedicated Package Manager subpanel in Preferences panel to host all package management related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
-    * Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
-    * Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
-    * Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
-    * Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
+   * Add a dedicated Package Manager subpanel in Preferences panel to host all package management related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
+   * Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
+   * Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
+   * Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
+   * Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
+* Add Graph properties view extension which user can set the following properties to help annotate the graph [PR](https://github.com/DynamoDS/Dynamo/pull/11675)
+   * Description
+   * Author
+   * GraphDocumentationURL
+   * Thumbnail
+   * CustomProperties which can be saved in graph _ExtensionWorkspaceData_
 * New OpenXML nodes
-    * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
-    * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
-    * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
+   * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
+   * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
+   * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
+* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR](https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
 * Add new Linting view extension which works with Graph status tab in the right side panel to reveal Graph issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634)
 
 * Python
