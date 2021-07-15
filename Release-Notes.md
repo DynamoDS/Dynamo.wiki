@@ -46,8 +46,7 @@
    * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
    * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
    * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
-* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR]
-(https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
+* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR](https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
 * CopyFile node now returns true if the copy action succeeded for user, return null with warning if the action failed, plus do DestinationPath validation.[PR](https://github.com/DynamoDS/Dynamo/pull/11798)
 * Linter
    * Add new Linting view extension which works with Graph status tab in the right side panel to reveal homeworkspace issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634) [PR](https://github.com/DynamoDS/Dynamo/pull/11759)
