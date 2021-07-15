@@ -30,10 +30,12 @@
    * Add a dedicated Package Manager subpanel in Preferences panel to host all package management related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
    * Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
    * Move package search paths to preferences settings [PR](https://github.com/DynamoDS/Dynamo/pull/11762)
+   * Move Installed Packages list control to the new Preferences Panel.[PR](https://github.com/DynamoDS/Dynamo/pull/11750)
    * Add a dropdown to list all package paths where packages can be downloaded. [PR](https://github.com/DynamoDS/Dynamo/pull/11747)
    * Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
    * Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
    * Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
+   * Legacy installed packages view removed. [PR](https://github.com/DynamoDS/Dynamo/pull/11791)
 * Add Graph properties view extension which user can set the following properties to help annotate the graph [PR](https://github.com/DynamoDS/Dynamo/pull/11675)
    * Description
    * Author
@@ -44,11 +46,14 @@
    * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
    * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
    * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
-* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR](https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
+* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR]
+(https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
+* CopyFile node now returns true if the copy action succeeded for user, return null with warning if the action failed, plus do DestinationPath validation.[PR](https://github.com/DynamoDS/Dynamo/pull/11798)
 * Linter
    * Add new Linting view extension which works with Graph status tab in the right side panel to reveal homeworkspace issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634) [PR](https://github.com/DynamoDS/Dynamo/pull/11759)
    * Add new dialog when a user saves the graph while there are unresolved linting issues in the graph. The Dialog gives two options either continue to save the graph with the issues or cancel the save and show the Graph Status extension. [PR](https://github.com/DynamoDS/Dynamo/pull/11757)
    * Add a new Graph Type section in the GraphMetadataViewExtension that displays and links the active linter if there are any selected.[PR](https://github.com/DynamoDS/Dynamo/pull/11777)
+   * Add a persistent notification when issues are present in the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11776)
 * Add expander in the Workspace References panel to fold all package references.[PR](https://github.com/DynamoDS/Dynamo/pull/11744)
 
 * Python
@@ -57,6 +62,7 @@
     * Add Python dependency info to packages and display it in PackageManager UI. [PR](https://github.com/DynamoDS/Dynamo/pull/11731)
 * Updated node description for **List.IndexOf** node to reduce confusion on usage. [PR](https://github.com/DynamoDS/Dynamo/pull/11735)
 * Enable NTML authenticator to support users behind proxy env to use Dynamo package manager. [PR](https://github.com/DynamoDS/Dynamo/pull/11385)
+* Analytics updates. [PR](https://github.com/DynamoDS/Dynamo/pull/11805) [PR](https://github.com/DynamoDS/Dynamo/pull/11857)
 
 
 #### API Changes:
