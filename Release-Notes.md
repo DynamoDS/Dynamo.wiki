@@ -15,6 +15,7 @@
    * Added dedicated Node Autocomplete documentation which can display in the right side panel. [PR](https://github.com/DynamoDS/Dynamo/pull/11690)
    * Improve the placement experience of new node from Node AutoComplete feature user picked. [PR]()
    * Improve node-autocomplete search so that instead of using only the node name to match the search key, include node's keywords and description as well.[PR](https://github.com/DynamoDS/Dynamo/pull/11613)
+   * Node Autocomplete can now be triggered using double left click instead of Alt + left Click. [PR](https://github.com/DynamoDS/Dynamo/pull/11710)
 * Reorganized Dynamo menu UI [PR](https://github.com/DynamoDS/Dynamo/pull/11526) [PR](https://github.com/DynamoDS/Dynamo/pull/11534) [PR](https://github.com/DynamoDS/Dynamo/pull/11541) and more
     * Remove icons which were inconsistent and only display for certain menu items
     * Create dedicated **Extensions** top level menu item for extensions related user actions
@@ -24,15 +25,22 @@
     * When changes inside the dialog saved, display the last saved time [PR] (https://github.com/DynamoDS/Dynamo/pull/11671)
     * Controls are grouped by different categories in sub panels and a lot of them are put under expanders
     * Analytics support for user actions [PR](https://github.com/DynamoDS/Dynamo/pull/11696)
-* Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
-* Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
-* Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
-* Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
-* Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
-* Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
-* Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
-* Improve geometry nodes performance and memory optimization for the render pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/11395) [PR](https://github.com/DynamoDS/Dynamo/pull/11658)
+* Packages management
+    * Add a dedicated Package Manager subpanel in Preferences panel to host all package management related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
+    * Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
+    * Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
+    * Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
+    * Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
+* New OpenXML nodes
+    * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
+    * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
+    * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
 * Add new Linting view extension which works with Graph status tab in the right side panel to reveal Graph issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634)
+
+* Python
+    * Add migration support to migrate clr.AddReferenceToFileAndPath() to clr.AddReference() in python migration tool. [PR](https://github.com/DynamoDS/Dynamo/pull/11708)
+    * Add a Reset button in Preferences Panel to reload CPython modules and mark graph HasUnSavedChanges to help dynamo users who write their own python modules in cpython deal with the difference in module import/reload between cpython and ironPython. [PR](https://github.com/DynamoDS/Dynamo/pull/11714)
+* Updated node description for **List.IndexOf** node to reduce confusion on usage. [PR](https://github.com/DynamoDS/Dynamo/pull/11735)
 
 
 #### API Changes:
@@ -47,8 +55,10 @@
 ```
 * Add documentation for exceptions thrown by UpdateModelValue API. [PR](https://github.com/DynamoDS/Dynamo/pull/11630)
 * Add Linting APIs which includes a Linter manager that handles subscription to the active linter and manages all the linter issues in the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11673)
+* Improve existing **ReadyParams** API so that we can have better control over graph opening and closing operations as part of an extension. [PR](https://github.com/DynamoDS/Dynamo/pull/11726)
 
 #### Geometry Fixes:
+* Improve geometry nodes performance and memory optimization for the render pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/11395) [PR](https://github.com/DynamoDS/Dynamo/pull/11658)
 
 #### Known Issues:
 * Node help control removed in this release since node help docs will now displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
