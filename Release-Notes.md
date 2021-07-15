@@ -1,9 +1,45 @@
 ### 2.12 WIP
 #### Bug Fixes:
+* Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
+* Fix a bug that turning on _Show Edges setting_ causes blank Geometry View. [PR](https://github.com/DynamoDS/Dynamo/pull/11597)
+* Fix a bug that in some edge case deleting a node with no connection or deleting a node which is the right end edge of the graph will not mark graph as modified. [PR](https://github.com/DynamoDS/Dynamo/pull/11601)
+* Fix a crash which would happen when Node Autocomplete triggered on output port of watch node.[PR](https://github.com/DynamoDS/Dynamo/pull/11668)
+
 #### User Enhancements:
+* Improve Node Autocomplete UI to match the Dynamo Visual Refresh styling. [PR](https://github.com/DynamoDS/Dynamo/pull/11663)
+* Enable Node Autocompletion for output ports of Dynamo nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11638)
+* Enable Node AutoComplete for custom nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11653)
+* Add dedicated Node AutoComplete section in Dynamo Getting Started tour [PR](https://github.com/DynamoDS/Dynamo/pull/11593)
+* Improve the placement experience of new node from Node AutoComplete feature user picked. [PR]()
+* Improve node-autocomplete search so that instead of using only the node name to match the search key, include node's keywords and description as well.[PR](https://github.com/DynamoDS/Dynamo/pull/11613)
+* Reorganized Dynamo menu UI [PR](https://github.com/DynamoDS/Dynamo/pull/11526) [PR](https://github.com/DynamoDS/Dynamo/pull/11534) [PR](https://github.com/DynamoDS/Dynamo/pull/11541) and more
+    * Remove icons which were inconsistent and only display for certain menu items
+    * Create dedicated **Extensions** top level menu item for extensions related user actions
+    * Create dedicated **Dynamo** top level menu item to host **About**, **Agreement to Collect Usability Data**, **Preferences**, **Exit Dynamo**
+    * Remove **Settings** menu item and create a dedicated Preferences Panel to host Dynamo settings
+* Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
+* Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
+* Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
+* Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
+* Improve geometry nodes performance and memory optimization for the render pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/11395)
+* Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
+
 #### API Changes:
+* Dynamo workspace now adds a few new properties to support better DYN documentation [PR](https://github.com/DynamoDS/Dynamo/pull/11444) 
+    * New **Thumbnail** property to the workspace model, which stores a Base64 encoded string to represent the thumbnail
+    * New **Author** property to the workspace model, which stores a normal string to represent the author of graph
+    * New **GraphDocumentationURL** property to the workspace model, which stores a url string to represent link to documentation page for this workspace
+```
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "Author": "None provided"
+```
+* Add documentation for exceptions thrown by UpdateModelValue API. [PR](https://github.com/DynamoDS/Dynamo/pull/11630)
+
 #### Geometry Fixes:
+
 #### Known Issues:
+* Node help control removed in this release since node help docs will now displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
