@@ -23,7 +23,7 @@
    * Create dedicated **Dynamo** top level menu item to host **About**, **Agreement to Collect Usability Data**, **Preferences**, **Exit Dynamo**
    * Remove **Settings** menu item and create a dedicated Preferences Panel to host Dynamo settings
 * Add a dedicated Preferences Panel to host Dynamo settings
-   * When changes inside the dialog saved, display the last saved time [PR] (https://github.com/DynamoDS/Dynamo/pull/11671)
+   * When changes inside the dialog saved, display the last saved time [PR](https://github.com/DynamoDS/Dynamo/pull/11671)
    * Controls are grouped by different categories in sub panels and a lot of them are put under expanders
    * Analytics support for user actions [PR](https://github.com/DynamoDS/Dynamo/pull/11696)
 * Packages management
