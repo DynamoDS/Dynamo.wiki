@@ -83,6 +83,10 @@
 
 #### Known Issues:
 * Node help control removed in this release since node help docs will now displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
+* New binaries:
+   * DocumentFormat.OpenXml.dll for the new excel node on OpenXML standards
+   * GraphMetadataViewExtension.dll for graph properties feature set
+   * LintingViewExtension.dll for linter feature set
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
