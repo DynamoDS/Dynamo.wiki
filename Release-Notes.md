@@ -85,9 +85,8 @@
 * Geometry node documentation improvements
 
 #### Geometry Behaviour Changes:
-1. Co-incident curve-plane intersection:
-
-Before: Just the coincident curve is returned
+1. Co-incident curve-plane intersection:   
+Before: Just the coincident curve is returned   
 After: Both coincident curves and points of intersection are returned
 
 2. Order of intersection results returned with Plane-PolyCurve intersections is different
@@ -118,7 +117,7 @@ Bug Fixes:
 User Enhancements:
 * Add ExportExcel node with `write as string` option. [PR](https://github.com/DynamoDS/Dynamo/pull/11291)
 * Improve migration.xml lookup for entries without exact signatures. [PR](https://github.com/DynamoDS/Dynamo/pull/11379)
-* Third party licenses updated. [PR](https://github.com/DynamoDS/Dynamo/pull/11408)
+* Third-party licenses updated. [PR](https://github.com/DynamoDS/Dynamo/pull/11408)
 * Lots of improved node descriptions, names, and tooltips.
 * Watch Node is now resizable!
 * Multi node graph modifications should be much faster! [PR](https://github.com/DynamoDS/Dynamo/pull/11230)
