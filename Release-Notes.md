@@ -2,10 +2,10 @@
 #### Bug Fixes:
 * Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
 * Fix a bug that turning on _Show Edges setting_ causes blank Geometry View. [PR](https://github.com/DynamoDS/Dynamo/pull/11597)
-* Fix a bug that in some edge case deleting a node with no connection or deleting a node which is the right end edge of the graph will not mark graph as modified. [PR](https://github.com/DynamoDS/Dynamo/pull/11601)
-* Fix a crash which would happen when Node Autocomplete triggered on output port of watch node.[PR](https://github.com/DynamoDS/Dynamo/pull/11668)
-* Fix a bug that on certain user machine, string value can not be displayed correctly. [PR](https://github.com/DynamoDS/Dynamo/pull/11682)
-* Fix a crash when entire line of python code is removed during migration. [PR](https://github.com/DynamoDS/Dynamo/pull/11794)
+* Fix a bug that in some edge cases deleting a node with no connection or deleting a node which is the right end edge of the graph will not mark the graph as modified. [PR](https://github.com/DynamoDS/Dynamo/pull/11601)
+* Fix a crash that would happen when Node Autocomplete triggered on the output port of watch node.[PR](https://github.com/DynamoDS/Dynamo/pull/11668)
+* Fix a bug that on certain user machines, string values can not be displayed correctly. [PR](https://github.com/DynamoDS/Dynamo/pull/11682)
+* Fix a crash when the entire line of python code is removed during migration. [PR](https://github.com/DynamoDS/Dynamo/pull/11794)
 
 #### User Enhancements:
 * Node Autocomplete
@@ -13,27 +13,27 @@
    * Enable Node Autocompletion for output ports of Dynamo nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11638)
    * Enable Node AutoComplete for custom nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11653)
    * Add dedicated Node AutoComplete section in Dynamo Getting Started tour [PR](https://github.com/DynamoDS/Dynamo/pull/11593)
-   * Added dedicated Node Autocomplete documentation which can display in the right side panel. [PR](https://github.com/DynamoDS/Dynamo/pull/11690)
-   * Improve the placement experience of new node from Node AutoComplete feature user picked. [PR](https://github.com/DynamoDS/Dynamo/pull/11775) [PR](https://github.com/DynamoDS/Dynamo/pull/11782)
+   * Added dedicated Node Autocomplete documentation which can display in the right-side panel. [PR](https://github.com/DynamoDS/Dynamo/pull/11690)
+   * Improve the placement experience of a new node from Node AutoComplete feature user picked. [PR](https://github.com/DynamoDS/Dynamo/pull/11775) [PR](https://github.com/DynamoDS/Dynamo/pull/11782)
    * Improve node-autocomplete search so that instead of using only the node name to match the search key, include node's keywords and description as well.[PR](https://github.com/DynamoDS/Dynamo/pull/11613)
-   * Node Autocomplete can now be triggered using double left click instead of Alt + left Click. [PR](https://github.com/DynamoDS/Dynamo/pull/11710)
+   * Node Autocomplete can now be triggered using double left-click instead of Alt + left Click. [PR](https://github.com/DynamoDS/Dynamo/pull/11710)
 * Reorganized Dynamo menu UI [PR](https://github.com/DynamoDS/Dynamo/pull/11526) [PR](https://github.com/DynamoDS/Dynamo/pull/11534) [PR](https://github.com/DynamoDS/Dynamo/pull/11541) and more
-   * Remove icons which were inconsistent and only display for certain menu items
-   * Create dedicated **Extensions** top level menu item for extensions related user actions
+   * Remove icons that were inconsistent and only display for certain menu items
+   * Create dedicated **Extensions** top-level menu item for extensions related user actions
    * Create dedicated **Dynamo** top level menu item to host **About**, **Agreement to Collect Usability Data**, **Preferences**, **Exit Dynamo**
    * Remove **Settings** menu item and create a dedicated Preferences Panel to host Dynamo settings
 * Add a dedicated Preferences Panel to host Dynamo settings
    * When changes inside the dialog saved, display the last saved time [PR](https://github.com/DynamoDS/Dynamo/pull/11671)
-   * Controls are grouped by different categories in sub panels and a lot of them are put under expanders
+   * Controls are grouped by different categories in sub-panels and a lot of them are put under expanders
    * Analytics support for user actions [PR](https://github.com/DynamoDS/Dynamo/pull/11696)
 * Packages management
-   * Add a dedicated Package Manager subpanel in Preferences panel to host all package management related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
+   * Add a dedicated Package Manager subpanel in Preferences panel to host all package management-related settings. [PR](https://github.com/DynamoDS/Dynamo/pull/11734)
    * Add documentation related to publishing a package to Package manager inside dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/11539)
    * Move package search paths to preferences settings [PR](https://github.com/DynamoDS/Dynamo/pull/11762)
    * Move Installed Packages list control to the new Preferences Panel.[PR](https://github.com/DynamoDS/Dynamo/pull/11750)
    * Add a dropdown to list all package paths where packages can be downloaded. [PR](https://github.com/DynamoDS/Dynamo/pull/11747)
    * Add Dynamo Built-In Packages path as part of the default search paths under **Node and Package Path** expander.[PR](https://github.com/DynamoDS/Dynamo/pull/11622)
-   * Dynamo now inform users conflict loading packages from different locations while built-in packages path will come with highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
+   * Dynamo now informs users conflict loading packages from different locations while built-in packages path will come with the highest priority. [PR](https://github.com/DynamoDS/Dynamo/pull/11554)
    * Add Package states under Debug mode for Dynamo developers. [PR](https://github.com/DynamoDS/Dynamo/pull/11698)
    * Legacy installed packages view removed. [PR](https://github.com/DynamoDS/Dynamo/pull/11791)
 * Add Graph properties view extension which user can set the following properties to help annotate the graph [PR](https://github.com/DynamoDS/Dynamo/pull/11675)
@@ -44,12 +44,12 @@
    * CustomProperties which can be saved in graph _ExtensionWorkspaceData_
 * New OpenXML nodes
    * Add OpenXML nodes to import/export data from/to excel spreadsheet. While using these two nodes, installation of MS office is no longer a requirement before running the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11599)
-   * Return bool instead of void for node OpenXMLExportExcel to indicate of the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
+   * Return bool instead of void for node OpenXMLExportExcel to indicate if the node has successfully written data into spreadsheet. [PR](https://github.com/DynamoDS/Dynamo/pull/11666)
    * Add new samples for OpenXML export/import excel nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/11672)
-* Add new **If** node that would simply return the truevalue or falsevalue based on the test condition with list level and lacing support. [PR](https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
-* CopyFile node now returns true if the copy action succeeded for user, return null with warning if the action failed, plus do DestinationPath validation.[PR](https://github.com/DynamoDS/Dynamo/pull/11798)
+* Add new **If** node that would simply return the true value or false value based on the test condition with list level and lacing support. [PR](https://github.com/DynamoDS/Dynamo/pull/11481) [PR](https://github.com/DynamoDS/Dynamo/pull/11728)
+* CopyFile node now returns true if the copy action succeeded for the user, return null with a warning if the action failed, plus do DestinationPath validation.[PR](https://github.com/DynamoDS/Dynamo/pull/11798)
 * Linter
-   * Add new Linting view extension which works with Graph status tab in the right side panel to reveal homeworkspace issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634) [PR](https://github.com/DynamoDS/Dynamo/pull/11759)
+   * Add new Linting view extension which works with Graph status tab in the right-side panel to reveal home workspace issues. [PR](https://github.com/DynamoDS/Dynamo/pull/11634) [PR](https://github.com/DynamoDS/Dynamo/pull/11759)
    * Add new dialog when a user saves the graph while there are unresolved linting issues in the graph. The Dialog gives two options either continue to save the graph with the issues or cancel the save and show the Graph Status extension. [PR](https://github.com/DynamoDS/Dynamo/pull/11757)
    * Add a new Graph Type section in the GraphMetadataViewExtension that displays and links the active linter if there are any selected.[PR](https://github.com/DynamoDS/Dynamo/pull/11777)
    * Add a persistent notification when issues are present in the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11776)
@@ -57,7 +57,7 @@
 
 * Python
     * Add migration support to migrate clr.AddReferenceToFileAndPath() to clr.AddReference() in python migration tool. [PR](https://github.com/DynamoDS/Dynamo/pull/11708)
-    * Add a Reset button in Preferences Panel to reload CPython modules and mark graph HasUnSavedChanges to help dynamo users who write their own python modules in cpython deal with the difference in module import/reload between cpython and ironPython. [PR](https://github.com/DynamoDS/Dynamo/pull/11714)
+    * Add a Reset button in Preferences Panel to reload CPython modules and mark graph HasUnSavedChanges to help dynamo users who write their own python modules in CPython deal with the difference in module import/reload between CPython and IronPython. [PR](https://github.com/DynamoDS/Dynamo/pull/11714)
     * Add Python dependency info to packages and display it in PackageManager UI. [PR](https://github.com/DynamoDS/Dynamo/pull/11731)
 * Updated node description for **List.IndexOf** node to reduce confusion on usage. [PR](https://github.com/DynamoDS/Dynamo/pull/11735)
 * Enable NTML authenticator to support users behind proxy env to use Dynamo package manager. [PR](https://github.com/DynamoDS/Dynamo/pull/11385)
@@ -67,8 +67,8 @@
 #### API Changes:
 * Dynamo workspace now adds a few new properties to support better DYN documentation [PR](https://github.com/DynamoDS/Dynamo/pull/11444) 
     * New **Thumbnail** property to the workspace model, which stores a Base64 encoded string to represent the thumbnail
-    * New **Author** property to the workspace model, which stores a normal string to represent the author of graph
-    * New **GraphDocumentationURL** property to the workspace model, which stores a url string to represent link to documentation page for this workspace
+    * New **Author** property to the workspace model, which stores a normal string to represent the author of the graph
+    * New **GraphDocumentationURL** property to the workspace model, which stores a URL string to represent a link to the documentation page for this workspace
 ```
   "Thumbnail": "",
   "GraphDocumentationURL": null,
@@ -80,13 +80,16 @@
 
 #### Geometry Fixes:
 * Improve geometry nodes performance and memory optimization for the render pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/11395) [PR](https://github.com/DynamoDS/Dynamo/pull/11658) [PR](https://github.com/DynamoDS/Dynamo/pull/11752)
+* Treat Plane as infinite geometry for intersections and Point projections
+* Fixed a bug with Sweep operation using PolyCurve as sweep path. See [forum issue](https://forum.dynamobim.com/t/curve-offset-direction-is-inconsistent/11385).
+* Geometry node documentation improvements
 
 #### Known Issues:
-* Node help control removed in this release since node help docs will now displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
+* Node help control removed in this release since node help docs will now be displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
 * New binaries:
    * DocumentFormat.OpenXml.dll for the new excel node on OpenXML standards
    * GraphMetadataViewExtension.dll for graph properties feature set
-   * LintingViewExtension.dll for linter feature set
+   * LintingViewExtension.dll for the linter feature set
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
