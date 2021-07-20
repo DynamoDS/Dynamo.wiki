@@ -148,9 +148,9 @@ or
 ```
 the -si flag can be used to identify Dynamo host analytics session id
 ```
-    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -hn [HostSessionId]
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -si [HostSessionId]
 ```
 the -pi flag can be used to identify Dynamo host analytics parent id
 ```
-    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -hn "RVT&2022&MUI64&22.0.2.392"
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -pi "RVT&2022&MUI64&22.0.2.392"
 ```
