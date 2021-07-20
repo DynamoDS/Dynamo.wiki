@@ -23,6 +23,10 @@
       -k, -K                    Keepalive mode, leave the Dynamo process running until a loaded extension shuts it down.
 ***
       -hn, -HN=VALUE            Identify Dynamo variation associated with host
+***
+      -si, -SI=VALUE            Identify Dynamo host analytics session id (out of process integration)
+***
+      -pi, -PI=VALUE            Identify Dynamo host analytics parent id (out of process integration)
 
 #### What
 The Command Line Interface (DynamoCLI) is a supplement to DynamoSandbox. it is a dos/terminal command line utility designed to provide the convenience of command line arguments to run Dynamo. In its first implementation it does not run standalone, it must be run from the folder where the Dynamo binaries reside, as it depends on the same core DLLs as the Sandbox. It can not interoperate with other builds of Dynamo.
@@ -141,4 +145,12 @@ the -hn flag can be used to identify Dynamo variation associated with host.
 or
 ```
     C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoSandbox.exe -hn "DynamoFormIt"
+```
+the -si flag can be used to identify Dynamo host analytics session id
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -hn [HostSessionId]
+```
+the -pi flag can be used to identify Dynamo host analytics parent id
+```
+    C:\Program Files\Dynamo\Dynamo Core\2.0\DynamoCLI.exe -hn "RVT&2022&MUI64&22.0.2.392"
 ```
