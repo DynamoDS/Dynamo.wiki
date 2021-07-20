@@ -86,6 +86,7 @@
 
 #### Geometry Behaviour Changes:
 1. Co-incident curve-plane intersection:
+
 Before: Just the coincident curve is returned
 After: Both coincident curves and points of intersection are returned
 
