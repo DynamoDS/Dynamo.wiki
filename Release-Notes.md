@@ -84,6 +84,13 @@
 * Fixed a bug with Sweep operation using PolyCurve as sweep path. See [forum issue](https://forum.dynamobim.com/t/curve-offset-direction-is-inconsistent/11385).
 * Geometry node documentation improvements
 
+#### Geometry Behaviour Changes:
+1. Co-incident curve-plane intersection:
+Before: Just the coincident curve is returned
+After: Both coincident curves and points of intersection are returned
+
+2. Order of intersection results returned with Plane-PolyCurve intersections is different
+
 #### Known Issues:
 * Node help control removed in this release since node help docs will now be displayed in Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/11660)
 * New binaries:
