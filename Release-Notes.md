@@ -1,4 +1,4 @@
-### 2.12 WIP
+### 2.12
 #### Bug Fixes:
 * Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
 * Fix a bug that turning on _Show Edges setting_ causes blank Geometry View. [PR](https://github.com/DynamoDS/Dynamo/pull/11597)
