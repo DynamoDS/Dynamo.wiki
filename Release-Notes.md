@@ -77,6 +77,7 @@
 * Add documentation for exceptions thrown by UpdateModelValue API. [PR](https://github.com/DynamoDS/Dynamo/pull/11630)
 * Add Linting APIs which includes a Linter manager that handles subscription to the active linter and manages all the linter issues in the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/11673)
 * Improve existing **ReadyParams** API so that we can have better control over graph opening and closing operations as part of an extension. [PR](https://github.com/DynamoDS/Dynamo/pull/11726)
+* Deleted ChangeScaleFactorCommand property on DynamoViewModel.
 
 #### Geometry Fixes:
 * Improve geometry nodes performance and memory optimization for the render pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/11395) [PR](https://github.com/DynamoDS/Dynamo/pull/11658) [PR](https://github.com/DynamoDS/Dynamo/pull/11752)
