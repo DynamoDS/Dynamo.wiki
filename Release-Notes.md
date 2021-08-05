@@ -98,6 +98,7 @@ After: Both coincident curves and points of intersection are returned
    * DocumentFormat.OpenXml.dll for the new excel node on OpenXML standards
    * GraphMetadataViewExtension.dll for graph properties feature set
    * LintingViewExtension.dll for the linter feature set
+* Invoking node autocomplete on a port that is not a valid designscript identifier may trigger a crash.
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
