@@ -99,6 +99,7 @@ After: Both coincident curves and points of intersection are returned
    * GraphMetadataViewExtension.dll for graph properties feature set
    * LintingViewExtension.dll for the linter feature set
 * Invoking node autocomplete on a port that is not a valid designscript identifier may trigger a crash.
+* The `Show Preview Bubble` setting is missing from the _Preferences Panel_ and will be added in the next release.
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
