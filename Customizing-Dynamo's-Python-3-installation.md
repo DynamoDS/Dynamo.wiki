@@ -38,7 +38,7 @@ Dynamo is using the [Python Embeddable Package](https://docs.python.org/3/using/
 ![Download Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/04-Downloading-Pip.jpg)
 
 In order to make `pip` available please follow these steps:
-1. Download [get-pip.py](https://pip.pypa.io/en/stable/installing/) **[8]** and place it into Dynamo's Python home **[9][10]**.
+1. Download [get-pip.py](https://pip.pypa.io/en/stable/installation/#get-pip-py) **[8]** and place it into Dynamo's Python home **[9][10]**.
 
 ![Fixing Pip Path](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/05-Fixing-Pip-Path.jpg)
 
