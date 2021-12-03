@@ -1,0 +1,89 @@
+### BinaryChanges in DynamoCoreRuntime zip
+removed binaries:
+```
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\CefSharp.BrowserSubprocess.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\CefSharp.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\CefSharp.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\CefSharp.Wpf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\chrome_elf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\d3dcompiler_47.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\DSIronPython.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\IronPython.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\IronPython.Modules.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\IronPython.SQLite.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\IronPython.Wpf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\IronPythonExtension.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libcef.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\LibraryViewExtension.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\Microsoft.Dynamic.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\Microsoft.Scripting.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\Microsoft.Scripting.Metadata.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\widevinecdmadapter.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibG.AsmPreloader.Managed.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibG.AsmPreloader.Unmanaged.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibG.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibG.Managed.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibG.ProtoInterface.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\LibGCore.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\libiconv.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_225_0_0\libintl.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibG.AsmPreloader.Managed.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibG.AsmPreloader.Unmanaged.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibG.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibG.Managed.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibG.ProtoInterface.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\LibGCore.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\libiconv.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_226_0_0\libintl.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\swiftshader\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\swiftshader\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\CefSharp.BrowserSubprocess.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\CefSharp.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\CefSharp.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\CefSharp.Wpf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\chrome_elf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\d3dcompiler_47.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\libcef.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\widevinecdmadapter.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\swiftshader\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x64\swiftshader\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\CefSharp.BrowserSubprocess.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\CefSharp.Core.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\CefSharp.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\CefSharp.Wpf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\chrome_elf.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\d3dcompiler_47.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\libcef.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\widevinecdmadapter.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\swiftshader\libEGL.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\x86\swiftshader\libGLESv2.dll, Type: Assembly, ChangeType: Deleted, Description: N/A, Trace: N/A }
+```
+list does not include localized versions of binaries
+
+added binaries:
+```
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\ForgeUnits.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\ForgeUnitsCLR.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\LibraryViewExtensionMSWebBrowser.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\Microsoft.Diagnostics.Runtime.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\PackageDetailsViewExtension.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Buffers.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Memory.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Numerics.Vectors.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Runtime.CompilerServices.Unsafe.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.AsmPreloader.Managed.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.AsmPreloader.Unmanaged.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.Managed.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.ProtoInterface.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibGCore.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\libiconv.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\libintl.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
+```
+list does not include localized versions of binaries
