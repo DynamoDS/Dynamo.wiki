@@ -3,7 +3,7 @@ Many WPF controls which are no longer used are removed.
 In general, the WPF controls in DynamoCoreWPF should not be included in the DynamoCore API.
 As the Dynamo UI changes controls may be modified or removed if required.
 
-#LibG
+### LibG
 * New method `PolyCurve.ByGroupedCurves`: Make one or more polycurves by grouping connected curves
 * New method `PolyCurve.ByThickeningCurveNormal`: Make PolyCurve by thickening a curve along a plane specified by the input normal. Replaces `PolyCurve.ByThickeningCurve` now deprecated. 
 
