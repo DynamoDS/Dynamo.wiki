@@ -7,7 +7,7 @@ As the Dynamo UI changes controls may be modified or removed if required.
 * New method `PolyCurve.ByGroupedCurves`: Make one or more polycurves by grouping connected curves
 * New method `PolyCurve.ByThickeningCurveNormal`: Make PolyCurve by thickening a curve along a plane specified by the input normal. Replaces `PolyCurve.ByThickeningCurve` now deprecated. 
 
-### New Python Engine API
+### New Python Engine APIs
 New APIs have been added to the following namespace Dynamo.PythonServices in the DynamoServices assembly
 
 #### Some of the highlights:
