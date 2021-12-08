@@ -7,6 +7,29 @@ As the Dynamo UI changes controls may be modified or removed if required.
 * New method `PolyCurve.ByGroupedCurves`: Make one or more polycurves by grouping connected curves
 * New method `PolyCurve.ByThickeningCurveNormal`: Make PolyCurve by thickening a curve along a plane specified by the input normal. Replaces `PolyCurve.ByThickeningCurve` now deprecated. 
 
+### ProtoCore
+* New method `Utils.StringUtils.BreakTextIntoLInes': A reliable method for breaking text into lines
+* New method `Utils.StringUtils.IsStringSpacesWithTabs': Check if string is null or only white spaces and tabs
+* New method `Utils.StringUtils.SpaceToTabConversion`: Replace spaces with tabs.
+* New method `Utils.StringUtils.TabToSpaceConversion`: Replace tabs with spaces.
+* New method `ProtoFFI.CLRModuleType.FFIMethodAttributes`: Replaces an old version of this method now deprecated.
+
+### DynamoCore
+* New constructor `Dynamo.Graph.Annotations.AnnotationModel.AnnotationModel`: New constructor that also deals with groups.
+* New method `Dynamo.Graph.Annotations.AnnotationModel.ContainsModel`: Checks if the provided modelbase belongs to this group.
+* New method `Dynamo.Graph.Nodes.NodeModel.SelectDownstreamNeighbours`: Recursively selects all nodes downstream to this node.
+* New method `Dynamo.Graph.Nodes.NodeModel.SelectDownstreamNeighbours`: Recursively selects all nodes upstream to this node.
+* New method `Dynamo.Graph.Nodes.NodeModel.SelectUpstreamAndDownstreamNeighbours`: Recursively selects all nodes upstream and downstream to this node.
+* New method `Dynamo.Graph.Notes.NoteModel.NoteModel`: New constructor.
+
+### DynamoPackages
+
+* New method `Dynamo.PackageManager.PackageLoader.LoadCustomNodesAndPackages`: Call this method when custom nodes and packages need to be reloaded if there are new package paths. Replaces an old version of this method now deprecated.
+
+### DynamoUtilities
+* New method `DynamoUtilities.PathHelper.FileInfoAtPath`: Checks if the file exists at the specified path and computes size.
+* New methid `DynamoUtilities.PathHelper.GetFileSize`: Computes the file size from the path
+
 ### New Python Engine APIs
 New APIs have been added to the following namespace Dynamo.PythonServices in the DynamoServices assembly
 
