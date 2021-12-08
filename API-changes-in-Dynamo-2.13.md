@@ -8,8 +8,8 @@ As the Dynamo UI changes controls may be modified or removed if required.
 * New method `PolyCurve.ByThickeningCurveNormal`: Make PolyCurve by thickening a curve along a plane specified by the input normal. Replaces `PolyCurve.ByThickeningCurve` now deprecated. 
 
 ### ProtoCore
-* New method `Utils.StringUtils.BreakTextIntoLInes': A reliable method for breaking text into lines
-* New method `Utils.StringUtils.IsStringSpacesWithTabs': Check if string is null or only white spaces and tabs
+* New method `Utils.StringUtils.BreakTextIntoLInes`: A reliable method for breaking text into lines
+* New method `Utils.StringUtils.IsStringSpacesWithTabs`: Check if string is null or only white spaces and tabs
 * New method `Utils.StringUtils.SpaceToTabConversion`: Replace spaces with tabs.
 * New method `Utils.StringUtils.TabToSpaceConversion`: Replace tabs with spaces.
 * New method `ProtoFFI.CLRModuleType.FFIMethodAttributes`: Replaces an old version of this method now deprecated.
