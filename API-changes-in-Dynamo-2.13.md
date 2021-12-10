@@ -31,11 +31,11 @@ As the Dynamo UI changes controls may be modified or removed if required.
 * New methid `DynamoUtilities.PathHelper.GetFileSize`: Computes the file size from the path
 
 ### New Python Engine APIs
-New APIs have been added to the following namespace Dynamo.PythonServices in the DynamoServices assembly
+New APIs have been added to the "Dynamo.PythonServices" namespace, located in the DynamoServices assembly
 
 #### Some of the highlights:
 * IronPython2 evaluator is no longer delivered as part of Dynamo. It is however available as a package on https://www.dynamopackages.com  
-* Available python engines will be queryable through Dynamo.PythonServices.PythonEngineManager.Instance.AvailableEngines
+* Available python engines will be queryable through Dynamo.PythonServices.PythonEngineManager.Instance.AvailableEngines collection
 * API users can interact with each available python engine through the Dynamo.PythonServices.PythonEngine class.
 
 ### BinaryChanges in DynamoCoreRuntime zip
