@@ -16,7 +16,7 @@
 * Fixed tooltip on the Python editor’s Save button
 * Fixed Node warnings must not be cleared when a Point.ByCoordinates or Curve.PointAtParameter node is unselected
 * Fixed IsVisibleInDynamoLibrary attribute not working for ZT public classes
-* Fixed Dynamo menu access keys don't work properly - [PR]( https://github.com/DynamoDS/Dynamo/pull/12340)
+* Fixed Dynamo menu access keys don't work properly - [PR](https://github.com/DynamoDS/Dynamo/pull/12340)
 * Fixed Certain user action should set workspace hasunsavedchanges = true - [PR](https://github.com/DynamoDS/Dynamo/pull/12015) [PR](https://github.com/DynamoDS/Dynamo/pull/12066)
 * Fixed Installed Packages Expander is not listing installed packages
 * Fixed CRASH: Delete node with right-click at the same time - [PR](https://github.com/DynamoDS/Dynamo/pull/11927)
