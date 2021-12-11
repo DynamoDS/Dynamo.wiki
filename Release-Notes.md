@@ -70,6 +70,51 @@
 * Updated the Agreement to Collect Usability Data Dialog to use the new Autodesk logo - [PR](https://github.com/DynamoDS/Dynamo/pull/12181)
 
 
+#### API Changes:
+* DynamoCoreWPF
+    * Many WPF controls which are no longer used are removed. 
+
+* LibG
+    * New methods 
+        * PolyCurve.ByGroupedCurves
+        * PolyCurve.ByThickeningCurveNormal
+    * Deprecated Method
+        * PolyCurve.ByThickeningCurve
+
+* ProtoCore
+    * New methods
+        * Utils.StringUtils.BreakTextIntoLInes
+        * Utils.StringUtils.IsStringSpacesWithTabs
+        * Utils.StringUtils.SpaceToTabConversion
+        * Utils.StringUtils.TabToSpaceConversion
+        * ProtoFFI.CLRModuleType.FFIMethodAttributes
+
+* DynamoCore
+    * New constructors 
+        * Dynamo.Graph.Annotations.AnnotationModel.AnnotationModel
+        * Dynamo.Graph.Notes.NoteModel.NoteModel
+    * New methods 
+        * Dynamo.Graph.Annotations.AnnotationModel.ContainsModel
+        * Dynamo.Graph.Nodes.NodeModel.SelectDownstreamNeighbours
+        * Dynamo.Graph.Nodes.NodeModel.SelectUpstreamNeighbours
+        * Dynamo.Graph.Nodes.NodeModel.SelectUpstreamAndDownstreamNeighbours
+
+* DynamoPackages
+    * New method Dynamo.PackageManager.PackageLoader.LoadCustomNodesAndPackages
+
+* DynamoUtilities
+    * New methods 
+        * DynamoUtilities.PathHelper.FileInfoAtPath
+        * DynamoUtilities.PathHelper.GetFileSize
+
+* New Python Engine APIs
+    * New APIs have been added to the "Dynamo.PythonServices" namespace, located in the DynamoServices assembly
+
+* Some of the highlights:
+    * IronPython2 evaluator is no longer delivered as part of Dynamo. It is however available as a package on https://www.dynamopackages.com
+    * Available python engines will be queryable through Dynamo.PythonServices.PythonEngineManager.Instance.AvailableEngines collection
+    * API users can interact with each available python engine through the Dynamo.PythonServices.PythonEngine class.
+
 
 #### Bug Fixes:
 
