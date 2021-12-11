@@ -35,7 +35,7 @@
     * Schedule to unload packages in directories that are removed from the package search path
 * Units
     * New Dynamo Unit nodes based on the Forge Unit SDK - [PR](https://github.com/DynamoDS/Dynamo/pull/12126)
-    * Increased the precision of the Unit Conversion Node - [PR](PR: https://github.com/DynamoDS/Dynamo/pull/12287)
+    * Increased the precision of the Unit Conversion Node - [PR](https://github.com/DynamoDS/Dynamo/pull/12287)
 * Analytics
     * All analytics network traffic eliminated when ADP disable flag is set
     * Additional crash data
