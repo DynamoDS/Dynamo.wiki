@@ -12,6 +12,62 @@
         * Ability to select up/down stream node
         * Updated context menus on all visual elements
         * More visible error and warning states
+    * Package Manager Redesign
+        * New Package Search & Publish UI
+        * Updated to Autodesk HIG with dark grey theme
+* Dynamo Tours
+    * Tours implemented with the Autodesk HIG with dark grey theme
+    * Dynamo First Time Experience
+    * Packages Guided Tour
+* Expanded Workspace References Panel
+    * Added Local Definitions
+    * Added External Files
+* Package Manager Preferences 
+    * Added package states
+        * Unload/Load Built-In packages
+        * Added filtering of packages based on the state
+    * Resolving package conflicts
+        * Alert the user if there are conflicts loading packages from different locations
+        * Config file option to disable the built in library loading location
+        * Toggles for disabling loading packages from built-in package path and custom package paths
+        * Packages work after downloading, regardless of the order of the dependencies being downloaded, without a restart, if possible
+        * Option to install a package even though its dependencies are the wrong version
+    * Schedule to unload packages in directories that are removed from the package search path
+* Units
+    * New Dynamo Unit nodes based on the Forge Unit SDK - [PR](https://github.com/DynamoDS/Dynamo/pull/12126)
+    * Increased the precision of the Unit Conversion Node - [PR](PR: https://github.com/DynamoDS/Dynamo/pull/12287)
+* Analytics
+    * All analytics network traffic eliminated when ADP disable flag is set
+    * Additional crash data
+    * Node group actions
+    * Pin/Unpin note actions
+    * Node context menu actions
+    * Wire management actions
+    * Package Manager actions
+    * Workspace dependencies
+    * Updated analytics to use ADP 4
+* Python
+    * Python3 Autocomplete
+    * Removed IronPython from Dynamo Core and provided it as a package in Package Manager
+* Performance improvements
+    * Eliminated NodeSearch redundant iterations [PR](https://github.com/DynamoDS/Dynamo/pull/12056)
+    * Removed memory bottlenecks in workflows
+        * Port context - [PR](https://github.com/DynamoDS/Dynamo/pull/12062)
+        * Node context - [PR](https://github.com/DynamoDS/Dynamo/pull/12074)
+        * Wire context - [PR](https://github.com/DynamoDS/Dynamo/pull/12091)
+    * Improve speed of DesignScript VM FullGC - [PR](https://github.com/DynamoDS/Dynamo/pull/11923)
+* Load custom UI node views from separate WPF-based assemblies in packages
+* Security Updates
+    * Resolved issues identified by security scans in 3rd party dependencies
+    * Validated current level of package certificate verification
+    * Validated the current limits on package loading paths 
+    * Adopted OAuth2 in Package Manager for those host applications that provide an OAuth token
+* Removed CEFSharp and replaced with MSWebBrowser - [PR](https://github.com/DynamoDS/Dynamo/pull/11957)
+* Added a menu item to hide/show Preview Bubbles
+* Graphics Improvements
+    * LibG Tessellation Improvement
+    * Group discrete curve paths into one or more PolyCurves
+* Updated the Agreement to Collect Usability Data Dialog to use the new Autodesk logo - [PR](https://github.com/DynamoDS/Dynamo/pull/12181)
 
 
 
