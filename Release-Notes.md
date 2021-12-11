@@ -1,7 +1,11 @@
 ### 2.13
+
 #### User Enhancements:
 
+
+
 #### Bug Fixes:
+
 * Fixed Vertices are cloned every time a new input is connected to the ByCombinedTSplineSurfaces node
 * Fixed T-Spline surface from Alias can't be combined with a TS surface from Dynamo
 * Fixed Package Manager ordering based on downloads is reversed - [PR]( https://github.com/DynamoDS/Dynamo/pull/12245)
