@@ -1,6 +1,17 @@
 ### 2.13
 
 #### User Enhancements:
+* Dynamo Visual Refresh
+    * Updated look and feel to the adopt the Autodesk Human Interface Guidelines and dark grey theme
+    * Node Redesign
+        * Nodes, Groups, Wires, Ports, Context Menus, Tooltips, etc updated to Autodesk HIG with dark grey theme
+        * Ability to pin/unpin wires
+        * Ability to break existing wire and add watch node in between with auto connection
+        * Ability to drag node into group
+        * Ability to collapse groups
+        * Ability to select up/down stream node
+        * Updated context menus on all visual elements
+        * More visible error and warning states
 
 
 
