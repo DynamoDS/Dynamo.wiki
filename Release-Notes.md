@@ -25,6 +25,8 @@
 * Defended against CRASH: NullReferenceException when mouse is released on the dynamoworkspace view - [PR](https://github.com/DynamoDS/Dynamo/pull/11930)
 * Defended against CRASH: InOutPortPanel on NodeView calls measure on its children - [PR](https://github.com/DynamoDS/Dynamo/pull/11935)
 * Defended against CRASH: NullReferenceException when drawing background preview - [PR](https://github.com/DynamoDS/Dynamo/pull/12054)
+* Defended against crashes loading blocked assemblies
+* Defended against some XamlParseExceptions
 * Fixed Similar DS code blocks give inconsistent results
 * Fixed When a path is removed and later restored, the package nodes are duplicated
 * Fixed VM dispatching call to wrong method at runtime
