@@ -1,5 +1,41 @@
 ### 2.13
-TODO
+#### User Enhancements:
+
+#### Bug Fixes:
+* Fixed Vertices are cloned every time a new input is connected to the ByCombinedTSplineSurfaces node
+* Fixed T-Spline surface from Alias can't be combined with a TS surface from Dynamo
+* Fixed Package Manager ordering based on downloads is reversed - [PR]( https://github.com/DynamoDS/Dynamo/pull/12245)
+* Fixed Installing a package with dependencies tries to uninstall packages unnecessarily - [PR](https://github.com/DynamoDS/Dynamo/pull/12308)
+* Fixed Installed packages view is cut off and some packages cannot be viewed
+* Fixed NodeAutocomplete on node with multiple output port creates wire from the first port
+* Fixed entering a wrong path in CBN and zoom to object causes a crash
+* Fixed tooltip on the Python editor’s Save button
+* Fixed Node warnings must not be cleared when a Point.ByCoordinates or Curve.PointAtParameter node is unselected
+* Fixed IsVisibleInDynamoLibrary attribute not working for ZT public classes
+* Fixed Dynamo menu access keys don't work properly - [PR]( https://github.com/DynamoDS/Dynamo/pull/12340)
+* Fixed Certain user action should set workspace hasunsavedchanges = true - [PR](https://github.com/DynamoDS/Dynamo/pull/12015) [PR](https://github.com/DynamoDS/Dynamo/pull/12066)
+* Fixed Installed Packages Expander is not listing installed packages
+* Fixed CRASH: Delete node with right-click at the same time - [PR]( https://github.com/DynamoDS/Dynamo/pull/11927)
+* Defended against CRASH: NullReferenceException when drawing background preview - [PR](https://github.com/DynamoDS/Dynamo/pull/12054)
+* Defended against CRASH: PathTooLongException in DynamoViewModel.ShowSaveDialogAndSaveResult
+* Defended against CRASH: NullReferenceException when mouse is released on the dynamoworkspace view - [PR]( https://github.com/DynamoDS/Dynamo/pull/11930)
+* Defended against CRASH: InOutPortPanel on NodeView calls measure on its children - [PR]( https://github.com/DynamoDS/Dynamo/pull/11935)
+* Defended against CRASH: NullReferenceException when drawing background preview - [PR](https://github.com/DynamoDS/Dynamo/pull/12054)
+* Fixed Similar DS code blocks give inconsistent results
+* Fixed When a path is removed and later restored, the package nodes are duplicated
+* Fixed VM dispatching call to wrong method at runtime
+* Fixed Crash in helix when unplugging laptop from external monitor while leaving Dynamo open
+* Fixed Built-In Packages can be uninstalled
+* Fixed Missing localization for Built-In Packages
+* Fixed Buttons looks strange when not hovered
+* Fixed Package deprecation options are visible to non-owners
+* Fixed Package nodes are duplicated when packages are reloaded on closing and reopening the preferences dialog
+* Fixed TuneUp (When downloaded) still show's up under View - [PR]( https://github.com/DynamoDS/TuneUp/pull/39)
+* Fixed Crash when altering function in code block
+* Fixed ASM complains converting TSM files to B-Rep if created with a T-Splines version greater than the version currently loaded - [PR]( https://git.autodesk.com/Dynamo/LibG/pull/1263)
+* Fixed Creating a circular dependency, then correcting it or Undoing, puts all downstream nodes into a bad state
+* Fixed Design Script function cannot be found when opening a graph
+
 
 ### 2.12
 #### Bug Fixes:
