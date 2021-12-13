@@ -112,9 +112,6 @@
         * Dynamo.Graph.Nodes.NodeModel.SelectUpstreamNeighbours
         * Dynamo.Graph.Nodes.NodeModel.SelectUpstreamAndDownstreamNeighbours
 
-* DynamoPackages
-    * New method Dynamo.PackageManager.PackageLoader.LoadCustomNodesAndPackages
-
 * DynamoUtilities
     * New methods 
         * DynamoUtilities.PathHelper.FileInfoAtPath
