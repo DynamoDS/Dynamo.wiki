@@ -22,10 +22,6 @@ As the Dynamo UI changes controls may be modified or removed if required.
 * New method `Dynamo.Graph.Nodes.NodeModel.SelectUpstreamAndDownstreamNeighbours`: Recursively selects all nodes upstream and downstream to this node.
 * New method `Dynamo.Graph.Notes.NoteModel.NoteModel`: New constructor.
 
-### DynamoPackages
-
-* New method `Dynamo.PackageManager.PackageLoader.LoadCustomNodesAndPackages`: Call this method when custom nodes and packages need to be reloaded if there are new package paths. Replaces an old version of this method now deprecated.
-
 ### DynamoUtilities
 * New method `DynamoUtilities.PathHelper.FileInfoAtPath`: Checks if the file exists at the specified path and computes size.
 * New methid `DynamoUtilities.PathHelper.GetFileSize`: Computes the file size from the path
