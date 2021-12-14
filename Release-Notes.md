@@ -166,7 +166,10 @@
 
 #### Known Issues:
 
-* Code Blocks with wires coming out of Collapsed Groups are visually broken.
+* Collapsed Groups - These will be resolved in a future release and don't impact graph execution behavior.
+    * Code Block nodes with wires coming out of Collapsed Groups (Either parent or child) are visually broken. 
+    * Collapsed Groups can enter a visually strange state where wires and ports do not line up until you select the group. 
+
 
 ### 2.12
 #### Bug Fixes:
