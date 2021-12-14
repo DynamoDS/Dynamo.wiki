@@ -164,6 +164,9 @@
 * Fixed Creating a circular dependency, then correcting it or Undoing, puts all downstream nodes into a bad state
 * Fixed Design Script function cannot be found when opening a graph
 
+#### Known Issues:
+
+* Code Blocks with wires coming out of Collapsed Groups are visually broken.
 
 ### 2.12
 #### Bug Fixes:
