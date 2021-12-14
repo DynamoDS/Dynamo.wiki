@@ -168,7 +168,7 @@
 
 * Collapsed Groups - These will be resolved in a future release and don't impact graph execution behavior.
     * Code Block nodes with wires coming out of Collapsed Groups (Either parent or child) are visually broken. 
-    * Collapsed Groups can enter a visually strange state where wires and ports do not line up until you select the group. 
+    * Collapsed Groups can enter a visually strange state when using `Cleanup Node Layout (Ctrl + L)` where wires and ports do not line up until you select the group. 
 
 
 ### 2.12
