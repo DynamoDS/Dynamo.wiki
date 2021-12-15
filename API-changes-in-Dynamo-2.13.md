@@ -107,12 +107,7 @@ added binaries:
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\ForgeUnits.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\ForgeUnitsCLR.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\LibraryViewExtensionMSWebBrowser.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
-{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\Microsoft.Diagnostics.Runtime.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\PackageDetailsViewExtension.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
-{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Buffers.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
-{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Memory.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
-{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Numerics.Vectors.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
-{ Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\System.Runtime.CompilerServices.Unsafe.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.AsmPreloader.Managed.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.AsmPreloader.Unmanaged.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
 { Name: \DynamoVisualProgramming.DynamoCoreRuntime\lib\MASK\libg_228_0_0\LibG.dll, Type: Assembly, ChangeType: New, Description: N/A, Trace: N/A }
