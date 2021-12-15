@@ -78,7 +78,8 @@
 
 * Graphics Improvements
     * LibG Tessellation Improvement
-    * Group discrete curve paths into one or more PolyCurves
+
+* Group discrete curve paths into one or more PolyCurves
 
 * Updated the Agreement to Collect Usability Data Dialog to use the new Autodesk logo - [PR](https://github.com/DynamoDS/Dynamo/pull/12181)
 
