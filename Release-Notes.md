@@ -171,6 +171,7 @@
     * Code Block nodes with wires coming out of Collapsed Groups (Either parent or child) are visually broken. 
     * Collapsed Groups can enter a visually strange state when using `Cleanup Node Layout (Ctrl + L)` where wires and ports do not line up until you select the group. 
 
+* In DynamoSandbox, node state bars appear and disappear slowly.
 
 ### 2.12
 #### Bug Fixes:
