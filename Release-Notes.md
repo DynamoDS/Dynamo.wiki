@@ -173,6 +173,8 @@
 
 * In DynamoSandbox, node state bars appear and disappear slowly.
 
+* In the Packages Interactive Guide, you must have the Library open for the tour to behave correctly as the tour will not open the Library automatically for you yet. 
+
 ### 2.12
 #### Bug Fixes:
 * Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
