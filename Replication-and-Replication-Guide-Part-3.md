@@ -16,7 +16,7 @@ In [Part 2](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-
 foo(xs<1L><2>, ys<1L><3>, zs<1L><2><2>)
 ```
 
-Each replication guide is on different **replication level**, from level to right. In previous example, these replication guides are in three replication levels:
+Each replication guide is on different **replication level**, from left to right. In previous example, these replication guides are in three replication levels:
 
 ```
     level 1  | level 2 | level 3
