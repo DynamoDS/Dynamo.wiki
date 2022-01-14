@@ -41,19 +41,13 @@ Note you can install other packages here, like Pandas or Keras etc.
 
 10. Then you can simply import all of your desired libraries!
 
-
-`# Load the Python Standard and DesignScript Libraries`
-
-`import sys`
-
-`import clr`
-
-`sys.path.append(r'C:\Users\amours\anaconda3\envs\Dynamo373\Lib\site-packages')`
-
-`import numpy`
-
-`zeros = numpy.zeros(5)`
-
-`output = zeros.tolist()`
-
-`OUT = output`
+``` py
+# Load the Python Standard and DesignScript Libraries
+import sys
+import clr
+sys.path.append(r'C:\Users\amours\anaconda3\envs\Dynamo373\Lib\site-packages')
+import numpy
+zeros = numpy.zeros(5)
+output = zeros.tolist()
+OUT = output
+```
