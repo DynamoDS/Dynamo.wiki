@@ -55,11 +55,6 @@
 * [Dynamo Revit.](https://github.com/DynamoDS/DynamoRevit)
 * [Dynamo Mesh Toolkit.](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Mesh-Toolkit)
 
-
-## Installers
-
-* [Dynamo Installers (Obsoleted)](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Installers)
-
 ## FAQs
 
 * [Dynamo FAQ](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ)
