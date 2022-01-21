@@ -16,6 +16,7 @@
 * [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
 * [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
+* [Add a New Dependency](https://github.com/DynamoDS/Dynamo/wiki/How-To-Update-or-Add-a-New-Dependency-to-Dynamo-(WIP))
 
 ## Python3 Upgrade Work
 * [Work in Progress to Improve Python 3 Support](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
