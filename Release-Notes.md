@@ -1,3 +1,23 @@
+### 2.13.1
+#### User Enhancements:
+
+* Upgrade DynamoSample RVT to target Revit 2023 release. [PR](https://github.com/DynamoDS/Dynamo/pull/12507)
+* Lock icon dimensions in library. [PR](https://github.com/DynamoDS/Dynamo/pull/12554)
+* Disabling the package text search, filtering and sorting results options in the package guided tour. [PR](https://github.com/DynamoDS/Dynamo/pull/12517)
+* Hide All context menu in workspace when displaying node context menu. [PR](https://github.com/DynamoDS/Dynamo/pull/12565)
+* Update the foreground color of selection element description for Selection Node. [PR](https://github.com/DynamoDS/Dynamo/pull/12572)
+
+#### Bug Fixes:
+* Fix a crash bug when removing node from group that contains note. [PR](https://github.com/DynamoDS/Dynamo/pull/12551)
+* Fix popup alignment when windows setting is set as right-handed. [PR](https://github.com/DynamoDS/Dynamo/pull/12491)
+* Remove part of the shadow that is part of the popup pointer in guided tours as it is giving the impression that is not part of the popup. [PR](https://github.com/DynamoDS/Dynamo/pull/12503)
+* Fix to visual bug when plugging a wire from an output port into an input port of a collapsed group. [PR](https://github.com/DynamoDS/Dynamo/pull/12537)
+* Fix the cleanup node layout feature to not impact the contents of groups unless explicitly used on them. [PR](https://github.com/DynamoDS/Dynamo/pull/12535)
+* Fix the issue where the description and tooltip information of DynamoUnits ZT nodes were missing in Dynamo 2.13. [PR](https://github.com/DynamoDS/Dynamo/pull/12566)
+* Fix UI hang issue during concurrent save/run operations. [PR](https://github.com/DynamoDS/Dynamo/pull/12564)
+* Adjustments to improve legibility of code block port representation in a collapsed group. [PR](https://github.com/DynamoDS/Dynamo/pull/12574)
+
+
 ### 2.13
 
 #### User Enhancements:
