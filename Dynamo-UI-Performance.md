@@ -113,7 +113,7 @@ If you inspect the linked PR you will see we still use `Dispatcher.Invoke/BeginI
     UI -> UI: modify UI.
     UI -> EXE: done updating UI, return control.
     end
-    EXE -> UI graph run complete
+    EXE -> UI: graph run complete
     @enduml
 
 </details>
