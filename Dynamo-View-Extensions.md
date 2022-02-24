@@ -34,7 +34,7 @@ Start by creating a new Class Library project named SampleViewExtension.
 - Name the project **SampleViewExtension**
 - Select Ok
 
-In this project, we will need two classes. One class will implement **ViewExtensionBase** and another that will implement NotificationObject. **ViewExtensionBase** will contain all the information about how our extension will be **deployed**, **loaded**, **referenced** and **disposed**. NotificationObject will provide notifications for changes in Dynamo. 
+In this project, we will need two classes. One class will implement **ViewExtensionBase** and another that will implement NotificationObject. **ViewExtensionBase** will contain all the information about how our extension will be **deployed**, **loaded**, **referenced** and **disposed**. NotificationObject will provide notifications for changes in Dynamo. When Dynamo is started, the extensions **startup** method is called first followed by **loaded** method of extension. When Dynamo is closed, the **dispose** method of the extension will be called. 
 
 The following files will be under the SampleViewExtension project.
 - A class file named **SampleViewExtension.cs** that will implement ViewExtensionBase
