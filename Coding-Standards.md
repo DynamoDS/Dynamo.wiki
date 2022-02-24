@@ -89,6 +89,14 @@ For each method, provide the following:
 * A summary written in the imperative mood.
 * A descriptions for each parameter
 * A description of what the method returns if applicable.
+* Class and Method names should always be in Pascal Case.
+* Method argument and Local variables should always be in Camel Case
+* Avoid the use of underscore while naming identifiers
+* Constants should always be declared in UPPER_CASE.
+* Always prefix an interface with letter I.
+* For better code indentation and readability always align the curly braces vertically.
+* Declare the properties as private or internal unless they need to be exposed publicly.
+* Always separate the methods, different sections of program by one space.  
 
 Here's an example
 
@@ -102,12 +110,19 @@ Here's an example
 /// <param name="name">A reference to the node name (OUT) Empty string if function returns false </param>
 /// <param name="category">A reference to the category name (OUT) Empty string if function returns false </param>
 /// <returns>Whether we successfully obtained the header or not.  </returns>
-public static bool GetHeaderFromPath(string path, out Guid guid, out string name, out string category ) {
+public static bool GetHeaderFromPath(string path, out Guid guid, out string name, out string category ) 
+{
 ...
 }
 ```
 
 For zero-touch methods, it is highly recommended that you include the names of the output ports. This is discussed in more depth [here](https://github.com/DynamoDS/Dynamo/wiki/Zero-Touch-Plugin-Development).
+
+- Use a lambda expression, if you're defining an event handler that you don't need to remove later.
+- Unsubscribe the event handlers in the dispose method. 
+- Use 'try-catch' and 'using' statements in exception handling.
+- Always use the 'using' keyword when working with disposable types. It automatically disposes the object when program flow leaves the scope.
+- Use LINQ queries, whenever possible.
 
 ## Testing
 
