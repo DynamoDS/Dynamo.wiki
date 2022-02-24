@@ -4,7 +4,7 @@ Extensions are a powerful development tool in the Dynamo ecosystem. They allow f
 
 ### Extension Case Study
 
-Following the SampleViewExtension example from the DynamoSamples Github repository, we will walk through the steps necessary to create a simple modeless window that displays the active nodes in the graph in real-time. A view extension requires that we create a UI for the window and bind values to a view model.
+Following the **SampleViewExtension** example from the **DynamoSamples** Github repository, we will walk through the steps necessary to create a simple modeless window that displays the active nodes in the graph in real-time. A view extension requires that we create a UI for the window and bind values to a view model.
 
 ![dyn-viewextension](https://user-images.githubusercontent.com/43763136/155061747-4e37940d-1a61-4c4d-931d-8d36772bba4b.jpeg)
 ```
@@ -21,7 +21,7 @@ The walk-through here will be specifically referencing the project named SampleV
 
 A view extension has three essential parts:
 
-- An assembly containing a class that extends ViewExtensionBase as well as a class that creates a view model. The ViewExtensionBase implements  IViewExtension
+- An assembly containing a class that extends **ViewExtensionBase** as well as a class that creates a view model. The **ViewExtensionBase** implements  IViewExtension
 - An .xml file that tells Dynamo where it should look for this assembly at runtime, and the type of extension
 - An .xaml file that binds data to the graphic display and determines the window's appearance
 
@@ -31,20 +31,20 @@ Start by creating a new Class Library project named SampleViewExtension.
 
 - Create a new project by selecting File > New > Project
 - Select Class Library
-- Name the project SampleViewExtension
+- Name the project **SampleViewExtension**
 - Select Ok
 
-In this project, we will need two classes. One class will implement ViewExtensionBase and another that will implement NotificationObject. ViewExtensionBase will contain all the information about how our extension will be deployed, loaded, referenced and disposed. NotificationObject will provide notifications for changes in Dynamo. 
+In this project, we will need two classes. One class will implement **ViewExtensionBase** and another that will implement NotificationObject. **ViewExtensionBase** will contain all the information about how our extension will be **deployed**, **loaded**, **referenced** and **disposed**. NotificationObject will provide notifications for changes in Dynamo. 
 
 The following files will be under the SampleViewExtension project.
-- A class file named SampleViewExtension.cs that will implement ViewExtensionBase
-- A class file named SampleWindowViewMode.cs that will implement NotificationObject and IDisposable
+- A class file named **SampleViewExtension.cs** that will implement ViewExtensionBase
+- A class file named **SampleWindowViewMode.cs** that will implement NotificationObject and IDisposable
 
-To use IViewExtension, we will need the WpfUILibrary NuGet package. Installing this package will automatically install the Core, Services, and ZeroTouchLibrary packages. You can download the package from the Visual Studio NuGet Package Manager.
+To use **IViewExtension**, we will need the **WpfUILibrary** NuGet package. Installing this package will automatically install the Core, Services, and ZeroTouchLibrary packages. You can download the package from the Visual Studio NuGet Package Manager.
 
 ### 2. Implement the IViewExtension class
 
-From the ViewExtensionBase class we will determine what happens when Dynamo starts up, when the extension is loaded, and when Dynamo shuts down. In the SampleViewExtension.cs class file, add the following code:
+From the **ViewExtensionBase** class we will determine what happens when Dynamo starts up, when the extension is loaded, and when Dynamo shuts down. In the **SampleViewExtension.cs** class file, add the following code:
 
 ```
 using System;
@@ -119,7 +119,7 @@ namespace SampleViewExtension
 }
 ```
 
-The SampleViewExtension class creates a clickable menu item to open the window and connects it to the view model and window.
+The **SampleViewExtension** class creates a clickable menu item to open the window and connects it to the view model and window.
 
 - public class SampleViewExtension : ViewExtensionBase. SampleViewExtension inherits from the ViewExtensionBase class and provides everything we need to create the menu item.
 
@@ -135,7 +135,7 @@ The SampleViewExtension class creates a clickable menu item to open the window a
 
 ### 3. Implementing the view model
 
-Now that we have established some of the window's basic parameters, we will add the logic for responding to various Dynamo related events and instruct the UI to update based on these events. Copy the following code into the SampleWindowViewModel.cs class file:
+Now that we have established some of the window's basic parameters, we will add the logic for responding to various Dynamo related events and instruct the UI to update based on these events. Copy the following code into the **SampleWindowViewModel.cs** class file:
 
 ```
 using System;
@@ -195,16 +195,16 @@ namespace SampleViewExtension
 }
 ```
 
-This implementation of the view model class listens to the CurrentWorkspaceModel and triggers an event when a node is added or removed from the workspace. This raises a property change that notifies the UI or bound elements that the data has changed and needs to be updated. The ActiveNodeTypes getter is called which internally calls an additional helper function getNodeTypes(). This function iterates through all the active nodes on the canvas, populate a string containing the names of these nodes, and returns this string to our binding in the .xaml file to be displayed in our pop-out window.
+This implementation of the view model class listens to the **CurrentWorkspaceModel** and triggers an event when a node is added or removed from the workspace. This raises a property change that notifies the UI or bound elements that the data has changed and needs to be updated. The ActiveNodeTypes getter is called which internally calls an additional helper function getNodeTypes(). This function iterates through all the active nodes on the canvas, populate a string containing the names of these nodes, and returns this string to our binding in the .xaml file to be displayed in our pop-out window.
 
 With the core logic of the extension defined, we will now specify the appearance details of the window with an .xaml file. All we need is a simple window that will display the string via the ActiveNodeTypes property binding in theTextBlock Text.
 
 - Right-click on the project and select Add > New Item...
 - Select the User Control template which we will alter to create a window
-- Name the new file SampleWindow.xaml
+- Name the new file **SampleWindow.xaml**
 - Select Add
 
-In the window .xaml code, we will need to bind SelectedNodesText to a text block. Add the following code to SampleWindow.xaml:
+In the window .xaml code, we will need to bind SelectedNodesText to a text block. Add the following code to **SampleWindow.xaml**:
 
 ```
 <Window x:Class="SampleViewExtension.SampleWindow"
@@ -224,9 +224,9 @@ In the window .xaml code, we will need to bind SelectedNodesText to a text block
 </Window>
 ```
 
-- Text="{Binding ActiveNodeTypes}" binds to the property value of ActiveNodeTypes in SampleWindowViewModel.cs to the TextBlock Text value in the window.
+- Text="{Binding ActiveNodeTypes}" binds to the property value of ActiveNodeTypes in **SampleWindowViewModel.cs** to the TextBlock Text value in the window.
 
-We will now initialize the sample window in the .xaml C# backing file SampleWindow.xaml.cs. Add the following code to SampleWindow.xaml:
+We will now initialize the sample window in the .xaml C# backing file **SampleWindow.xaml.cs**. Add the following code to **SampleWindow.xaml.cs**:
 
 ```
 using System.Windows;
@@ -250,7 +250,7 @@ The view extension is now ready to be built and added to Dynamo. Dynamo requires
 
 - Right-click on the project and select Add > New Item...
 - Select XML file
-- Name the file SampleViewExtension_ViewExtensionDefinition.xml
+- Name the file **SampleViewExtension_ViewExtensionDefinition.xml**
 - Select Add
 
 The file name follows the Dynamo standard for referencing an extension assembly like so: "extensionName"_ViewExtensionDefinition.xml
@@ -267,10 +267,10 @@ In the xml file, add the following code to tell Dynamo where to look for the ext
 
 - In this example, we built the assembly to the default Visual Studio project folder. Replace the <AssemblyPath>...</AssemblyPath> target with the location of the assembly.
 
-The last step is to copy the SampleViewExtension_ViewExtensionDefinition.xml file into Dynamo's view extensions folder located in the Dynamo Core installation directory C:\Program Files\Dynamo\Dynamo Core\VersionNumber\viewExtensions. It is important to note that there are separate folders for extensions and viewExtensions. Placing the xml file in the incorrect folder may cause failure to properly load at runtime.
+The last step is to copy the SampleViewExtension_ViewExtensionDefinition.xml file into Dynamo's view extensions folder located in the Dynamo Core installation directory C:\Program Files\Dynamo\Dynamo Core\VersionNumber\viewExtensions. It is important to note that there are separate folders for **extensions** and **viewExtensions**. Placing the xml file in the incorrect folder may cause failure to properly load at runtime.
 
-This is a basic introduction to view extensions. For a more sophisticated case study see the DynaShape package, an open source project on Github. The package uses a view extension that enables live editing in the Dynamo model view.
+This is a basic introduction to view extensions. For a more sophisticated case study see the **DynaShape** package, an open source project on Github. The package uses a view extension that enables live editing in the Dynamo model view.
 
-A package installer for DynaShape can be downloaded from the Dynamo Forum: https://forum.dynamobim.com/t/dynashape-published/11666
+A package installer for **DynaShape** can be downloaded from the Dynamo Forum: https://forum.dynamobim.com/t/dynashape-published/11666
 
 The source code can be cloned from Github: https://github.com/LongNguyenP/DynaShape
