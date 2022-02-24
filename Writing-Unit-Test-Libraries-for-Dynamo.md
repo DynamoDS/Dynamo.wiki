@@ -70,5 +70,7 @@ If your tests create geometry using the Dynamo geometry library, then you'll nee
 
 - ⚠️, For version 224 and later - you should specify `RequestedLibraryVersion2` as the key, its value should be a version number with major,minor and build components. ie `224.4.0`
 
+- For testing expectations, refer to this wiki page: https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations
+
 
 
