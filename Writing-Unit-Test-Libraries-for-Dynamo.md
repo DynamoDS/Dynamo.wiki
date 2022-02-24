@@ -13,8 +13,20 @@ Several libraries are provided with Dynamo which contain base classes and utilit
 ### Base Classes
 Several base classes are provided to facilitate writing tests for Dynamo. Using these base classes means you don't have to worry about things like initializing Dynamo and its geometry library for units tests, or providing access to the Dynamo workspace in system tests.
 
+- DynamoTestUIBase - This will create a DynamoView (https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreWpfTests/ViewExtensions/WorkspaceDependencyViewExtensionTests.cs)
+- UnitTestBase - For basic unit tests. (https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreTests/LibraryTests.cs)
+- DSEvaluationUnitTestBase - Extends unit test base.
+- DynamoModelTestBase - Creates an instance of just the DynamoModel and extends DSEvaluationUnitTestBase.
+(https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreTests/CodeBlockNodeTests.cs)
+- DynamoViewModelUnitTest - This creates an instance of DynamoModel and DynamoViewModel. (https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreWpfTests/CustomNodeTests.cs)
+- ProtoTestBase - Using this base class, you can run any language tests by executing a DS code and validating the output.
+(https://github.com/DynamoDS/Dynamo/blob/master/test/Engine/ProtoTest/Associative/MethodResolution.cs)
+- RecordedUnitTestBase - Using this test base, you can run recorded tests by writing the commands in a xml file.
+(https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreWpfTests/RecordedTests.cs)
 - GeometricTestBase - For unit tests that can use the geometry library.
+(https://github.com/DynamoDS/Dynamo/blob/master/test/Libraries/CoreNodesTests/ColorTests.cs)
 - SystemTestBase - For system tests that start Dynamo and can use .dyn files.
+(https://github.com/DynamoDS/Dynamo/blob/master/test/DynamoCoreWpfTests/RunSettingsTests.cs)
 - RevitNodeTestBase - For unit tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 - RevitSystemTestBase - For system tests, runnable on Revit through [RTF](https://github.com/DynamoDS/RevitTestFramework).
 
