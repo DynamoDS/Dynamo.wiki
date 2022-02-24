@@ -96,7 +96,8 @@ For each method, provide the following:
 * Always prefix an interface with letter I.
 * For better code indentation and readability always align the curly braces vertically.
 * Declare the properties as private or internal unless they need to be exposed publicly.
-* Always separate the methods, different sections of program by one space.  
+* Always separate the methods, different sections of program by one space.
+* Use Auto Properties for method fields.
 
 Here's an example
 
@@ -123,6 +124,7 @@ For zero-touch methods, it is highly recommended that you include the names of t
 - Use 'try-catch' and 'using' statements in exception handling.
 - Always use the 'using' keyword when working with disposable types. It automatically disposes the object when program flow leaves the scope.
 - Use LINQ queries, whenever possible.
+
 
 ## Testing
 
