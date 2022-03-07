@@ -195,6 +195,8 @@
 
 * In the Packages Interactive Guide, you must have the Library open for the tour to behave correctly as the tour will not open the Library automatically for you yet. 
 
+* Files containing selection or dropdown nodes, which are marked `IsInput` will fail to open in Dynamo versions previous to 2.12. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
+
 ### 2.12
 #### Bug Fixes:
 * Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
@@ -298,6 +300,7 @@ After: Both coincident curves and points of intersection are returned
 * Invoking node autocomplete on a port that is not a valid designscript identifier may trigger a crash.
 * The `Show Preview Bubble` setting is missing from the _Preferences Panel_ and will be added in the next release.
 * When new custom node workspace created, an extra property of `Author` is added into dyf while it currently does nothing
+* Files containing selection or dropdown nodes, which are marked `IsInput` will fail to open in Dynamo versions previous to 2.12. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.11.2 Alias HotFix
 Bug Fixes:
@@ -361,6 +364,7 @@ Geometry Fixes:
 
 #### Known Issues:
 * When one or more `NurbsSurface`s are used in a Boolean operation such as Surface.Difference, Geometry.Trim, etc. the resulting surface may have trimming curves. If this surface with the trimming curves is used in a downstream operation (such as Geometry.Explode) it could result back in a NurbsSurface without the trimming curves and therefore lose its trimmed edges. This is a regression in 2.11 and will be fixed in a subsequent update.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.10.1
 User Enhancements:
@@ -421,6 +425,7 @@ Geometry Bugs:
 
 Known Issues:
 * CustomNode instances which use trace/elementBinding rebind to the same data when replicating. This is not a regression.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 Binary Changes:
 removal of: 
@@ -492,6 +497,7 @@ Known Issues:
 * Node placed from node autocomplete UI may be misplaced because of DPI scale value
 * Primitive types are excluded from node autocomplete for now because too many results are returned [PR](https://github.com/DynamoDS/Dynamo/pull/11201)
 * `Point.PruneDuplicates` may crash if passed an empty list `[]`
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.8.0
 
@@ -547,6 +553,7 @@ Bug Fixes:
 Known Issues:
 * Point and curve geometry, when selected in "Isolate Selected Geometry" mode may at times be occluded (stay un-isolated) by overlapping isolated geometry. This is a regression introduced in 2.7 that stays unresolved in 2.8.
 * Python Migration assistant fails to work in Dynamo running in host environments.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.7.0
 
@@ -603,6 +610,7 @@ Bug Fixes:
 * Fixed an issue where previously working custom nodes became unresolved. [PR](https://github.com/DynamoDS/Dynamo/pull/10591)
 
 Known Issues:
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 Binary Delivery Changes:
 2.7 introduces dependencies on 
@@ -653,6 +661,7 @@ Bug Fixes:
 
 Known Issues:
 * Dummy nodes(unloaded zero touch nodes) and unloaded custom nodes will not have renamed tag displayed. Instead, the tag will be displayed after nodes are resolved.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 Binary Delivery Changes:
 
@@ -722,6 +731,7 @@ Bug Fixes:
 * Signed some binaries which had been missed.
 
 Known Issues:
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 Binary Delivery Changes:
 * `+ d3dCompiler_43.dll`
@@ -763,6 +773,7 @@ Bug Fixes:
 Known Issues:
 * After installing a zero touch package through the workspace dependency viewer, the package will show as `missing` until the graph is reopened.
 * Adding or removing nodes does not currently refresh the dependency viewer - you can reopen the graph or reopen the viewer from the view menu to refresh it manually for now.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.3.0
 
@@ -800,6 +811,7 @@ Bug Fixes:
 Known Issues:
 * Installing a custom node package which contains nodes that are used in the current graph might cause a crash.As a *workaround* put the graph into manual run mode before installing the missing package. This is fixed in 2.4
 * `Publish Current Workspace` and `Publish Selected Nodes` menu and context commands do not work - instead use `Publish` and `Publish a Version` commands and manually add the custom nodes you wish to publish. This is fixed in 2.4.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
@@ -818,6 +830,7 @@ If you need this behavior you can still use `List.FirstItem `or `List.GetItemAtI
 
 #### Known Issues:
 2.0.3 Sandbox will not connect to the package manager after August 3 TLS cut over. Use a newer sandbox available from https://dynamobuilds.com or use Dynamo from an up to date Revit version.
+* Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 ### 2.2.1
  - LibG managed dlls share versioning scheme with Dynamo - ([PR](https://github.com/DynamoDS/Dynamo/pull/9762))
@@ -874,6 +887,7 @@ Known Issues:
   - Dynamo now targets .net 4.7 - Microsoft has acknowledged a bug which manifests as a hang when interacting with certain WPF controls when using screen resolution scaling. If you encounter hangs/freezes when using watch nodes, this is likely the cause: https://github.com/Microsoft/dotnet/issues/604. We are evaluating solutions and will review when Microsoft releases an update fixing this issue. In the meantime we have rolled back to some WPF 4.5 algorithms to avoid the issue.
   - DynamoCore public nugets lib paths have been updated to reflect .Net 47 migration, 3rd party developers using 2.1.0 nugets will most likely need to update their project reference settings to continue building the project.
 - DynamoRaaS package AKA Dynamo Daylighting Workflows package is no longer supported in DynamoCore by default.
+- Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
 Bug Fixes:
 - Fixed a regression introduced in Dynamo 2.0.2 that crashed Dynamo when launched on a computer without Revit, user should now be able to use DynamoSandbox independently, although geometry nodes are still depending on other Autodesk products being installed for now. ([PR](https://github.com/DynamoDS/Dynamo/pull/9210))
