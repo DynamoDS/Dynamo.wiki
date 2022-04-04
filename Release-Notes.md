@@ -1,6 +1,6 @@
 ### 2.14.0
 #### User Enhancements:
-* Added new GetNumber node [PR](https://github.com/DynamoDS/Dynamo/pull/12332)
+* Added new `GetNumber` node [PR](https://github.com/DynamoDS/Dynamo/pull/12332)
 * Added ability to load new python engines dynamically
 * Added lacing/list@level support to variable-input logic nodes
 * Added a new option "unpin from node" in the note Context Menu
