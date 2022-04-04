@@ -1,5 +1,5 @@
 ### Dynamo Core
-* Dynamo now serializes a new `Type2` property on graph Inputs - this should be used instead of `Type`
+* Dynamo now serializes a new `NodeInputData.Type2` property on graph Inputs - this should be used instead of `Type`
 
 ### ProtoGeometry
 * New method `Curve.SweepAsSolid(Curve path, bool cutEndOff)` replaces method `Curve.Solid SweepAsSolid(Curve path)`, now deprecated.
