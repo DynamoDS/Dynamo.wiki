@@ -197,6 +197,11 @@
 
 * Files containing selection or dropdown nodes, which are marked `IsInput` will fail to open in Dynamo versions previous to 2.12. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
+### 2.12.1 Hotfix
+* Hotfix release to address a security issue for D4R.
+* Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox.
+* Removed Greg and RestSharp references from LibraryViewExtension and ViewExtensionLibraryTests.
+
 ### 2.12
 #### Bug Fixes:
 * Fix a bug that Node AutoComplete Results for certain Node Model nodes are incorrect. [PR](https://github.com/DynamoDS/Dynamo/pull/11631)
