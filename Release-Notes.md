@@ -1,3 +1,16 @@
+### 2.14.0
+#### User Enhancements:
+* Update Node Autocompletion documentation
+* Implemented Packages Guide - Step 8
+* Added analytics tracking to node context menu actions
+* Updates the Periodic Run Type UI
+* Increased width of the integer/number slider inputs
+* Set a minimum width for workspace tab items. Update the workspace tab to handle many tabs at once.
+* Restricted access to the input port context menu to only those ports which are displaying the UseLevels chevron button
+
+#### Bug Fixes:
+* Fixed some access keys for menus
+
 ### 2.13.1
 #### User Enhancements:
 
