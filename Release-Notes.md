@@ -63,7 +63,7 @@
 * Display appropriate error message when a corrupt file is opened
 * Fixed an issue to hide the delete button for default group styles
 * Fixed node help markdown files search issue for nodes with overloads so nodes like `Point.ByCoordinates(x, y, z)` can query help docs correctly
-* Fixed crash in `node to code` by preventing it if any of the selected nodes are in an error state
+* Fixed crash in "Node to code" by preventing it if any of the selected nodes are in an error state
 * Fixed issue with Dynamo console log not updating for geometry scale preferences setting 
 * Fix a bug with node autocomplete window 
 * Fix for `Undo` stacks for adding multiple groups into a single group
