@@ -5,32 +5,36 @@
 * Added lacing/list@level support to variable-input logic nodes
 * Added a new option "unpin from node" in the note Context Menu
 * The method `InUse` will only check if the package is used in the Dynamo model regardless of the package load status
-* Improvements to rendering of coincident line/point/mesh geometry 
+* Improvements to the rendering of coincident line/point/mesh geometry 
 * "Learn more" link added to warning message in the `Point.ByCoordinates(x,y)` node
-* Thread safe Point-Mouse Manipulator and some speed improvements
+* Thread-safe Point-Mouse Manipulator and some speed improvements
 * Implemented saving and loading the group styles in preferences settings XML file
-* Awlways display `Add-ons` section together with `+` button to import new files
+* Always display `Add-ons` section together with `+` button to import new files
 * Added Undo action to unpin a note from a node
-* Added shift + click to nodes and notes to remove from current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
-* Enabled Group Style settings in Preferences dialog
+* Added shift + click to nodes and notes to remove from the current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
+* Enabled Group Style settings in the Preferences dialog
 * Enabled the Dynamo Core selection styling to expose it in selection nodes in hosts such as Dynamo Revit
 * Enable Shift + Left click to add more groups
 * Added analytics tracking for installing packages, sorting, and viewing package details
-* Enable `Create Group` context menu option when selection includes groups
+* Enable `Create Group` context menu option when the selection includes groups
 * Added tooltips for "Add to group" context menu items
 * Added Node help docs in Dynamo Repo. See [PR] (https://github.com/DynamoDS/Dynamo/pull/12684) for details.
-* Added the Group Style sub menu in the Group context menu for the user to be able to select different group styles
-* Added commands and APIs to allow a workspace to be created from json content. See [PR](https://github.com/DynamoDS/Dynamo/pull/12671) for details.
+* Added the Group style submenu in the Group context menu for the user to be able to select different group styles
+* Added commands and APIs to allow a workspace to be created from JSON content. See [PR](https://github.com/DynamoDS/Dynamo/pull/12671) for details.
 * Added styling of several message boxes for UI consistency
 * Added triggers for showing the highlight when the mouse is over one of the Group Styles in the context menu
 * Made the Group Style name in TextBox a mandatory field in `Preferences->General->Group Styles` panel
 * Added appropriate tooltips for Input and Output Nodes
-* Added localization support for Group Style buttons
+* Added localization support for Group style buttons
 * Add visual-cue glyphs when the graph is zoomed-in/out. See [PR](https://github.com/DynamoDS/Dynamo/pull/12664) for details.
 * Increased max-width of the label that counts the number of steps of the guided tour
 * Several changes for the AnnotationView context menu for showing group styles and colors. [PR](https://github.com/DynamoDS/Dynamo/pull/12728)
 * Mark workspace as modified when performing add/remove operation on Groups
 * Hover interactions in the `Manage Preferences` dialog made consistent
+* Added new node Info state in addition to error and warning states. The new state can be seen in the Integer-slider node.
+* Visual updates to Dummy/unresolved node. [PR](https://github.com/DynamoDS/Dynamo/pull/12743)
+* Do not include elements in collapsed group to box selection. [PR](https://github.com/DynamoDS/Dynamo/pull/12751)
+* Visual indications for nodes acting as `Function`s. See [PR](https://github.com/DynamoDS/Dynamo/pull/12758) for details.
 
 #### Bug Fixes:
 * Fixed performance issue with error/warning bars on nodes
@@ -38,15 +42,15 @@
 * Fixed crash with direct manipulation of points
 * Fixed a graphics/rendering crash
 * Null values are now converted to Boolean: False, arrays of null can be converted to Arrays of Boolean: False
-* Fix in PackageManager Search for filter to get the result by doing an intersection instead of a union
-* The title in the "install a package" popup in package guide tour is now localized
+* Fix in Package Manager Search for the filter to get the result by doing an intersection instead of a union
+* The title in the "install a package" popup in the package guide tour is now localized
 * Dynamo Freeze context menu item should be enabled when multiple nodes are selected
-* Crash fixes by making Dynamo warnings thread safe
-* Fixed location of popup dialogs to always show at center of parent dialogs [PR](https://github.com/DynamoDS/Dynamo/pull/12540), [PR](https://github.com/DynamoDS/Dynamo/pull/12655)
+* Crash fixes by making Dynamo warnings thread-safe
+* Fixed location of popup dialogs to always show at the center of parent dialogs [PR](https://github.com/DynamoDS/Dynamo/pull/12540), [PR](https://github.com/DynamoDS/Dynamo/pull/12655)
 * Fixed bugs with nested language blocks used in DesignScript code in code block nodes. See more details in [PR](https://github.com/DynamoDS/Dynamo/pull/12658)
 * Fixed a deserialization issue such that Dynamo no longer produces files that cannot be read by dynamo versions < 2.12 (See [API changes document](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.14.0) for new `NodeInputData.Type2` property)
 * `List.Contains` now gives consistent results with `Equals` node for number equality.
-* Fixed annotation deselect behavior for group with nested group
+* Fixed annotation deselect behavior for a group with nested group
 * Fixed error/warning count increasing on node upon doing unrelated graph actions
 * Fixed an issue where the save method on the CustomNodeWorkspaceModel model was never called
 * Fixed an issue to format package labels properly when version strings are long in `Preferences->Package Manager->Installed Packages`
@@ -59,11 +63,12 @@
 * Display appropriate error message when a corrupt file is opened
 * Fixed an issue to hide the delete button for default group styles
 * Fixed node help markdown files search issue for nodes with overloads so nodes like `Point.ByCoordinates(x, y, z)` can query help docs correctly
-* Fixed crash in `node to code` by preventing it if any of the selected nodes are in error state
+* Fixed crash in `node to code` by preventing it if any of the selected nodes are in an error state
 * Fixed issue with Dynamo console log not updating for geometry scale preferences setting 
 * Fix a bug with node autocomplete window 
 * Fix for `Undo` stacks for adding multiple groups into a single group
 * Fixed an issue with dismissing in-canvas search box
+* Fixed an issue where unsaved changes were being discarded when the save dialog was dismissed
 
 #### Geometry Improvements:
 * New optional parameter `CutEndOff` for `SurfaceBySweep`, `SurfaceBySweep`, and `SolidBySweep`
