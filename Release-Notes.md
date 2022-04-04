@@ -3,7 +3,7 @@
 * Added new `GetNumber` node [PR](https://github.com/DynamoDS/Dynamo/pull/12332)
 * Added ability to load new python engines dynamically
 * Added lacing/list@level support to variable-input logic nodes
-* Added a new option "unpin from node" in the note Context Menu
+* Added a new option "unpin from node" in the Note context menu
 * The method `InUse` will only check if the package is used in the Dynamo model regardless of the package load status
 * Improvements to the rendering of coincident line/point/mesh geometry 
 * "Learn more" link added to warning message in the `Point.ByCoordinates(x,y)` node
