@@ -1,14 +1,74 @@
 ### 2.14.0
 #### User Enhancements:
-* Update Node Autocompletion documentation
-* Implemented Packages Guide - Step 8
-* Added analytics tracking to node context menu actions
-* Updates the Periodic Run Type UI
-* Increased width of the integer/number slider inputs
-* Set a minimum width for workspace tab items. Update the workspace tab to handle many tabs at once.
-* Restricted access to the input port context menu to only those ports which are displaying the UseLevels chevron button
+* Added new GetNumber node [PR](https://github.com/DynamoDS/Dynamo/pull/12332)
+* Added ability to load new python engines dynamically
+* Added lacing/list@level support to variable-input logic nodes
+* Added a new option "unpin from node" in the note Context Menu
+* The method `InUse` will only check if the package is used in the Dynamo model regardless of the package load status
+* Improvements to rendering of coincident line/point/mesh geometry 
+* "Learn more" link added to warning message in the `Point.ByCoordinates(x,y)` node
+* Thread safe Point-Mouse Manipulator and some speed improvements
+* Implemented saving and loading the group styles in preferences settings XML file
+* Awlways display `Add-ons` section together with `+` button to import new files
+* Added Undo action to unpin a note from a node
+* Added shift + click to nodes and notes to remove from current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
+* Enabled Group Style settings in Preferences dialog
+* Enabled the Dynamo Core selection styling to expose it in selection nodes in hosts such as Dynamo Revit
+* Enable Shift + Left click to add more groups
+* Added analytics tracking for installing packages, sorting, and viewing package details
+* Enable `Create Group` context menu option when selection includes groups
+* Added tooltips for "Add to group" context menu items
+* Added Node help docs in Dynamo Repo. See [PR] (https://github.com/DynamoDS/Dynamo/pull/12684) for details.
+* Added the Group Style sub menu in the Group context menu for the user to be able to select different group styles
+* Added commands and APIs to allow a workspace to be created from json content. See [PR](https://github.com/DynamoDS/Dynamo/pull/12671) for details.
+* Added styling of several message boxes for UI consistency
+* Added triggers for showing the highlight when the mouse is over one of the Group Styles in the context menu
+* Made the Group Style name in TextBox a mandatory field in `Preferences->General->Group Styles` panel
+* Added appropriate tooltips for Input and Output Nodes
+* Added localization support for Group Style buttons
+* Add visual-cue glyphs when the graph is zoomed-in/out. See [PR](https://github.com/DynamoDS/Dynamo/pull/12664) for details.
+* Increased max-width of the label that counts the number of steps of the guided tour
+* Several changes for the AnnotationView context menu for showing group styles and colors. [PR](https://github.com/DynamoDS/Dynamo/pull/12728)
+* Mark workspace as modified when performing add/remove operation on Groups
+* Hover interactions in the `Manage Preferences` dialog made consistent
 
 #### Bug Fixes:
+* Fixed performance issue with error/warning bars on nodes
+* Fix for Dynamo UI blocking during concurrent save/run operations
+* Fixed crash with direct manipulation of points
+* Fixed a graphics/rendering crash
+* Null values are now converted to Boolean: False, arrays of null can be converted to Arrays of Boolean: False
+* Fix in PackageManager Search for filter to get the result by doing an intersection instead of a union
+* The title in the "install a package" popup in package guide tour is now localized
+* Dynamo Freeze context menu item should be enabled when multiple nodes are selected
+* Crash fixes by making Dynamo warnings thread safe
+* Fixed location of popup dialogs to always show at center of parent dialogs [PR](https://github.com/DynamoDS/Dynamo/pull/12540), [PR](https://github.com/DynamoDS/Dynamo/pull/12655)
+* Fixed bugs with nested language blocks used in DesignScript code in code block nodes. See more details in [PR](https://github.com/DynamoDS/Dynamo/pull/12658)
+* Fixed a deserialization issue such that Dynamo no longer produces files that cannot be read by dynamo versions < 2.12 (See [API changes document](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.14.0) for new `NodeInputData.Type2` property)
+* `List.Contains` now gives consistent results with `Equals` node for number equality.
+* Fixed annotation deselect behavior for group with nested group
+* Fixed error/warning count increasing on node upon doing unrelated graph actions
+* Fixed an issue where the save method on the CustomNodeWorkspaceModel model was never called
+* Fixed an issue to format package labels properly when version strings are long in `Preferences->Package Manager->Installed Packages`
+* Fixed multiple issues with errors and warnings on nodes: 
+- Compile-time and runtime warnings are now displayed on code block nodes correctly as multiple unique warnings
+- Copy-pasting a CBN with warnings correctly shows warnings on the new node
+- Obsolete node warnings are displayed as expected
+- Node to code warnings on the resulting code-block node
+- Dummy/unresolved node warnings are treated as persistent warnings so that they don't disappear on graph execution
+* Display appropriate error message when a corrupt file is opened
+* Fixed an issue to hide the delete button for default group styles
+* Fixed node help markdown files search issue for nodes with overloads so nodes like `Point.ByCoordinates(x, y, z)` can query help docs correctly
+* Fixed crash in `node to code` by preventing it if any of the selected nodes are in error state
+* Fixed issue with Dynamo console log not updating for geometry scale preferences setting 
+* Fix a bug with node autocomplete window 
+* Fix for `Undo` stacks for adding multiple groups into a single group
+* Fixed an issue with dismissing in-canvas search box
+
+#### Geometry Improvements:
+* New optional parameter `CutEndOff` for `SurfaceBySweep`, `SurfaceBySweep`, and `SolidBySweep`
+* Projecting a curve onto a plane will treat the plane as an infinite geometry
+* `Edge.CurveGeometry` now returns exact curve types
 
 ### 2.13.1
 #### User Enhancements:
