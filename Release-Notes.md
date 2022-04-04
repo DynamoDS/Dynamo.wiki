@@ -9,7 +9,6 @@
 * Restricted access to the input port context menu to only those ports which are displaying the UseLevels chevron button
 
 #### Bug Fixes:
-* Fixed some access keys for menus
 
 ### 2.13.1
 #### User Enhancements:
