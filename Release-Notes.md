@@ -276,7 +276,7 @@
 
 ### 2.12.1 Hotfix
 * Hotfix release to address a security issue for D4R.
-* Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox.
+* Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/12165)
 * Removed Greg and RestSharp references from LibraryViewExtension and ViewExtensionLibraryTests.
 
 ### 2.12
