@@ -61,6 +61,7 @@
 
 * [Dynamo FAQ](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-FAQ)
 * [Python FAQ](https://github.com/DynamoDS/Dynamo/wiki/Python-FAQ)
+* [Dynamo Keyboard Shortcuts(https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Keyboard-Shortcuts)
 
 ## API and Dynamo Nodes
 
