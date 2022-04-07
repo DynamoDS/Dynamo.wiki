@@ -1,7 +1,9 @@
 ### DynamoCore
 * Dynamo now serializes a new `NodeInputData.Type2` property on graph Inputs - this should be used instead of `Type`
+* Deprecated `selectionInput` field in `Dynamo.Graph.Nodes.NodeInputTypes` enum in favor of either `hostSelection` or `dropdownSelection` fields when used with `NodeInputData.Type2` property
 * Deprecated `NodeModel.ToolTipText` in favor of `NodeModel.Infos`
 * `ProtoCore.RuntimeStatus.Warnings` now returns a `List` of `WarningEntry` instead of an `IEnumerable`
+
 
 ### DynamoCoreWpf
 * Removed `Dynamo.ViewModels.StyleItem` and replaced with `Dynamo.Configuration.StyleItem` in DynamoCore
