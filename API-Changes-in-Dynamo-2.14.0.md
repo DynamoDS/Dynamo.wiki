@@ -4,7 +4,7 @@
 * `ProtoCore.RuntimeStatus.Warnings` now returns a `List` of `WarningEntry` instead of an `IEnumerable`
 
 ### DynamoCoreWpf
-* Removed `Dynamo.ViewModels.StyleItem` from DynamoCoreWpf.dll in favor of `Dynamo.Configuration.StyleItem` in DynamoCore.dll
+* Removed `Dynamo.ViewModels.StyleItem` and replaced with `Dynamo.Configuration.StyleItem` in DynamoCore
 * `Dynamo.ViewModels.PreferencesViewModel.AddStyleControl` now returns `Dynamo.ViewModels.StyleItem` instead of `Dynamo.Configuration.StyleItem`
 * `Dynamo.ViewModels.PreferencesViewModel.StyleItemsList` member type changed from `ObservableCollection<StyleItem>` to `ObservableCollection<GroupStyleItem>`
 * `PythonNodeModelsWpf.ScriptEditorWindow.CachedEngine` now returns `string` instead of `PythonEngineVersion` 
