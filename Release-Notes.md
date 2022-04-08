@@ -11,7 +11,7 @@
 * Implemented saving and loading the group styles in preferences settings XML file
 * Always display `Add-ons` section together with `+` button to import new files
 * Added Undo action to unpin a note from a node
-* Added control + click to nodes and notes to remove from the current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
+* Added Control + Click to nodes and notes to remove from the current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
 * Enabled Group Style settings in the Preferences dialog
 * Enabled the Dynamo Core selection styling to expose it in selection nodes in hosts such as Dynamo Revit
 * Enable Shift + Left click to add more groups
