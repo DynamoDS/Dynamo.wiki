@@ -14,10 +14,10 @@
 * Added Control + Click to nodes and notes to remove from the current group [PR](https://github.com/DynamoDS/Dynamo/pull/12571)
 * Enabled Group Style settings in the Preferences dialog
 * Enabled the Dynamo Core selection styling to expose it in selection nodes in hosts such as Dynamo Revit
-* Enable Shift + Left click to add more groups
+* Enable Shift + Left click to select more groups
 * Added analytics tracking for installing packages, sorting, and viewing package details
 * Enable `Create Group` context menu option when the selection includes groups
-* Added tooltips for "Add to group" context menu items
+* Improved clarity of "Add to group" context menu item, by calling out the group target with "Add to this group"
 * Added Node help docs in Dynamo Repo. See [PR](https://github.com/DynamoDS/Dynamo/pull/12684) for details.
 * Added the Group style submenu in the Group context menu for the user to be able to select different group styles
 * Added commands and APIs to allow a workspace to be created from JSON content. See [PR](https://github.com/DynamoDS/Dynamo/pull/12671) for details.
