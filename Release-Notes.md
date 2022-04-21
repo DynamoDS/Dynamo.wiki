@@ -708,6 +708,11 @@ https://visualstudio.microsoft.com/downloads/ _(scroll down other tools and fram
 #### Required Integration Changes
 * If your host application defines a pathResolver with a set of default libraries to load `DSCPython` should be added to it to properly support the new CPython3 engine.
 
+### 2.6.2
+* Hotfix release to address a security issue for D4R.
+* Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/12804)
+* Removed Greg and RestSharp references from LibraryViewExtension and ViewExtensionLibraryTests.
+
 ### 2.6.1
 
 User Enhancements:
@@ -856,6 +861,11 @@ Known Issues:
 * After installing a zero touch package through the workspace dependency viewer, the package will show as `missing` until the graph is reopened.
 * Adding or removing nodes does not currently refresh the dependency viewer - you can reopen the graph or reopen the viewer from the view menu to refresh it manually for now.
 * Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
+
+### 2.3.2
+* Hotfix release to address a security issue for D4R.
+* Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/12808)
+* Removed Greg and RestSharp references from LibraryViewExtension and ViewExtensionLibraryTests.
 
 ### 2.3.0
 
