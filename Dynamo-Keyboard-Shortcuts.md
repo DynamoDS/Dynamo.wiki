@@ -54,6 +54,7 @@
 
 `Delete` Removes the selected node(s) from the workspace.
 
+`F1` Displays the node help documentation for the last selected node in the workspace.
  
 
 # Workspace Mouse Interaction:
