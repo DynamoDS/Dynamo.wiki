@@ -1,3 +1,35 @@
+### 2.14.0 (WIP)
+#### User Enhancements:
+* Improved default group styles experience 
+  * Default group styles will now be localized from preferences and group context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12760)
+  * Fixed width for ContextMenus "Group Styles", "Colors" and "Font Size"
+  * User can now save a group style with single char as name
+* Getting started guide is now available for users to learn how to add nodes and run the graph
+* Improved security warning settings and warnings to Dynamo users
+  * Added security tab [PR](https://github.com/DynamoDS/Dynamo/pull/12800)
+* Added a workspace footer to display additional information about nodes in warning/error/info states [PR](https://github.com/DynamoDS/Dynamo/pull/12774)
+  * Clicking through the warnings or errors will cycle through and focus on each node
+* Node selection now can also be undone
+* All primer references in Dynamo are updated to point to primer2.dynamobim.org
+* Allow Dynamo packages to partially load if some of the assemblies are good [PR](https://github.com/DynamoDS/Dynamo/pull/12763)
+* String.GetNumber node now can be identified with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
+* Updated Dynamo about box now includes more infomation about licenses [PR](https://github.com/DynamoDS/Dynamo/pull/13021)
+* keep alive option was added to the WPFCLI [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
+* Prevent user from entering some special characters as part of the package name in the Publish Package feature [PR](https://github.com/DynamoDS/Dynamo/pull/12802)
+* Performance improvement 
+  * Callsite class performance improvement [PR](https://github.com/DynamoDS/Dynamo/pull/11921)
+  * Convert StrongConnectComponent to use List vs Dictionary input type [PR](https://github.com/DynamoDS/Dynamo/pull/10355)
+* Added launch darkly support so in the future, Dynamo features can be enabled after distribution [PR](https://github.com/DynamoDS/Dynamo/pull/12801)
+
+#### Bug Fixes:
+* Localization bug fixes
+* Fixes Node To Code for list indexing expressions [PR](https://github.com/DynamoDS/Dynamo/pull/12805)
+* DocumentationBrowser view extension menuitem now sync the status [PR](https://github.com/DynamoDS/Dynamo/pull/12820)
+* Fix the bug when the color palette node is placed using the node autocomplete, the default color(black) was not being set [PR](https://github.com/DynamoDS/Dynamo/pull/12819)
+* Fix the bug where node in info state should come with blue bar [PR](https://github.com/DynamoDS/Dynamo/pull/12836)
+
+#### Geometry Improvements:
+
 ### 2.14.0
 #### User Enhancements:
 * Added new `GetNumber` node [PR](https://github.com/DynamoDS/Dynamo/pull/12332)
