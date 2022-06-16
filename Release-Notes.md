@@ -1,4 +1,4 @@
-### 2.14.0 (WIP)
+### 2.15.0 (WIP)
 #### User Enhancements:
 * Improved default group styles experience 
   * Default group styles will now be localized from preferences and group context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12760)
