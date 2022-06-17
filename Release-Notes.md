@@ -70,8 +70,12 @@
 * Fix the ghost warnings appearing when opening graphs [https://github.com/DynamoDS/Dynamo/pull/13015]
 
 #### Geometry Improvements:
-* Improve render time and memory usage required for the 3D Preview in repeated geomtry case [PR](https://github.com/DynamoDS/Dynamo/pull/11914)
+* Improve render time and memory usage required for the 3D Preview in when drawing many primitives[PR](https://github.com/DynamoDS/Dynamo/pull/11914)
 * GraphicDataProvider optimization for repeated calls to get similar object types for tessellation [PR](https://github.com/DynamoDS/Dynamo/pull/11920)
+* Fix a bug with the `TsplinesSurface.ByExtrude()` node, where the profile spans and uniform inputs were not used.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1305)
+* Fix a bug where a point projected to a plane or surface resulted in two projection directions.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
+* Improve point/polysurface projection performance.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
+
 
 ### 2.14.0
 #### User Enhancements:
