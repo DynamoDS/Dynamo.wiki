@@ -17,8 +17,8 @@
 * Added a workspace footer to display additional information about nodes in warning/error/info states [PR](https://github.com/DynamoDS/Dynamo/pull/12774)
   * Clicking through the warnings or errors will cycle through and focus on each node
 * New OOTB `Graph Node Manager` view extension available which allows users a quick one-stop-shop solution for graph management. In this vein, the UI of the extension reveals insights in a number of areas, such as the following. The user is allowed to see a list of all current Nodes with information of the above displayed for each Node. They can also export the current state to CSV file or zoom in to the selected Node. They can also add filters or search for nodes.
-  * Management of States - Function, Input, or Output
-  * Management of Statuses - function, Input, or Output
+  * Management of Type - Function, Input, or Output
+  * Management of State - function, Input, or Output
   * Management of Issues - Warnings and Errors
   * Management of Info - Info Nodes, Null and Empty List result
 * Two new types of run status messages are now available
@@ -29,7 +29,7 @@
 * Allow Dynamo packages to partially load if some of the assemblies are good [PR](https://github.com/DynamoDS/Dynamo/pull/12763)
 * `String.GetNumber` node now can be identified with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
 * Updated Dynamo about box now includes more information about licenses [PR](https://github.com/DynamoDS/Dynamo/pull/13021)
-* keep alive option was added to the `WPFCLI` [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
+* Keep alive option was added to the `WPFCLI` [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
 * Prevent user from entering some special characters as part of the package name in the Publish Package feature [PR](https://github.com/DynamoDS/Dynamo/pull/12802)
 * Performance improvement 
   * Callsite class performance improvement [PR](https://github.com/DynamoDS/Dynamo/pull/11921)
