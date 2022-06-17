@@ -16,7 +16,7 @@
     * When a new trusted location added not through preferences panel, notification will pop up
 * Added a workspace footer to display additional information about nodes in warning/error/info states [PR](https://github.com/DynamoDS/Dynamo/pull/12774)
   * Clicking through the warnings or errors will cycle through and focus on each node
-* New OOTB Graph Node Manager view extension available which allows users a quick one-stop-shop solution for graph management. In this vein, the UI of the extension reveals insights in a number of areas, such as the following. The user is allowed to see a list of all current Nodes with information of the above displayed for each Node. They can also export current state to CSV file or zoom in to selected Node. They can also add filters or search for nodes.
+* New OOTB `Graph Node Manager` view extension available which allows users a quick one-stop-shop solution for graph management. In this vein, the UI of the extension reveals insights in a number of areas, such as the following. The user is allowed to see a list of all current Nodes with information of the above displayed for each Node. They can also export the current state to CSV file or zoom in to the selected Node. They can also add filters or search for nodes.
   * Management of States - Function, Input, or Output
   * Management of Statuses - function, Input, or Output
   * Management of Issues - Warnings and Errors
@@ -25,11 +25,11 @@
   * `Run completed with dismissed warnings` when all node with warnings are dismissed [PR](https://github.com/DynamoDS/Dynamo/pull/12882)
   * `Run blocked` when opening a dyn not under trusted locations [PR](https://github.com/DynamoDS/Dynamo/pull/12953)
 * Node selection now can also be undone
-* All primer references in Dynamo are updated to point to primer2.dynamobim.org
+* All primer references in Dynamo are updated to point to [newer version of primer] (https://primer2.dynamobim.org)
 * Allow Dynamo packages to partially load if some of the assemblies are good [PR](https://github.com/DynamoDS/Dynamo/pull/12763)
-* String.GetNumber node now can be identified with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
+* `String.GetNumber` node now can be identified with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
 * Updated Dynamo about box now includes more information about licenses [PR](https://github.com/DynamoDS/Dynamo/pull/13021)
-* keep alive option was added to the WPFCLI [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
+* keep alive option was added to the `WPFCLI` [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
 * Prevent user from entering some special characters as part of the package name in the Publish Package feature [PR](https://github.com/DynamoDS/Dynamo/pull/12802)
 * Performance improvement 
   * Callsite class performance improvement [PR](https://github.com/DynamoDS/Dynamo/pull/11921)
@@ -42,14 +42,14 @@
 * Updated port color based on node function state [PR](https://github.com/DynamoDS/Dynamo/pull/12826)
 * Dynamo now supports CER but the feature will be hidden under feature flag for now [PR](https://github.com/DynamoDS/Dynamo/pull/12831)
 * Added internal API for Dynamo integrators to modify the library layout for their built-in packages [PR](https://github.com/DynamoDS/Dynamo/pull/12848)
-* Updated Python version used in Dynamo to 3.9.12 [PR](https://github.com/DynamoDS/Dynamo/pull/12815)
+* Updated Python version used in Dynamo to `3.9.12` [PR](https://github.com/DynamoDS/Dynamo/pull/12815)
 * Each node alignment option now comes with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12858)
 * Additional node help documentations added to DynamoCore [PR](https://github.com/DynamoDS/Dynamo/pull/12861)
-* Assign F1 as the hotkey to display node help docs [PR](https://github.com/DynamoDS/Dynamo/pull/12894)
+* Assign `F1` as the hotkey to display node help docs [PR](https://github.com/DynamoDS/Dynamo/pull/12894)
 * New workspace will inherit the current workspace scale factor setting [PR](https://github.com/DynamoDS/Dynamo/pull/12876)
 * Added package links to Package details view [PR](https://github.com/DynamoDS/Dynamo/pull/12877)
 * Raise notification at startup if installed package targets a different host [PR](https://github.com/DynamoDS/Dynamo/pull/12990)
-* List.RemoveIfNot now supports C# type such as that returned from Object.Type [PR](https://github.com/DynamoDS/Dynamo/pull/12956)
+* `List.RemoveIfNot` now supports C# type such as that returned from Object.Type [PR](https://github.com/DynamoDS/Dynamo/pull/12956)
 * Data types now colored different (same as CBN) in watch node and preview bubble [PR](https://github.com/DynamoDS/Dynamo/pull/12950)
 
 #### Bug Fixes:
