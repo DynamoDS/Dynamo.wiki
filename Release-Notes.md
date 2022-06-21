@@ -1,80 +1,80 @@
 ### 2.15.0
 #### User Enhancements:
 * Improved default group styles experience 
-  * Default group styles will now be localized from preferences and group context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12760)
-  * Fixed width for ContextMenus `Group Styles`, `Colors` and `Font Size`
-  * User can now save a group style with single char as name
-* Getting started guide is now available for users to learn how to add nodes and run the graph
-* Improved security warning settings and warnings to Dynamo users
+  * Default group styles are now localized in the preferences and group context menus [PR](https://github.com/DynamoDS/Dynamo/pull/12760)
+  * The context menus for `Group Styles`, `Colors`, and `Font Size` now have a fixed width 
+  * Group style names can now be a single character
+* A new Getting Started guided tour is available, showing users how to add and connect nodes and run the graph
+* Improved security warning settings and messages for Dynamo users
   * Security tab is now available in the Preferences panel [PR](https://github.com/DynamoDS/Dynamo/pull/12800)
-  * User can add or remove any file path as a trusted location, the trusted location is enabled recursively
-  * User can enable or disable file trust warning which will be shown when opening a graph not from a trusted location
-    * User can click `Yes` on the warning to grant one-time trust
-    * User can click `No, close file` on the warning to close the file untrusted
-    * User can click `Settings` on the warning to add file path as trusted location manually
-    * User can check `Trust this file's location in the future.` when clicking `Yes` to grant long-term trust to file location
-    * When a new trusted location added not through preferences panel, notification will pop up
+  * Users can add or remove any file path as a trusted location. The trusted location is enabled recursively
+  * Users can enable or disable the file trust warning, which is shown when a graph is opened from an untrusted location
+    * Users can click `Yes` on the warning to grant one-time trust to the file
+    * Users can click `No, close file` on the warning to close the file and leave it untrusted
+    * Users can click `Settings` on the warning to manually add the file path as trusted location
+    * Users can check `Trust this file's location in the future.` when clicking `Yes` to grant long-term trust to the file location and add it to the trusted locations list
+    * When a new trusted location is added not through the preferences panel, the notification will pop up
 * Added a workspace footer to display additional information about nodes in warning/error/info states [PR](https://github.com/DynamoDS/Dynamo/pull/12774)
-  * Clicking through the warnings or errors will cycle through and focus on each node
-* New OOTB `Graph Node Manager` view extension available which allows users a quick one-stop-shop solution for graph management. In this vein, the UI of the extension reveals insights in a number of areas, such as the following. The user is allowed to see a list of all current Nodes with information of the above displayed for each Node. They can also export the current state to CSV file or zoom in to the selected Node. They can also add filters or search for nodes.
+  * Clicking through the warnings or errors in the footer will cycle through and focus on each node in the warning/error state
+* New OOTB Graph Node Manager view extension is available, which allows users a quick one-stop-shop solution for graph management. In this vein, the Graph Node Manager reveals insights in a number of areas, including a list of all current nodes in the graph, with information displayed for each node. Users can also export the current state to a CSV or JSON file or zoom in to the selected node. They can also add filters or search for nodes.
   * Management of Type - Function, Input, or Output
-  * Management of State - function, Input, or Output
-  * Management of Issues - Warnings and Errors
-  * Management of Info - Info Nodes, Null and Empty List result
+  * Management of State - Frozen, Preview Off, or Info
+  * Management of Issues - Warnings, Errors, and Missing Content
+  * Management of Outputs - Null and Empty List result
 * Two new types of run status messages are now available
-  * `Run completed with dismissed warnings` when all node with warnings are dismissed [PR](https://github.com/DynamoDS/Dynamo/pull/12882)
-  * `Run blocked` when opening a dyn not under trusted locations [PR](https://github.com/DynamoDS/Dynamo/pull/12953)
-* Node selection now can also be undone
-* All primer references in Dynamo are updated to point to [newer version of primer] (https://primer2.dynamobim.org)
-* Allow Dynamo packages to partially load if some of the assemblies are good [PR](https://github.com/DynamoDS/Dynamo/pull/12763)
-* `String.GetNumber` node now can be identified with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
-* Updated Dynamo about box now includes more information about licenses [PR](https://github.com/DynamoDS/Dynamo/pull/13021)
-* Keep alive option was added to the `WPFCLI` [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
-* Prevent user from entering some special characters as part of the package name in the Publish Package feature [PR](https://github.com/DynamoDS/Dynamo/pull/12802)
-* Performance improvement 
+  * `Run completed with dismissed warnings` when all nodes with warnings are dismissed [PR](https://github.com/DynamoDS/Dynamo/pull/12882)
+  * `Run blocked` when opening a graph not stored under a trusted location [PR](https://github.com/DynamoDS/Dynamo/pull/12953)
+* Node selection can now be undone
+* Updated all Primer references in Dynamo to point to the [newer version of the Primer](https://primer2.dynamobim.org)
+* Allowed Dynamo packages to partially load if some of the assemblies are good [PR](https://github.com/DynamoDS/Dynamo/pull/12763)
+* Added an icon to the `String.GetNumber` node [PR](https://github.com/DynamoDS/Dynamo/pull/12780)
+* Updated the Dynamo About box to include more information about licenses [PR](https://github.com/DynamoDS/Dynamo/pull/13021)
+* Added a Keep alive option to the `WPFCLI` [PR](https://github.com/DynamoDS/Dynamo/pull/12156)
+* Prevented users from entering certain special characters as part of the package name in the Publish Package feature [PR](https://github.com/DynamoDS/Dynamo/pull/12802)
+* Performance improvements
   * Callsite class performance improvement [PR](https://github.com/DynamoDS/Dynamo/pull/11921)
   * Convert StrongConnectComponent to use List vs Dictionary input type [PR](https://github.com/DynamoDS/Dynamo/pull/10355)
   * Optimize live execution of modified graphs [PR](https://github.com/DynamoDS/Dynamo/pull/9485)
-  * Improve performance when dragging/moving Annotations [PR](https://github.com/DynamoDS/Dynamo/pull/12924)
+  * Improve performance when dragging/moving annotations [PR](https://github.com/DynamoDS/Dynamo/pull/12924)
   * JIL Execution Cleanup and Speed Optimizations [PR](https://github.com/DynamoDS/Dynamo/pull/12895)
-* Added launch darkly support so in the future, Dynamo features can be enabled after distribution [PR](https://github.com/DynamoDS/Dynamo/pull/12801)
-* Watch node default size is smaller now in certain cases [PR](https://github.com/DynamoDS/Dynamo/pull/12829) [PR](https://github.com/DynamoDS/Dynamo/pull/12855)
+* Added launch darkly support so that in the future, Dynamo features can be enabled after distribution [PR](https://github.com/DynamoDS/Dynamo/pull/12801)
+* Reduced Watch node default size in certain cases [PR](https://github.com/DynamoDS/Dynamo/pull/12829) [PR](https://github.com/DynamoDS/Dynamo/pull/12855)
 * Updated port color based on node function state [PR](https://github.com/DynamoDS/Dynamo/pull/12826)
-* Dynamo now supports CER but the feature will be hidden under feature flag for now [PR](https://github.com/DynamoDS/Dynamo/pull/12831)
+* Dynamo now supports CER, but the feature will be hidden under a feature flag for now [PR](https://github.com/DynamoDS/Dynamo/pull/12831)
 * Added internal API for Dynamo integrators to modify the library layout for their built-in packages [PR](https://github.com/DynamoDS/Dynamo/pull/12848)
-* Updated Python version used in Dynamo to `3.9.12` [PR](https://github.com/DynamoDS/Dynamo/pull/12815)
-* Each node alignment option now comes with an icon [PR](https://github.com/DynamoDS/Dynamo/pull/12858)
-* Additional node help documentations added to DynamoCore [PR](https://github.com/DynamoDS/Dynamo/pull/12861)
-* Assign `F1` as the hotkey to display node help docs [PR](https://github.com/DynamoDS/Dynamo/pull/12894)
+* Updated the Python version used in Dynamo to `3.9.12` [PR](https://github.com/DynamoDS/Dynamo/pull/12815)
+* Added an icon to each node alignment option [PR](https://github.com/DynamoDS/Dynamo/pull/12858)
+* Added additional node help documentation to DynamoCore [PR](https://github.com/DynamoDS/Dynamo/pull/12861)
+* Assigned `F1` as the hotkey to display node help documentation [PR](https://github.com/DynamoDS/Dynamo/pull/12894)
 * New workspace will inherit the current workspace scale factor setting [PR](https://github.com/DynamoDS/Dynamo/pull/12876)
-* Added package links to Package details view [PR](https://github.com/DynamoDS/Dynamo/pull/12877)
-* Raise notification at startup if installed package targets a different host [PR](https://github.com/DynamoDS/Dynamo/pull/12990)
+* Added package links to the Package details view [PR](https://github.com/DynamoDS/Dynamo/pull/12877)
+* A notification is raised at startup if an installed package targets a different host [PR](https://github.com/DynamoDS/Dynamo/pull/12990)
 * `List.RemoveIfNot` now supports C# type such as that returned from Object.Type [PR](https://github.com/DynamoDS/Dynamo/pull/12956)
-* Data types now colored different (same as CBN) in watch node and preview bubble [PR](https://github.com/DynamoDS/Dynamo/pull/12950)
+* Data types are now colored differently (same as CBN) in a Watch node and preview bubble [PR](https://github.com/DynamoDS/Dynamo/pull/12950)
 
 #### Bug Fixes:
 * Localization bug fixes
-* Fixes Node To Code for list indexing expressions [PR](https://github.com/DynamoDS/Dynamo/pull/12805)
-* DocumentationBrowser view extension menu item now sync the status [PR](https://github.com/DynamoDS/Dynamo/pull/12820)
-* Fix the bug when the color palette node is placed using the node autocomplete, the default color(black) was not being set [PR](https://github.com/DynamoDS/Dynamo/pull/12819)
-* Fix the bug where a node in info state did not come with blue bar [PR](https://github.com/DynamoDS/Dynamo/pull/12836)
-* Fix the bug where publishing a new version of a package with content deleted would crash Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/12859)
-* Address guided tour issues with terms of use window [https://github.com/DynamoDS/Dynamo/pull/12872]
-* Simplify Dynamo Model initialization about HostName [PR](https://github.com/DynamoDS/Dynamo/pull/12869)
-* Fix the bug where the margin was too tight on the context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12890)
-* Fix the package publishing regression so that Dynamo marks node library correctly [PR](https://github.com/DynamoDS/Dynamo/pull/12887)
-* Fix the package publishing regression where user was unable to remove an item after publishing it it the next version [PR](https://github.com/DynamoDS/Dynamo/pull/12941)
-* Fix the bug where installation spinner for packages spins forever in localized Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/12931)
-* Fix the bug where the user could not undo pinning a note to node [PR](https://github.com/DynamoDS/Dynamo/pull/12925)
-* Fix the bug where the user gets silent crash when opening up graph [PR](https://github.com/DynamoDS/Dynamo/pull/12975)
-* Fix the ghost warnings appearing when opening graphs [https://github.com/DynamoDS/Dynamo/pull/13015]
+* Fixed Node To Code for list indexing expressions [PR](https://github.com/DynamoDS/Dynamo/pull/12805)
+* The Extensions menu now correctly shows whether the Documentation Browser is open or closed [PR](https://github.com/DynamoDS/Dynamo/pull/12820)
+* Fixed a bug where the default color (black) was not being set when the color palette node was placed using Node Autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/12819)
+* Fixed a bug where a node in info state did not have a blue bar [PR](https://github.com/DynamoDS/Dynamo/pull/12836)
+* Fixed a bug where publishing a new version of a package with content deleted would crash Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/12859)
+* Addressed guided tour issues with the Terms of Use window [https://github.com/DynamoDS/Dynamo/pull/12872]
+* Simplified Dynamo Model initialization about HostName [PR](https://github.com/DynamoDS/Dynamo/pull/12869)
+* Fixed a bug where the margin was too tight on the context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12890)
+* Fixed a package publishing regression so that Dynamo marks the node library correctly [PR](https://github.com/DynamoDS/Dynamo/pull/12887)
+* Fix a package publishing regression where user was unable to remove an item after publishing it it the next version [PR](https://github.com/DynamoDS/Dynamo/pull/12941)
+* Fixed a bug where the installation spinner for packages spins forever in localized Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/12931)
+* Fixed a bug where the user could not undo pinning a note to node [PR](https://github.com/DynamoDS/Dynamo/pull/12925)
+* Fixed a bug where opening a graph results in a silent crash  [PR](https://github.com/DynamoDS/Dynamo/pull/12975)
+* Fixed ghost warnings appearing when opening graphs [https://github.com/DynamoDS/Dynamo/pull/13015]
 
 #### Geometry Improvements:
-* Improve render time and memory usage required for the 3D Preview in when drawing many primitives[PR](https://github.com/DynamoDS/Dynamo/pull/11914)
+* Improved render time and memory usage required for the 3D Preview when drawing many primitives [PR](https://github.com/DynamoDS/Dynamo/pull/11914)
 * GraphicDataProvider optimization for repeated calls to get similar object types for tessellation [PR](https://github.com/DynamoDS/Dynamo/pull/11920)
-* Fix a bug with the `TsplinesSurface.ByExtrude()` node, where the profile spans and uniform inputs were not used.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1305)
-* Fix a bug where a point projected to a plane or surface resulted in two projection directions.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
-* Improve point/polysurface projection performance.[PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
+* Fixed a bug with the `TsplinesSurface.ByExtrude()` node, where the profile spans and uniform inputs were not used [PR](https://git.autodesk.com/Dynamo/LibG/pull/1305)
+* Fixed a bug where a point projected to a plane or surface resulted in two projection directions [PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
+* Improved point/polysurface projection performance [PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
 
 
 ### 2.14.0
