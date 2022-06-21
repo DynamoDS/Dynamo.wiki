@@ -2,7 +2,7 @@
 #### User Enhancements:
 * Improved default group styles experience 
   * Default group styles will now be localized from preferences and group context menu [PR](https://github.com/DynamoDS/Dynamo/pull/12760)
-  * Fixed width for ContextMenus "Group Styles", "Colors" and "Font Size"
+  * Fixed width for ContextMenus `Group Styles`, `Colors` and `Font Size`
   * User can now save a group style with single char as name
 * Getting started guide is now available for users to learn how to add nodes and run the graph
 * Improved security warning settings and warnings to Dynamo users
