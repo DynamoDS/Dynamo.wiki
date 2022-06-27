@@ -25,7 +25,7 @@
 
 ## How To
 
-* [Use Dynamo Builds](https://github.com/DynamoDS/Dynamo/wiki/How-to-Use-Dynamo-Builds)
+* [Use Dynamo Builds](https://github.com/DynamoDS/Dynamo/wiki/How-to-Utilize-Dynamo-Builds)
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
 * [Organize and Migrate Packaged Nodes in the Dynamo Library](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Package-Organization-and-Migration)
 * [Load packages from a network location](https://github.com/DynamoDS/Dynamo/wiki/Loading-Packages-with-Binaries-from-a-Network-Location)
