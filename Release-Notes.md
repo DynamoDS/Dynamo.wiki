@@ -74,7 +74,7 @@
 * GraphicDataProvider optimization for repeated calls to get similar object types for tessellation [PR](https://github.com/DynamoDS/Dynamo/pull/11920)
 * Fixed a bug with the `TsplinesSurface.ByExtrude()` node, where the profile spans and uniform inputs were not used [PR](https://git.autodesk.com/Dynamo/LibG/pull/1305)
 * Fixed a bug where a point projected to a plane or surface resulted in two projection directions [PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
-* Improved point/polysurface projection performance [PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
+* Improved point/polysurface projection performance, taking our test graph from ~2m 45s down to ~33s (5x faster) [PR](https://git.autodesk.com/Dynamo/LibG/pull/1299)
 
 
 ### 2.14.0
