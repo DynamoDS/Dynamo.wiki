@@ -5,7 +5,7 @@
   * The context menus for `Group Styles`, `Colors`, and `Font Size` now have a fixed width 
   * Group style names can now be a single character
 * A new Getting Started guided tour is available, showing users how to add and connect nodes and run the graph
-* Improved security warning settings and messages for Dynamo users
+* Improved security warning settings and messages for Dynamo(with UI) users
   * Security tab is now available in the Preferences panel [PR](https://github.com/DynamoDS/Dynamo/pull/12800)
   * Users can add or remove any file path as a trusted location. The trusted location is enabled recursively
   * Users can enable or disable the file trust warning, which is shown when a graph is opened from an untrusted location
@@ -14,6 +14,7 @@
     * Users can click `Settings` on the warning to manually add the file path as trusted location
     * Users can check `Trust this file's location in the future.` when clicking `Yes` to grant long-term trust to the file location and add it to the trusted locations list
     * When a new trusted location is added not through the preferences panel, the notification will pop up
+    * No behavior change for Dynamo CLI users
 * Added a workspace footer to display additional information about nodes in warning/error/info states [PR](https://github.com/DynamoDS/Dynamo/pull/12774)
   * Clicking through the warnings or errors in the footer will cycle through and focus on each node in the warning/error state
 * New OOTB Graph Node Manager view extension is available, which allows users a quick one-stop-shop solution for graph management. In this vein, the Graph Node Manager reveals insights in a number of areas, including a list of all current nodes in the graph, with information displayed for each node. Users can also export the current state to a CSV or JSON file or zoom in to the selected node. They can also add filters or search for nodes.
