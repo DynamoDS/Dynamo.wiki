@@ -1,6 +1,11 @@
 ### 2.16.0
 #### Notable Integration Changes:
 * This version now requires ASM 228.5 minimum to function, support for ASM 227 -228.4 is dropped in order to better support polycurves.
+#### User Enhancements:
+
+#### Bug Fixes:
+
+#### Geometry Improvements:
 
 ### 2.15.0
 #### User Enhancements:
