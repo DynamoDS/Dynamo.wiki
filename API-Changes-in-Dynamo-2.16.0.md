@@ -9,4 +9,6 @@
 * `PolyCurve.ByGroupedCurves(IEnumerable<Curve> curves, double joinTolerance)` has been deprecated and replaced with `PolyCurve.ByGroupedCurves(IEnumerable<Curve> curves, double joinTolerance, bool trimCurves, double trimLength)`
 * `Polygon.Points` property has been moved to the base class as `PolyCurve.Points`
 * `Surface.TrimWithEdgeLoops(IEnumerable<PolyCurve> loops)` has been deprecated and replaced with `Surface.TrimWithEdgeLoops(IEnumerable<PolyCurve> loops, double tolerance)`
-* 
+* `Geometry.ImportFromSAT(FileInfo file)` has been deprecated and replaced with `Geometry.ImportFromSAT(FileInfo file, double mmPerUnit)`
+* `Geometry.ImportFromSAT(string filePath)` has been deprecated and replaced with `Geometry.ImportFromSAT(string filePath, double mmPerUnit)`
+* `Geometry.DeserializeFromSAB(byte[] buffer)` has been deprecated and replaced with `Geometry.DeserializeFromSAB(byte[] buffer, double mmPerUnit)`
