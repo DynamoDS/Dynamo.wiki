@@ -31,21 +31,21 @@
   * quality of life improvement - minimum grip height to scroll bars
 * New keyboard shortcut, `Alt + left` click to Ungroup Target Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13157)
 * WebBrowser component used in `Guided Tours` replaced by WebView2, [PR](https://github.com/DynamoDS/Dynamo/pull/13142)
-* Resize watch node when I have a lot of data as a single item in a collection, [PR](https://github.com/DynamoDS/Dynamo/pull/13169)
+* Resize watch node when there is a lot of data as a single item in a collection, [PR](https://github.com/DynamoDS/Dynamo/pull/13169)
 * Close an open guided tour when switching to a new workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13180)
 * `Graph Node Manager` localization updates, [PR](https://github.com/DynamoDS/Dynamo/pull/13178)
 * Users can now turn off `Notification Center` from the Preferences Panel, new look and feel for notification bell, [PR](https://github.com/DynamoDS/Dynamo/pull/13190)
 * Series of bug fixes or updates to the `Graph Node Manager` view extension, see [PR](https://github.com/DynamoDS/Dynamo/pull/13069)
 * Replaced WebBrowser by WebView2 in `DocumentationBrowser` view extension, [PR](https://github.com/DynamoDS/Dynamo/pull/13212)
 * Added a new node that allows the user to pre-define a dropdown menu with an arbitrary number of customizable menu items, [PR](https://github.com/DynamoDS/Dynamo/pull/11958)
-* Add `Trust Warning` learning content to Dynamo documentation browser, [PR](https://github.com/DynamoDS/Dynamo/pull/13229)
-* Add documentation around package scanning, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
-* Add notifications for users with infected package uploads, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
+* Added `Trust Warning` learning content to Dynamo documentation browser, [PR](https://github.com/DynamoDS/Dynamo/pull/13229)
+* Added documentation around package scanning, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
+* Added notifications for users with infected package uploads, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
 
 #### Bug Fixes:
 * `FileTrustUI `and `GuidedTours` popups continue to show when the Dynamo window is inactive (focus has shifted away from Dynamo) and active again, [PR](https://github.com/DynamoDS/Dynamo/pull/13002)
 * Fixed a bug where wires disappeared when moving group, [PR](https://github.com/DynamoDS/Dynamo/pull/12997)
-* Update text on Copy node contents from "Copy" to "Copy Contents", [PR](https://github.com/DynamoDS/Dynamo/pull/13060)
+* Updated text on Copy node contents from "Copy" to "Copy Contents", [PR](https://github.com/DynamoDS/Dynamo/pull/13060)
 * Fixed `Dictionary.Values` to make it return arbitrarily ranked values as expected, [PR](https://github.com/DynamoDS/Dynamo/pull/13055)
 * Fixed icons for `List.Reverse` and `List.SetDifference`
 * Fixed a bug where a collapsed group changed width when the user moved it horizontally, [PR](https://github.com/DynamoDS/Dynamo/pull/13073)
