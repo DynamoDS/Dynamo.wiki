@@ -70,7 +70,7 @@
 #### Geometry Improvements:
 * New `PolyCurve` improvements and nodes
   * `ByJoinedCurves `and `ByGroupedCurves `now support trimming of input curves that might otherwise overlap
-  * 
+  * New `Heal` node to heal a self-intersecting curve by returning a new one that isn't self-intersecting 
 * New `Curve.NormalAtParameter` node with an option to choose a consistent side of the curve for normals to point at
 * `Curve.Offset` has been replaced by `Curve.OffsetMany` which can return one more offset curves
 * Fixed `Cone `and `Cylinder `orientation when constructed using a reference coordinate system
