@@ -72,6 +72,7 @@
   * `ByJoinedCurves `and `ByGroupedCurves `now support trimming of input curves that might otherwise overlap
   * 
 * New `Curve.NormalAtParameter` node with an option to choose a consistent side of the curve for normals to point at
+* `Curve.Offset` has been replaced by `Curve.OffsetMany` which can return one more offset curves
 * Fixed `Cone `and `Cylinder `orientation when constructed using a reference coordinate system
 * Fixed context coordinate system for `Arc`, `Ellipse`, `Circle`, and `EllipseArc`
 * Adds `Solid `and `Surface` `Repair `nodes to repair invalid geometry
