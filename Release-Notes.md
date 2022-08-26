@@ -76,7 +76,7 @@
 * Fixed context coordinate system for `Arc`, `Ellipse`, `Circle`, and `EllipseArc`
 * Adds `Solid `and `Surface` `Repair `nodes to repair invalid geometry
 * Added Minimum volume bounding boxes - `BoundingBox.ByMinimumVolume`, `Geometry.OrientedBoundingBox` nodes
-* Loft operations now fail with a warning when one or more of the guide curves are invalid
+* Loft operations now fail with a warning when one or more of the guide curves are invalid instead of producing wrong results silently
 * Added new .SAT and .SAB Import nodes that allow better control of how sat units are interpreted
 
 ### 2.15.0
