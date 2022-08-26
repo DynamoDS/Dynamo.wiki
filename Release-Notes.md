@@ -4,71 +4,74 @@
 * This version now requires ASM 228.5 minimum to function, support for ASM 227 -228.4 is dropped in order to better support polycurves.
 
 #### User Enhancements:
-* Enabled `ArbitraryDimensionArrayImport `attribute for function return values, https://github.com/DynamoDS/Dynamo/pull/13055
-* Updated the `File Path` node to open the last set file path in the file open dialog, https://github.com/DynamoDS/Dynamo/pull/13064, https://github.com/DynamoDS/Dynamo/pull/13083
-* VM performance optimization in determining types in arrays, https://github.com/DynamoDS/Dynamo/pull/13079
-* Performance optimizations in the calculation of workspace references, https://github.com/DynamoDS/Dynamo/pull/13078
-* Enabled watch node to have a minimum height when displaying a list, https://github.com/DynamoDS/Dynamo/pull/13089
-* Resized the Group Styles panel in the Preferences window, https://github.com/DynamoDS/Dynamo/pull/13099
-* Cache information about the user being the author of a package to avoid multiple API calls upon right-clicking on the package in package manager preferences UI, https://github.com/DynamoDS/Dynamo/pull/13111
-* Visual restyling of dialogs, https://github.com/DynamoDS/Dynamo/pull/13075
-* * crash window restyle
-* * agreement to collect usability data restyle
-* * about box restyle
-* * node name edit restyle; added inline rename when close-up (zoomed-in)
-* * (package manager) terms of use restyle
-* New notifications UI, https://github.com/DynamoDS/Dynamo/pull/13096
-* Added right-click context menu to allow `Pin wire`, https://github.com/DynamoDS/Dynamo/pull/13102
-* A new set of context menu items to allow the user to `Show/Hide all Wires` (connectors) from a group of selected Nodes, https://github.com/DynamoDS/Dynamo/pull/13102
-* Updates to toast notification messages, https://github.com/DynamoDS/Dynamo/pull/13130
-* Set the null color in the Preview and Watch Nodes, https://github.com/DynamoDS/Dynamo/pull/13131
-* More visual restyling updates, https://github.com/DynamoDS/Dynamo/pull/13133
-* * high-density design applied to various dialog windows
-* * various dialog windows can now allow resizing to accommodate for long text displays
-* * placement of buttons on the default Dynamo Message Box changed
-* * added TitleBarButton icons for dark and light theme
-* * light/dark theme for textboxes
-* * quality of life improvement - minimum grip height to scroll bars
-* New keyboard shortcut, `Alt + left` click to Ungroup Target Group, https://github.com/DynamoDS/Dynamo/pull/13157
-* WebBrowser component used in `Guided Tours` replaced by WebView2, https://github.com/DynamoDS/Dynamo/pull/13142
-* Resize watch node when I have a lot of data as a single item in a collection, https://github.com/DynamoDS/Dynamo/pull/13169
-* Close an open guided tour when switching to a new workspace, https://github.com/DynamoDS/Dynamo/pull/13180
-* `Graph Node Manager` localization updates, https://github.com/DynamoDS/Dynamo/pull/13178
-* Users can now turn off `Notification Center` from the Preferences Panel, new look and feel for notification bell, https://github.com/DynamoDS/Dynamo/pull/13190
-* Series of bug fixes or updates to the `Graph Node Manager` view extension, see https://github.com/DynamoDS/Dynamo/pull/13069
-* Replaced WebBrowser by WebView2 in `DocumentationBrowser` view extension, https://github.com/DynamoDS/Dynamo/pull/13212
-* Added a new node that allows the user to pre-define a dropdown menu with an arbitrary number of customizable menu items, https://github.com/DynamoDS/Dynamo/pull/11958
-* Add `Trust Warning` learning content to Dynamo documentation browser, https://github.com/DynamoDS/Dynamo/pull/13229
-* Add documentation around package scanning, https://github.com/DynamoDS/Dynamo/pull/13235
-* Add notifications for users with infected package uploads, https://github.com/DynamoDS/Dynamo/pull/13235
+* Enabled `ArbitraryDimensionArrayImport `attribute for function return values, [PR](https://github.com/DynamoDS/Dynamo/pull/13055)
+* Updated the `File Path` node to open the last set file path in the file open dialog, [PR](https://github.com/DynamoDS/Dynamo/pull/13064), [PR](https://github.com/DynamoDS/Dynamo/pull/13083)
+* VM performance optimization in determining types in arrays, [PR](https://github.com/DynamoDS/Dynamo/pull/13079)
+* Performance optimizations in the calculation of workspace references, [PR](https://github.com/DynamoDS/Dynamo/pull/13078)
+* Enabled watch node to have a minimum height when displaying a list, [PR](https://github.com/DynamoDS/Dynamo/pull/13089)
+* Resized the Group Styles panel in the Preferences window, [PR](https://github.com/DynamoDS/Dynamo/pull/13099)
+* Cache information about the user being the author of a package to avoid multiple API calls upon right-clicking on the package in package manager preferences UI, [PR](https://github.com/DynamoDS/Dynamo/pull/13111)
+* Visual restyling of dialogs, [PR](https://github.com/DynamoDS/Dynamo/pull/13075)
+  * crash window restyle
+  * agreement to collect usability data restyle
+  * about box restyle
+  * node name edit restyle; added inline rename when close-up (zoomed-in)
+  * (package manager) terms of use restyle
+* New notifications UI, [PR](https://github.com/DynamoDS/Dynamo/pull/13096)
+* Added right-click context menu to allow `Pin wire`, [PR](https://github.com/DynamoDS/Dynamo/pull/13102)
+* A new set of context menu items to allow the user to `Show/Hide all Wires` (connectors) from a group of selected Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13102)
+* Updates to toast notification messages, [PR](https://github.com/DynamoDS/Dynamo/pull/13130)
+* Set the null color in the Preview and Watch Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13131)
+* More visual restyling updates, [PR](https://github.com/DynamoDS/Dynamo/pull/13133)
+  * high-density design applied to various dialog windows
+  * various dialog windows can now allow resizing to accommodate for long text displays
+  * placement of buttons on the default Dynamo Message Box changed
+  * added TitleBarButton icons for dark and light theme
+  * light/dark theme for textboxes
+  * quality of life improvement - minimum grip height to scroll bars
+* New keyboard shortcut, `Alt + left` click to Ungroup Target Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13157)
+* WebBrowser component used in `Guided Tours` replaced by WebView2, [PR](https://github.com/DynamoDS/Dynamo/pull/13142)
+* Resize watch node when I have a lot of data as a single item in a collection, [PR](https://github.com/DynamoDS/Dynamo/pull/13169)
+* Close an open guided tour when switching to a new workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13180)
+* `Graph Node Manager` localization updates, [PR](https://github.com/DynamoDS/Dynamo/pull/13178)
+* Users can now turn off `Notification Center` from the Preferences Panel, new look and feel for notification bell, [PR](https://github.com/DynamoDS/Dynamo/pull/13190)
+* Series of bug fixes or updates to the `Graph Node Manager` view extension, see [PR](https://github.com/DynamoDS/Dynamo/pull/13069)
+* Replaced WebBrowser by WebView2 in `DocumentationBrowser` view extension, [PR](https://github.com/DynamoDS/Dynamo/pull/13212)
+* Added a new node that allows the user to pre-define a dropdown menu with an arbitrary number of customizable menu items, [PR](https://github.com/DynamoDS/Dynamo/pull/11958)
+* Add `Trust Warning` learning content to Dynamo documentation browser, [PR](https://github.com/DynamoDS/Dynamo/pull/13229)
+* Add documentation around package scanning, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
+* Add notifications for users with infected package uploads, [PR](https://github.com/DynamoDS/Dynamo/pull/13235)
 
 #### Bug Fixes:
-* `FileTrustUI `and `GuidedTours` popups continue to show when the Dynamo window is inactive (focus has shifted away from Dynamo) and active again. https://github.com/DynamoDS/Dynamo/pull/13002
-* Fixed a bug where wires disappeared when moving group, https://github.com/DynamoDS/Dynamo/pull/12997
-* Update text on Copy node contents from "Copy" to "Copy Contents". https://github.com/DynamoDS/Dynamo/pull/13060
-* Fixed `Dictionary.Values` to make it return arbitrarily ranked values as expected. https://github.com/DynamoDS/Dynamo/pull/13055
+* `FileTrustUI `and `GuidedTours` popups continue to show when the Dynamo window is inactive (focus has shifted away from Dynamo) and active again, [PR](https://github.com/DynamoDS/Dynamo/pull/13002)
+* Fixed a bug where wires disappeared when moving group, [PR](https://github.com/DynamoDS/Dynamo/pull/12997)
+* Update text on Copy node contents from "Copy" to "Copy Contents", [PR](https://github.com/DynamoDS/Dynamo/pull/13060)
+* Fixed `Dictionary.Values` to make it return arbitrarily ranked values as expected, [PR](https://github.com/DynamoDS/Dynamo/pull/13055)
 * Fixed icons for `List.Reverse` and `List.SetDifference`
-* Fixed a bug where a collapsed group changed width when the user moved it horizontally, https://github.com/DynamoDS/Dynamo/pull/13073
-* Fixed inconsistencies in some UI text, https://github.com/DynamoDS/Dynamo/pull/13077
-* Fixed an issue where Notes in Groups display a skewed vertical margin causing the Note to overlap when in the top position or push the boundary unrealistically when in the bottom position inside the Group, https://github.com/DynamoDS/Dynamo/pull/13068
-* Fixed a crash when the interactive guide is launched with an unaddressed file trust popup, https://github.com/DynamoDS/Dynamo/pull/13097
-* Prevented Shift-Drag crash when a single group selected, https://github.com/DynamoDS/Dynamo/pull/13098
-* Trusted locations edit path now works as expected for subdirectories, https://github.com/DynamoDS/Dynamo/pull/13109
-* Fixed function indicator bar on an output port, https://github.com/DynamoDS/Dynamo/pull/13108
-* Pinned Note correctly aligns to the Node once a warning is dismissed, https://github.com/DynamoDS/Dynamo/pull/13128
-* Fixes for some edge cases where the `Inports`/`Outports` are wrongly colored when run at manual mode, https://github.com/DynamoDS/Dynamo/pull/13122
-* Fixed an engine regression in 2.15 where modified input nodes that were assigned non-primitive values were not updating, https://github.com/DynamoDS/Dynamo/pull/13136
-* Fixed a typo in a code block error message, https://github.com/DynamoDS/Dynamo/pull/13140
-* Fixed a bug where after panning, sometimes zooming did not zoom into the mouse position, https://github.com/DynamoDS/Dynamo/pull/13095
-* Fixes to node alignment when they are inside a Group, https://github.com/DynamoDS/Dynamo/pull/13174
-* Fixed a bug in `Show Run Preview` feature where connectors were not colored as "invalid" when connecting an existing node to a newly added node, https://github.com/DynamoDS/Dynamo/pull/13173
-* Proper handling of trusted location message in a custom node workspace, https://github.com/DynamoDS/Dynamo/pull/13138, https://github.com/DynamoDS/Dynamo/pull/13197
-* Localized UI strings in `Color Palette` node, https://github.com/DynamoDS/Dynamo/pull/13203
-* Fixed a crash when the geometry library is not loaded and a direct manipulator is created by preventing loading the extension in this scenario, https://github.com/DynamoDS/Dynamo/pull/13219
-* Fixed a bug with the `Getting Started Guide`, https://github.com/DynamoDS/Dynamo/pull/13222
+* Fixed a bug where a collapsed group changed width when the user moved it horizontally, [PR](https://github.com/DynamoDS/Dynamo/pull/13073)
+* Fixed inconsistencies in some UI text, [PR](https://github.com/DynamoDS/Dynamo/pull/13077)
+* Fixed an issue where Notes in Groups display a skewed vertical margin causing the Note to overlap when in the top position or push the boundary unrealistically when in the bottom position inside the Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13068)
+* Fixed a crash when the interactive guide is launched with an unaddressed file trust popup, [PR](https://github.com/DynamoDS/Dynamo/pull/13097)
+* Prevented Shift-Drag crash when a single group selected, [PR](https://github.com/DynamoDS/Dynamo/pull/13098)
+* Trusted locations edit path now works as expected for subdirectories, [PR](https://github.com/DynamoDS/Dynamo/pull/13109)
+* Fixed function indicator bar on an output port, [PR](https://github.com/DynamoDS/Dynamo/pull/13108)
+* Pinned Note correctly aligns to the Node once a warning is dismissed, [PR](https://github.com/DynamoDS/Dynamo/pull/13128)
+* Fixes for some edge cases where the `Inports`/`Outports` are wrongly colored when run at manual mode, [PR](https://github.com/DynamoDS/Dynamo/pull/13122)
+* Fixed an engine regression in 2.15 where modified input nodes that were assigned non-primitive values were not updating, [PR](https://github.com/DynamoDS/Dynamo/pull/13136)
+* Fixed a typo in a code block error message, [PR](https://github.com/DynamoDS/Dynamo/pull/13140)
+* Fixed a bug where after panning, sometimes zooming did not zoom into the mouse position, [PR](https://github.com/DynamoDS/Dynamo/pull/13095)
+* Fixes to node alignment when they are inside a Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13174)
+* Fixed a bug in `Show Run Preview` feature where connectors were not colored as "invalid" when connecting an existing node to a newly added node, [PR](https://github.com/DynamoDS/Dynamo/pull/13173)
+* Proper handling of trusted location message in a custom node workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13138), [PR](https://github.com/DynamoDS/Dynamo/pull/13197)
+* Localized UI strings in `Color Palette` node, [PR](https://github.com/DynamoDS/Dynamo/pull/13203)
+* Fixed a crash when the geometry library is not loaded and a direct manipulator is created by preventing loading the extension in this scenario, [PR](https://github.com/DynamoDS/Dynamo/pull/13219)
+* Fixed a bug with the `Getting Started Guide`, [PR](https://github.com/DynamoDS/Dynamo/pull/13222)
 
 #### Geometry Improvements:
-* New `PolyCurve `improvements and nodes
+* New `PolyCurve` improvements and nodes
+  * `ByJoinedCurves `and `ByGroupedCurves `now support trimming of input curves that might otherwise overlap
+  * 
+* New `Curve.NormalAtParameter` node with an option to choose a consistent side of the curve for normals to point at
 * Fixed `Cone `and `Cylinder `orientation when constructed using a reference coordinate system
 * Fixed context coordinate system for `Arc`, `Ellipse`, `Circle`, and `EllipseArc`
 * Adds `Solid `and `Surface` `Repair `nodes to repair invalid geometry
