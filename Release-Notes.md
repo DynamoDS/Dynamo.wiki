@@ -19,9 +19,9 @@
   * (package manager) terms of use restyle
 * New notifications UI, [PR](https://github.com/DynamoDS/Dynamo/pull/13096)
 * Added right-click context menu to allow `Pin wire`, [PR](https://github.com/DynamoDS/Dynamo/pull/13102)
-* A new set of context menu items to allow the user to `Show/Hide all Wires` (connectors) from a group of selected Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13102)
+* Added a new set of context menu items to allow the user to `Show/Hide all Wires` (connectors) from a group of selected Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13102)
 * Updates to toast notification messages, [PR](https://github.com/DynamoDS/Dynamo/pull/13130)
-* Set the null color in the Preview and Watch Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13131)
+* Set the `null `color in the Preview and Watch Nodes, [PR](https://github.com/DynamoDS/Dynamo/pull/13131)
 * More visual restyling updates, [PR](https://github.com/DynamoDS/Dynamo/pull/13133)
   * high-density design applied to various dialog windows
   * various dialog windows can now allow resizing to accommodate for long text displays
@@ -31,10 +31,10 @@
   * quality of life improvement - minimum grip height to scroll bars
 * New keyboard shortcut, `Alt + left` click to Ungroup Target Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13157)
 * WebBrowser component used in `Guided Tours` replaced by WebView2, [PR](https://github.com/DynamoDS/Dynamo/pull/13142)
-* Resize watch node when there is a lot of data as a single item in a collection, [PR](https://github.com/DynamoDS/Dynamo/pull/13169)
-* Close an open guided tour when switching to a new workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13180)
+* Added ability to resize watch node when there is a lot of data as a single item in a collection, [PR](https://github.com/DynamoDS/Dynamo/pull/13169)
+* Added capability to close an open guided tour when switching to a new workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13180)
 * `Graph Node Manager` localization updates, [PR](https://github.com/DynamoDS/Dynamo/pull/13178)
-* Users can now turn off `Notification Center` from the Preferences Panel, new look and feel for notification bell, [PR](https://github.com/DynamoDS/Dynamo/pull/13190)
+* Added capability to allow users to turn off `Notification Center` from the Preferences Panel, new look and feel for notification bell, [PR](https://github.com/DynamoDS/Dynamo/pull/13190)
 * Series of bug fixes or updates to the `Graph Node Manager` view extension, see [PR](https://github.com/DynamoDS/Dynamo/pull/13069)
 * Replaced WebBrowser by WebView2 in `DocumentationBrowser` view extension, [PR](https://github.com/DynamoDS/Dynamo/pull/13212)
 * Added a new node that allows the user to pre-define a dropdown menu with an arbitrary number of customizable menu items, [PR](https://github.com/DynamoDS/Dynamo/pull/11958)
@@ -56,26 +56,26 @@
 * Trusted locations edit path now works as expected for subdirectories, [PR](https://github.com/DynamoDS/Dynamo/pull/13109)
 * Fixed function indicator bar on an output port, [PR](https://github.com/DynamoDS/Dynamo/pull/13108)
 * Pinned Note correctly aligns to the Node once a warning is dismissed, [PR](https://github.com/DynamoDS/Dynamo/pull/13128)
-* Fixes for some edge cases where the `Inports`/`Outports` are wrongly colored when run at manual mode, [PR](https://github.com/DynamoDS/Dynamo/pull/13122)
+* Fixed some edge cases where the `Inports`/`Outports` are wrongly colored when run at manual mode, [PR](https://github.com/DynamoDS/Dynamo/pull/13122)
 * Fixed an engine regression in 2.15 where modified input nodes that were assigned non-primitive values were not updating, [PR](https://github.com/DynamoDS/Dynamo/pull/13136)
 * Fixed a typo in a code block error message, [PR](https://github.com/DynamoDS/Dynamo/pull/13140)
 * Fixed a bug where after panning, sometimes zooming did not zoom into the mouse position, [PR](https://github.com/DynamoDS/Dynamo/pull/13095)
-* Fixes to node alignment when they are inside a Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13174)
+* Fixed node alignment issues when they are inside a Group, [PR](https://github.com/DynamoDS/Dynamo/pull/13174)
 * Fixed a bug in `Show Run Preview` feature where connectors were not colored as "invalid" when connecting an existing node to a newly added node, [PR](https://github.com/DynamoDS/Dynamo/pull/13173)
-* Proper handling of trusted location message in a custom node workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13138), [PR](https://github.com/DynamoDS/Dynamo/pull/13197)
+* Added proper handling of trusted location message in a custom node workspace, [PR](https://github.com/DynamoDS/Dynamo/pull/13138), [PR](https://github.com/DynamoDS/Dynamo/pull/13197)
 * Localized UI strings in `Color Palette` node, [PR](https://github.com/DynamoDS/Dynamo/pull/13203)
 * Fixed a crash when the geometry library is not loaded and a direct manipulator is created by preventing loading the extension in this scenario, [PR](https://github.com/DynamoDS/Dynamo/pull/13219)
 * Fixed a bug with the `Getting Started Guide`, [PR](https://github.com/DynamoDS/Dynamo/pull/13222)
 
 #### Geometry Improvements:
-* New `PolyCurve` improvements and nodes
+* Added new `PolyCurve` improvements and nodes
   * `ByJoinedCurves `and `ByGroupedCurves `now support trimming of input curves that might otherwise overlap
   * New `Heal` node to heal a self-intersecting curve by returning a new one that isn't self-intersecting 
-* New `Curve.NormalAtParameter` node with an option to choose a consistent side of the curve for normals to point at
+* Added new `Curve.NormalAtParameter` node with an option to choose a consistent side of the curve for normals to point at
 * `Curve.Offset` has been replaced by `Curve.OffsetMany` which can return one more offset curves
 * Fixed `Cone `and `Cylinder `orientation when constructed using a reference coordinate system
 * Fixed context coordinate system for `Arc`, `Ellipse`, `Circle`, and `EllipseArc`
-* Adds `Solid `and `Surface` `Repair `nodes to repair invalid geometry
+* Added `Solid `and `Surface` `Repair `nodes to repair invalid geometry
 * Added Minimum volume bounding boxes - `BoundingBox.ByMinimumVolume`, `Geometry.OrientedBoundingBox` nodes
 * Loft operations now fail with a warning when one or more of the guide curves are invalid instead of producing wrong results silently
 * Added new .SAT and .SAB Import nodes that allow better control of how sat units are interpreted
@@ -134,6 +134,7 @@
 * A notification is raised at startup if an installed package targets a different host [PR](https://github.com/DynamoDS/Dynamo/pull/12990)
 * `List.RemoveIfNot` now supports C# type such as that returned from Object.Type [PR](https://github.com/DynamoDS/Dynamo/pull/12956)
 * Data types are now colored differently (same as CBN) in a Watch node and preview bubble [PR](https://github.com/DynamoDS/Dynamo/pull/12950)
+* Added consistent crash error reporting experience for Autodesk integrations of Dynamo
 
 #### Bug Fixes:
 * Localization bug fixes
