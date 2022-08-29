@@ -75,6 +75,7 @@
 * `Curve.Offset` has been replaced by `Curve.OffsetMany` which can return one more offset curves
 * Fixed `Cone `and `Cylinder `orientation when constructed using a reference coordinate system
 * Fixed context coordinate system for `Arc`, `Ellipse`, `Circle`, and `EllipseArc`
+* Fixed context coordinate system for `BoundingBox`
 * Added `Solid `and `Surface` `Repair `nodes to repair invalid geometry
 * Added Minimum volume bounding boxes - `BoundingBox.ByMinimumVolume`, `Geometry.OrientedBoundingBox` nodes
 * Loft operations now fail with a warning when one or more of the guide curves are invalid instead of producing wrong results silently
