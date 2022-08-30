@@ -1,20 +1,20 @@
 ## Background 
-This Wiki walks through adding or replacing icons for out-of-the-box Dynamo nodes.  If you are looking for information on adding icons to ZeroTouch or NodeModel derived nodes please see [this Wiki](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly) instead. To skip the additional background information start [here](https://github.com/DynamoDS/Dynamo/wiki/Create-An-Icon-for-A-Node/_edit#step-1-add-icons-to-resources).
+This Wiki walks through adding or replacing icons for out-of-the-box Dynamo nodes.  If you are looking for information on adding icons to ZeroTouch or NodeModel-derived nodes please see [this Wiki](https://github.com/DynamoDS/Dynamo/wiki/Add-Icons-for-a-Zero-Touch-Assembly-or-NodeModel-assembly) instead. To skip the additional background information start [here](https://github.com/DynamoDS/Dynamo/wiki/Create-An-Icon-for-A-Node/_edit#step-1-add-icons-to-resources).
 
 ## Requirements
 [[/images/icons.jpg]]
 
 ### Small Icon
-Small icons are a 32px X 32px images used in the library next to a nodes name. <br />
+Small icons are 32px X 32px images used in the library next to a node's name. <br />
 Ex: `DSCore.IO.FileSystem.AppendText.Small.png` 
 
 ### Large Icon
-Large icons are 96px X 96px images visible when hovering a node in the library via a separate pop-up window displaying a nodes description <br />
+Large icons are 96px X 96px images visible when hovering a node in the library via a separate pop-up window displaying the description of a node <br />
 Ex: `DSCore.IO.FileSystem.AppendText.Large.png` <br />
 
 ### Naming
 `Namespace.Class.MethodName.Small.png` <br />
-The icon names should include the full class name, including the namespace. You can also locate the fully qualified name in the `layoutSpec.json` file if the node already exists. <br />(`C:\...\Dynamo\src\LibraryViewExtension\web\library\layoutSpecs.json`) <br />
+The icon names should include the full class name, including the namespace. If the node already exists, you can also locate the fully qualified name in the `layoutSpec.json` file. <br />(`C:\...\Dynamo\src\LibraryViewExtension\web\library\layoutSpecs.json`) <br />
 
 #### Examples:
 General: Namespace.Class.MethodName.Small.png <br />
@@ -26,7 +26,7 @@ Ex: `DSIronPythonNode.PythonNode.Small.png`
 Built-in: Method.Small.png <br />
 Ex: `AllFalse.Small.png`
 
-Operators do not use their real names because Visual Studio doesn't not allow characacters such as `% == !=`. Operators use FunctionDescriptor.Name.Small.png <br />
+Operators do not use their real names because Visual Studio doesn't allow characters such as `% == !=`. Operators use FunctionDescriptor.Name.Small.png <br />
 Ex: `add.Small.png`
 
 ### Overloaded Methods
@@ -40,7 +40,7 @@ CoordinateSystem.ByOrigin Examples:
 `Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.double-double.Small.png`
 `Autodesk.DesignScript.Geometry.CoordinateSystem.ByOrigin.double-double-double.Small.png`
 
-If you have array of incoming parameters, simply replace `[]` with `1` or `[][]` with `2`, etc. <br />
+If you have an array of incoming parameters, simply replace `[]` with `1` or `[][]` with `2`, etc. <br />
 If you are working with arbitrary arrays replace `[]..[]` with `N`.
 
 Examples:
