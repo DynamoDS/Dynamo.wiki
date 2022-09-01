@@ -81,6 +81,10 @@
 * Loft operations now fail with a warning when one or more of the guide curves are invalid instead of producing wrong results silently
 * Added new .SAT and .SAB Import nodes that allow better control of how sat units are interpreted
 
+### 2.15.1
+#### Bug Fixes:
+* Fixed an issue that version numbers of some analytics dlls were not updated
+
 ### 2.15.0
 #### User Enhancements:
 * Improved default group styles experience 
