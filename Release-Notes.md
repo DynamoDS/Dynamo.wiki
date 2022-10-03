@@ -81,6 +81,11 @@
 * Loft operations now fail with a warning when one or more of the guide curves are invalid instead of producing wrong results silently
 * Added new .SAT and .SAB Import nodes that allow better control of how sat units are interpreted
 
+### 2.15.2
+#### Bug Fixes:
+* Fixed an crash and broken background preview when starting Dynamo with the DisableAnalytics flag set to TRUE
+* Fixed an issue with preview bubble and tessellation for the background preview. After installing a package during a session both would stop working correctly
+
 ### 2.15.1
 #### Bug Fixes:
 * Fixed an issue that version numbers of some analytics dlls were not updated
