@@ -1,3 +1,9 @@
+### 2.16.1
+#### Bug Fixes:
+* Fixed regression with selection nodes in Revit. [PR](https://github.com/DynamoDS/Dynamo/pull/13334)
+* Fixed regression where after installing a package during a session the node preview bubble and background preview would not operate correctly.[PR](https://github.com/DynamoDS/Dynamo/pull/13363)
+* Applied the same bug fix in 2.15.1
+
 ### 2.16.0
 
 #### Notable Integration Changes:
