@@ -66,6 +66,20 @@ In general you will likely need to force high performance GPU mode for your grap
 _example nvidia control panel:_
 ![Control Panel](http://alteredqualia.com/texts/optimus/nvidia-control-panel-program-settings.png)
 
+### Installing WebView2 Runtime
+Right now the next Dynamo modules are using the WebView2 component: Documentation Browser, Guided Tours and Library, so in order to ensure that this parts of Dynamo display correctly the Web content we need to install the WebView2 Evergreen Runtime installer ( you will need to validate if is already installed in the computer or needs to be installed).
+
+This is the link for installing the WebView2 Runtime:
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+
+![image](https://user-images.githubusercontent.com/61755417/193677635-19a52d25-2dec-4ea6-87c5-93d9f3a9a8d0.png)
+
+The ones that should be installed (just one of them) are the Evergreen Bootstrapper or the Evergreen Standalone Installer, the first one downloads a 1.50 MB installer and the second one downloads a 130 MB installer.
+
+After the Runtime is installed the next components of Dynamo should be working correctly:
+![image](https://user-images.githubusercontent.com/61755417/193677810-94811305-9613-4ada-ab1e-318b9e07ff98.png)
+
+
 ### Dynamo Excel Nodes Issues
 You can refer to this [article](https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/Warning-Data-ImportExcel-operation-failed-Could-not-load-file-or-assembly-Microsoft-Office-Interop-Excel-when-running-the-Dynamo-script-in-Revit.html) for diagnostics.
 
