@@ -5,10 +5,15 @@
 - Excel nodes can be rendered non-functional by bad registry data.  To correct this: Go to Start--> Run --> regedit.  Browse to HKEY_CLASSES_ROOT-->TypeLib-->{00020813-0000-0000-C000-000000000046}.  Delete the 1.8 key.
 - We recommend using Excel 2013 or higher.  Excel 2010 works in most cases, but 2007 does not.
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
+#### 2.17
+- Dynamo can hang or crash on certain computers at startup time due to WPF render thread failures. Currently, these issues have been found to occur only on Windows machines with multiple GPUs and look to be related to WebView2. There are a couple of workarounds that one can try before you restart Dynamo.
+ * WORKAROUND: Set the `UseHardwareAcceleration` property to `false` in the Dynamo preference settings `DynamoSettings.xml` file and restart Dynamo. 
+ * WORKAROUND: With `UseHardwareAcceleration` set to `true`, force your Dynamo application (e.g. DynamoSandbox.exe or Revit.exe) to run with the high-performance GPU on your machine and try relaunching Dynamo.
+ * WORKAROUND: Disable one of the GPUs and try relaunching Dynamo.
 #### 2.0
-- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of P&ID Modeler resulting in the library/browser now showing.  This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2.  If you want to use 2.0 with Revit 2018.2, you will need to remove the the manifest file  
+- Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of P&ID Modeler resulting in the library/browser now showing.  This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2.  If you want to use 2.0 with Revit 2018.2, you will need to remove the manifest file  
 C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
-- For custom nodes, using dot-notation in node Names or Categories will result in additional nested sub-categories. The "." will work as a delimiter to determine the additional hierarchy. This is new behavior in the library for Dynamo 2.0.
+- For custom nodes, using dot notation in node Names or Categories will result in additional nested sub-categories. The "." will work as a delimiter to determine the additional hierarchy. This is new behavior in the library for Dynamo 2.0.
 - If the network drive pointed to by “Manage Node and Package paths” is > 1TB in size loading Dynamo may take a minute or more, irrespective of actual package size. We recommend drive size of 100GB or smaller.
 - Toggling the freeze state can cause a node to be executed twice after editing a Code Block Node.
 - Installers fail to prompt for missing VC++ components which causes Dynamo to silently crash at load time
