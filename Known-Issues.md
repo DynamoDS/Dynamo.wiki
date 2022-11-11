@@ -6,10 +6,10 @@
 - We recommend using Excel 2013 or higher.  Excel 2010 works in most cases, but 2007 does not.
 - If your graph has an "unresolved" Node, usually this means it relies on a package you do not have installed. In most cases, downloading the package from the Package Manager will clear the unresolved nodes, but in some instances you will need to close and re-open the existing Dynamo file.
 #### 2.17
-- Dynamo can hang or crash on certain computers at startup time due to WPF render thread failures. Currently, these issues have been found to occur only on Windows machines with multiple GPUs and look to be related to WebView2. There are a couple of workarounds that one can try before you restart Dynamo.
-    * WORKAROUND: Set the `UseHardwareAcceleration` property to `false` in the Dynamo preference settings `DynamoSettings.xml` file and restart Dynamo. 
-    * WORKAROUND: With `UseHardwareAcceleration` set to `true`, force your Dynamo application (e.g. DynamoSandbox.exe or Revit.exe) to run with the high-performance GPU on your machine and try relaunching Dynamo.
-    * WORKAROUND: Disable one of the GPUs and try relaunching Dynamo.
+- Dynamo can hang or crash on certain computers at startup time due to WPF render thread failures. Currently, these issues have been found to occur only on Windows machines with multiple GPUs and look to be related to WebView2. There are a couple of workarounds that one can try before you restart Dynamo:
+    * Set the `UseHardwareAcceleration` property to `false` in the Dynamo preference settings `DynamoSettings.xml` file and restart Dynamo. 
+    * With `UseHardwareAcceleration` set to `true`, force your Dynamo application (e.g. DynamoSandbox.exe or Revit.exe) to run with the high-performance GPU on your machine and try relaunching Dynamo.
+    * Disable one of the GPUs and try relaunching Dynamo.
 #### 2.0
 - Dynamo 2.0 has a conflict with Revit 2018.2’s implementation of P&ID Modeler resulting in the library/browser now showing.  This issue is not present in 2018.1 or 2018.3, or Revit 2019, just 2018.2.  If you want to use 2.0 with Revit 2018.2, you will need to remove the manifest file  
 C:\Program Files\Autodesk\Revit 2018\AddIns\PnIDModeler\PnIDModeler.addin
