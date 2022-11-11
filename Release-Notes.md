@@ -1,3 +1,9 @@
+### 2.17
+#### Known Issues:
+- Dynamo can hang or crash on certain computers at startup time due to WPF render thread failures. Currently, these issues have been found to occur only on Windows machines with multiple GPUs and look to be related to WebView2. There are a couple of workarounds that one can try before you restart Dynamo:
+    * Set the `UseHardwareAcceleration` property to `false` in the Dynamo preference settings `DynamoSettings.xml` file and restart Dynamo. 
+    * With `UseHardwareAcceleration` set to `true`, force your Dynamo application (e.g. DynamoSandbox.exe or Revit.exe) to run with the high-performance GPU on your machine and try relaunching Dynamo.
+    * Disable one of the GPUs and try relaunching Dynamo.
 ### 2.16.1
 #### Bug Fixes:
 * Fixed regression with selection nodes in Revit. [PR](https://github.com/DynamoDS/Dynamo/pull/13334)
