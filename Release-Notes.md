@@ -25,7 +25,7 @@
 * Updated Documentation-browser view extension, [PR](https://github.com/DynamoDS/Dynamo/pull/13414), [PR](https://github.com/DynamoDS/Dynamo/pull/13568)
 * Login Authentication in Dynamo, [PR](https://github.com/DynamoDS/Dynamo/pull/13445)
 * Update Date Time node description on how to use it, [PR](https://github.com/DynamoDS/Dynamo/pull/13460)
-* Dynamo Preference Settings now include information about the user-folders in Dynamo Player and Generative Design, [PR](https://github.com/DynamoDS/Dynamo/pull/13441)
+* Dynamo Preference Settings include information about the user-folders in Dynamo Player and Generative Design, [PR](https://github.com/DynamoDS/Dynamo/pull/13441)
 * Improvements to interactive guided tour, [PR](https://github.com/DynamoDS/Dynamo/pull/13510)
 * Node Autocomplete improvements, [PR](https://github.com/DynamoDS/Dynamo/pull/13410)
 * Machine Learning suggestions for Dynamo Node autocomplete, [PR](https://github.com/DynamoDS/Dynamo/pull/13496)
