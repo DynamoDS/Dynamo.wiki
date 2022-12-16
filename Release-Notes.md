@@ -14,7 +14,7 @@
 * Type identifiers in preview compact bubble, [PR](https://github.com/DynamoDS/Dynamo/pull/13394)
 * Added new access keys for Dynamo toolbar items, [PR](https://github.com/DynamoDS/Dynamo/pull/13398)
 * Update NewtonSoftJson to 13.0.1 to align with other ADSK product, [PR]( https://github.com/DynamoDS/Dynamo/pull/13399)
-* Splash screen in Dynamo Sandbox, [PR](https://github.com/DynamoDS/Dynamo/pull/13395)
+* Splash-screen in Dynamo Sandbox, [PR](https://github.com/DynamoDS/Dynamo/pull/13395)
 * Localized Node Help Docs, [PR](https://github.com/DynamoDS/Dynamo/pull/13416)
 * Zoom text in Python editor, [PR](https://github.com/DynamoDS/Dynamo/pull/13427)
 * More options in wire context menu, [PR](https://github.com/DynamoDS/Dynamo/pull/13429)
