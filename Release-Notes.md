@@ -1,7 +1,7 @@
 ### 2.17
 #### User Enhancements:
 * Improvements to notification center, [PR](https://github.com/DynamoDS/Dynamo/pull/13232)
-* Implemented 'Mark all as read' functionality in notification panel, [PR](https://github.com/DynamoDS/Dynamo/pull/13260)
+* 'Mark all as read' functionality in notification panel, [PR](https://github.com/DynamoDS/Dynamo/pull/13260)
 * Disabled Network traffic When Notification Center is disabled, [PR](https://github.com/DynamoDS/Dynamo/pull/13286)
 * Publish upload scan message box before publishing a package, [PR](https://github.com/DynamoDS/Dynamo/pull/13250)
 * Updated versions for Greg(PackageManager client) and Analytics packages, [PR]( https://github.com/DynamoDS/Dynamo/pull/13294)
