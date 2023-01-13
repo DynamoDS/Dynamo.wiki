@@ -4,7 +4,7 @@
 
 ## Roadmap
 
-* [Dynamo Public Roadmap](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Public-Roadmap)
+* [Dynamo Public Roadmap](https://dynamobim.org/roadmap/)
 
 ## Contributing
 
