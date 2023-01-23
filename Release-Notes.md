@@ -1,3 +1,13 @@
+### 2.17.1
+#### User Enhancements:
+#### Bug Fixes:
+* Fix a potential 30 second hang on Dynamo / DynamoPlayer startup.
+
+#### Geometry Improvements:
+* Don't return a non zero exit code when shutting down the geometry library.
+#### Known Issues:
+
+
 ### 2.17
 #### User Enhancements:
 * Improvements to Notification Center, [PR](https://github.com/DynamoDS/Dynamo/pull/13232)
