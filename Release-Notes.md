@@ -5,6 +5,7 @@
 
 #### Geometry Improvements:
 * Don't return a non zero exit code when shutting down the geometry library.
+* Fix regression with `Curve.SplitByPoints` and `Curve.SplitByParameter` for `PolyCurve`.[PR](https://github.com/DynamoDS/Dynamo/pull/13720)
 #### Known Issues:
 
 
