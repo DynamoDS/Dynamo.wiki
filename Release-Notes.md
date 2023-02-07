@@ -1,10 +1,15 @@
 ### 2.17.1
 #### User Enhancements:
+* option to hide or show preview for nodes in group. [PR](https://github.com/DynamoDS/Dynamo/pull/13702)
+* improve package manager search order. [PR](https://github.com/DynamoDS/Dynamo/pull/13700)
+* unified UI info icons. [PR](https://github.com/DynamoDS/Dynamo/pull/13706)
+* do not force users to sign in for non authenticated package routes. [PR](https://github.com/DynamoDS/Dynamo/pull/13725)
 #### Bug Fixes:
-* Fix a potential 30 second hang on Dynamo / DynamoPlayer startup.
+* Fix a potential 30 second hang on Dynamo / DynamoPlayer startup. [PR](https://github.com/DynamoDS/Dynamo/pull/13685)
+* defend against null references in workspace references. [PR](https://github.com/DynamoDS/Dynamo/pull/13696)
 
 #### Geometry Improvements:
-* Don't return a non zero exit code when shutting down the geometry library.
+* Don't return a non zero exit code when shutting down the geometry library. [PR](https://github.com/DynamoDS/Dynamo/pull/13694)
 * Fix regression with `Curve.SplitByPoints` and `Curve.SplitByParameter` for `PolyCurve`.[PR](https://github.com/DynamoDS/Dynamo/pull/13720)
 #### Known Issues:
 
