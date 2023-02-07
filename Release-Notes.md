@@ -12,7 +12,7 @@
 * Don't return a non zero exit code when shutting down the geometry library. [PR](https://github.com/DynamoDS/Dynamo/pull/13694)
 * Fix regression with `Curve.SplitByPoints` and `Curve.SplitByParameter` for `PolyCurve`.[PR](https://github.com/DynamoDS/Dynamo/pull/13720)
 #### Known Issues:
-
+* Some nodes, like variable input nodes don't correctly display custom documentation in the docs browser.
 
 ### 2.17
 #### User Enhancements:
