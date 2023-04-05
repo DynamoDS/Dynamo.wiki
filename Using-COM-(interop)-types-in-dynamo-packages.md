@@ -1,5 +1,5 @@
 ## Some general information about interop types
-What COM types are - https://learn.microsoft.com/en-us/windows/win32/com/the-component-object-model 
+What are COM types? - https://learn.microsoft.com/en-us/windows/win32/com/the-component-object-model 
 
 The standard way to use COM types in C# is to reference and ship the primary interop assemblies (Basically a big collection of APIs) with your package. 
 
@@ -10,8 +10,8 @@ These posts describe the issue pretty well:
 * https://learn.microsoft.com/en-us/dotnet/framework/interop/type-equivalence-and-embedded-interop-types
 
 ## How Dynamo manages types equivalence
-Dynamo basically delegates type equivalence to the .NET (dotnet) runtime. 
-An example of this would be that 2 types with the same name and namespace, coming from different assemblies will not be considered equivalent and Dynamo will give an error when loading the conflicting assemblies. 
+Dynamo delegates type equivalence to the .NET (dotnet) runtime. 
+An example of this would be that 2 types with the same name and namespace, coming from different assemblies will not be considered equivalent, and Dynamo will give an error when loading the conflicting assemblies. 
 As for interop types, Dynamo will check if the interop types are equivalent using the [IsEquivalentTo API](https://learn.microsoft.com/en-us/dotnet/api/system.type.isequivalentto)
 
 ## How to avoid conflicts between embedded interop types
