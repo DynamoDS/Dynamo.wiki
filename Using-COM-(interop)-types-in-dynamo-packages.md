@@ -1,5 +1,3 @@
-# COM (interop) types in dynamo packages
-
 ## Some general information about interop types
 What are COM types https://learn.microsoft.com/en-us/windows/win32/com/the-component-object-model \
 The standard way to use COM types in C# is to reference reference and ship the primary interop assemblies (basically a big collection of APIs) with your package. \
