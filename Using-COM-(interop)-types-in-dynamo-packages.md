@@ -1,11 +1,11 @@
 ## Some general information about interop types
 What are COM types https://learn.microsoft.com/en-us/windows/win32/com/the-component-object-model \
-The standard way to use COM types in C# is to reference reference and ship the primary interop assemblies (basically a big collection of APIs) with your package. \
-An alternative to this is to embed the PIA (primary interop assemblies) in your managed assembly. This basically only includes the types and members that are actually used by a managed assembly. However this approach brings has some other issues like type equivalence.
+The standard way to use COM types in C# is to reference and ship the primary interop assemblies (basically a big collection of APIs) with your package. \
+An alternative to this is to embed the PIA (primary interop assemblies) in your managed assembly. This basically only includes the types and members that are actually used by a managed assembly. However this approach has some other issues like type equivalence.
 
 These posts describe the issue pretty well: \
-https://blogs.iis.net/samng/the-pain-of-deploying-primary-interop-assemblies \
-https://learn.microsoft.com/en-us/dotnet/framework/interop/type-equivalence-and-embedded-interop-types
+* https://blogs.iis.net/samng/the-pain-of-deploying-primary-interop-assemblies \
+* https://learn.microsoft.com/en-us/dotnet/framework/interop/type-equivalence-and-embedded-interop-types
 
 ## How Dynamo manages types equivalence
 Dynamo basically delegates type equivalence to the dotnet runtime. \
