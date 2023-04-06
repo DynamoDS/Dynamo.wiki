@@ -1,5 +1,5 @@
 ### 2.17.2
-#### Integrator Enhancement: 
+#### User Enhancements: 
 * new preference option for hiding autocomplete options from the UI. [PR](https://github.com/DynamoDS/Dynamo/pull/13834) [PR](https://github.com/DynamoDS/Dynamo/pull/13859)
 ### 2.17.1
 #### User Enhancements:
