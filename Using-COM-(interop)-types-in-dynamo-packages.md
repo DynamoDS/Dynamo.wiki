@@ -36,7 +36,7 @@ public class Application
             try
 
             {
-                m_oAcadApp = System.Runtime.InteropServices.Marshal.GetActiveObject(m_sProdID);
+                m_oApp = System.Runtime.InteropServices.Marshal.GetActiveObject(m_sProdID);
             }
             catch (Exception /*ex*/)
             {}
