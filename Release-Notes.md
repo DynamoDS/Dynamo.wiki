@@ -1,3 +1,6 @@
+### 2.17.2
+#### Integrator Enhancement: 
+* new preference option for hiding autocomplete options from the UI. [PR](https://github.com/DynamoDS/Dynamo/pull/13834) [PR](https://github.com/DynamoDS/Dynamo/pull/13859)
 ### 2.17.1
 #### User Enhancements:
 * option to hide or show preview for nodes in group. [PR](https://github.com/DynamoDS/Dynamo/pull/13702)
