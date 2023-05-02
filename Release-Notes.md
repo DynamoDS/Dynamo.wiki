@@ -91,6 +91,10 @@
 *   Update geometry nodes icons [PR](https://github.com/DynamoDS/Dynamo/pull/13675)
 *   Fix regression with Curve.SplitByPoints and Curve.SplitByParameter for PolyCurve [PR](https://github.com/DynamoDS/Dynamo/pull/13719)
 
+### 2.17.3
+#### User Enhancements: 
+* Hide control to select node autocomplete option from Autocomplete search dialog when autocomplete options are turned off for users. [PR](https://github.com/DynamoDS/Dynamo/pull/13934)
+
 ### 2.17.2
 #### User Enhancements: 
 * new preference option for hiding autocomplete options from the UI. [PR](https://github.com/DynamoDS/Dynamo/pull/13834) [PR](https://github.com/DynamoDS/Dynamo/pull/13859)
