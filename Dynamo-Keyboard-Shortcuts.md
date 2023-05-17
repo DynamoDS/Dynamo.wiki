@@ -12,6 +12,8 @@
 
 `CTRL + I` Enables Isolation mode, which fades geometry associated to nodes which are not selected.
 
+`CTRL + SHIFT + I` Insert graph.
+
 `CTRL + L` Clean up node layout, which adjusts node locations to produce a more readable graph.
 
 `CTRL + N` Creates a new graph.
@@ -50,7 +52,7 @@
 
 `Tab` Add nodes connected to current selection to selection (select nodes at end of highlighted wires).
 
-`F5` Run the graph (when in manual execution mode.
+`F5` Run the graph (when in manual execution mode).
 
 `Delete` Removes the selected node(s) from the workspace.
 
