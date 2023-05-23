@@ -44,6 +44,8 @@
 
 `CTRL + SHIFT + UPARROW` Toggle console.
 
+`ALT + Left Click` Remove Node from Group.
+
 
 
 # Workspace view single key shortcuts:
