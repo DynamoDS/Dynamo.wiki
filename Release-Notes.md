@@ -1,3 +1,15 @@
+### 2.18.1
+#### Bug Fixes:
+
+* Fix a crash when using the code folding in the python editor [PR](https://github.com/DynamoDS/Dynamo/pull/14005)
+* Align DS class keyword color with python editor [PR](https://github.com/DynamoDS/Dynamo/pull/14002)
+* Collision between isolate and insert shortcuts [PR](https://github.com/DynamoDS/Dynamo/pull/14002)
+* Fix an issue with the `Surface.ToNurbsSurface` node [PR](https://github.com/DynamoDS/Dynamo/pull/14000)
+* Fix a change in behavior to allow DynamoPlayer to pass extra arguments to DynamoCLI invocactions [PR](https://github.com/DynamoDS/Dynamo/pull/14000)
+* Fix a change in behavior where file logging was disabled during CLI invocations in all contexts [PR](https://github.com/DynamoDS/Dynamo/pull/14000)
+
+
+
 ### 2.18
 
 #### User Enhancements:
