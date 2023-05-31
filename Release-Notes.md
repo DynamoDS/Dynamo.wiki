@@ -103,6 +103,12 @@
 *   Update geometry nodes icons [PR](https://github.com/DynamoDS/Dynamo/pull/13675)
 *   Fix regression with Curve.SplitByPoints and Curve.SplitByParameter for PolyCurve [PR](https://github.com/DynamoDS/Dynamo/pull/13719)
 
+Binary Delivery Changes:
+2.18 introduces dependencies on 
+* `Python.Included.SciPy`
+[PR](https://github.com/DynamoDS/Dynamo/pull/13795)
+
+
 ### 2.17.3
 #### User Enhancements: 
 * Hide control to select node autocomplete option from Autocomplete search dialog when autocomplete options are turned off for users. [PR](https://github.com/DynamoDS/Dynamo/pull/13934)
