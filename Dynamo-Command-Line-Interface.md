@@ -1,9 +1,9 @@
 ***
-      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at this path, 
-                                    this option is only supported when run from DynamoSandbox
+      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at this 
+                                    path, this option is only supported when run from DynamoSandbox
 ***
-      -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at this path, 
-                                    this option is only supported when run from DynamoSandbox                      
+      -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at this 
+                                    path, this option is only supported when run from DynamoSandbox                      
 ***
       -l, -L, --Locale              Running Dynamo under a different locale setting
 ***
@@ -29,9 +29,9 @@
 ***
       -p, -P, --ParentId            Identify Dynamo host analytics parent id
 ***
-      -x, -X, --ConvertFile         When used in combination with the 'O' flag, opens a .dyn file from the specified path 
-                                    and converts it to .json. The file will have the .json extension and be located in the 
-                                    same directory as the original file
+      -x, -X, --ConvertFile         When used in combination with the 'O' flag, opens a .dyn file from the specified 
+                                    path and converts it to .json. The file will have the .json extension and be 
+                                    located in the same directory as the original file
 ***
       -n, -N, --NoConsole           Don't rely on the console window to interact with CLI in Keepalive mode
 ***
