@@ -1,25 +1,27 @@
 ***
-      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at this path, this option is only 
-                                    supported when run from DynamoSandbox
+      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at this path, 
+                                    this option is only supported when run from DynamoSandbox
 ***
-      -c, -C, --CommandFilePath     Instruct Dynamo to open a commandfile and run the commands it contains at this path, this option is only 
-                                    supported when run from DynamoSandbox                      
+      -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at this path, 
+                                    this option is only supported when run from DynamoSandbox                      
 ***
       -l, -L, --Locale              Running Dynamo under a different locale setting
 ***
-      -v, -V, --Verbose             Instruct Dynamo to output all evalautions it performs to an xml file at this path
+      -v, -V, --Verbose             Instruct Dynamo to output all evaluations it performs to an XML file at this path
 ***                                        
-      -g, -G, --Geometry            Instruct Dynamo to output geometry from all evaluations to a json file at this path
+      -g, -G, --Geometry            Instruct Dynamo to output geometry from all evaluations to a JSON file at this path
 ***
       -h, -H, --help                Get some help
 ***
-      -i, -I, --Import              Instruct Dynamo to import an assembly as a node library. This argument should be a file path to a single.dll 
-                                    - if you wish to import multiple dlls - list the dlls separated by a space: -i 'assembly1.dll' 'assembly2.dll'
+      -i, -I, --Import              Instruct Dynamo to import an assembly as a node library. This argument should be a 
+                                    file path to a single.dll - if you wish to import multiple dlls - list the dlls 
+                                    separated by a space: -i 'assembly1.dll' 'assembly2.dll'
 ***
-      --GeometryPath                Relative or absolute path to a directory containing ASM. When supplied, instead of searching the hard disk for ASM, 
-                                    it will be loaded directly from this path
+      --GeometryPath                Relative or absolute path to a directory containing ASM. When supplied, instead of 
+                                    searching the hard disk for ASM, it will be loaded directly from this path
 ***
-      -k, -K, --KeepAlive           Keepalive mode, leave the Dynamo process running until a loaded extension shuts it down
+      -k, -K, --KeepAlive           Keepalive mode, leave the Dynamo process running until a loaded extension shuts it 
+                                    down
 ***
       --HostName                    Identify Dynamo variation associated with the host
 ***
@@ -27,8 +29,9 @@
 ***
       -p, -P, --ParentId            Identify Dynamo host analytics parent id
 ***
-      -x, -X, --ConvertFile         When used in combination with the 'O' flag, opens a .dyn file from the specified path and converts it to .json. 
-                                    The file will have the .json extension and be located in the same directory as the original file
+      -x, -X, --ConvertFile         When used in combination with the 'O' flag, opens a .dyn file from the specified path 
+                                    and converts it to .json. The file will have the .json extension and be located in the 
+                                    same directory as the original file
 ***
       -n, -N, --NoConsole           Don't rely on the console window to interact with CLI in Keepalive mode
 ***
@@ -38,7 +41,7 @@
 ***
       --DisableAnalytics            Disables analytics in Dynamo for the process lifetime
 ***
-      --CERLocation                 Specify the crash error report tool location on the disk
+      --CERLocation                 Specify the crash error report tool located on the disk
 ***
       --ServiceMode                 Specify the service mode startup
 
