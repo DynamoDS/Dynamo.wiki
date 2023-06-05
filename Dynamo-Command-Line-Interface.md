@@ -1,9 +1,9 @@
 ***
-      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at this 
-                                    path, this option is only supported when run from DynamoSandbox
+      -o, -O, --OpenFilePath        Instruct Dynamo to open a command file and run the commands it contains at 
+                                    this path, this option is only supported when run from DynamoSandbox
 ***
-      -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at this 
-                                    path, this option is only supported when run from DynamoSandbox                      
+      -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at 
+                                    this path, this option is only supported when run from DynamoSandbox                      
 ***
       -l, -L, --Locale              Running Dynamo under a different locale setting
 ***
