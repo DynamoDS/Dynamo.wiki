@@ -103,11 +103,13 @@
 *   Update geometry nodes icons [PR](https://github.com/DynamoDS/Dynamo/pull/13675)
 *   Fix regression with Curve.SplitByPoints and Curve.SplitByParameter for PolyCurve [PR](https://github.com/DynamoDS/Dynamo/pull/13719)
 
-Binary Delivery Changes:
+#### Binary Delivery Changes:
 2.18 introduces dependencies on 
 * `Python.Included.SciPy`
 [PR](https://github.com/DynamoDS/Dynamo/pull/13795)
 
+#### Known Issues:
+* Language selection will default to English in Dynamo due to technical limitations that require re-architecting part of Dynamo. This means a host application (Revit, Civil 3D) in a language (German, Polish) will open up in English until set back to a users chosen language. Once set, this will persist for all future sessions. 
 
 ### 2.17.3
 #### User Enhancements: 
