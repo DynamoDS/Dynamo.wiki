@@ -3,6 +3,8 @@ Node descriptions briefly describe a node’s function and output. In Dynamo, th
 - In the node tooltip
 - In the documentation browser
 
+![node-description](https://github.com/DynamoDS/Dynamo/assets/84459986/b7cc9d35-9405-4f28-a517-6f55e11b5f03)
+
 Follow these guidelines to ensure consistency and help save time when writing or updating node descriptions.
 
 ## Overview
