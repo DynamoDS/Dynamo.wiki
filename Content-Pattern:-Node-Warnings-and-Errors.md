@@ -6,6 +6,8 @@ Follow these guidelines to ensure consistency and help save time when writing or
 
 Node warnings and errors appear above nodes, and users must hover over them to read the issue text. They are different from modal warnings and errors, which appear as separate dialogs and prevent the user from advancing until they've interacted with the dialog.
 
+![example-warning](https://github.com/DynamoDS/Dynamo/assets/84459986/5b01b671-06d4-4349-8fac-a538b9c8de30)
+
 Since node warnings and errors indicate a problem with a graph, expect the user encountering them to feel blocked and frustrated, especially if the issue is unfamiliar or unexpected. Messaging should strive to help explain and resolve the issue as quickly and efficiently as possible.
 
 Language should be as clear and simple as possible. It should help minimize the need to leave Dynamo to ask for help from a colleague, forum member, or customer support. Be sure to explain:
@@ -22,6 +24,9 @@ A node error/warning message can include up to 4 distinct sections:
 2. Briefly explain issue: Explain what most likely caused the message and what the implications are. Sentence case, 30 words max, normal sentence punctuation.
 3. Help resolve issue: Provide advice on how to resolve the error or avoid it in the future. Sentence case, 35 words max, normal sentence punctuation.
 4. Help link: Link to help documentation, if available. You can provide a more in-depth explanation, examples, and guidance in the expanded documentation. This should specifically be "Learn more" instead of any other variations.
+
+![warning-content-pattern](https://github.com/DynamoDS/Dynamo/assets/84459986/1e37636c-db13-46bc-97e2-b9a2334b710b)
+
 
 ## Guidelines
 
