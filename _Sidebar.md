@@ -15,6 +15,8 @@
   * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
 * [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
 * [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
+* [Content pattern: Node descriptions](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Descriptions)
+* [Content pattern: Node warnings and errors](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Warnings-and-Errors)
 * [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
 * [Add a New Dependency](https://github.com/DynamoDS/Dynamo/wiki/How-To-Update-or-Add-a-New-Dependency-to-Dynamo-(WIP))
 * [WPF UI Performance](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-UI-Performance)
