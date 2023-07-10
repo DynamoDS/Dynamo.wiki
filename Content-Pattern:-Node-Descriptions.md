@@ -1,5 +1,3 @@
-# Content Pattern: Dynamo Node Descriptions
-
 Node descriptions briefly describe a node’s function and output. In Dynamo, they appear in two places:
 
 - In the node tooltip
