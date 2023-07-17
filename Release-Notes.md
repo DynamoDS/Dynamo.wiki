@@ -1,12 +1,12 @@
 ### 2.16.2
 #### Bug Fixes:
 * Fix slider localization bug that would cause slider max to change [PR](https://github.com/DynamoDS/Dynamo/pull/14116)
-* Fixing File Trust warning horizontal center position [PR]https://github.com/DynamoDS/Dynamo/pull/13312 
-* Fix the bug in File Trust Message behavior [PR]https://github.com/DynamoDS/Dynamo/pull/13355
-* Improvement - Leave RenderPackage data intact when passed to AggregateRenderPackages [PR]https://github.com/DynamoDS/Dynamo/pull/13437 
-* Fix the bug that the export image button shortcut does not do anything [PR]https://github.com/DynamoDS/Dynamo/pull/13550 
-* Fix the crash by checking webview2 installed before launching DynamoSandbox [PR]https://github.com/DynamoDS/Dynamo/pull/13464 
-* Fix the bug that custom node renamed itself [PR]https://github.com/DynamoDS/Dynamo/pull/13854 [PR]https://github.com/DynamoDS/Dynamo/pull/13585 
+* Fixing File Trust warning horizontal center position [PR](https://github.com/DynamoDS/Dynamo/pull/13312)
+* Fix the bug in File Trust Message behavior [PR](https://github.com/DynamoDS/Dynamo/pull/13355)
+* Improvement - Leave RenderPackage data intact when passed to AggregateRenderPackages [PR](https://github.com/DynamoDS/Dynamo/pull/13437)
+* Fix the bug that the export image button shortcut does not do anything [PR](https://github.com/DynamoDS/Dynamo/pull/13550)
+* Fix the crash by checking webview2 installed before launching DynamoSandbox [PR](https://github.com/DynamoDS/Dynamo/pull/13464)
+* Fix the bug that custom node renamed itself [PR](https://github.com/DynamoDS/Dynamo/pull/13854)[PR](https://github.com/DynamoDS/Dynamo/pull/13585)
 
 ### 2.18.1
 #### Bug Fixes:
