@@ -6,7 +6,7 @@
 * Improvement - Leave RenderPackage data intact when passed to AggregateRenderPackages [PR](https://github.com/DynamoDS/Dynamo/pull/13437)
 * Fix the bug that the export image button shortcut does not do anything [PR](https://github.com/DynamoDS/Dynamo/pull/13550)
 * Fix the crash by checking webview2 installed before launching DynamoSandbox [PR](https://github.com/DynamoDS/Dynamo/pull/13464)
-* Fix the bug that custom node renamed itself [PR](https://github.com/DynamoDS/Dynamo/pull/13854)[PR](https://github.com/DynamoDS/Dynamo/pull/13585)
+* Fix the bug that custom node renamed itself [PR](https://github.com/DynamoDS/Dynamo/pull/13854)  [PR](https://github.com/DynamoDS/Dynamo/pull/13585)
 
 ### 2.18.1
 #### Bug Fixes:
