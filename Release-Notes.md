@@ -1,3 +1,8 @@
+### 2.17.4
+#### User Enhancements: 
+* Disable network traffic when using the DisableAnalytics flag. [PR](https://github.com/DynamoDS/Dynamo/pull/14083)
+* Fix analytics crash issue. [PR](https://github.com/DynamoDS/Dynamo/commit/31836715d66bbd55f4159fce3c4394639a0041d5)
+
 ### 2.16.2
 #### Bug Fixes:
 * Fix slider localization bug that would cause slider max to change [PR](https://github.com/DynamoDS/Dynamo/pull/14116)
