@@ -6,28 +6,9 @@
 
 * [Dynamo Public Roadmap](https://dynamobim.org/roadmap/)
 
-## Contributing
-
-* [How to contribute to Dynamo](https://github.com/DynamoDS/Dynamo/blob/master/CONTRIBUTING.md)
-* [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Choosing-a-Pull-Request-Template)
-  * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-Pull-Request-Template)
-  * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
-  * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
-* [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
-* [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
-* [Content pattern: Node descriptions](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Descriptions)
-* [Content pattern: Node warnings and errors](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Warnings-and-Errors)
-* [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
-* [Add a New Dependency](https://github.com/DynamoDS/Dynamo/wiki/How-To-Update-or-Add-a-New-Dependency-to-Dynamo-(WIP))
-* [WPF UI Performance](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-UI-Performance)
-
-## Python3 Upgrade Work
-* [Work in Progress to Improve Python 3 Support](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
-* [Customizing Dynamo's Python 3 Installation](https://github.com/DynamoDS/Dynamo/wiki/Customizing-Dynamo's-Python-3-installation)
-
 ## How To
 
-* [Use Dynamo Builds](https://github.com/DynamoDS/Dynamo/wiki/How-to-Utilize-Dynamo-Builds)
+* [Utilize Dynamo Builds](https://github.com/DynamoDS/Dynamo/wiki/How-to-Utilize-Dynamo-Builds)
 * [Create your own library for Dynamo](https://github.com/DynamoDS/Dynamo/wiki/How-To-Create-Your-Own-Nodes)
 * [Organize and Migrate Packaged Nodes in the Dynamo Library](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Package-Organization-and-Migration)
 * [Load packages from a network location](https://github.com/DynamoDS/Dynamo/wiki/Loading-Packages-with-Binaries-from-a-Network-Location)
@@ -53,6 +34,26 @@
 * [How Replication and Replication Guide work: Part 1](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-1)
 * [How Replication and Replication Guide work: Part 2](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-2)
 * [How Replication and Replication Guide work: Part 3](https://github.com/DynamoDS/Dynamo/wiki/Replication-and-Replication-Guide-Part-3)
+
+## Contributing
+
+* [How to contribute to Dynamo](https://github.com/DynamoDS/Dynamo/blob/master/CONTRIBUTING.md)
+* [Choosing A Pull Request Template](https://github.com/DynamoDS/Dynamo/wiki/Choosing-a-Pull-Request-Template)
+  * [Major](https://github.com/DynamoDS/Dynamo/wiki/Major-Change-Pull-Request-Template)
+  * [Feature](https://github.com/DynamoDS/Dynamo/wiki/Feature-Pull-Request-Template)
+  * [Incremental](https://github.com/DynamoDS/Dynamo/wiki/Incremental-Pull-Request-Template)
+* [Coding standards](https://github.com/DynamoDS/Dynamo/wiki/Coding-Standards)
+* [Naming standards](https://github.com/DynamoDS/Dynamo/wiki/Naming-Standards)
+* [Content pattern: Node descriptions](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Descriptions)
+* [Content pattern: Node warnings and errors](https://github.com/DynamoDS/Dynamo/wiki/Content-Pattern:-Node-Warnings-and-Errors)
+* [Testing expectations](https://github.com/DynamoDS/Dynamo/wiki/Testing-expectations)
+* [Add a New Dependency](https://github.com/DynamoDS/Dynamo/wiki/How-To-Update-or-Add-a-New-Dependency-to-Dynamo-(WIP))
+* [WPF UI Performance](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-UI-Performance)
+
+## Python3 Upgrade Work
+
+* [Work in Progress to Improve Python 3 Support](https://github.com/DynamoDS/Dynamo/wiki/Work-in-progress-to-improve-Python-3-support)
+* [Customizing Dynamo's Python 3 Installation](https://github.com/DynamoDS/Dynamo/wiki/Customizing-Dynamo's-Python-3-installation)
 
 ## Libraries
 
