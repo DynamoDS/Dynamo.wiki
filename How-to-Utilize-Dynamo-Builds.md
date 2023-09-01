@@ -92,4 +92,4 @@ https://github.com/DynamoDS/Dynamo/releases
 
 Daily Builds and Stable Releases
 
-http://dynamobuilds.com/
+https://dynamobuilds.com/
