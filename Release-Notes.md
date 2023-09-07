@@ -1,3 +1,31 @@
+### 2.19
+
+#### Bug fixes:
+* Fixed the condition in which the Edit Port Properties will be visible for all Nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/13915)
+* Trust location warning mis-display after adjusting zoom scale. [PR](https://github.com/DynamoDS/Dynamo/pull/13921)
+* Fix sort icon on package manager. [PR](https://github.com/DynamoDS/Dynamo/pull/13924)
+* Fix Civil3D hostname to fix psuedo warning for package users. [PR](https://github.com/DynamoDS/Dynamo/pull/13910)
+* Fixing the location of the engine label in the PythonScriptFromString node. [PR](https://github.com/DynamoDS/Dynamo/pull/13958)
+* CLI fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13965)
+* Splash screen fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13965) [PR](https://github.com/DynamoDS/Dynamo/pull/13989)
+* Fixes a bug where enum backed dsobjects are not disposed fully. [PR](https://github.com/DynamoDS/Dynamo/pull/13975)
+* Fixing height value for CustomColorPicker. [PR](https://github.com/DynamoDS/Dynamo/pull/13986)
+
+
+#### User Enhancements: 
+* Color picker improvements. [PR](https://github.com/DynamoDS/Dynamo/pull/13919)
+* Replacing preview images and dyn files for PythonScript and PythonScriptFromString nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/13923)
+* Make single sign on usable from graphs. [PR](https://github.com/DynamoDS/Dynamo/pull/13917)
+* Support enum default values in zero touch import. [PR](https://github.com/DynamoDS/Dynamo/pull/13925)
+* Change the Watch3D node into a VariableInputNode. [PR](https://github.com/DynamoDS/Dynamo/pull/13896)
+* Node UI improvements - hover state and pinning. [PR](https://github.com/DynamoDS/Dynamo/pull/13966)
+* Python editor docking and undocking. [PR](https://github.com/DynamoDS/Dynamo/pull/13957)
+* changed the shortcut combination for the Insert command - now uses Ctrl + Shift + I instead of Ctrl + I. [PR](https://github.com/DynamoDS/Dynamo/pull/13995)
+* Aligned class keyword color to python. [PR](https://github.com/DynamoDS/Dynamo/pull/13957)
+
+### API CHanges:
+* Make Linter Extension and API public. [PR](https://github.com/DynamoDS/Dynamo/pull/13902)
+
 ### 2.17.4
 #### User Enhancements: 
 * Disable network traffic when using the DisableAnalytics flag. [PR](https://github.com/DynamoDS/Dynamo/pull/14083)
