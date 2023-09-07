@@ -10,7 +10,16 @@
 * Splash screen fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13965) [PR](https://github.com/DynamoDS/Dynamo/pull/13989)
 * Fixes a bug where enum backed dsobjects are not disposed fully. [PR](https://github.com/DynamoDS/Dynamo/pull/13975)
 * Fixing height value for CustomColorPicker. [PR](https://github.com/DynamoDS/Dynamo/pull/13986)
-
+* Fix python editor crash inside custom node. [PR](https://github.com/DynamoDS/Dynamo/pull/14020)
+* Fixing bug that is hiding some ColorPicker controls when the machine scale > 100% [PR](https://github.com/DynamoDS/Dynamo/pull/14033)
+* Fix for searching missing nodes in incanvas search. [PR](https://github.com/DynamoDS/Dynamo/pull/14030)
+* Fix in Group Styles section for showing styles added correctly. [PR](https://github.com/DynamoDS/Dynamo/pull/14079)
+* Node Autocomplete: Fix buttons placement in localized setting. [PR](https://github.com/DynamoDS/Dynamo/pull/14094)
+* Preventing crash when inserting xml dyn graph files into workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/14103)
+* Fixing Lucene search result for overloaded nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/14136)
+* Fix the bug that deletion of search term in package search would make the results not respecting sort order. [PR](https://github.com/DynamoDS/Dynamo/pull/14180) 
+* Fixing crash after opening and closing the PackageManager. [PR](https://github.com/DynamoDS/Dynamo/pull/14179)
+* Fix groups loose associations with notes and nested groups when a custom node is created - Fix crash when undoing a group to group addition. [PR](https://github.com/DynamoDS/Dynamo/pull/14227)
 
 #### User Enhancements: 
 * Color picker improvements. [PR](https://github.com/DynamoDS/Dynamo/pull/13919)
@@ -19,9 +28,33 @@
 * Support enum default values in zero touch import. [PR](https://github.com/DynamoDS/Dynamo/pull/13925)
 * Change the Watch3D node into a VariableInputNode. [PR](https://github.com/DynamoDS/Dynamo/pull/13896)
 * Node UI improvements - hover state and pinning. [PR](https://github.com/DynamoDS/Dynamo/pull/13966)
-* Python editor docking and undocking. [PR](https://github.com/DynamoDS/Dynamo/pull/13957)
+* Python editor docking and undocking. [PR](https://github.com/DynamoDS/Dynamo/pull/13957) [PR](https://github.com/DynamoDS/Dynamo/pull/13984)
 * changed the shortcut combination for the Insert command - now uses Ctrl + Shift + I instead of Ctrl + I. [PR](https://github.com/DynamoDS/Dynamo/pull/13995)
 * Aligned class keyword color to python. [PR](https://github.com/DynamoDS/Dynamo/pull/13957)
+* Handle TabFolding edge-case inside python editor. [PR](https://github.com/DynamoDS/Dynamo/pull/14004)
+* Upgrade Greg Version to 2.5.0.5076 [PR](https://github.com/DynamoDS/Dynamo/pull/14025)
+* Implementation of the Search functionality in the InCanvasSearch popup using [Lucene.NET](http://lucene.net/). [PR](https://github.com/DynamoDS/Dynamo/pull/14013) [PR](https://github.com/DynamoDS/Dynamo/pull/14028)
+* Removed IronPython2 Warning Dialog message. [PR](https://github.com/DynamoDS/Dynamo/pull/14040)
+* Improved chart node in-depth documentation by adding more detail, providing examples, and clarifying input data structures. [PR](https://github.com/DynamoDS/Dynamo/pull/14057)
+* Implement a dynamic height resizing for notifications popup based on Notification Center height. [PR](https://github.com/DynamoDS/Dynamo/pull/14057)
+* Minor changes in the Lucene Search functionality. [PR](https://github.com/DynamoDS/Dynamo/pull/14062)
+* Added white border to preference view to increase visibility. [PR](https://github.com/DynamoDS/Dynamo/pull/14078)
+* Dynamo user can now choose if they prefer the export file path include time stamp or not. [PR](https://github.com/DynamoDS/Dynamo/pull/14082)
+* Lucene search in package manager. [PR](https://github.com/DynamoDS/Dynamo/pull/14098)
+* Indexing installed package nodes using LuceneNET. [PR](https://github.com/DynamoDS/Dynamo/pull/14120)
+* Created initial Package Manager View containing the separate functionalities (tabs) - reused existing controls, where possible, creating User Controls  - created new User Controls  - single View Model containing all separate View Models used for the individual controls - added unit and system tests for new functionalities (old view models were reused as is) - new style dictionary specific to the Package Manager added [PR](https://github.com/DynamoDS/Dynamo/pull/14075)
+* Migration Assistant visual refresh. [PR](https://github.com/DynamoDS/Dynamo/pull/14145)
+* Removed margin bottom offsets to the last 2 grid rows as to lessen the amount of offset the Toast row is pushed up from the bottom of the window. The figma mock-up shows a thick gray bottom line which partly hides the gap - that line is not to be implemented, though, and was present in the figma document by mistake (checked with the team). [PR](https://github.com/DynamoDS/Dynamo/pull/14173)
+* A small fix around a limitation in how warnings were read - now captures the case where a warning does not have an href tag to it - will now display the full multiline text of a warning that does not have an href tag [PR](https://github.com/DynamoDS/Dynamo/pull/14174)
+* Implementing the Lucene Search in Node Autocomplete Search functionality. [PR](https://github.com/DynamoDS/Dynamo/pull/14169)
+* Implement UI changes that showcases to users what nodes come from a package. - Ensure Zoom State hierarchy is correct and test all cases where three states may be present. - Inject Package name into Description of each node. - Ensure Python Script node that has Engine text doesn’t overlap with new triangle corner package signifier. [PR](https://github.com/DynamoDS/Dynamo/pull/14178)
+* Implements forward delete functionality for searchBar input in librariejs and the mechanism in dynamo to "binding" accelerator keys that are not supported in webview2. In other words we track accelerator keys in Dynamo and use javascript dispatchEvent method to trigger the librariejs event that execute the forward delete method. [PR](https://github.com/DynamoDS/Dynamo/pull/14217)
+* Lucene: Assigning a specific weight for each field (previously only node Name had a different weight) and increasing weight for Category. [PR](https://github.com/DynamoDS/Dynamo/pull/14225)
+
+
+### Geometry Fixes:
+* New Curve.Extend methods. [PR](https://github.com/DynamoDS/Dynamo/pull/14010)
+
 
 ### API CHanges:
 * Make Linter Extension and API public. [PR](https://github.com/DynamoDS/Dynamo/pull/13902)
