@@ -51,13 +51,14 @@
 * Implements forward delete functionality for searchBar input in librariejs and the mechanism in dynamo to "binding" accelerator keys that are not supported in webview2. In other words we track accelerator keys in Dynamo and use javascript dispatchEvent method to trigger the librariejs event that execute the forward delete method. [PR](https://github.com/DynamoDS/Dynamo/pull/14217)
 * Lucene: Assigning a specific weight for each field (previously only node Name had a different weight) and increasing weight for Category. [PR](https://github.com/DynamoDS/Dynamo/pull/14225)
 
-
-### Geometry Fixes:
-* New Curve.Extend methods. [PR](https://github.com/DynamoDS/Dynamo/pull/14010)
-
-
-### API CHanges:
+#### API CHanges:
 * Make Linter Extension and API public. [PR](https://github.com/DynamoDS/Dynamo/pull/13902)
+
+#### Geometry Fixes:
+* New Curve.Extend methods. 
+* Fix for regression in PolyCurve.ByThickeningCurveNormal node.
+* Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box
+
 
 ### 2.17.4
 #### User Enhancements: 
