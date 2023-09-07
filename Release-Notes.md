@@ -1,4 +1,4 @@
-### 2.19 - WIP
+### 2.19
 
 #### Bug fixes:
 * Fixed the condition in which the Edit Port Properties will be visible for all Nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/13915)
@@ -51,7 +51,7 @@
 * Implements forward delete functionality for searchBar input in librariejs and the mechanism in dynamo to "binding" accelerator keys that are not supported in webview2. In other words we track accelerator keys in Dynamo and use javascript dispatchEvent method to trigger the librariejs event that execute the forward delete method. [PR](https://github.com/DynamoDS/Dynamo/pull/14217)
 * Lucene: Assigning a specific weight for each field (previously only node Name had a different weight) and increasing weight for Category. [PR](https://github.com/DynamoDS/Dynamo/pull/14225)
 
-#### API CHanges:
+#### API Changes:
 * Make Linter Extension and API public. [PR](https://github.com/DynamoDS/Dynamo/pull/13902)
 
 #### Geometry Fixes:
