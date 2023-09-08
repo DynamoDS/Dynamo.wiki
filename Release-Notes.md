@@ -187,6 +187,7 @@
 
 #### Known Issues:
 * Language selection will default to English in Dynamo due to technical limitations that require re-architecting part of Dynamo. This means a host application (i.e. Revit, Civil 3D) in a language (i.e. German, Polish) will open up in English until set back to a users chosen language. Once set, this will persist for all future sessions. 
+* A `File -> SaveAs` command in Dynamo running in the context of a host can break element binding with the currently open host document. This is a change in behavior from Dynamo 2.17. To preserve element binding data, choose to only `Save` the DYN file to save changes.
 
 ### 2.17.3
 #### User Enhancements: 
