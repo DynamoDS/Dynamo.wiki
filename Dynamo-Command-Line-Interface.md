@@ -35,7 +35,7 @@
 ***
       -n, -N, --NoConsole           Don't rely on the console window to interact with CLI in Keepalive mode
 ***
-      -u, -U  --UserData            Don't rely on the console window to interact with CLI in Keepalive mode
+      -u, -U  --UserData            Specify user data folder to be used by PathResolver with CLI
 ***
       --CommonData                  Specify common data folder to be used by PathResolver with CLI
 ***
