@@ -1,3 +1,7 @@
+### 2.19.1
+#### User Enhancements: 
+* Disable network traffic when using the DisableAnalytics flag. [PR](https://github.com/DynamoDS/Dynamo/pull/14393)
+
 ### 2.19
 
 #### Bug fixes:
