@@ -67,6 +67,27 @@
 * A `File -> SaveAs` command in Dynamo running in the context of a host can break element binding with the currently open host document. This is a change in behavior from Dynamo 2.17. To preserve element binding data, choose to only `Save` the DYN file to save changes.
 * Opening and/or running a Dynamo graph in the context of a host application no longer marks the DYN dirty and therefore does not prompt a `Save` on closing it. This can lead to any element binding data generated on the previous execution being lost as it will not be saved to the DYN file. This in turn will lead to element binding being broken on a subsequent `Open` and `Run` of the same graph. To prevent this it is necessary to always save the workspace after a graph run even if it isn't marked dirty.
 
+#### New Binaries
+* CommandLine.dll 
+* DotNetProjects.Wpf.Extended.Toolkit.dll 
+* J2N.dll 
+* Lucene.Net.Analysis.Common.dll 
+* Lucene.Net.dll 
+* Lucene.Net.Queries.dll 
+* Lucene.Net.QueryParser.dll 
+* Lucene.Net.Sandbox.dll 
+* Microsoft.Extensions.Configuration.Abstractions.dll 
+* Microsoft.Extensions.Primitives.dll 
+* Microsoft.VisualStudio.CodeCoverage.Shim.dll 
+* MimeMapping.dll 
+* Prism.dll 
+* System.Diagnostics.DiagnosticSource.dll 
+* System.Runtime.CompilerServices.Unsafe.dll 
+* System.ValueTuple.dll 
+* nodes\UnitsNodeModels.customization.dll 
+* nodes\UnitsNodeModels.dll 
+* nodes\en-US\UnitsNodeModels.resources.dll 
+
 
 ### 2.17.4
 #### User Enhancements: 
