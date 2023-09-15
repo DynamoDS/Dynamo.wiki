@@ -11,7 +11,7 @@
 * Fix Civil3D hostname to fix psuedo warning for package users. [PR](https://github.com/DynamoDS/Dynamo/pull/13910)
 * Fixing the location of the engine label in the PythonScriptFromString node. [PR](https://github.com/DynamoDS/Dynamo/pull/13958)
 * CLI fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13965)
-* Splash screen fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13965) [PR](https://github.com/DynamoDS/Dynamo/pull/13989)
+* Splash screen fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/13959) [PR](https://github.com/DynamoDS/Dynamo/pull/13989)
 * Fixes a bug where enum backed dsobjects are not disposed fully. [PR](https://github.com/DynamoDS/Dynamo/pull/13975)
 * Fixing height value for CustomColorPicker. [PR](https://github.com/DynamoDS/Dynamo/pull/13986)
 * Fix python editor crash inside custom node. [PR](https://github.com/DynamoDS/Dynamo/pull/14020)
