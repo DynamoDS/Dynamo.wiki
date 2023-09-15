@@ -59,9 +59,9 @@
 * Make Linter Extension and API public. [PR](https://github.com/DynamoDS/Dynamo/pull/13902)
 
 #### Geometry Fixes:
-* New Curve.Extend methods. 
-* Fix for regression in PolyCurve.ByThickeningCurveNormal node.
-* Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box
+* Stability improvements to Curve.Extend methods for most Curve types. 
+* Fix for regression in PolyCurve.ByThickeningCurveNormal node by aligning the default value of the normal with the positive Z-axis.
+* Fixed a regression by allowing zero-height BoundingBox to create a zero-height Cuboid.
 
 #### Known Issues:
 * A `File -> SaveAs` command in Dynamo running in the context of a host can break element binding with the currently open host document. This is a change in behavior from Dynamo 2.17. To preserve element binding data, choose to only `Save` the DYN file to save changes.
