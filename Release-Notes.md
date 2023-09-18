@@ -77,8 +77,7 @@
 * Lucene.Net.QueryParser.dll 
 * Lucene.Net.Sandbox.dll 
 * Microsoft.Extensions.Configuration.Abstractions.dll 
-* Microsoft.Extensions.Primitives.dll 
-* Microsoft.VisualStudio.CodeCoverage.Shim.dll 
+* Microsoft.Extensions.Primitives.dll
 * MimeMapping.dll 
 * Prism.dll 
 * System.Diagnostics.DiagnosticSource.dll 
