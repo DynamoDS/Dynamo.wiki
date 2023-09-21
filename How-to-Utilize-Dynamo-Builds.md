@@ -46,7 +46,7 @@ Please follow the Microsoft instructions here to check if you have DirectX insta
 ![image2019-2-22_13-45-26](https://user-images.githubusercontent.com/3942418/54828346-5c584f80-4c8a-11e9-8494-25ecf2584d31.png)
 
 ### Installing Microsoft Visual C++ 2015 Redistributable
-Please follow the Microsoft instructions to download latest [here](https://www.microsoft.com/en-us/download/details.aspx?id=53840). Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
+Please download the latest [here](https://aka.ms/vs/17/release/vc_redist.x64.exe). Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
 
 ![image2019-2-22_14-43-15](https://user-images.githubusercontent.com/3942418/54828375-6da15c00-4c8a-11e9-8aa3-c75fa9866788.png)
 
