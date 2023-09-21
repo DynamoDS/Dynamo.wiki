@@ -48,7 +48,7 @@ Please follow the Microsoft instructions here to check if you have DirectX insta
 ### Installing Microsoft Visual C++ 2015 Redistributable
 Please download the latest [here](https://aka.ms/vs/17/release/vc_redist.x64.exe). Then you should be able to run the installer named vc_redist.x64.exe in your browser download location. Once you see the dialog below, feel free to click install to put this component in the default location.
 
-![image2019-2-22_14-43-15](https://user-images.githubusercontent.com/3942418/54828375-6da15c00-4c8a-11e9-8aa3-c75fa9866788.png)
+![image](https://github.com/DynamoDS/Dynamo/assets/5710686/2d28f3b8-d542-4d19-9fc7-fe5790f7a7b4)
 
 
 After installing both required components from the link above, re-launch DynamoSandbox.exe, you should see the following result:
