@@ -22,7 +22,7 @@ You should be able to launch DynamoSandbox.exe in the extracted folder to use Dy
 ### 7zip used for unzipping the package [here](https://www.7-zip.org/download.html)
 
 
-### Microsoft Visual C++ 2015 Redistributable [link](https://www.microsoft.com/en-us/download/details.aspx?id=53840)
+### Microsoft Visual C++ 2015 Redistributable [link](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 ### Optional components
 Geometry Library ( It will only be available with particular Autodesk modeling tools like Revit, Civil 3D, Advanced Steel, etc)
