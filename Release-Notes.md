@@ -1,3 +1,9 @@
+### 2.19.2
+#### Bug Fixes
+* Fix an issue where graphic helper scale preference (gizmos) would not work. [PR](https://github.com/DynamoDS/Dynamo/pull/14425)
+* Fix an issue where preferences would not save and load correctly in host integrations. [PR](https://github.com/DynamoDS/Dynamo/pull/14427)
+* Revert AvalonEdit to version 4.3 to align with Revit 2024 to avoid potential conflicts. [PR](https://github.com/DynamoDS/Dynamo/pull/14430)
+
 ### 2.19.1
 #### User Enhancements: 
 * Disable network traffic when using the DisableAnalytics flag. [PR](https://github.com/DynamoDS/Dynamo/pull/14393)
