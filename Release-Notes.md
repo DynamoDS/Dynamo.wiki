@@ -1,3 +1,7 @@
+### 2.19.3
+#### Bug Fixes
+* Fix an issue where Dynamo launch could be significantly slower if lots of packages installed contain custom nodes
+
 ### 2.19.2
 #### Bug Fixes
 * Fix an issue where graphic helper scale preference (gizmos) would not work. [PR](https://github.com/DynamoDS/Dynamo/pull/14425)
