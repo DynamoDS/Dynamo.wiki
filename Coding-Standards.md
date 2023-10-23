@@ -4,7 +4,14 @@ Coding Standards
 ## Formatting
 
 #### Usings
-- All system usings should go before custom usings, both usings block should be sorted. Setting of usings order can be found in the picture below, make sure you turn on **Place 'System' directives first when sorting usings**. ![](https://i1.wp.com/arcware.net/wp-content/uploads/2015/05/vs-system-sorts.png?resize=620%2C361)
+- All system usings should go before custom usings, both usings block should be sorted. Setting of usings order can be found in the picture below, make sure you turn on **Place 'System' directives first when sorting usings**.
+  - VS2019
+
+  ![image](https://i1.wp.com/arcware.net/wp-content/uploads/2015/05/vs-system-sorts.png?resize=620%2C361)
+  - VS2022
+  
+  ![image](https://github.com/DynamoDS/Dynamo/assets/3942418/9d9faf89-38a3-4200-a300-dbb0a593ba60)
+
 - No unused usings should be introduced to the code base
 
 #### Conditional Blocks
