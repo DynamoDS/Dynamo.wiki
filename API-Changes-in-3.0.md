@@ -1,1 +1,0 @@
-Dynamo.Logging.Analytics.DisableAnalytics has been converted from a public field to a public property with an internal setter.
