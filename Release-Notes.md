@@ -1,3 +1,7 @@
+### 3.0.0
+#### API Changes
+See [this page](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.0).
+
 ### 2.19.3
 #### Bug Fixes
 * Fix an issue where Dynamo launch could be significantly slower if lots of packages installed contain custom nodes
