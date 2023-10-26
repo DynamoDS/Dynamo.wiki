@@ -2,11 +2,11 @@
 #### [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.0)
 
 #### User Enhancements:
-Added new "NoNetwork" mode to command line arguments used in starting up Sandbox, DynamoCLI, and DynamoWPFCLI. [PR](https://github.com/DynamoDS/Dynamo/pull/14526). This mode runs Dynamo offline and disables the following features:
-* Sign-in and the ability to publish packages online
-* Notification center
-* ML node autocomplete requests are blocked
-* Disables usage agreement (consent dialog)
+* Added new "NoNetwork" mode to command line arguments used in starting up Sandbox, DynamoCLI, and DynamoWPFCLI. [PR](https://github.com/DynamoDS/Dynamo/pull/14526). This mode runs Dynamo offline and disables the following features:
+  * Sign-in and the ability to publish packages online
+  * Notification center
+  * ML node autocomplete requests are blocked
+  * Disables usage agreement (consent dialog)
 Additionally, the `DisableAnalytics` flag can be used to disable analytics even when Dynamo is running online.
 
 ### 2.19.3
