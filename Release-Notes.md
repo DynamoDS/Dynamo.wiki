@@ -9,6 +9,11 @@
   * Disables usage agreement (consent dialog)
 Additionally, the `DisableAnalytics` flag can be used to disable analytics even when Dynamo is running online.
 
+### 2.19.4
+#### Bug Fixes
+* The login button on splash screen reflects the current login state from in-process integrators
+* Displays correct user name information for the packages that have missing user.
+
 ### 2.19.3
 #### Bug Fixes
 * Fix an issue where Dynamo launch could be significantly slower if lots of packages installed contain custom nodes
