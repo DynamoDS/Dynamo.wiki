@@ -105,3 +105,5 @@ localapp = os.getenv(r'LOCALAPPDATA')
 sys.path.append(os.path.join(localapp, r'python-3.8.3-embed-amd64\Lib\site-packages'))
 import numpy as np
 ```
+
+If all this fails, you can refer to [Cyril Poupin's](https://forum.dynamobim.com/u/c.poupin) more lengthy process in this [Forum post]([Cyril Poupin](https://forum.dynamobim.com/u/c.poupin))
