@@ -107,5 +107,3 @@ import numpy as np
 ```
 
 If all this fails, you can refer to [Cyril Poupin's](https://forum.dynamobim.com/u/c.poupin) more lengthy process in this [Forum post](https://forum.dynamobim.com/t/how-to-install-python-modules-in-dynamo-core-runtime-2-8-0/52922/54)
-
-https://global.discourse-cdn.com/business6/uploads/dynamobim/original/3X/5/b/5bad41aa6bf2b56725e94ed7487ac1d24a4e4e47.gif
