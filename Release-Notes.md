@@ -8,31 +8,6 @@
   * ML node autocomplete requests are blocked
   * Disables usage agreement (consent dialog)
 Additionally, the `DisableAnalytics` flag can be used to disable analytics even when Dynamo is running online.
-•	Auto-migration of Formula node to Codeblock node during workspace deserialization. [PR](https://github.com/DynamoDS/Dynamo/pull/14196)
-•	Return more results for object based node autocomplete when using custom node output ports. [PR](https://github.com/DynamoDS/Dynamo/pull/14218)
-•	Display the proper language in the Splash Screen. [PR](https://github.com/DynamoDS/Dynamo/pull/14118)
-•	Updated Chart Nodes for Net6. [PR](https://github.com/DynamoDS/Dynamo/pull/14209)
-•	Add node info event and API under DynamoServices package for ProtoCore so libG could raise info message instead of warning message. Add mechanism for graph run to consume runtime infos and connect each of them with node. [PR](https://github.com/DynamoDS/Dynamo/pull/14234)
-•	Update sample graphs. [PR](https://github.com/DynamoDS/Dynamo/pull/14266)
-•	Progression work on the Package Manager - interactions between different parts of the package manager and between package manager and preferences screen  - added empty, loading, idle screens - work on the PacakgeDetailsExtension to allow hosting inside the PackageManager - misc refactor. [PR](https://github.com/DynamoDS/Dynamo/pull/14270) [PR](https://github.com/DynamoDS/Dynamo/pull/14278) [PR](https://github.com/DynamoDS/Dynamo/pull/14299)
-•	Switching from using the legacy search to the use of Lucene Search in the Dynamo Library. [PR](https://github.com/DynamoDS/Dynamo/pull/14287)
-•	Fixed remove item functionality by updating datacontext to the correct one containing the command. [PR](https://github.com/DynamoDS/Dynamo/pull/14334)
-•	PM: Versions now a drop-down allowing to install selected version instead of always installing the latest - install to selected folder option resurrection. [PR](https://github.com/DynamoDS/Dynamo/pull/14355)
-•	Clear any element binding data from DYN upon SaveAs. [PR](https://github.com/DynamoDS/Dynamo/pull/14394)
-•	PM: Pm search for packages – filters. [PR](https://github.com/DynamoDS/Dynamo/pull/14322)
-•	PM: removed the spacing between the filters bar and the datagrid. [PR](https://github.com/DynamoDS/Dynamo/pull/14406)
-•	Removing legacy search in Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/14413)
-•	PM: when downloading package, use will get notified with a short status message in the bottom-hand side of the UI - this message existed before, it is now brought back in the UI. [PR](https://github.com/DynamoDS/Dynamo/pull/14474)
-•	Update of splash screen image. [PR](https://github.com/DynamoDS/Dynamo/pull/14478)
-•	Set Dynamo locale based on setting or host. [PR](https://github.com/DynamoDS/Dynamo/pull/14486)
-•	Search: Support added for Select All (Ctrl-A).  [PR](https://github.com/DynamoDS/Dynamo/pull/14516)
-•	PM: adding changes connected to the votes behavior - voting for packages functionality reinstated - checking for user votes on loading - if the user has already voted for a package prevents from voting again - ui updates. [PR](https://github.com/DynamoDS/Dynamo/pull/14390)
-•	Dynamo now has the Gate node in the Out of the Box Library.  The gate node allows you control the execution in sections of you graph.  An open Gate passes data through unchanged.  A closed Gate sends no data downstream. [PR](https://github.com/DynamoDS/Dynamo/pull/14528)
-•	For Dynamo Player, the legacy behavior for setting an output was a renamed Watch node.  This method was still supported when the IsOutput property was introduced.  Dynamo Player is now deprecating the renamed Watch node method and adding support via Dynamo config file.  This config option will be removed in a future release. [PR](https://github.com/DynamoDS/Dynamo/pull/14575)
-•	Data.ParseJson and Data.StringifyJson nodes have been improved to support serialization of most Dynamo standard data types.   This includes all Geometry types except Topology and Color, Location and Image.  Data.Remember node has been moved from the GenerativeDesign package to Dynamo core library.  The new node has improved accuracy in how it stores and restores data. [PR](https://github.com/DynamoDS/Dynamo/pull/14111)
-•	PM: Now displays empty screen message if the user has not logged in. [PR](https://github.com/DynamoDS/Dynamo/pull/14610)
-•	Implemeting Lucene Search Category Based. [PR](https://github.com/DynamoDS/Dynamo/pull/14663)
-•	PM: now able to publish new package version from my packages. [PR](https://github.com/DynamoDS/Dynamo/pull/14723)
 ### 2.19.4
 #### Bug Fixes
 * The login button on splash screen reflects the current login state from in-process integrators
