@@ -39,6 +39,69 @@
 * Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box. PR
 * The coordinate system of a bounding box created by. BoundingBox.ByMinimumVolume is now less likely to flip its axes when the input geometry varies. PR
 
+#### Bug Fixes
+* Assigning a specific weight for each field (previously only node Name had a different weight) and increasing weight for Category. PR
+* Fix groups loose associations with notes and nested groups when a custom node is created - Fix crash when undoing a group to group addition. PR
+* Failure expanding library sub categories. PR
+* Fixing missing nodes in Lucene nodes search. PR
+* Remove componentDidMount function from LibraryItem component that forced the scroll to bottom on library search results. PR
+* Fixing regressions related to Node Autocomplete. PR
+* Removes useless functions and commented legacy code - Updates according to ES6+ and javaScript recommended standards. PR
+* Fix an issue where deleting a watch3d node would break rendering of meshes in the main background preview. PR
+* This PR renames the function that dispatch forward delete. event dispatchEvent to eventDispatcher avoiding side effects that prevent navigation to the clicked library category. PR
+* Fix for Packages tour (preventing crash). PR
+* Fix cast crash in HelixWatch3DViewModel. PR
+* Fixed the expected behavior for the search box to be disabled while the packages are being loaded. PR
+* Fix memory leaks from opening and closing Dynamo Splash Screen. PR PR PR
+* Fix bug with numeric display in preview bubbles. PR
+* Updated numeric input in PM: free input or use carets to increase/decrease number - used and restyled the IntegerUpDown control from DotNetProjects.Extended.Wpf.Toolkit, which is already part of DynamoCoreWpf. PR
+* Fixed an issue with double indexing of code block nodes within DynamoModel. PR
+* Quality of Life improvements to Graph Node Manager. PR
+* Improve searching speed in package manager. PR
+* Documentation: Changing the path of the PythonScript.txt so the warning message will be according to the user path. PR
+* Fix for element binding messagebox display on saveas. PR
+* Now only shows warning prompt if the node is a Python node. PR
+* Performance: Prioritize json loading over xaml loading. PR
+* Performance: Lucene search improvements. PR
+* Refine the node autocomplete ML confidence settings. PR
+* Nodes: changed order of zoom out states to favor package over preview off - priorities are Error > Warning > Info ; Frozen > Package > Preview > None. PR
+* Make sure the low confidence section only appears under ML recommendation mode. PR
+* Multiple Dynamo sessions can now use search independently. PR
+* Crash fix: Users with no votes are now able to start Dynamo. PR
+* PM: Previously the dependency property of the numeric control was an integer, which would work, but would be raising a conversion error in the background. PR
+* PM:  just shows the currently selected package download path. PR
+* PM: fixed a bug where my package would not initiate an install - attached RequestDownload handler. PR PR
+* PM: height offset conversion - removed - AmbiguousMatchException - caused by the extended PackageManagerSearchElementViewModel hiding the Model property inside the base class. Renaming to SearchElementModel solved the issue - refactor - created PackageManagerSearchElementViewModel property getters to allow the View to bind to the ViewModel, and not directly to the Model. PR
+* Set a timeOut value of 100 in Dynamo Preference Settings and apply that configuration on notification service request. PR
+* PM: disables the search bar functionality while the results are being loaded - removed the double-binding through textchanged AND property binding - simplified code for timed trigger of search via the DispatcherTimer - added value difference check to stop reapplying the same one over and over - removed unnecessary un-subscriptions. PR
+* PM: now honors active filters while searching - refactor existing filter workflow. PR
+* Fix unintended serialization of the SelectedIndex for Input nodes. PR
+* PM:  removed the ability to update package version if not the creator of the package. PR
+* Dynamo no longer truncates the rare case of Node Warnings that are a combination of multiple runtime and build warnings. PR
+* Trace mechanism has dropped support for insecure SOAP deserialization, and now requires clients to use strings. Data is still intended to be opaque for users. PR
+* Replace Application.Current with HostAnalyticsInfo.HostName check. PR
+* Fix performance issue with feature flags, and deadlock with CLI wrapper. PR PR
+* Add legacy trace warning when opening workspace. PR
+* Allow Watch3D nodes to run in software mode. PR
+* Add Guard for circular references that can impact Stringify.JSON and Remember node. PR
+* Improve Dynamo PreferenceSettings.Instance singleton behavior. PR
+* Fix a crash when using Dynamo for Revit dropdown nodes. PR
+* PM: The Publish package dialog now goes back to the first page when navigating away from the tab (on cancel only). PR PR
+* Enhance dragging experience: created an invisible border to occupy the title bar to help with dragging experience. PR
+* PM: attempt to fix a crash when uploading a package and clearing the upload handle on success. PR
+* PM: dynamo would issue a warning and fail to publish a package if an unqualified file is being used, such as a dyf file already under package control - this check is done when publishing the package locally, but I have incorrectly added it to the process of creating a build preview, which stops the process for both local and online submit workflow. PR
+* PM: dynamo would issue a warning and fail to publish a package if an unqualified file is being used, such as a dyf file already under package control - this check is done when publishing the package locally, but I have incorrectly added it to the process of creating a build preview, which stops the process for both local and online submit workflow. PR
+* PM: now allows package version to start with 0 - cannot have 0.0.0 package version. PR
+* Graphic Element scale dropdown: Added a switch case that converts enum to their. respective resource strings for units. PR
+* Add dropdown selection handler after binding. PR
+* Fixing Regressions reported after changes related to Category Based Search. PR
+* Don't save file to recent files list if saveas is canceled. PR
+* Block recommended nodes when TOU is not accepted. PR
+* Fix a bug where installing the ironPython package from the workspace references extension can add 2 ironPython items to the engine dropdown on python node. PR
+* Cherrypick Heartbeat Log and NodeAutocomplete crash fix. PR
+* Fix crash when parent node is deleted while node autocomplete menu is displayed. PR
+* Zoom Extents for the background preview is now more accurate and predictable regardless of the size of the Dynamo application window. PR
+
 ### 2.19.4
 #### Bug Fixes
 * The login button on splash screen reflects the current login state from in-process integrators
