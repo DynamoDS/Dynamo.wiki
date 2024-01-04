@@ -34,6 +34,11 @@
 * Implemeting Lucene Search Category Based. [PR](https://github.com/DynamoDS/Dynamo/pull/14663)
 * PM: now able to publish new package version from my packages. [PR](https://github.com/DynamoDS/Dynamo/pull/14723)
 
+#### Geometry Fixes:
+* Fix for regression in PolyCurve.ByThickeningCurveNormal node.
+* Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box. [PR](https://github.com/DynamoDS/Dynamo/pull/14386)
+* The coordinate system of a bounding box created by. BoundingBox.ByMinimumVolume is now less likely to flip its axes when the input geometry varies. [PR](https://github.com/DynamoDS/Dynamo/pull/14525)
+
 ### 2.19.4
 #### Bug Fixes
 * The login button on splash screen reflects the current login state from in-process integrators
