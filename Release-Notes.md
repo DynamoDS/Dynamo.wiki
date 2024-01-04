@@ -100,7 +100,7 @@ Bug Fixes:
 * Fix a bug where installing the ironPython package from the workspace references extension can add 2 ironPython items to the engine dropdown on python node. [PR](https://github.com/DynamoDS/Dynamo/pull/14756)
 * Cherrypick Heartbeat Log and NodeAutocomplete crash fix. [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
 * Fix crash when parent node is deleted while node autocomplete menu is displayed. [PR](https://github.com/DynamoDS/Dynamo/pull/14674)
-* Zoom Extents for the background preview is now more accurate and predictable regardless of the size of the Dynamo application window. PR
+* Zoom Extents for the background preview is now more accurate and predictable regardless of the size of the Dynamo application window. [PR](https://github.com/DynamoDS/Dynamo/pull/14674)
 
 ### 2.19.4
 #### Bug Fixes
