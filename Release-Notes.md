@@ -36,8 +36,8 @@
 
 #### Geometry Fixes:
 * Fix for regression in PolyCurve.ByThickeningCurveNormal node.
-* Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box. [PR](https://github.com/DynamoDS/Dynamo/pull/14386)
-* The coordinate system of a bounding box created by. BoundingBox.ByMinimumVolume is now less likely to flip its axes when the input geometry varies. [PR](https://github.com/DynamoDS/Dynamo/pull/14525)
+* Fixed a bug that caused BoundingBox.ToCuboid to return null for a zero-height (2D) bounding box.
+* The coordinate system of a bounding box created by. BoundingBox.ByMinimumVolume is now less likely to flip its axes when the input geometry varies. 
 
 Bug Fixes:
 * Assigning a specific weight for each field (previously only node Name had a different weight) and increasing weight for Category. [PR](https://github.com/DynamoDS/Dynamo/pull/14223)
