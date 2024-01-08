@@ -1,6 +1,7 @@
 ### 3.0.1
 #### Bug Fixes
-* Package publish documentation is restored and updated
+* Package publish documentation is updated and restored access by clicking an info icon at Package Manager window. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
+* Fixed the unresponsive Publish Current Workspace option, now a message box is displayed to the user if user tries to publish an unsaved custom node workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
 
 ### 3.0.0
 Supports ASM229 and ASM230.
