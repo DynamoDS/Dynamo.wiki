@@ -1,4 +1,6 @@
 ### 3.0.0
+Supports ASM229 and ASM230.
+
 #### [API Changes](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.0)
 
 #### User Enhancements:
