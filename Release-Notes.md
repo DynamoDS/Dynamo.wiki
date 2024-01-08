@@ -1,6 +1,8 @@
 ### 3.0.1
-#### Bug Fixes
+#### User Enhancements:
 * Updated sample files for Revit category. [PR](https://github.com/DynamoDS/Dynamo/pull/14775)
+
+#### Bug Fixes
 * Updated NodeAutoComplete ML data collection TOU blog hyperlink. [PR](https://github.com/DynamoDS/Dynamo/pull/14811)
 * Package publish documentation is updated and restored access by clicking an info icon at Package Manager window. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
 * Fixed the unresponsive Publish Current Workspace option, now a message box is displayed to the user if user tries to publish an unsaved custom node workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
