@@ -1,7 +1,11 @@
 ### 3.0.1
 #### Bug Fixes
+* Updated sample files for Revit category. [PR](https://github.com/DynamoDS/Dynamo/pull/14775)
+* Updated NodeAutoComplete ML data collection TOU blog hyperlink. [PR](https://github.com/DynamoDS/Dynamo/pull/14811)
 * Package publish documentation is updated and restored access by clicking an info icon at Package Manager window. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
 * Fixed the unresponsive Publish Current Workspace option, now a message box is displayed to the user if user tries to publish an unsaved custom node workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/14808)
+* Export workspace as Image option from Menu Item and ribbon restored. [PR](https://github.com/DynamoDS/Dynamo/pull/14809)
+* Graphic Scale Units setting dropdown localization restored. [PR](https://github.com/DynamoDS/Dynamo/pull/14810)
 
 ### 3.0.0
 Supports ASM229 and ASM230.
