@@ -1,3 +1,7 @@
+### 3.0.1
+#### Bug Fixes
+* Package publish documentation is restored and updated
+
 ### 3.0.0
 Supports ASM229 and ASM230.
 
