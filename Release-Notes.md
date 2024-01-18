@@ -1,3 +1,11 @@
+### 3.0.2
+#### Bug Fixes
+* Updates to Node AutoComplete ML TOU [PR](https://github.com/DynamoDS/Dynamo/pull/14825)
+* Modified the PackageVersions list so it will return the packages versions descending. [PR](https://github.com/DynamoDS/Dynamo/pull/14828)
+* PM: Removes retain folder structure option until it's fully baked. [PR](https://github.com/DynamoDS/Dynamo/pull/14813)
+* Multiline string readability is now improved in Watch Nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/14841)
+* Add con(text) to selection node initial warning. [PR](https://github.com/DynamoDS/Dynamo/pull/14833)
+
 ### 3.0.1
 #### User Enhancements:
 * Updated sample files for Revit category. [PR](https://github.com/DynamoDS/Dynamo/pull/14775)
