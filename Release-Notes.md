@@ -1,3 +1,11 @@
+### 3.0.3
+#### Bug Fixes
+* Apply the renaming tool to nodehelp docs so files with long names are hashed to shorter names with originial files deleted. [PR](https://github.com/DynamoDS/Dynamo/pull/14844)
+* Fix the bug that warning dialog should only to show up once when the user has attempted to load an existing dll from another path. [PR](https://github.com/DynamoDS/Dynamo/pull/14890)
+* Update Dynamo Samples [PR](https://github.com/DynamoDS/Dynamo/pull/14897)
+* Fix the bug that the 'AddPath' button came with the wrong style and behavior. Part of the PackageManager / Publish a Package /Markdown File Path. [PR](https://github.com/DynamoDS/Dynamo/pull/14889)
+* Fix the bug that the retain folder structure toggle in package manager publish workflow does not work as expected [PR] (https://github.com/DynamoDS/Dynamo/pull/14880)
+
 ### 3.0.2
 #### Bug Fixes
 * Updates to Node AutoComplete ML TOU [PR](https://github.com/DynamoDS/Dynamo/pull/14825)
