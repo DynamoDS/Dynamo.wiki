@@ -22,6 +22,8 @@
 
 `CTRL + O` Open an existing graph.
 
+`CTRL + T` Open an existing template.
+
 `CTRL + P` Toggle ‘Pan’ mode.
 
 `CTRL + S` Save the active file (dyn or dyf).
