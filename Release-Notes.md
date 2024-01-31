@@ -6,6 +6,11 @@
 * Fix the bug that the 'AddPath' button came with the wrong style and behavior. Part of the Package Manager / Publish a Package /Markdown File Path. [PR](https://github.com/DynamoDS/Dynamo/pull/14889)
 * Fix the bug that the retain folder structure toggle in Package Manager publish workflow does not work as expected [PR](https://github.com/DynamoDS/Dynamo/pull/14880)
 
+#### New Binaries
+* DynamoMLDataPipeline.dll
+
+An extension for DynamoMLDataPipeline(DynamoMLDataPipeline_ExtensionDefinition) has been added into the Dynamo extensions folder 
+
 ### 3.0.2
 #### Bug Fixes
 * Updates to Node AutoComplete ML TOU [PR](https://github.com/DynamoDS/Dynamo/pull/14825)
