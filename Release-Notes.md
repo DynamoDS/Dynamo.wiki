@@ -9,7 +9,7 @@
 #### New Binaries
 * DynamoMLDataPipeline.dll
 
-An extension for DynamoMLDataPipeline(DynamoMLDataPipeline_ExtensionDefinition) has been added into the Dynamo extensions folder 
+An extension for DynamoMLDataPipeline(DynamoMLDataPipeline_ExtensionDefinition.xml) has been added into the Dynamo extensions(bin/*/extensions) folder 
 
 ### 3.0.2
 #### Bug Fixes
