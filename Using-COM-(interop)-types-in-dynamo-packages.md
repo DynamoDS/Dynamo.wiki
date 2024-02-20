@@ -24,7 +24,7 @@ You can follow this example:
 public class Application
     {
         string m_sProdID = "SomeNamespace.Application";
-        public dynamic m_oApp = null;
+        public dynamic m_oApp = null; // Use dynamic so you do not need the PIA types
 
         public Application()
         {
