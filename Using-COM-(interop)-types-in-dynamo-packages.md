@@ -17,7 +17,7 @@ As for interop types, Dynamo will check if the interop types are equivalent usin
 ## How to avoid conflicts between embedded interop types
 Some packages have already been created with embedded interop types (ex CivilConnection). 
 Loading 2 packages with embedded interop assemblies that are not considered equivalent(different versions as defined [here](https://learn.microsoft.com/en-us/dotnet/framework/interop/type-equivalence-and-embedded-interop-types)) will cause a `package load error`.
-Because of this we suggest that package authors use dynamic binding (aka late binding) for interop types (solution is also described [here](https://blogs.iis.net/samng/the-pain-of-deploying-primary-interop-assemblies)).
+Because of this, we suggest that package authors use dynamic binding (aka late binding) for interop types (solution is also described [here](https://blogs.iis.net/samng/the-pain-of-deploying-primary-interop-assemblies)).
 
 You can follow this example:
 ```
