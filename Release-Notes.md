@@ -1,3 +1,15 @@
+### 3.0.4
+#### Bug Fixes
+* Show not authenticated message when user tries to use ML node autocomplete feature when not logged in. [PR](https://github.com/DynamoDS/Dynamo/pull/14959)
+* Feature flags retrieval and client startup should be controlled by `NoNetworkMode` startup configuration option [PR](https://github.com/DynamoDS/Dynamo/pull/14976)
+* Fix crash when ASM (adsk geometry lib) is not found in sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/14958)
+#### User Enhancements:
+* Add analytics for ML data pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/14936)
+
+#### Dependency Support
+* ASM 229 is no longer supported, ASM 230 is the only version of the geometry library this release supports. [PR](https://github.com/DynamoDS/Dynamo/pull/14954)
+
+
 ### 3.0.3
 #### Bug Fixes
 * Apply the renaming tool to nodehelp docs so files with long names are hashed to shorter names with originial files deleted as duplicate. [PR](https://github.com/DynamoDS/Dynamo/pull/14844)
