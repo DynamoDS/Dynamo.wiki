@@ -6,7 +6,7 @@
 #### User Enhancements:
 * Add analytics for ML data pipeline. [PR](https://github.com/DynamoDS/Dynamo/pull/14936)
 
-#### Dependency Support
+#### ASM Version Support
 * ASM 229 is no longer supported, ASM 230 is the only version of the geometry library this release supports. [PR](https://github.com/DynamoDS/Dynamo/pull/14954)
 
 
