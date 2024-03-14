@@ -1,3 +1,17 @@
+### 2.19.5 (WIP)
+#### Bug Fixes
+* Fix incorrect confidence score display in ML suggestions. [PR](https://github.com/DynamoDS/Dynamo/pull/14829)
+* Fix Export workspace as Image option from Menu Item. [PR](https://github.com/DynamoDS/Dynamo/pull/14809)
+* Fix a bug that lauching Dynamo Preferences panel would cause preview bubble to display incorrectly.[PR](https://github.com/DynamoDS/Dynamo/pull/14766)
+
+
+https://github.com/DynamoDS/Dynamo/pull/14841
+https://github.com/DynamoDS/Dynamo/pull/14497
+https://github.com/DynamoDS/Dynamo/pull/14492
+https://github.com/DynamoDS/Dynamo/pull/14523
+#### User Enhancements:
+* Add warning text to selection node's initial warning. [PR](https://github.com/DynamoDS/Dynamo/pull/14833)
+
 ### 3.0.4
 #### Bug Fixes
 * Show not authenticated message when user tries to use ML node autocomplete feature when not logged in. [PR](https://github.com/DynamoDS/Dynamo/pull/14959)
