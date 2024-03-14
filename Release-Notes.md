@@ -3,14 +3,13 @@
 * Fix incorrect confidence score display in ML suggestions. [PR](https://github.com/DynamoDS/Dynamo/pull/14829)
 * Fix Export workspace as Image option from Menu Item. [PR](https://github.com/DynamoDS/Dynamo/pull/14809)
 * Fix a bug that lauching Dynamo Preferences panel would cause preview bubble to display incorrectly.[PR](https://github.com/DynamoDS/Dynamo/pull/14766)
+* Re enable copy/paste capabilities for library searchBar [PR](https://github.com/DynamoDS/Dynamo/pull/14492)
 
-
-https://github.com/DynamoDS/Dynamo/pull/14841
-https://github.com/DynamoDS/Dynamo/pull/14497
-https://github.com/DynamoDS/Dynamo/pull/14492
-https://github.com/DynamoDS/Dynamo/pull/14523
 #### User Enhancements:
 * Add warning text to selection node's initial warning. [PR](https://github.com/DynamoDS/Dynamo/pull/14833)
+* Multiline string to be better readable in Watch Node.[PR](https://github.com/DynamoDS/Dynamo/pull/14841)
+* Refine the node autocomplete ML confidence settings.[PR](https://github.com/DynamoDS/Dynamo/pull/14497)
+* Skip Lucene indexing process in UIless mode.[PR](https://github.com/DynamoDS/Dynamo/pull/14523)
 
 ### 3.0.4
 #### Bug Fixes
