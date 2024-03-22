@@ -1,9 +1,14 @@
-### 2.19.5 (WIP)
+### 2.19.5
 #### Bug Fixes
 * Fix incorrect confidence score display in ML suggestions. [PR](https://github.com/DynamoDS/Dynamo/pull/14829)
 * Fix Export workspace as Image option from Menu Item. [PR](https://github.com/DynamoDS/Dynamo/pull/14809)
-* Fix a bug that lauching Dynamo Preferences panel would cause preview bubble to display incorrectly.[PR](https://github.com/DynamoDS/Dynamo/pull/14766)
-* Re enable copy/paste capabilities for library searchBar [PR](https://github.com/DynamoDS/Dynamo/pull/14492)
+* Fix a bug that launching Dynamo Preferences panel would cause preview bubble to display incorrectly.[PR](https://github.com/DynamoDS/Dynamo/pull/14766)
+* Re-enable copy/paste capabilities for library searchBar [PR](https://github.com/DynamoDS/Dynamo/pull/14492)
+* Fix a bug certain binaries are not correctly signed [PR](https://github.com/DynamoDS/Dynamo/pull/15017)
+* Fix a bug that closing splash screen with "Dont show this again" will not persist such setting [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
+* Fix graph update for primitive input nodes that are first initialized to null [PR](https://github.com/DynamoDS/Dynamo/pull/15020)
+* Fix the bug that offset not working for a straight PolyCurve in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15029)
+* Fix crash/freeze on systems with no AdskIdentityManager or any ADSK product [PR](https://github.com/DynamoDS/Dynamo/pull/15042)
 
 #### User Enhancements:
 * Add warning text to selection node's initial warning. [PR](https://github.com/DynamoDS/Dynamo/pull/14833)
