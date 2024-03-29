@@ -5,9 +5,9 @@ Dynamo uses what's called the [Embeddable Package](https://docs.python.org/3/usi
 
 Dynamo creates the Python home dynamically, so first of all you'll need to run any graph that contains a Python node using the `CPython3` engine.
 
-![Creating Python Home](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/01-Creating-Python-Home_.jpg)
+![Creating Python Home](https://github.com/DynamoDS/Dynamo/assets/32665108/fe5d6eb4-0ee2-4e38-909c-ede41e0e6198)
 
-Open up a new Dynamo graph, place a single `Python node` **[1]**, double-click on the Python node to open up the `Python editor`, change the engine dropdown to `CPython3` **[2]** and run the graph **[3]**. There is no need to save it!
+Open up a new Dynamo graph, place a single `Python node` **[1]**, double-click on the Python node to open up the `Python editor`, the `CPython3` engine is selected by default. There is no need to save it!
 
 ![Python Home Created](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/02-Python-Home-Created_2.jpg)
 
@@ -16,6 +16,7 @@ After this, the Python home will be created under your local application data fo
 What `<VERSION>` you see will depend on the version of Python Dynamo is using:
 - For Dynamo 2.7, this is Python version `3.7.3`
 - For Dynamo 2.8, this is Python version `3.8.3`
+- For Dynamo 3.0, this is Python version `3.9.12`
 - For all other versions of Dynamo, or if you are in doubt which is the correct version, you can always run this code in a Python node to ask Dynamo 😄
 
 ```python
@@ -29,7 +30,7 @@ OUT = sys.version
 
 If you are familiar with a regular Python installation, you'll notice the structure is different, but most of the components are there:
 - DLL and PYD files are lying in the base folder rather than a subfolder. No big deal.
-- Standard Lib is actually zipped in `python38.zip`. There is no need to extract it or add it to the path to use it, which is pretty amazing!
+- Standard Lib is actually zipped in `python39.zip`. There is no need to extract it or add it to the path to use it, which is pretty amazing!
 - There is no `Scripts` folder and `pip` is nowhere to be found **[7]**. This is a known caveat but it can be solved.
 
 # Installing PIP
@@ -42,7 +43,7 @@ In order to make `pip` available please follow these steps:
 
 ![Fixing Pip Path](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/05-Fixing-Pip-Path.jpg)
 
-2. Edit the file named `python38._pth` **[11]** in Dynamo's Python home by opening with Notepad, removing the `#` in the last line so that it reads `import site` **[12]**.
+2. Edit the file named `python39._pth` **[11]** in Dynamo's Python home by opening with Notepad, removing the `#` in the last line so that it reads `import site` **[12]**.
 
 ![Command Prompt](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/18/06-Command-Prompt.jpg)
 
@@ -50,7 +51,7 @@ In order to make `pip` available please follow these steps:
 
 ![Get Pip](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/07-Install-Pip.jpg)
 
-4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]**, which will download and install pip - a successful install will be returned **[16]**. Don't worry about the warnings related to the `PATH`, as Dynamo does not need that. 
+4. Now that you are in the correct folder, you can run `python get-pip.py` **[15]** (the command may vary for you based on your local python installation), which will download and install pip - a successful install will be returned **[16]**. Don't worry about the warnings related to the `PATH`, as Dynamo does not need that. 
 
 ![Pip installed](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/08-Pip-installed.jpg)
 
@@ -66,7 +67,7 @@ If you have closed the `Command prompt`, you will need to navigate to the `Scrip
 
 # Anything else?
 
-![Using an Imported Library](https://dynamobim.org/wp-content/uploads/forum-assets/sol-amour/08/19/10-Using-an-Installed-Library.jpg)
+![Using an Imported Library](https://github.com/DynamoDS/Dynamo/assets/32665108/f589476b-a2c0-49e3-9f82-b1afec16a02b)
 
 You might be surprised but no. Installed libraries are already available for `import` **[21]**, you don't need to add anything to `sys.path` or do anything special. Simply import any of your installed libraries as normal! 
 
