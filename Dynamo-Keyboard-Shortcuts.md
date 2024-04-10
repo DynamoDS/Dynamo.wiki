@@ -152,5 +152,3 @@
 `Delete` Removes the selected node(s) from the workspace.
 
 
-
-# Deprecated Keyboard Shortcuts:
