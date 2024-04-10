@@ -154,4 +154,3 @@
 
 
 # Deprecated Keyboard Shortcuts:
-_`CTRL + T` Opens the presets window (deprecated and not serialized into the file as of 2.0, but still accessible via shortcut in 2.1). Requires a node capable of having a preset be selected in order to avoid an error message, so it’s unlikely you’ll manage this with selection from the geometry side without use of CTRL + A or TAB keyboard shortcuts._
