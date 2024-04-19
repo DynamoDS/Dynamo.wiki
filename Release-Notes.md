@@ -19,15 +19,15 @@
 - Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
 
 #### User Enhancements
-- As a Dynamo user, I want to create new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871)
+- As a Dynamo user, I want to create new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871) [PR](https://github.com/DynamoDS/Dynamo/pull/14982)
 > - Ctrl + T as shortcut
-> - Opening a template should create a new home workspace which inherits all the graph elements from template including graph properties
+> - Opening a template should create a new home workspace which inherits all the graph elements from template including graph properties [PR](https://github.com/DynamoDS/Dynamo/pull/15073)
 
 - As a Dynamo user, I want improved notification center experience in Dynamo so I can be informed about Dynamo local notifications
 > * Improved localization: "No notifications" dialog and related message not translated [PR](https://github.com/DynamoDS/Dynamo/pull/15002)
 > - As a Dynamo dev, I want to revise notification bell tooltip
-> - As a Dynamo User, I want links in the notifications to always open in external browser
-> - As a Dynamo User, I would like to dismiss notifications panel by clicking outside the panel
+> - As a Dynamo User, I want links in the notifications to always open in external browser [PR](https://github.com/DynamoDS/Dynamo/pull/14807)
+> - As a Dynamo User, I would like to dismiss notifications panel by clicking outside the panel [PR](https://github.com/DynamoDS/Dynamo/pull/14734)
 > - As a Dynamo user, I want better visual hierarchy for Notifications Panel.
 
 - As a Dynamo user I want to try the new ASM paneling interface un experiment mode
@@ -39,42 +39,32 @@
 > - Create node to return all vertices for given panel
 
 - As a Dynamo user, I want Dynamo to be more performing
-> - As a Dynamo dev, I want to improve Dynamo graph loading Part I
-> - As a Dynamo dev, I want to expose Instancing as User Features vs Feature Flag
-> - Dynamo UI refresh made UX lag worse when working with large scale graph
+> - As a Dynamo user, I want Dynamo to improve graph loading performance [PR](https://github.com/DynamoDS/Dynamo/pull/14929)
+> - As a Dynamo use, I want to turn Geometry Instancing on/off in Preferences Panel [PR](https://github.com/DynamoDS/Dynamo/pull/14675)
 
 - Look and feel
-> - As a dynamo user, I would like the library to have a higher density
-> - Drag & Drop .dyn file feature
-> - As a Dynamo dev, I want to integrate first batch of new node icons to DynamoCore
+> - As a dynamo user, I would like the library to have a higher density [PR](https://github.com/DynamoDS/Dynamo/pull/14881)
+> - As a Dynamo user, I want to see clearer node icons in higher resolutions [PR](https://github.com/DynamoDS/Dynamo/pull/14942)
+> - As a Dynamo user, I want to maintain the density in library after using new node icons with high resolution [PR](https://github.com/DynamoDS/Dynamo/pull/15087)
 
 - As a Dynamo user, I want to use TSpline nodes OOTB from Dynamo
-> - As a Dynamo dev, I want to move the TSplines nodes into OOTB and remove it from experimental mode.
-> - As a Dynamo Dev, I want the TSplines nodes to be available in the lucene search.
-> - As a Dynamo Dev, I want to update the ML model with the TSplines nodes.
+> - As a Dynamo user, I want to use the TSplines nodes from OOTB Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14923)
+> - As a Dynamo user, I want the TSplines nodes to be available in the search [PR](https://github.com/DynamoDS/Dynamo/pull/14965)
+> - As a Dynamo user, I want to see TSplines nodes from Node AutoComplete results
+
+- As a Dynamo user, I want Dynamo home experience more consistent with other Autodesk design tools (Dev Build only)
+> - Drag & Drop .dyn file to open in new Dynamo home [PR](https://github.com/DynamoDS/Dynamo/pull/15059)
 
 - As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
-- As a Dynamo user, I want to know that the Preference Panel is a blocking action
-- Clicking on Sign In dropdown does nothing while signed out
-- run preview tooltip does not actually describe what it does.
-- As a Dynamo user, I would like to node to remain selected when dragging it into a group
-- Group expander icon not visible when group colour is grey
-- Dash in the middle of a sentence should not be converted to bullet
-- Implement generic settings route
-- As a Dynamo dev, I want to improve Packages guided tour improvements.
-- As a dynamo dev, I want to improve the node icon loading mechanism so that large scale graphs load faster
-- Add tooltip on sign out button
-- Incorrect confirmation message wording when resetting package changes
-- Update versions of LiveChartsCore.SkiaSharpView
-- Packages guided tour not pointing to the right sample package
-- As a Dynamo dev, I want "Don't show this screen again" setting saved on splash screen closing
-- Add tooltip on sign out button in splash screen
-- Update version of urllib3 in librarie.js to address vulnerabilities
-- As a Dynamo user, I want consistent experience when using Dynamo number slider
-- Add warning message for 2.x packages loaded on Dynamo 3.0
-- As a Dynamo dev, I want to maintain the density in library after using new node icons with high resolution
-- Clicking on packages in Package details window no longer crashes Dynamo
-
+- As a Dynamo user, I want to know that the Preference Panel is a blocking action [PR](https://github.com/DynamoDS/Dynamo/pull/14778)
+- As a Dynamo user, I want a better run preview tooltip actually describe what it does [PR](https://github.com/DynamoDS/Dynamo/pull/14842)
+- As a Dynamo user, I would like to node to remain selected when dragging it into a group [PR](https://github.com/DynamoDS/Dynamo/pull/14986)
+- Dash in the middle of a sentence should not be converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/14996)
+- As a Dynamo user, I want to improve Packages guided tour improvements [PR](https://github.com/DynamoDS/Dynamo/pull/14870)
+- As a Dynamo user, I want correct confirmation message wording when resetting package changes [PR](https://github.com/DynamoDS/Dynamo/pull/14850)
+- As a Dynamo user, I want "Don't show this screen again" setting saved on splash screen closing [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
+- As a Dynamo user, I want consistent experience when using Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
+- Add warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
 
 #### New Binaries
 - System.Buffers.dll
