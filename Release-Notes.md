@@ -6,17 +6,13 @@
 - Fixed a bug that package author could publishing a version for another package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
 - Fixed a bug that Custom selection expander overlapped with long key string [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
 - Fixed a bug that unhandled exception from extensions cause crash of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
-- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit
-- Fixed a bug that Group menu has strange background color
-- Fixed a bug that Clockwork nodes not working with IronPython2
-- Fixed a bug that Package manager not preserving sort order after search
-- Fixed a bug that "Python.Included.SciPy.dll" file not versioned
-- Fixed a bug that "libSkiaSharp.dll" and "libHarfBuzzSharp.dll" files not versioned
-- Fixed a bug that Latest solar analysis package not loading nodes
-- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player
-- Fixed a bug that Documentation browser blank
-- Fixed a bug that TrackEvent doesn't send playerId attribute to ADP
-- Fixed a bug that Dynamo won't start from Revit
+- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit [PR](https://github.com/DynamoDS/Dynamo/pull/14878) [PR](https://github.com/DynamoDS/Dynamo/pull/14917)
+- Fixed a bug that Clockwork nodes not working with IronPython2 package from Dynamo team
+- Fixed a bug that Package manager not preserving sort order after search [PR](https://github.com/DynamoDS/Dynamo/pull/15054)
+- Fixed a bug that "Python.Included.SciPy.dll" file not versioned [PR](https://github.com/DynamoDS/Dynamo/pull/15055)
+- Fixed a bug that Latest solar analysis package from Dynamo team not loading nodes
+- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
+- Fixed a bug that Dynamo won't start from Revit due to Python engines failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
 - Fixed a bug that Regression: Typing upper "V" in search pastes clipboard
 - Fixed a bug that ImportExport_Data to Excel sample without data
 - Fixed a bug that Dependency conflict between Dynamo and FormaRevit AddIn
