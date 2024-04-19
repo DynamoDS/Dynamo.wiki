@@ -13,13 +13,10 @@
 - Fixed a bug that Latest solar analysis package from Dynamo team not loading nodes
 - Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
 - Fixed a bug that Dynamo won't start from Revit due to Python engines failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
-- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard
-- Fixed a bug that ImportExport_Data to Excel sample without data
-- Fixed a bug that Dependency conflict between Dynamo and FormaRevit AddIn
-- Fixed a bug that Close button on Dynamo splash screen not working
-- Fixed a bug that Dynamo splash screen not localized
+- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard [PR](https://github.com/DynamoDS/Dynamo/pull/14981)
+- Fixed a bug that Close button on Dynamo splash screen not working [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
+- Fixed a bug that certain button and tooltips on Dynamo splash screen not localized [PR](https://github.com/DynamoDS/Dynamo/pull/15065)
 - Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
-- Fixed a bug that Dynamo freezes on startup
 
 #### User Enhancements
 - As a Dynamo user, I want to create new workspace based on templates
