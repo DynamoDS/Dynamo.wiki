@@ -38,7 +38,7 @@
 > - Add node for conversion of panels to surface/polygons
 > - Create node to return all vertices for given panel
 
-- As a Dynamo user, I want Dynamo to be more performing
+- As a Dynamo user, I want Dynamo to be more Performant
 > - As a Dynamo user, I want Dynamo to improve graph loading performance [PR](https://github.com/DynamoDS/Dynamo/pull/14929)
 > - As a Dynamo use, I want to turn Geometry Instancing on/off in Preferences Panel [PR](https://github.com/DynamoDS/Dynamo/pull/14675)
 
