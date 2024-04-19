@@ -1,4 +1,4 @@
-### 3.1.0(WIP)
+### 3.1.0
 #### Bug Fixes
 - Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
 - Fixed a bug that Paste operation in library triggers paste in workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
@@ -49,10 +49,13 @@
 
 - As a Dynamo user, I want to use TSpline nodes OOTB from Dynamo
 > - As a Dynamo user, I want to use the TSplines nodes from OOTB Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14923)
+> - TSpline nodes are removed from experiment mode in Preference Panel temporarily
+> - Add icon to all TSpline nodes to share
 > - As a Dynamo user, I want the TSplines nodes to be available in the search [PR](https://github.com/DynamoDS/Dynamo/pull/14965)
 > - As a Dynamo user, I want to see TSplines nodes from Node AutoComplete results
 
 - As a Dynamo user, I want Dynamo home experience more consistent with other Autodesk design tools (Dev Build only)
+> - The new Dynamo Home experience is available when built locally, more to come in 3.2 release
 > - Drag & Drop .dyn file to open in new Dynamo home [PR](https://github.com/DynamoDS/Dynamo/pull/15059)
 
 - As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
