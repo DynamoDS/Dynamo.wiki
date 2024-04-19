@@ -19,7 +19,7 @@
 - Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
 
 #### User Enhancements
-- As a Dynamo user, I want to create new workspace based on templates
+- As a Dynamo user, I want to create new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871)
 > - Ctrl + T as shortcut
 > - Opening a template should create a new home workspace which inherits all the graph elements from template including graph properties
 
@@ -48,9 +48,12 @@
 > - Drag & Drop .dyn file feature
 > - As a Dynamo dev, I want to integrate first batch of new node icons to DynamoCore
 
-- Remove dependency on ProtoGeometry from direct manipulation extension and replace with primitive geometry classes
-- As a dynamo user, I want to access all available package details via package details extension
-- As a Dynamo User, I want to include pins on wires in tab-selection behavior
+- As a Dynamo user, I want to use TSpline nodes OOTB from Dynamo
+> - As a Dynamo dev, I want to move the TSplines nodes into OOTB and remove it from experimental mode.
+> - As a Dynamo Dev, I want the TSplines nodes to be available in the lucene search.
+> - As a Dynamo Dev, I want to update the ML model with the TSplines nodes.
+
+- As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
 - As a Dynamo user, I want to know that the Preference Panel is a blocking action
 - Clicking on Sign In dropdown does nothing while signed out
 - run preview tooltip does not actually describe what it does.
@@ -58,27 +61,16 @@
 - Group expander icon not visible when group colour is grey
 - Dash in the middle of a sentence should not be converted to bullet
 - Implement generic settings route
-
-
 - As a Dynamo dev, I want to improve Packages guided tour improvements.
 - As a dynamo dev, I want to improve the node icon loading mechanism so that large scale graphs load faster
 - Add tooltip on sign out button
 - Incorrect confirmation message wording when resetting package changes
 - Update versions of LiveChartsCore.SkiaSharpView
 - Packages guided tour not pointing to the right sample package
-
-- As a Dynamo dev, I want to move the TSplines nodes into OOTB and remove it from experimental mode.
-- As a Dynamo Dev, I want the TSplines nodes to be available in the lucene search.
-- As a Dynamo Dev, I want to update the ML model with the TSplines nodes.
-
 - As a Dynamo dev, I want "Don't show this screen again" setting saved on splash screen closing
-- As a Dynamo dev, I want to provide API for workspace meta data for recent file list in App Home
 - Add tooltip on sign out button in splash screen
 - Update version of urllib3 in librarie.js to address vulnerabilities
-- As a Dynamo Dev, I want to refactor checksum computation needed for the Dynamo ML Data Pipeline
 - As a Dynamo user, I want consistent experience when using Dynamo number slider
-- As a Dynamo dev, I want to take over Dynamo home page react app from Archilizer
-- As a Dynamo dev, I want to hide new App Home under feature flag
 - Add warning message for 2.x packages loaded on Dynamo 3.0
 - As a Dynamo dev, I want to maintain the density in library after using new node icons with high resolution
 - Clicking on packages in Package details window no longer crashes Dynamo
