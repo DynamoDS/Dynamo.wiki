@@ -1,22 +1,4 @@
 ### 3.1.0
-#### Bug Fixes
-- Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
-- Fixed a bug that Paste operation in library triggers paste in workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
-- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
-- Fixed a bug that package author could publishing a version for another package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
-- Fixed a bug that Custom selection expander overlapped with long key string [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
-- Fixed a bug that unhandled exception from extensions cause crash of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
-- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit [PR](https://github.com/DynamoDS/Dynamo/pull/14878) [PR](https://github.com/DynamoDS/Dynamo/pull/14917)
-- Fixed a bug that Clockwork nodes not working with IronPython2 package from Dynamo team
-- Fixed a bug that Package manager not preserving sort order after search [PR](https://github.com/DynamoDS/Dynamo/pull/15054)
-- Fixed a bug that "Python.Included.SciPy.dll" file not versioned [PR](https://github.com/DynamoDS/Dynamo/pull/15055)
-- Fixed a bug that Latest solar analysis package from Dynamo team not loading nodes
-- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
-- Fixed a bug that Dynamo won't start from Revit due to Python engines failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
-- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard [PR](https://github.com/DynamoDS/Dynamo/pull/14981)
-- Fixed a bug that Close button on Dynamo splash screen not working [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
-- Fixed a bug that certain button and tooltips on Dynamo splash screen not localized [PR](https://github.com/DynamoDS/Dynamo/pull/15065)
-- Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
 
 #### User Enhancements
 - As a Dynamo user, I want to create new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871) [PR](https://github.com/DynamoDS/Dynamo/pull/14982)
@@ -69,6 +51,25 @@
 > - As a Dynamo user, I want "Don't show this screen again" setting saved on splash screen closing [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
 > - As a Dynamo user, I want consistent experience when using Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
 > - Add warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
+
+#### Bug Fixes
+- Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
+- Fixed a bug that Paste operation in library triggers paste in workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
+- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
+- Fixed a bug that package author could publishing a version for another package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
+- Fixed a bug that Custom selection expander overlapped with long key string [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
+- Fixed a bug that unhandled exception from extensions cause crash of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
+- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit [PR](https://github.com/DynamoDS/Dynamo/pull/14878) [PR](https://github.com/DynamoDS/Dynamo/pull/14917)
+- Fixed a bug that Clockwork nodes not working with IronPython2 package from Dynamo team
+- Fixed a bug that Package manager not preserving sort order after search [PR](https://github.com/DynamoDS/Dynamo/pull/15054)
+- Fixed a bug that "Python.Included.SciPy.dll" file not versioned [PR](https://github.com/DynamoDS/Dynamo/pull/15055)
+- Fixed a bug that Latest solar analysis package from Dynamo team not loading nodes
+- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
+- Fixed a bug that Dynamo won't start from Revit due to Python engines failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
+- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard [PR](https://github.com/DynamoDS/Dynamo/pull/14981)
+- Fixed a bug that Close button on Dynamo splash screen not working [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
+- Fixed a bug that certain button and tooltips on Dynamo splash screen not localized [PR](https://github.com/DynamoDS/Dynamo/pull/15065)
+- Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
 
 #### New Binaries
 - System.Buffers.dll
