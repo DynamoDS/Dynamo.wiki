@@ -80,6 +80,9 @@
 - System.Runtime.CompilerServices.Unsafe.dll
 - DSOffice.resources.dll
 
+#### Known issues
+- Localization of panel nodes help documentation will be available in next Dynamo release(3.2.0)
+
 
 ### 2.19.5
 #### Bug Fixes
