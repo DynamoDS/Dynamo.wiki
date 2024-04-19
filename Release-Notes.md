@@ -1,14 +1,11 @@
 ### 3.1.0(WIP)
 #### Bug Fixes
 - Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
-- Fixed a bug that Surface.TrimWithEdgeLoops node behaves incorrectly
-- Fixed a bug that Paste operation in library triggers paste in workspace
-- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node
-- Fixed a bug that Prevent publishing a version for another package
-- Fixed a bug that Custom selection expander overlapped with long key string
-- Fixed a bug that "No notifications" dialog and related message not translated
-- Fixed a bug that Extensions cause crash of Dynamo
-- Fixed a bug that Disable cancel button in initial publish package screen
+- Fixed a bug that Paste operation in library triggers paste in workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
+- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
+- Fixed a bug that package author could publishing a version for another package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
+- Fixed a bug that Custom selection expander overlapped with long key string [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
+- Fixed a bug that unhandled exception from extensions cause crash of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
 - Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit
 - Fixed a bug that Group menu has strange background color
 - Fixed a bug that Clockwork nodes not working with IronPython2
@@ -30,6 +27,8 @@
 
 #### User Enhancements
 - As a Dynamo user, I want to create new workspace based on templates
+- As a Dynamo user, I want improved notification center experience in Dynamo so I can be informed about Dynamo local notifications
+> * Improved localization: "No notifications" dialog and related message not translated [PR](https://github.com/DynamoDS/Dynamo/pull/15002)
 - Remove dependency on ProtoGeometry from direct manipulation extension and replace with primitive geometry classes
 - Measure download latency for packages served from S3
 - As a dynamo user, I want to access all available package details via package details extension
