@@ -58,16 +58,17 @@
 > - The new Dynamo Home experience is available when built locally, more to come in 3.2 release
 > - Drag & Drop .dyn file to open in new Dynamo home [PR](https://github.com/DynamoDS/Dynamo/pull/15059)
 
-- As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
-- As a Dynamo user, I want to know that the Preference Panel is a blocking action [PR](https://github.com/DynamoDS/Dynamo/pull/14778)
-- As a Dynamo user, I want a better run preview tooltip actually describe what it does [PR](https://github.com/DynamoDS/Dynamo/pull/14842)
-- As a Dynamo user, I would like to node to remain selected when dragging it into a group [PR](https://github.com/DynamoDS/Dynamo/pull/14986)
-- Dash in the middle of a sentence should not be converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/14996)
-- As a Dynamo user, I want to improve Packages guided tour improvements [PR](https://github.com/DynamoDS/Dynamo/pull/14870)
-- As a Dynamo user, I want correct confirmation message wording when resetting package changes [PR](https://github.com/DynamoDS/Dynamo/pull/14850)
-- As a Dynamo user, I want "Don't show this screen again" setting saved on splash screen closing [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
-- As a Dynamo user, I want consistent experience when using Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
-- Add warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
+- Quality of Life improvements
+> - As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
+> - As a Dynamo user, I want to know that the Preference Panel is a blocking action [PR](https://github.com/DynamoDS/Dynamo/pull/14778)
+> - As a Dynamo user, I want a better run preview tooltip actually describe what it does [PR](https://github.com/DynamoDS/Dynamo/pull/14842)
+> - As a Dynamo user, I would like to node to remain selected when dragging it into a group [PR](https://github.com/DynamoDS/Dynamo/pull/14986)
+> - Dash in the middle of a sentence should not be converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/14996)
+> - As a Dynamo user, I want to improve Packages guided tour improvements [PR](https://github.com/DynamoDS/Dynamo/pull/14870)
+> - As a Dynamo user, I want correct confirmation message wording when resetting package changes [PR](https://github.com/DynamoDS/Dynamo/pull/14850)
+> - As a Dynamo user, I want "Don't show this screen again" setting saved on splash screen closing [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
+> - As a Dynamo user, I want consistent experience when using Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
+> - Add warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
 
 #### New Binaries
 - System.Buffers.dll
