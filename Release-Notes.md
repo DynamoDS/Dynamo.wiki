@@ -1,75 +1,75 @@
 ### 3.1.0
 
 #### User Enhancements
-- As a Dynamo user, I want to create new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871) [PR](https://github.com/DynamoDS/Dynamo/pull/14982)
-> - Ctrl + T as shortcut
-> - Opening a template should create a new home workspace which inherits all the graph elements from template including graph properties [PR](https://github.com/DynamoDS/Dynamo/pull/15073)
+- Added the option to create a new workspace based on templates [PR](https://github.com/DynamoDS/Dynamo/pull/14871) [PR](https://github.com/DynamoDS/Dynamo/pull/14982)
+> - Implemented Ctrl + T as a shortcut for creating a template-based workspace
+> - Enabled opening a template to create a new home workspace that inherits all graph elements from the template, including graph properties  [PR](https://github.com/DynamoDS/Dynamo/pull/15073)
 
-- As a Dynamo user, I want improved notification center experience in Dynamo so I can be informed about Dynamo local notifications
-> * Improved localization: "No notifications" dialog and related message not translated [PR](https://github.com/DynamoDS/Dynamo/pull/15002)
-> - As a Dynamo dev, I want to revise notification bell tooltip
-> - As a Dynamo User, I want links in the notifications to always open in external browser [PR](https://github.com/DynamoDS/Dynamo/pull/14807)
-> - As a Dynamo User, I would like to dismiss notifications panel by clicking outside the panel [PR](https://github.com/DynamoDS/Dynamo/pull/14734)
-> - As a Dynamo user, I want better visual hierarchy for Notifications Panel.
+- Notification center experience 
+> * Added a translated message when there are no notifications [PR](https://github.com/DynamoDS/Dynamo/pull/15002)
+> - Revised the notification bell tooltip
+> - Ensured that links in notifications always open in an external browser  [PR](https://github.com/DynamoDS/Dynamo/pull/14807)
+> - Made the notifications panel dismissible by clicking outside the panel [PR](https://github.com/DynamoDS/Dynamo/pull/14734)
+> - Improved the visual hierarchy for the Notifications Panel
 
-- As a Dynamo user I want to try the new ASM paneling interface in Experimental mode
-> - Add icons for paneling nodes
-> - Add node help docs, screenshots, and sample DYNs for paneling nodes
-> - Improve boundary condition input for Paneling nodes
-> - Add node and port xml documentation for all paneling nodes
-> - Add node for conversion of panels to surface/polygons
-> - Create node to return all vertices for given panel
+- New ASM paneling interface in experiment mode
+> - Added icons for paneling nodes
+> - Added help docs, screenshots, and sample DYNs for paneling nodes
+> - Improved boundary condition input for Paneling nodes
+> - Added node and port XML documentation for all paneling nodes
+> - Added node for conversion of panels to surface/polygons
+> - Created a node to return all vertices for a given panel
 
-- As a Dynamo user, I want Dynamo to be more Performant
-> - As a Dynamo user, I want Dynamo to improve graph loading performance [PR](https://github.com/DynamoDS/Dynamo/pull/14929)
-> - As a Dynamo use, I want to turn Geometry Instancing on/off in Preferences Panel [PR](https://github.com/DynamoDS/Dynamo/pull/14675)
+- Performance improvements
+> - Enhanced graph loading performance [PR](https://github.com/DynamoDS/Dynamo/pull/14929)
+> - Enabled Geometry Instancing to be turned on/off in the Preferences panel [PR](https://github.com/DynamoDS/Dynamo/pull/14675)
 
 - Look and feel
-> - As a dynamo user, I would like the library to have a higher density [PR](https://github.com/DynamoDS/Dynamo/pull/14881)
-> - As a Dynamo user, I want to see clearer node icons in higher resolutions [PR](https://github.com/DynamoDS/Dynamo/pull/14942)
-> - As a Dynamo user, I want to maintain the density in library after using new node icons with high resolution [PR](https://github.com/DynamoDS/Dynamo/pull/15087)
+> - Increased the density of the library [PR](https://github.com/DynamoDS/Dynamo/pull/14881)
+> - Updated node icons, which are clearer in higher resolutions [PR](https://github.com/DynamoDS/Dynamo/pull/14942)
+> - Maintained library density with new high-resolution node icons [PR](https://github.com/DynamoDS/Dynamo/pull/15087)
 
-- As a Dynamo user, I want to use TSpline nodes OOTB from Dynamo
-> - As a Dynamo user, I want to use the TSplines nodes from OOTB Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14923)
-> - TSpline nodes are removed from experiment mode in Preference Panel temporarily
-> - Add icon to all TSpline nodes to share
-> - As a Dynamo user, I want the TSplines nodes to be available in the search [PR](https://github.com/DynamoDS/Dynamo/pull/14965)
-> - As a Dynamo user, I want to see TSplines nodes from Node AutoComplete results
+- T-Spline nodes
+> - Enabled use of T-Spline nodes out-of-the-box in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14923)
+> - Temporarily removed T-Spline nodes from experimental mode in the Preferences panel
+> - Added an icon for all T-Spline nodes
+> - Made T-Spline nodes available in the search [PR](https://github.com/DynamoDS/Dynamo/pull/14965)
+> - Made TSplines nodes available in Node Autocomplete results
 
-- As a Dynamo user, I want Dynamo home experience more consistent with other Autodesk design tools (Dev Build only)
-> - The new Dynamo Home experience is available when built locally, more to come in 3.2 release
-> - Drag & Drop .dyn file to open in new Dynamo home [PR](https://github.com/DynamoDS/Dynamo/pull/15059)
+- New Dynamo home experience, consistent with other Autodesk design tools (Dev Build only)
+> - Released new Dynamo Home experience for locally built Dynamo, with more updates expected in the 3.2 release
+> - Enabled drag and drop of .dyn files to open them in new Dynamo home [PR](https://github.com/DynamoDS/Dynamo/pull/15059)
 
 - Quality of Life improvements
-> - As a Dynamo User, I want to include pins on wires in tab-selection behavior [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
-> - As a Dynamo user, I want to know that the Preference Panel is a blocking action [PR](https://github.com/DynamoDS/Dynamo/pull/14778)
-> - As a Dynamo user, I want a better run preview tooltip actually describe what it does [PR](https://github.com/DynamoDS/Dynamo/pull/14842)
-> - As a Dynamo user, I would like to node to remain selected when dragging it into a group [PR](https://github.com/DynamoDS/Dynamo/pull/14986)
-> - Dash in the middle of a sentence should not be converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/14996)
-> - As a Dynamo user, I want to improve Packages guided tour improvements [PR](https://github.com/DynamoDS/Dynamo/pull/14870)
-> - As a Dynamo user, I want correct confirmation message wording when resetting package changes [PR](https://github.com/DynamoDS/Dynamo/pull/14850)
-> - As a Dynamo user, I want "Don't show this screen again" setting saved on splash screen closing [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
-> - As a Dynamo user, I want consistent experience when using Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
-> - Add warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
+> - Included pins on wires when using the Tab key to select neighboring nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15091)
+> - Indicated that the Preferences panel is a blocking action [PR](https://github.com/DynamoDS/Dynamo/pull/14778)
+> - Improved the run preview setting tooltip to better describe its functionality [PR](https://github.com/DynamoDS/Dynamo/pull/14842)
+> - Allowed a node to remain selected when dragging it into a group [PR](https://github.com/DynamoDS/Dynamo/pull/14986)
+> - Prevented conversion of dashes in the middle of sentences to bullets in notes [PR](https://github.com/DynamoDS/Dynamo/pull/14996)
+> - Improved the Packages guided tour [PR](https://github.com/DynamoDS/Dynamo/pull/14870)
+> - Corrected confirmation message wording when resetting package upload changes [PR](https://github.com/DynamoDS/Dynamo/pull/14850)
+> - Saved "Don't show this screen again" setting upon closing the splash screen [PR](https://github.com/DynamoDS/Dynamo/pull/14866)
+> - Provided a consistent experience when using the Dynamo number slider [PR](https://github.com/DynamoDS/Dynamo/pull/15093)
+> - Added a warning message for 2.x packages loaded on Dynamo 3.0 [PR](https://github.com/DynamoDS/Dynamo/pull/15083)
 
 #### Bug Fixes
-- Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
-- Fixed a bug that Paste operation in library triggers paste in workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
-- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
-- Fixed a bug that package author could publishing a version for another package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
-- Fixed a bug that Custom selection expander overlapped with long key string [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
-- Fixed a bug that unhandled exception from extensions cause crash of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
-- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit [PR](https://github.com/DynamoDS/Dynamo/pull/14878) [PR](https://github.com/DynamoDS/Dynamo/pull/14917)
-- Fixed a bug that Clockwork nodes not working with IronPython2 package from Dynamo team
-- Fixed a bug that Package manager not preserving sort order after search [PR](https://github.com/DynamoDS/Dynamo/pull/15054)
-- Fixed a bug that "Python.Included.SciPy.dll" file not versioned [PR](https://github.com/DynamoDS/Dynamo/pull/15055)
-- Fixed a bug that Latest solar analysis package from Dynamo team not loading nodes
-- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
-- Fixed a bug that Dynamo won't start from Revit due to Python engines failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
-- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard [PR](https://github.com/DynamoDS/Dynamo/pull/14981)
-- Fixed a bug that Close button on Dynamo splash screen not working [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
-- Fixed a bug that certain button and tooltips on Dynamo splash screen not localized [PR](https://github.com/DynamoDS/Dynamo/pull/15065)
-- Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
+- Fixed a bug where undoing renaming in a nested group caused visual artifact [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
+- Fixed a bug that caused a paste operation in the library to trigger a paste in the workspace [PR](https://github.com/DynamoDS/Dynamo/pull/14998)
+- Fixed a bug to ensure the Node Autocomplete popup disappears after deleting a parent node [PR](https://github.com/DynamoDS/Dynamo/pull/14715)
+- Fixed a bug that allowed a package author to publish a version of another user’s package [PR](https://github.com/DynamoDS/Dynamo/pull/15058)
+- Fixed a bug where a large text string in Custom Selection nodes overlapped with controls on the left side [PR](https://github.com/DynamoDS/Dynamo/pull/14960)
+- Fixed a bug where unhandled exceptions from extensions caused Dynamo to crash [PR](https://github.com/DynamoDS/Dynamo/pull/14840)
+- Fixed a bug where node search wasn't working for parameter keyword-related cases in DynamoRevit [PR](https://github.com/DynamoDS/Dynamo/pull/14878) [PR](https://github.com/DynamoDS/Dynamo/pull/14917)
+- Fixed a bug where Clockwork nodes weren't working with the IronPython2 package from the Dynamo team
+- Fixed a bug where the package manager wasn't preserving sort order after a search [PR](https://github.com/DynamoDS/Dynamo/pull/15054)
+- Fixed a bug where the "Python.Included.SciPy.dll" file was not versioned [PR](https://github.com/DynamoDS/Dynamo/pull/15055)
+- Fixed a bug where the latest solar analysis package from the Dynamo team wasn't loading nodes
+- Fixed a bug where unlocalized strings were displayed in the Issue Viewer dialog in Dynamo Player [PR](https://github.com/DynamoDS/Dynamo/pull/15041)
+- Fixed a bug where Dynamo wouldn't start from Revit due to Python engine failing to load [PR](https://github.com/DynamoDS/DynamoRevit/pull/3040)
+- Fixed a regression where typing an uppercase "V" in search pasted the clipboard [PR](https://github.com/DynamoDS/Dynamo/pull/14981)
+- Fixed a bug where the close button on the Dynamo splash screen wasn't working [PR](https://github.com/DynamoDS/Dynamo/pull/15018)
+- Fixed a bug where certain buttons and tooltips on the Dynamo splash screen weren't localized [PR](https://github.com/DynamoDS/Dynamo/pull/15065)
+- Fixed a bug where an invalid timestamp was displayed for LaunchDarkly.Logging.dll in the DynamoForRevit add-in
 
 #### New Binaries
 - System.Buffers.dll
@@ -81,7 +81,7 @@
 - DSOffice.resources.dll
 
 #### Known issues
-- Localization of panel nodes help documentation will be available in next Dynamo release(3.2.0)
+- Localization of panel nodes help documentation will be available in the next Dynamo release (3.2.0).
 
 
 ### 2.19.5
