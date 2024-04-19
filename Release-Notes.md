@@ -1,9 +1,6 @@
 ### 3.1.0(WIP)
 #### Bug Fixes
-- Fixed a bug that Undo renaming in nested group and avoid visual artifacts
-- Fixed a bug that Page Not Found for https://primer.dynamobim.org/v213
-- Fixed a bug that Sign in button label not updated when signing via package publish route
-- Fixed a bug that ML NodeAutocomplete starts authentication workflow automatically
+- Fixed a bug that Undo renaming in nested group and avoid visual artifacts [PR](https://github.com/DynamoDS/Dynamo/pull/15067)
 - Fixed a bug that Surface.TrimWithEdgeLoops node behaves incorrectly
 - Fixed a bug that Paste operation in library triggers paste in workspace
 - Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node
