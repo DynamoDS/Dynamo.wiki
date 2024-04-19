@@ -30,7 +30,7 @@
 > - As a Dynamo User, I would like to dismiss notifications panel by clicking outside the panel [PR](https://github.com/DynamoDS/Dynamo/pull/14734)
 > - As a Dynamo user, I want better visual hierarchy for Notifications Panel.
 
-- As a Dynamo user I want to try the new ASM paneling interface un experiment mode
+- As a Dynamo user I want to try the new ASM paneling interface in Experimental mode
 > - Add icons for paneling nodes
 > - Add node help docs, screenshots, and sample DYNs for paneling nodes
 > - Improve boundary condition input for Paneling nodes
