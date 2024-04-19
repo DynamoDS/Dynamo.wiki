@@ -1,4 +1,110 @@
 ### 3.1.0(WIP)
+#### Bug Fixes
+- Fixed a bug that Undo renaming in nested group and avoid visual artifacts
+- Fixed a bug that Page Not Found for https://primer.dynamobim.org/v213
+- Fixed a bug that Sign in button label not updated when signing via package publish route
+- Fixed a bug that ML NodeAutocomplete starts authentication workflow automatically
+- Fixed a bug that Surface.TrimWithEdgeLoops node behaves incorrectly
+- Fixed a bug that Paste operation in library triggers paste in workspace
+- Fixed a bug that NodeAutoComplete popup should disappear after deleting parent node
+- Fixed a bug that Prevent publishing a version for another package
+- Fixed a bug that Custom selection expander overlapped with long key string
+- Fixed a bug that "No notifications" dialog and related message not translated
+- Fixed a bug that Extensions cause crash of Dynamo
+- Fixed a bug that Disable cancel button in initial publish package screen
+- Fixed a bug that Node search not working on parameter keyword related cases in DynamoRevit
+- Fixed a bug that Group menu has strange background color
+- Fixed a bug that Clockwork nodes not working with IronPython2
+- Fixed a bug that Package manager not preserving sort order after search
+- Fixed a bug that "Python.Included.SciPy.dll" file not versioned
+- Fixed a bug that "libSkiaSharp.dll" and "libHarfBuzzSharp.dll" files not versioned
+- Fixed a bug that Latest solar analysis package not loading nodes
+- Fixed a bug that Unlocalized strings display in "Issue Viewer" dialog in Dynamo Player
+- Fixed a bug that Documentation browser blank
+- Fixed a bug that TrackEvent doesn't send playerId attribute to ADP
+- Fixed a bug that Dynamo won't start from Revit
+- Fixed a bug that Regression: Typing upper "V" in search pastes clipboard
+- Fixed a bug that ImportExport_Data to Excel sample without data
+- Fixed a bug that Dependency conflict between Dynamo and FormaRevit AddIn
+- Fixed a bug that Close button on Dynamo splash screen not working
+- Fixed a bug that Dynamo splash screen not localized
+- Fixed a bug that Invalid timestamp for LaunchDarkly.Logging.dll in DynamoForRevit addin
+- Fixed a bug that Dynamo freezes on startup
+
+#### User Enhancements
+- As a Dynamo user, I want to create new workspace based on templates
+- Remove dependency on ProtoGeometry from direct manipulation extension and replace with primitive geometry classes
+- Measure download latency for packages served from S3
+- As a dynamo user, I want to access all available package details via package details extension
+- Include pins on wires in tab-selection behavior
+- As a Dynamo User, I want links in the notifications to always open in external browser
+- As a Dynamo User, I would like to dismiss notifications panel by clicking outside the panel
+- As a Dynamo user, I want better visual hierarchy for Notifications Panel.
+- As a Dynamo dev, I want to revise notification bell tooltip
+- As a Dynamo PM, I want an easier way to use Dynamo service management tool
+- Publish new ASM229 AMT 7 version of Meshtoolkit (v4) to package manager
+- As a Dynamo user, I want NodeAutocomplete ML provide shortcut to signin or fallback to object type autocomplete
+- As a Dynamo user, I want to know that the Preference Panel is a blocking action
+- As a dynamo user, I would like the library to have a higher density
+- Drag & Drop .dyn file feature
+- As a Dynamo dev, I want to improve library look and feel to follow weave standard
+- Clicking on Sign In dropdown does nothing while signed out
+- run preview tooltip does not actually describe what it does.
+- Dynamo UI refresh made UX lag worse when working with large scale graph
+- As a Dynamo team member I want to know analytics results of guided tours feature
+- As a Dynamo user, I would like to node to remain selected when dragging it into a group
+- Group expander icon not visible when group colour is grey
+- Dash in the middle of a sentence should not be converted to bullet
+- Implement generic settings route
+- As a developer, I want to use a custom instance of Analytics engine in Dynamo so that the data collected ends up in the GD board.
+- As a Dynamo dev, I want to improve Dynamo graph loading Part I
+- Test and give feedback on latest ASM paneling interface
+- Improve boundary condition input for Paneling nodes
+- As a Dynamo dev, I want to improve Packages guided tour improvements.
+- As a dynamo dev, I want to improve the node icon loading mechanism so that large scale graphs load faster
+- Add tooltip on sign out button
+- Incorrect confirmation message wording when resetting package changes
+- Update versions of LiveChartsCore.SkiaSharpView
+- Packages guided tour not pointing to the right sample package
+- As a Dynamo dev, I want to move the TSplines nodes into OOTB and remove it from experimental mode.
+- As a Dynamo Dev, I want the TSplines nodes to be available in the lucene search.
+- As a Dynamo Dev, I want to update the ML model with the TSplines nodes.
+- Review: Start the Input/Output node
+- As a Dynamo dev, I want to integrate first batch of new node icons to DynamoCore
+- As a Dynamo dev, I want "Don't show this screen again" setting saved on splash screen closing
+- As a Dynamo dev, I want to provide API for workspace meta data for recent file list in App Home
+- Prepare build containing ASM paneling nodes for testing
+- Add tooltip on sign out button in splash screen
+- As a Dynamo dev, I want to integrate second batch of new node icons to DynamoCore
+- As a Dynamo user, I want to create new workspace based on templates Part II
+- Update version of urllib3 in librarie.js to address vulnerabilities
+- As a Dynamo Dev, I want to refactor checksum computation needed for the Dynamo ML Data Pipeline
+- As a Dynamo user, I want consistent experience when using Dynamo number slider
+- Add tests for new ProtoGeometry paneling nodes
+- As a Dynamo dev, I want to take over Dynamo home page react app from Archilizer
+- As a Dynamo dev, I want to hide new App Home under feature flag
+- Add warning message for 2.x packages loaded on Dynamo 3.0
+- Add node and port xml documentation for all paneling nodes
+- Add node for conversion of panels to surface/polygons
+- Create node to return all vertices for given panel
+- As a Dynamo dev, I want to maintain the density in library after using new node icons with high resolution
+- Clicking on packages in Package details window crashes Dynamo
+- Update invalid save path dialog
+- Templates should honor customization set in Graph Properties.
+- Add icons for paneling nodes
+- Add node help docs, screenshots, and sample DYNs for paneling nodes
+- As a Dynamo dev, I want to expose Instancing as User Features vs Feature Flag
+
+
+#### New Binaries
+- System.Buffers.dll
+- System.Collections.Immutable.dll
+- System.Memory.dll
+- System.Numerics.Vectors.dll
+- System.Reflection.Metadata.dll
+- System.Runtime.CompilerServices.Unsafe.dll
+- DSOffice.resources.dll
+
 
 ### 2.19.5
 #### Bug Fixes
