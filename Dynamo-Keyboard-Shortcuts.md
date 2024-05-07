@@ -12,6 +12,8 @@
 
 `CTRL + I` Enables Isolation mode, which fades geometry associated to nodes which are not selected.
 
+`CTRL + K` Unpin all node previews.
+
 `CTRL + SHIFT + I` Insert graph.
 
 `CTRL + L` Clean up node layout, which adjusts node locations to produce a more readable graph.
