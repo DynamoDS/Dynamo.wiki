@@ -6,12 +6,21 @@
 - Node improvements
 >- DefineData node in Dynamo improvements : class refactor, introduction of the view customization and tests refactor [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
 >- By default creating inputs in a custom node will not put the custom node into an invalid state [PR](https://github.com/DynamoDS/Dynamo/pull/15193)
+>- DefineData node will be used with the EngineNode to enable a much larger set of input/output types to be used when running 'graph-as-a-node' [PR](https://github.com/DynamoDS/Dynamo/pull/15154)
 - Look and feel
 >- Hide/show Axes from HelixWatch3D when the Grid is hidden/shown. Including test [PR](https://github.com/DynamoDS/Dynamo/pull/15137)
+>- Localize Open and New button as well as the options under them [PR](https://github.com/DynamoDS/Dynamo/pull/15217)
+>- UI changes to match latest design intent - AutoMode is now Auto-Detect  + tests fixes to accommodate changes. Updated resources [PR](https://github.com/DynamoDS/Dynamo/pull/15234)
+
 - Home page improvements
 >- Open and New button on Dynamo home now comes with a default action [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
 >- Enable localization on new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
 >- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
+>- Homepage preferences improvements [PR](https://github.com/DynamoDS/Dynamo/pull/15215)
+>- Add analytics coverage for new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15218)
+>- Simplification of the way HomePage settings were serialized as part of the Dynamo Preferences. Adjusted all affected Tests and resources [PR](https://github.com/DynamoDS/Dynamo/pull/15223)
+>- Refreshes the recent files list to HomePage [PR](https://github.com/DynamoDS/Dynamo/pull/15220)
+
 - Performance
 >- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
 >- Dynamo Home experience now will be localized on the web component level which is independent of Dynamo localization experience [PR](https://github.com/DynamoDS/Dynamo/pull/15210)
@@ -26,6 +35,13 @@
 >- Fix a legacy issue where input and output symbol nodes were shown in the HomeWorkspace context even though they are only useful in CustomNodeWorkspaces [PR](https://github.com/DynamoDS/Dynamo/pull/15204)
 >- Fixing Packages guide logging when is completed by user [PR](https://github.com/DynamoDS/Dynamo/pull/15203)
 >- Address edge case where placing custom node would send Guid instead of node name as analytics [PR](https://github.com/DynamoDS/Dynamo/pull/15213)
+>- Fix a crash when placing List selector archi-lab Dynamo nodes in canvas, Dynamo would crash and show crash report dialog. This crash currently can only be fixed by package author [PR](https://github.com/DynamoDS/Dynamo/pull/15224)
+>- Custom properties in the Graph Properties Extension had an issue where opening a custom node would clear custom properties present in the open graph file.  Now custom properties are not impacted by opening a custom node in session.  Custom properties in the Graph Properties Extension had an issue where the automatic naming when adding a new property would produce identical property names in some situations.  Now custom properties will always produce a unique name when adding a new custom property [PR](https://github.com/DynamoDS/Dynamo/pull/15200)
+>- Fix crash when selecting node with view extension [PR](https://github.com/DynamoDS/Dynamo/pull/15231)
+>- Fixed a bug where incompatible lists would be allowed. Added test to check all error conditions. Code cleanup [PR](https://github.com/DynamoDS/Dynamo/pull/15235)
+>- DYN-6927: Improvements to RemovePIIData API to accurately remove only the sensitive personal info [PR](https://github.com/DynamoDS/Dynamo/pull/15236)
+>- Dynamo Crash when the ViewModelBases is null [PR](https://github.com/DynamoDS/Dynamo/pull/15239)
+>- Add crash protection to DynamoMessageBox display code during window owner assignment [PR](https://github.com/DynamoDS/Dynamo/pull/15238)
 
 #### Quality of Life improvements
 >- Adjust timeout for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
@@ -36,6 +52,9 @@
 >- Fix issue with JIRA ticket check in git [PR](https://github.com/DynamoDS/Dynamo/pull/15197)
 >- Updating IssueTypePredicter workflow to use .NET 8 [PR](https://github.com/DynamoDS/Dynamo/pull/15199)
 >- Update target for dynamo service nuspec [PR](https://github.com/DynamoDS/Dynamo/pull/15208)
+>- Test solution for Temporary folder in TestImportDefaultScaleFactor Test [PR](https://github.com/DynamoDS/Dynamo/pull/15222)
+>- Alert user when publishing duplicated named files [PR](https://github.com/DynamoDS/Dynamo/pull/15225)
+
 
 #### Removed Binaries
 - System.Buffers.dll
