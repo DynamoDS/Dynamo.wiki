@@ -42,6 +42,10 @@
 >- DYN-6927: Improvements to RemovePIIData API to accurately remove only the sensitive personal info [PR](https://github.com/DynamoDS/Dynamo/pull/15236)
 >- Dynamo Crash when the ViewModelBases is null [PR](https://github.com/DynamoDS/Dynamo/pull/15239)
 >- Add crash protection to DynamoMessageBox display code during window owner assignment [PR](https://github.com/DynamoDS/Dynamo/pull/15238)
+>- Fix extension assembly paths for linux [PR](https://github.com/DynamoDS/Dynamo/pull/15227)
+>- Fix regression for message box [PR](https://github.com/DynamoDS/Dynamo/pull/15232)
+>- Same graphs opened twice appear twice on AppHome [PR](https://github.com/DynamoDS/Dynamo/pull/15260)
+>- DYN>-6995 Crash When Changing Language [PR](https://github.com/DynamoDS/Dynamo/pull/15254)
 
 #### Quality of Life improvements
 >- Adjust timeout for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
@@ -54,7 +58,11 @@
 >- Update target for dynamo service nuspec [PR](https://github.com/DynamoDS/Dynamo/pull/15208)
 >- Test solution for Temporary folder in TestImportDefaultScaleFactor Test [PR](https://github.com/DynamoDS/Dynamo/pull/15222)
 >- Alert user when publishing duplicated named files [PR](https://github.com/DynamoDS/Dynamo/pull/15225)
-
+>- Define Data node revisions [PR](https://github.com/DynamoDS/Dynamo/pull/15229)
+>- Add new boundary condition node [PR](https://github.com/DynamoDS/Dynamo/pull/15270)
+>- Update LibG for new PanelSurface SetTransform and ByCustomOrthogonalLattice nodes (#15273)
+>- Use new feature flag for ML data ingestion pipeline [PR](https://github.com/DynamoDS/Dynamo/pull/15262)
+>- More localization on Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15247)
 
 #### Removed Binaries
 - System.Buffers.dll
