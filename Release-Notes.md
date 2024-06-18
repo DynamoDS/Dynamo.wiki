@@ -14,6 +14,7 @@
 >- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
 - Performance
 >- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
+>- Dynamo Home experience now will be localized on the web component level which is independent of Dynamo localization experience [PR](https://github.com/DynamoDS/Dynamo/pull/15210)
 
 #### Bug Fixes
 >- Package install message fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15150)
@@ -22,6 +23,9 @@
 >- Fix async tests: use setup/cleanup virtuals and enforce use of proper SyncContext and Dispatcher [PR](https://github.com/DynamoDS/Dynamo/pull/15159)
 >- Updating the librarie.min.js file to fix regression when typing fast in Search [PR](https://github.com/DynamoDS/Dynamo/pull/15183)
 >- Fix bug where user could not undo group collapsing as well as renaming. Please note that the first click on renaming is recorded to the Undo stack as selection so undo renaming requires two clicks. This is existing condition. Unsure if it should be changed. Includes test. [PR](https://github.com/DynamoDS/Dynamo/pull/15151)
+>- Fix a legacy issue where input and output symbol nodes were shown in the HomeWorkspace context even though they are only useful in CustomNodeWorkspaces [PR](https://github.com/DynamoDS/Dynamo/pull/15204)
+>- Fixing Packages guide logging when is completed by user [PR](https://github.com/DynamoDS/Dynamo/pull/15203)
+>- Address edge case where placing custom node would send Guid instead of node name as analytics [PR](https://github.com/DynamoDS/Dynamo/pull/15213)
 
 #### Quality of Life improvements
 >- Adjust timeout for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
@@ -30,6 +34,8 @@
 >- Handle exceptions coming from 3d party packages [PR](https://github.com/DynamoDS/Dynamo/pull/15147)
 >- GitHub Action to check if the Jira ticket number is missing in the title or in the description. This updates the title with the ticket number and adds a comment with the link redirecting to the Jira ticket [PR](https://github.com/DynamoDS/Dynamo/pull/15188)
 >- Fix issue with JIRA ticket check in git [PR](https://github.com/DynamoDS/Dynamo/pull/15197)
+>- Updating IssueTypePredicter workflow to use .NET 8 [PR](https://github.com/DynamoDS/Dynamo/pull/15199)
+>- Update target for dynamo service nuspec [PR](https://github.com/DynamoDS/Dynamo/pull/15208)
 
 #### Removed Binaries
 - System.Buffers.dll
