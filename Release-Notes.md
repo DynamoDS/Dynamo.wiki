@@ -1,3 +1,24 @@
+### 3.2.0
+
+#### User Enhancements
+- Node improvements
+>- DefineData node in Dynamo improvements : class refactor, introduction of the view customization and tests refactor [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
+
+- Performance
+>- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
+
+#### Bug Fixes
+
+#### Removed Binaries
+- System.Buffers.dll
+- System.Collections.Immutable.dll
+- System.Memory.dll
+- System.Numerics.Vectors.dll
+- System.Reflection.Metadata.dll
+- System.Runtime.CompilerServices.Unsafe.dll
+
+#### Known issues
+
 ### 3.1.0
 
 #### User Enhancements
