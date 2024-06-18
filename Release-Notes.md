@@ -3,25 +3,30 @@
 #### User Enhancements
 - Node improvements
 >- DefineData node in Dynamo improvements : class refactor, introduction of the view customization and tests refactor [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
+- Look and feel
 >- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
->- Handle exceptions coming from 3d party packages [PR](https://github.com/DynamoDS/Dynamo/pull/15147)
 >- Hide/show Axes from HelixWatch3D when the Grid is hidden/shown. Including test [PR](https://github.com/DynamoDS/Dynamo/pull/15137)
->- Open and New button on Dynamo home now comes with a default action [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
 >- Added functionality to unpin and collapse all preview bubbles. Implementation of menu item and hotkey (CTRL + K) to trigger the command [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
+- Home page improvements
+>- Open and New button on Dynamo home now comes with a default action [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
 >- Enable localization on new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
-
 - Performance
 >- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
 
 #### Bug Fixes
 >- Package install message fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15150)
->- Remove unnecessary dependencies in DynamoServices brought in by the MetadataLoadContext package [PR](https://github.com/DynamoDS/Dynamo/pull/15170)
 >- Modifying the DefaultNodeAutocompleteCandidates functionality so is only executed once [PR](https://github.com/DynamoDS/Dynamo/pull/15158)
 >- Fix panel surface markdown to reference proper jpg file [PR](https://github.com/DynamoDS/Dynamo/pull/15180) 
 >- Fix async tests: use setup/cleanup virtuals and enforce use of proper SyncContext and Dispatcher [PR](https://github.com/DynamoDS/Dynamo/pull/15159)
 >- Updating the librarie.min.js file to fix regression when typing fast in Search [PR](https://github.com/DynamoDS/Dynamo/pull/15183)
->- Enable more GraphNodeManager tests [PR](https://github.com/DynamoDS/Dynamo/pull/15184)
+
+#### Quality of Life improvements
 >- Adjust timeoput for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
+>- Enable more GraphNodeManager tests [PR](https://github.com/DynamoDS/Dynamo/pull/15184)
+>- Remove unnecessary dependencies in DynamoServices brought in by the MetadataLoadContext package [PR](https://github.com/DynamoDS/Dynamo/pull/15170)
+>- Handle exceptions coming from 3d party packages [PR](https://github.com/DynamoDS/Dynamo/pull/15147)
+>- GitHub Action to check if the Jira ticket number is missing in the title or in the description. This updates the title with the ticket number and adds a comment with the link redirecting to the Jira ticket [PR](https://github.com/DynamoDS/Dynamo/pull/15188)
+
 #### Removed Binaries
 - System.Buffers.dll
 - System.Collections.Immutable.dll
