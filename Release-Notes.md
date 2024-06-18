@@ -1,15 +1,17 @@
 ### 3.2.0
 
 #### User Enhancements
+>- Added button in Python to convert tab indentations to space indentations so that users can run legacy code. Icon for the convert button is a place holder.  PS: Tried a few options where we suppress the conversion to spaces in PythonIndentationStrategy but ultimately they all lead to problems beyond just pasting code with tab indentations. Preserving the current strategy and converting legacy code to the modern convention seem a better solution [PR](https://github.com/DynamoDS/Dynamo/pull/15179)
+>- Added functionality to unpin and collapse all preview bubbles. Implementation of menu item and hotkey (CTRL + K) to trigger the command [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
 - Node improvements
 >- DefineData node in Dynamo improvements : class refactor, introduction of the view customization and tests refactor [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
+>- By default creating inputs in a custom node will not put the custom node into an invalid state [PR](https://github.com/DynamoDS/Dynamo/pull/15193)
 - Look and feel
->- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
 >- Hide/show Axes from HelixWatch3D when the Grid is hidden/shown. Including test [PR](https://github.com/DynamoDS/Dynamo/pull/15137)
->- Added functionality to unpin and collapse all preview bubbles. Implementation of menu item and hotkey (CTRL + K) to trigger the command [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
 - Home page improvements
 >- Open and New button on Dynamo home now comes with a default action [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
 >- Enable localization on new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
+>- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
 - Performance
 >- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
 
@@ -19,13 +21,15 @@
 >- Fix panel surface markdown to reference proper jpg file [PR](https://github.com/DynamoDS/Dynamo/pull/15180) 
 >- Fix async tests: use setup/cleanup virtuals and enforce use of proper SyncContext and Dispatcher [PR](https://github.com/DynamoDS/Dynamo/pull/15159)
 >- Updating the librarie.min.js file to fix regression when typing fast in Search [PR](https://github.com/DynamoDS/Dynamo/pull/15183)
+>- Fix bug where user could not undo group collapsing as well as renaming. Please note that the first click on renaming is recorded to the Undo stack as selection so undo renaming requires two clicks. This is existing condition. Unsure if it should be changed. Includes test. [PR](https://github.com/DynamoDS/Dynamo/pull/15151)
 
 #### Quality of Life improvements
->- Adjust timeoput for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
+>- Adjust timeout for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
 >- Enable more GraphNodeManager tests [PR](https://github.com/DynamoDS/Dynamo/pull/15184)
 >- Remove unnecessary dependencies in DynamoServices brought in by the MetadataLoadContext package [PR](https://github.com/DynamoDS/Dynamo/pull/15170)
 >- Handle exceptions coming from 3d party packages [PR](https://github.com/DynamoDS/Dynamo/pull/15147)
 >- GitHub Action to check if the Jira ticket number is missing in the title or in the description. This updates the title with the ticket number and adds a comment with the link redirecting to the Jira ticket [PR](https://github.com/DynamoDS/Dynamo/pull/15188)
+>- Fix issue with JIRA ticket check in git [PR](https://github.com/DynamoDS/Dynamo/pull/15197)
 
 #### Removed Binaries
 - System.Buffers.dll
