@@ -29,7 +29,6 @@
 #### Bug Fixes
 >- Updated a warning about package version incompatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/15150)
 >- Modified the DefaultNodeAutocompleteCandidates functionality so it is executed only once. [PR](https://github.com/DynamoDS/Dynamo/pull/15158)
->- Fixed the panel surface markdown to reference the correct JPG file. [PR](https://github.com/DynamoDS/Dynamo/pull/15180) 
 >- Fixed async tests by using setup/cleanup virtuals and enforcing the use of the proper SyncContext and Dispatcher. [PR](https://github.com/DynamoDS/Dynamo/pull/15159)
 >- Ensured expected search results when typing fast in search. [PR](https://github.com/DynamoDS/Dynamo/pull/15183)
 >- Fixed an issue that prevented the user from undoing group collapsing and renaming. [PR](https://github.com/DynamoDS/Dynamo/pull/15151)
