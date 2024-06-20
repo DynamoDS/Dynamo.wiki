@@ -50,15 +50,9 @@
 >- Fixed an issue where Dynamo would crash when inserting a graph after changing language. [PR](https://github.com/DynamoDS/Dynamo/pull/15254)
 
 #### Quality of Life improvements
->- Adjust timeout for flaky test [PR](https://github.com/DynamoDS/Dynamo/pull/15190)
->- Enable more GraphNodeManager tests [PR](https://github.com/DynamoDS/Dynamo/pull/15184)
 >- Remove unnecessary dependencies in DynamoServices brought in by the MetadataLoadContext package [PR](https://github.com/DynamoDS/Dynamo/pull/15170)
 >- Handle exceptions coming from 3d party packages [PR](https://github.com/DynamoDS/Dynamo/pull/15147)
->- GitHub Action to check if the Jira ticket number is missing in the title or in the description. This updates the title with the ticket number and adds a comment with the link redirecting to the Jira ticket [PR](https://github.com/DynamoDS/Dynamo/pull/15188)
->- Fix issue with JIRA ticket check in git [PR](https://github.com/DynamoDS/Dynamo/pull/15197)
 >- Updating IssueTypePredicter workflow to use .NET 8 [PR](https://github.com/DynamoDS/Dynamo/pull/15199)
->- Update target for dynamo service nuspec [PR](https://github.com/DynamoDS/Dynamo/pull/15208)
->- Test solution for Temporary folder in TestImportDefaultScaleFactor Test [PR](https://github.com/DynamoDS/Dynamo/pull/15222)
 >- Alert user when publishing duplicated named files [PR](https://github.com/DynamoDS/Dynamo/pull/15225)
 >- Define Data node revisions [PR](https://github.com/DynamoDS/Dynamo/pull/15229)
 >- Add new boundary condition node [PR](https://github.com/DynamoDS/Dynamo/pull/15270)
