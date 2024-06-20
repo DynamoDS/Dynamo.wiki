@@ -1,29 +1,30 @@
 ### 3.2.0
 
 #### User Enhancements
->- Added button in Python to convert tab indentations to space indentations so that users can run legacy code. Icon for the convert button is a place holder.  PS: Tried a few options where we suppress the conversion to spaces in PythonIndentationStrategy but ultimately they all lead to problems beyond just pasting code with tab indentations. Preserving the current strategy and converting legacy code to the modern convention seem a better solution [PR](https://github.com/DynamoDS/Dynamo/pull/15179)
->- Added functionality to unpin and collapse all preview bubbles. Implementation of menu item and hotkey (CTRL + K) to trigger the command [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
+>- Introduced a button in Python to convert tab indentations to space indentations, which allows users to run legacy code.  [PR](https://github.com/DynamoDS/Dynamo/pull/15179)
+>- Introduced functionality to unpin and collapse all preview bubbles, including a menu item and a hotkey (CTRL + K) to trigger the command.  [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
 - Node improvements
->- DefineData node in Dynamo improvements : class refactor, introduction of the view customization and tests refactor [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
->- By default creating inputs in a custom node will not put the custom node into an invalid state [PR](https://github.com/DynamoDS/Dynamo/pull/15193)
->- DefineData node will be used with the EngineNode to enable a much larger set of input/output types to be used when running 'graph-as-a-node' [PR](https://github.com/DynamoDS/Dynamo/pull/15154)
+>- Improved the DefineData node in Dynamo through a class refactor, view customization, and tests refactor. [PR](https://github.com/DynamoDS/Dynamo/pull/15022)
+>- Added a default name to an input node in custom node workspaces to prevent a warning state. [PR](https://github.com/DynamoDS/Dynamo/pull/15193)
+>- Enabled a wider set of input/output types when running the DefineData node with the EngineNode. [PR](https://github.com/DynamoDS/Dynamo/pull/15154)
 - Look and feel
->- Hide/show Axes from HelixWatch3D when the Grid is hidden/shown. Including test [PR](https://github.com/DynamoDS/Dynamo/pull/15137)
->- Localize Open and New button as well as the options under them [PR](https://github.com/DynamoDS/Dynamo/pull/15217)
->- UI changes to match latest design intent - AutoMode is now Auto-Detect  + tests fixes to accommodate changes. Updated resources [PR](https://github.com/DynamoDS/Dynamo/pull/15234)
+>- Added ability to hide or show axes in the background 3D preview under View > Background 3D Preview > Show/Hide Helpers. [PR](https://github.com/DynamoDS/Dynamo/pull/15137)
+>- Updated the DefineData node user interface. [PR](https://github.com/DynamoDS/Dynamo/pull/15234)
 
 - Home page improvements
->- Open and New button on Dynamo home now comes with a default action [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
->- Enable localization on new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
->- Show guided tour thumbnails [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
->- Homepage preferences improvements [PR](https://github.com/DynamoDS/Dynamo/pull/15215)
->- Add analytics coverage for new Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15218)
->- Simplification of the way HomePage settings were serialized as part of the Dynamo Preferences. Adjusted all affected Tests and resources [PR](https://github.com/DynamoDS/Dynamo/pull/15223)
->- Refreshes the recent files list to HomePage [PR](https://github.com/DynamoDS/Dynamo/pull/15220)
+>- Added default actions to the Open button (open file) and New button (new workspace) on the Dynamo homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
+>- Localized the Open and New buttons and the options under them on the homepage. [PR] (https://github.com/DynamoDS/Dynamo/pull/15217)
+>- Localized the new Dynamo Home. [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
+>- Added thumbnails for guided tours on the homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
+>- Enabled grid/list view selection on the homepage to persist across sessions. [PR](https://github.com/DynamoDS/Dynamo/pull/15215)
+>- Added analytics coverage for the new Dynamo Home. [PR](https://github.com/DynamoDS/Dynamo/pull/15218)
+>- Simplified the way homepage settings are serialized as part of Dynamo preferences. [PR](https://github.com/DynamoDS/Dynamo/pull/15223)
+>- Ensured that updates to properties of recent graphs are reflected on the list of recent files on the homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15220)
+>- Enabled localization of Dynamo Home on the web component level, which is independent of the Dynamo localization experience. [PR](https://github.com/DynamoDS/Dynamo/pull/15210)
+>- Added localization on Dynamo Home (backup resources). [PR](https://github.com/DynamoDS/Dynamo/pull/15247)
 
 - Performance
->- Improve performance of Dynamo's info bubbles. For test case: old  - 1 min, new - 3 seconds [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
->- Dynamo Home experience now will be localized on the web component level which is independent of Dynamo localization experience [PR](https://github.com/DynamoDS/Dynamo/pull/15210)
+>- Improved performance in graphs that have errors, warnings, and info states, reducing the test case time from 1 minute to 3 seconds. [PR](https://github.com/DynamoDS/Dynamo/pull/15129)
 
 #### Bug Fixes
 >- Package install message fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15150)
@@ -62,7 +63,6 @@
 >- Add new boundary condition node [PR](https://github.com/DynamoDS/Dynamo/pull/15270)
 >- Update LibG for new PanelSurface SetTransform and ByCustomOrthogonalLattice nodes (#15273)
 >- Use new feature flag for ML data ingestion pipeline [PR](https://github.com/DynamoDS/Dynamo/pull/15262)
->- More localization on Dynamo Home [PR](https://github.com/DynamoDS/Dynamo/pull/15247)
 
 #### Removed Binaries
 - System.Buffers.dll
