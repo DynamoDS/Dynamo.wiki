@@ -1,3 +1,19 @@
+### 3.2.1
+
+#### User Enhancements
+>- Updates to LibG. [PR](https://github.com/DynamoDS/Dynamo/pull/15292)
+>- Updated libg build so that Geometry nodes contain fully qualified namespaces for default args to avoid namespace conflicts. [PR](https://github.com/DynamoDS/Dynamo/pull/15337)
+>- Home Open button now remembers last opened directory location. [PR](https://github.com/DynamoDS/Dynamo/pull/15323)
+>- Added missing thumbnail to Dynamo sample files. [PR](https://github.com/DynamoDS/Dynamo/pull/15326)
+
+
+#### Bug Fixes
+>- Fixed an issue where Dynamo would crash when rendering the background preview with the instancing turned on. [PR](https://github.com/DynamoDS/Dynamo/pull/15313) 
+>- Fixed an issue where code blocks did not render geometry correctly to the background preview with instancing turned on. [PR](https://github.com/DynamoDS/Dynamo/pull/15313)
+>- Fixed duplicate package nodes in Library and Add-ons section.[PR](https://github.com/DynamoDS/Dynamo/pull/15315)
+>- Updated pythonNet binaries which would fix the issue where dynamically emitted types don't emit correctly on net std. [PR](https://github.com/DynamoDS/Dynamo/pull/15306)
+
+
 ### 3.2.0
 
 #### User Enhancements
