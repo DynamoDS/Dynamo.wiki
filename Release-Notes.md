@@ -1,8 +1,7 @@
 ### 3.2.1
 
 #### User Enhancements
->- Updates to LibG. [PR](https://github.com/DynamoDS/Dynamo/pull/15292)
->- Updated libg build so that Geometry nodes contain fully qualified namespaces for default args to avoid namespace conflicts. [PR](https://github.com/DynamoDS/Dynamo/pull/15337)
+>- Updated Geometry nodes so they contain fully qualified namespaces for default args to avoid namespace conflicts. [PR](https://github.com/DynamoDS/Dynamo/pull/15337)
 >- Home Open button now remembers last opened directory location. [PR](https://github.com/DynamoDS/Dynamo/pull/15323)
 >- Added missing thumbnail to Dynamo sample files. [PR](https://github.com/DynamoDS/Dynamo/pull/15326)
 
