@@ -16,6 +16,7 @@
 ### 3.2.0
 
 #### User Enhancements
+>- Dynamo geometry library has 2 new PanelSurface nodes - ByCustomOrthogonalLattice to create custom panel patterns, and SetTransform to apply translations, rotations, and scaling to panels.
 >- Introduced a button in Python to convert tab indentations to space indentations, which allows users to run legacy code.  [PR](https://github.com/DynamoDS/Dynamo/pull/15179)
 >- Introduced functionality to unpin and collapse all preview bubbles, including a menu item and a hotkey (CTRL + K) to trigger the command.  [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
 - Node improvements
@@ -70,7 +71,6 @@
 >- Alert user when publishing duplicated named files [PR](https://github.com/DynamoDS/Dynamo/pull/15225)
 >- Define Data node revisions [PR](https://github.com/DynamoDS/Dynamo/pull/15229)
 >- Add new boundary condition node [PR](https://github.com/DynamoDS/Dynamo/pull/15270)
->- Update LibG for new PanelSurface SetTransform and ByCustomOrthogonalLattice nodes (#15273)
 >- Use new feature flag for ML data ingestion pipeline [PR](https://github.com/DynamoDS/Dynamo/pull/15262)
 
 #### Removed Binaries
