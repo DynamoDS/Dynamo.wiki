@@ -16,7 +16,7 @@
 ### 3.2.0
 
 #### User Enhancements
->- Dynamo geometry library has 2 new PanelSurface nodes - ByCustomOrthogonalLattice to create custom panel patterns, and SetTransform to apply translations, rotations, and scaling to panels.
+>- Added two new PanelSurface nodes to the Dynamo geometry library: ByCustomOrthogonalLattice to create custom panel patterns, and SetTransform to apply translations, rotations, and scaling to panels.
 >- Introduced a button in Python to convert tab indentations to space indentations, which allows users to run legacy code.  [PR](https://github.com/DynamoDS/Dynamo/pull/15179)
 >- Introduced functionality to unpin and collapse all preview bubbles, including a menu item and a hotkey (CTRL + K) to trigger the command.  [PR](https://github.com/DynamoDS/Dynamo/pull/15117)
 - Node improvements
@@ -29,7 +29,7 @@
 
 - Home page improvements
 >- Added default actions to the Open button (open file) and New button (new workspace) on the Dynamo homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15185)
->- Localized the Open and New buttons and the options under them on the homepage. [PR] (https://github.com/DynamoDS/Dynamo/pull/15217)
+>- Localized the Open and New buttons and the options under them on the homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15217)
 >- Localized the new Dynamo Home. [PR](https://github.com/DynamoDS/Dynamo/pull/15187)
 >- Added thumbnails for guided tours on the homepage. [PR](https://github.com/DynamoDS/Dynamo/pull/15141)
 >- Enabled grid/list view selection on the homepage to persist across sessions. [PR](https://github.com/DynamoDS/Dynamo/pull/15215)
