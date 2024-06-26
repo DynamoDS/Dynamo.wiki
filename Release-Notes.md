@@ -82,6 +82,7 @@
 - System.Runtime.CompilerServices.Unsafe.dll
 
 #### Known issues
+- In DynamoSandbox or Dynamo for Revit when clicking the Open button in the HomeApp component (or any other funcionality that requires to open a Dialog from a React component) opens OpenFile Dialog then after some seconds Dynamo is freezing or crashing due to a internal WebView2 issue already reported in the WebView2Feedback repo.
 
 ### 3.1.0
 
