@@ -1,3 +1,8 @@
+### 3.2.2
+#### Bug Fixes
+>- Fixed an issue where Dynamo would crash when copying a file into the OpenFile Dialog or the OpenTemplate Dialog. [PR](https://github.com/DynamoDS/Dynamo/pull/15361)
+>- Fixed an issue where Dynamo info bubbles (as opposed to warnings or errors) do not show up on nodes after graph execution. [PR](https://github.com/DynamoDS/Dynamo/pull/15355)
+
 ### 3.2.1
 
 #### User Enhancements
