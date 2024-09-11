@@ -1,10 +1,43 @@
+### 3.3.0 (WIP)
+#### Bug Fixes
+>- Dyanamo is not loading after using a fake xml file to override settings. [PR](https://github.com/DynamoDS/Dynamo/pull/15279)
+>- TuneUp shouldn’t change the graph view when opened. [PR](https://github.com/DynamoDS/TuneUp/pull/44)
+>- TuneUp causes infinite loop situation / extreme lag when used in a large graph. [PR](https://github.com/DynamoDS/TuneUp/pull/44)
+>- TuneUp will fail to register if not closed between graph runs. [PR](https://github.com/DynamoDS/TuneUp/pull/43)
+>- Fixed a bug that extended characters did not display on English OS in Node Help from Documentation Browser. [PR](https://github.com/DynamoDS/Dynamo/pull/15377)
+>- Fixed a bug where Curve.CoordinateSystemAtParameter and Curve.PlaneAtParameter no longer throw a warning when using parameter 1 for closed polycurves.
+>- Fixed a bug where package install status do not reflect correctly in package search window. [PR](https://github.com/DynamoDS/Dynamo/pull/15373)
+>- Used internal crash/error reporting system information to harden Dynamo, making connecting nodes more robust. [PR](https://github.com/DynamoDS/Dynamo/pull/15340)
+>- Fixed a bug where placing node from library places multiple copies of it in a long lasting Dynamo session. [PR](https://github.com/DynamoDS/Dynamo/pull/15335)
+>- Fixed a bug where DateTime.Components node shows unit of seconds(0-999) for millisecond port. [PR](https://github.com/DynamoDS/Dynamo/pull/15429)
+>- Fixed a bug where default values for ports do not display in documentation browser when Dynamo is in a different locale other than English. [PR](https://github.com/DynamoDS/Dynamo/pull/15438)
+>- Fixed a bug where search term for nodes with spaces in the name did not give expected results. [PR](https://github.com/DynamoDS/Dynamo/pull/15420)
+
+
+#### Stability Fixes
+>- #15090 Running Script Crashes Revit and Dynamo. Reproducible Sample Script.
+>- Fixed a crash where Solid.Repair node fails in Civil3D context would cause a crash
+>- Fixed a potential crash where an older version of DynamoCore not containing the PanelSurface type is run with Player pointing to a new version of DynamoCore that contains that type. [PR](https://github.com/DynamoDS/Dynamo/pull/15358)
+>- Fixed a Revit crash when click on trust confirmation message that stays on screen after accessing Dynamo Preferences setting and closing Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/15405)
+>- Used internal crash/error reporting system information to harden Dynamo, making port height render more robust [PR](https://github.com/DynamoDS/Dynamo/pull/15319)
+>- Used internal crash/error reporting system information to harden Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15259)
+>- Used internal crash/error reporting system information to harden Dynamo, making Connector Redraw more robust. [PR](https://github.com/DynamoDS/Dynamo/pull/15303)
+>- Used internal crash/error reporting system information to harden Dynamo, making web component display more robust. [PR](https://github.com/DynamoDS/Dynamo/pull/15311)
+>- Used internal crash/error reporting system information to harden Dynamo, making library view initialization more robust. [PR](https://github.com/DynamoDS/Dynamo/pull/15307)
+>- Used internal crash/error reporting system information to harden Dynamo, making refesh in Workspace Reference view Extension more robust [PR](https://github.com/DynamoDS/Dynamo/pull/15432)
+>- Used internal crash/error reporting system information to harden Dynamo, making package filtering by host more robust [PR](https://github.com/DynamoDS/Dynamo/pull/15430)
+>- Used internal crash/error reporting system information to harden Dynamo, making tab folding in Python editor more robust [PR]()
+
+#### Security Fixes 
+>- Signatures for Dynamo binaries for Dynamo 3.2.0 release, Dynamo.Microsoft.Xaml.Behaviors.dll now signed correctly
+>- Even though import statements in code block nodes are not executed they still import assemblies into the VM
+
 ### 3.2.2
 #### Bug Fixes
 >- Fixed an issue where Dynamo would crash when copying a file into the OpenFile Dialog or the OpenTemplate Dialog. [PR](https://github.com/DynamoDS/Dynamo/pull/15361)
 >- Fixed an issue where Dynamo info bubbles (as opposed to warnings or errors) do not show up on nodes after graph execution. [PR](https://github.com/DynamoDS/Dynamo/pull/15355)
 
 ### 3.2.1
-
 #### User Enhancements
 >- Updated Geometry nodes so they contain fully qualified namespaces for default args to avoid namespace conflicts. [PR](https://github.com/DynamoDS/Dynamo/pull/15337)
 >- Home Open button now remembers last opened directory location. [PR](https://github.com/DynamoDS/Dynamo/pull/15323)
