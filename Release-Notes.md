@@ -31,7 +31,7 @@
 >- Dynamo user can access missing node help files from previous releases. [PR](https://github.com/DynamoDS/Dynamo/pull/15349) [PR](https://github.com/DynamoDS/Dynamo/pull/15447)
 >- User can access updated DefineData node's sample file. [PR](https://github.com/DynamoDS/Dynamo/pull/15369) [PR](https://github.com/DynamoDS/Dynamo/pull/15407)
 
-
+- Quality of life improvements
 >- Dynamo user can access redesigned node icons with higher resolution for all OOTB nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15283)
 >- User can acceess redesigned icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
 >- Dynamo user can get item from list with negative index. [PR](https://github.com/DynamoDS/Dynamo/pull/15205)
