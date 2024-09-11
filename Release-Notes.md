@@ -24,7 +24,7 @@
 >- Reimplement GetManagedObject to return managed object wrapped by PyObject
 >- Introduced menu item from Edit menu and workspace context menu to efficiently update Python engine versions for selected Python nodes at once. [PR](https://github.com/DynamoDS/Dynamo/pull/15475)
 
->- Released the Engine package with the GraphEngine node, which runs a Dynamo graph file in a separate instance of Dynamo.
+- Released the Engine package with the GraphEngine node, which runs a Dynamo graph file in a separate instance of Dynamo.
 
 - Improved node help documentation
 >- User can make nodes with special characters as part of name to display help content correctly now. [PR](https://github.com/DynamoDS/Dynamo/pull/15436)
