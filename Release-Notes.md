@@ -36,7 +36,7 @@
 >- Dynamo user can accees redesigned state icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
 >- Dynamo user can get item from list with negative index. [PR](https://github.com/DynamoDS/Dynamo/pull/15205)
 >- Dynamo user can access a better hierarchy of Graph Elements Scale settings in Preferences panel. [PR](https://github.com/DynamoDS/Dynamo/pull/15286)
->- Dynamo user can access updated List.IndexAt node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440)
+>- Dynamo user can access updated List.IndexOf node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440)
 >- [Pending] Dynamo user can add pin to groups so moving group will move pins attached to connectors [PR](https://github.com/DynamoDS/Dynamo/pull/15452)
 >- Dynamo Player user can select a large number of Revit elements with the fact the list of element ids selected will more clearly match the element count. [PR](https://github.com/DynamoDS/Dynamo/pull/15366)
 
