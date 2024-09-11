@@ -19,7 +19,7 @@
 
 
 - CPython engine improvements and migration help
->- Create a PythonNet3 backed CPython package for Dynamo
+>- [Pending] Create a PythonNet3 backed CPython package for Dynamo
 >- Reimplement PyDict to Dictionary conversion
 >- Reimplement GetManagedObject to return managed object wrapped by PyObject
 >- Introduced menu item from Edit menu and workspace context menu to efficiently update Python engine versions for selected Python nodes at once. [PR](https://github.com/DynamoDS/Dynamo/pull/15475)
@@ -28,12 +28,12 @@
 
 - Improved node help documentation
 >- User can make nodes with special characters as part of name to display help content correctly now. [PR](https://github.com/DynamoDS/Dynamo/pull/15436)
->- Dynamo user can access missing node help files from previous releases. [PR](https://github.com/DynamoDS/Dynamo/pull/15349) [PR](https://github.com/DynamoDS/Dynamo/pull/15447)
+>- User can access missing node help files from previous releases. [PR](https://github.com/DynamoDS/Dynamo/pull/15349) [PR](https://github.com/DynamoDS/Dynamo/pull/15447)
 >- User can access updated DefineData node's sample file. [PR](https://github.com/DynamoDS/Dynamo/pull/15369) [PR](https://github.com/DynamoDS/Dynamo/pull/15407)
 
 - Quality of life improvements
 >- Dynamo user can access redesigned node icons with higher resolution for all OOTB nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15283)
->- User can acceess redesigned icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
+>- Dynamo user can accees redesigned state icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
 >- Dynamo user can get item from list with negative index. [PR](https://github.com/DynamoDS/Dynamo/pull/15205)
 >- Dynamo user can access a better hierarchy of Graph Elements Scale settings in Preferences panel. [PR](https://github.com/DynamoDS/Dynamo/pull/15286)
 >- Dynamo user can access updated List.IndexAt node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440)
