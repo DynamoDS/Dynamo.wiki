@@ -1,4 +1,45 @@
 ### 3.3.0 (WIP)
+#### User Enhancements
+- Enable TuneUp profiler extension in Dynamo 3.X so that user can download and use updated TuneUp profiler from package manager in Dynamo 3.X.
+    * TuneUp open in the right side panel no longer brings performance side effects to current Dynamo session
+    * User can launch TuneUp anytime during the session to measure current workspace
+    * User can sort data by clikcing on headers [PR](https://github.com/DynamoDS/TuneUp/pull/48)
+    * Nodes from group are grouped in TuneUp list view [PR](https://github.com/DynamoDS/TuneUp/pull/51)
+    * User can export performance data from TuneUp [PR](https://github.com/DynamoDS/TuneUp/pull/49)
+    * User can access revise TuneUp controls layout for a cleaner profiler view
+
+
+- Ensure package authors and consumers a joyful experience when creating,  updating and downloading packages from Dynamo PackageManager client.
+>- Dynamo package author can publish package online right after it was published locally. [PR](https://github.com/DynamoDS/Dynamo/pull/15408)
+>- Dynamo package author can access Deprecation option for undeprecated package only and not the other way around. [PR](https://github.com/DynamoDS/Dynamo/pull/15383)
+>- Dynamo package author can now include package size automatically during publish and package consumer can access size info in package details. [PR](https://github.com/DynamoDS/Dynamo/pull/15411)
+>- Dynamo package author, when publishing a new package, can add files and folder from different locations and rely on retain folder structure toggle to keep folder structure. [PR](https://github.com/DynamoDS/Dynamo/pull/15357)
+>- Dynamo user can search packages by package author. [PR](https://github.com/DynamoDS/Dynamo/pull/15338)
+>- Dynamo user can access clearer descriptions for the Autodesk own Dynamo packages
+
+
+- CPython engine improvements and migration help
+>- Create a PythonNet3 backed CPython package for Dynamo
+>- Reimplement PyDict to Dictionary conversion
+>- Reimplement GetManagedObject to return managed object wrapped by PyObject
+>- Introduced menu item from Edit menu and workspace context menu to efficiently update Python engine versions for selected Python nodes at once. [PR](https://github.com/DynamoDS/Dynamo/pull/15475)
+
+>- Released the Engine package with the GraphEngine node, which runs a Dynamo graph file in a separate instance of Dynamo.
+
+- Improved node help documentation
+>- User can make nodes with special characters as part of name to display help content correctly now. [PR](https://github.com/DynamoDS/Dynamo/pull/15436)
+>- Dynamo user can access missing node help files from previous releases. [PR](https://github.com/DynamoDS/Dynamo/pull/15349) [PR](https://github.com/DynamoDS/Dynamo/pull/15447)
+>- User can access updated DefineData node's sample file. [PR](https://github.com/DynamoDS/Dynamo/pull/15369) [PR](https://github.com/DynamoDS/Dynamo/pull/15407)
+
+
+>- Dynamo user can access redesigned node icons with higher resolution for all OOTB nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15283)
+>- User can acceess redesigned icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
+>- Dynamo user can get item from list with negative index. [PR](https://github.com/DynamoDS/Dynamo/pull/15205)
+>- Dynamo user can access a better hierarchy of Graph Elements Scale settings in Preferences panel. [PR](https://github.com/DynamoDS/Dynamo/pull/15286)
+>- Dynamo user can access updated List.IndexAt node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440)
+>- [Pending] Dynamo user can add pin to groups so moving group will move pins attached to connectors [PR](https://github.com/DynamoDS/Dynamo/pull/15452)
+>- Dynamo Player user can select a large number of Revit elements with the fact the list of element ids selected will more clearly match the element count. [PR](https://github.com/DynamoDS/Dynamo/pull/15366)
+
 #### Bug Fixes
 >- Dyanamo is not loading after using a fake xml file to override settings. [PR](https://github.com/DynamoDS/Dynamo/pull/15279)
 >- TuneUp shouldn’t change the graph view when opened. [PR](https://github.com/DynamoDS/TuneUp/pull/44)
