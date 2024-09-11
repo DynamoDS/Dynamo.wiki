@@ -1,12 +1,12 @@
 ### 3.3.0 (WIP)
 #### User Enhancements
 - Enable TuneUp profiler extension in Dynamo 3.X so that user can download and use updated TuneUp profiler from package manager in Dynamo 3.X.
-    * TuneUp open in the right side panel no longer brings performance side effects to current Dynamo session
-    * User can launch TuneUp anytime during the session to measure current workspace
-    * User can sort data by clikcing on headers [PR](https://github.com/DynamoDS/TuneUp/pull/48)
-    * Nodes from group are grouped in TuneUp list view [PR](https://github.com/DynamoDS/TuneUp/pull/51)
-    * User can export performance data from TuneUp [PR](https://github.com/DynamoDS/TuneUp/pull/49)
-    * User can access revise TuneUp controls layout for a cleaner profiler view
+>- TuneUp open in the right side panel no longer brings performance side effects to current Dynamo session
+>- User can launch TuneUp anytime during the session to measure current workspace
+>- User can sort data by clikcing on headers [PR](https://github.com/DynamoDS/TuneUp/pull/48)
+>- Nodes from group are grouped in TuneUp list view [PR](https://github.com/DynamoDS/TuneUp/pull/51)
+>- User can export performance data from TuneUp [PR](https://github.com/DynamoDS/TuneUp/pull/49)
+>- User can access revise TuneUp controls layout for a cleaner profiler view
 
 
 - Ensure package authors and consumers a joyful experience when creating,  updating and downloading packages from Dynamo PackageManager client.
