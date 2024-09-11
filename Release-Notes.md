@@ -4,7 +4,7 @@
 >- TuneUp open in the right side panel no longer brings performance side effects to current Dynamo session
 >- User can launch TuneUp anytime during the session to measure current workspace
 >- User can sort data by clikcing on headers [PR](https://github.com/DynamoDS/TuneUp/pull/48)
->- Nodes from group are grouped in TuneUp list view [PR](https://github.com/DynamoDS/TuneUp/pull/51)
+>- User can access groups of nodes' execution time in list view so comparing group performance becomes possible [PR](https://github.com/DynamoDS/TuneUp/pull/51)
 >- User can export performance data from TuneUp [PR](https://github.com/DynamoDS/TuneUp/pull/49)
 >- User can access revise TuneUp controls layout for a cleaner profiler view
 
