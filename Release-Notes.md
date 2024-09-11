@@ -5,17 +5,17 @@
 >- User can launch TuneUp anytime during the session to measure current workspace
 >- User can sort data by clikcing on headers [PR](https://github.com/DynamoDS/TuneUp/pull/48)
 >- User can access groups of nodes' execution time in list view so comparing group performance becomes possible [PR](https://github.com/DynamoDS/TuneUp/pull/51)
->- User can export performance data from TuneUp [PR](https://github.com/DynamoDS/TuneUp/pull/49)
+>- User can export performance data from TuneUp to check offline [PR](https://github.com/DynamoDS/TuneUp/pull/49)
 >- User can access revise TuneUp controls layout for a cleaner profiler view
 
 
-- Ensure package authors and consumers a joyful experience when creating,  updating and downloading packages from Dynamo PackageManager client.
+- Ensure package authors and consumers a joyful experience when creating, updating and downloading packages from Dynamo PackageManager in Dynamo.
 >- Dynamo package author can publish package online right after it was published locally. [PR](https://github.com/DynamoDS/Dynamo/pull/15408)
 >- Dynamo package author can access Deprecation option for undeprecated package only and not the other way around. [PR](https://github.com/DynamoDS/Dynamo/pull/15383)
 >- Dynamo package author can now include package size automatically during publish and package consumer can access size info in package details. [PR](https://github.com/DynamoDS/Dynamo/pull/15411)
 >- Dynamo package author, when publishing a new package, can add files and folder from different locations and rely on retain folder structure toggle to keep folder structure. [PR](https://github.com/DynamoDS/Dynamo/pull/15357)
->- Dynamo user can search packages by package author. [PR](https://github.com/DynamoDS/Dynamo/pull/15338)
->- Dynamo user can access clearer descriptions for the Autodesk own Dynamo packages
+>- Dynamo package consumer can search packages by package author. [PR](https://github.com/DynamoDS/Dynamo/pull/15338)
+>- Dynamo package consumer can access clearer descriptions for the Autodesk own Dynamo packages
 
 
 - CPython engine improvements and migration help
