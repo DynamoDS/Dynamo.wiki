@@ -70,7 +70,7 @@
 >- Used internal crash/error reporting system information to harden Dynamo, making tab folding in Python editor more robust [PR]()
 
 #### Security Fixes 
->- Signatures for Dynamo binaries for Dynamo 3.2.0 release, Dynamo.Microsoft.Xaml.Behaviors.dll now signed correctly
+>- Signatures for Dynamo binary Dynamo.Microsoft.Xaml.Behaviors.dll now signed correctly
 >- Even though import statements in code block nodes are not executed they still import assemblies into the VM
 
 ### 3.2.2
