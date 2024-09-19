@@ -56,7 +56,7 @@
 
 
 #### Stability Fixes
->- #15090 Running Script Crashes Revit and Dynamo. Reproducible Sample Script.
+>- [Pending] Running Script Crashes Revit and Dynamo. Reproducible Sample Script.
 >- Fixed a crash where Solid.Repair node fails in Civil3D context would cause a crash
 >- Fixed a potential crash where an older version of DynamoCore not containing the PanelSurface type is run with Player pointing to a new version of DynamoCore that contains that type. [PR](https://github.com/DynamoDS/Dynamo/pull/15358)
 >- Fixed a Revit crash when click on trust confirmation message that stays on screen after accessing Dynamo Preferences setting and closing Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/15405)
