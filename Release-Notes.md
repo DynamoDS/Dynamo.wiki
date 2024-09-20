@@ -39,6 +39,7 @@
 >- Dynamo user can access a better hierarchy of Graph Elements Scale settings in Preferences panel. [PR](https://github.com/DynamoDS/Dynamo/pull/15286)
 >- [Pending] Dynamo user can add pin to groups so moving group will move pins attached to connectors [PR](https://github.com/DynamoDS/Dynamo/pull/15452)
 >- Dynamo Player user can select a large number of Revit elements with the fact the list of element ids selected will more clearly match the element count. [PR](https://github.com/DynamoDS/Dynamo/pull/15366)
+>- BIM manager can now configure video tutorials on Dynamo Home.[PR](https://github.com/DynamoDS/Dynamo/pull/15370)
 
 #### Bug Fixes
 >- Dyanamo is not loading after using a fake xml file to override settings. [PR](https://github.com/DynamoDS/Dynamo/pull/15279)
