@@ -35,7 +35,7 @@
 >- Dynamo user can access redesigned node icons with higher resolution for all OOTB nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15283)
 >- Dynamo user can accees redesigned state icons with high-resolution for warning/error/info bubble states. [PR](https://github.com/DynamoDS/Dynamo/pull/15454)
 >- Dynamo user can get item from list with negative index. [PR](https://github.com/DynamoDS/Dynamo/pull/15205)
->- Dynamo user can access updated List.IndexOf node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440)
+>- Dynamo user can access updated List.IndexOf node to return null as node value when index not found instead of -1 because of the change above. [PR](https://github.com/DynamoDS/Dynamo/pull/15440) Notice that: if any saved graph is relying on -1 index check as part of the graph, the graph author will need to update to use null check instead after Dynamo 3.3.0 release.
 >- Dynamo user can access a better hierarchy of Graph Elements Scale settings in Preferences panel. [PR](https://github.com/DynamoDS/Dynamo/pull/15286)
 >- Dynamo Player user can select a large number of Revit elements with the fact the list of element ids selected will more clearly match the element count. [PR](https://github.com/DynamoDS/Dynamo/pull/15366)
 >- BIM manager can now configure video tutorials on Dynamo Home.[PR](https://github.com/DynamoDS/Dynamo/pull/15370)
