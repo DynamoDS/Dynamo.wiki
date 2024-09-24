@@ -1,4 +1,4 @@
-### 3.3.0 (WIP)
+### 3.3.0
 #### User Enhancements
 - Enable TuneUp profiler extension in Dynamo 3.X so that user can download and use updated TuneUp profiler from package manager in Dynamo 3.X.
 >- TuneUp open in the right side panel no longer brings performance side effects to current Dynamo session
@@ -19,7 +19,7 @@
 
 
 - CPython engine improvements and migration help
->- [Pending] Create a PythonNet3 backed CPython package for Dynamo
+>- Create a PythonNet3 backed CPython package for Dynamo
 >- Reimplement PyDict to Dictionary conversion
 >- Reimplement GetManagedObject to return managed object wrapped by PyObject
 >- Introduced menu item from Edit menu and workspace context menu to efficiently update Python engine versions for selected Python nodes at once. [PR](https://github.com/DynamoDS/Dynamo/pull/15475)
@@ -56,7 +56,6 @@
 
 
 #### Stability Fixes
->- [Pending] Running Script Crashes Revit and Dynamo. Reproducible Sample Script.
 >- Fixed a crash where Solid.Repair node fails in Civil3D context would cause a crash
 >- Fixed a potential crash where an older version of DynamoCore not containing the PanelSurface type is run with Player pointing to a new version of DynamoCore that contains that type. [PR](https://github.com/DynamoDS/Dynamo/pull/15358)
 >- Fixed a Revit crash when click on trust confirmation message that stays on screen after accessing Dynamo Preferences setting and closing Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/15405)
