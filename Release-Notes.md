@@ -72,6 +72,11 @@
 >- Signatures for Dynamo binary Dynamo.Microsoft.Xaml.Behaviors.dll now signed correctly
 >- Even though import statements in code block nodes are not executed they still import assemblies into the VM
 
+#### Known Issues
+>- When using TuneUp, Clicking on group does not focus on group yet on canvas. This will be available in the future
+>- When using TuneUp, if the export results file is open and user tries to export again, this would crash Dynamo
+-> Connector pin is not placed in the first position yet from clean up node layout function
+
 ### 3.2.2
 #### Bug Fixes
 >- Fixed an issue where Dynamo would crash when copying a file into the OpenFile Dialog or the OpenTemplate Dialog. [PR](https://github.com/DynamoDS/Dynamo/pull/15361)
