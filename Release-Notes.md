@@ -1,3 +1,18 @@
+### 2.16.4
+#### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
+* Handle null values in watch node or preview bubbles [PR](https://github.com/DynamoDS/Dynamo/pull/13855)
+* Close Preferences' toast notification when Dynamo closes [PR](https://github.com/DynamoDS/Dynamo/pull/14317)
+* Fix for Packages tour (preventing crash). [PR](https://github.com/DynamoDS/Dynamo/pull/14338)
+* Fix a bug where ghost warnings were displayed in zoomed out graph even after resolving them [PR](https://github.com/DynamoDS/Dynamo/pull/13820)
+* Fix crash by adding null check for note view loaded. [PR](https://github.com/DynamoDS/Dynamo/pull/13908)
+* Fix a crash when removing item from package publish list [PR](https://github.com/DynamoDS/Dynamo/pull/14314)
+* Fix groups loose associations with notes and nested groups when a custom node is created - Fix crash when undoing a group to group addition. [PR](https://github.com/DynamoDS/Dynamo/pull/14220)
+* Fix bug where Data.OpenXMLImport node is sometimes bringing in Data, sometimes Formulas [PR](https://github.com/DynamoDS/Dynamo/pull/13647)
+* Fix a crash `List.AllIndicesOf` node that used to crash as soon as the checked list has any null entry [PR](https://github.com/DynamoDS/Dynamo/pull/13773)
+#### Bug Fixes (part of unreleased 2.16.3)
+* Sign additional dlls. [PR](https://github.com/DynamoDS/Dynamo/pull/15105)
+* Update LaunchDarkly.Logging to fix signature timestamp [PR](https://github.com/DynamoDS/Dynamo/pull/15096)
+
 ### 3.3.0
 #### User Enhancements
 - Enable TuneUp profiler extension in Dynamo 3.X so that user can download and use updated TuneUp profiler from package manager in Dynamo 3.X.
