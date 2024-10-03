@@ -89,8 +89,9 @@
 
 #### Known Issues
 >- When using TuneUp, Clicking on group does not focus on group yet on canvas. This will be available in the future
->- When using TuneUp, if the export results file is open and user tries to export again, this would crash Dynamo
+>- When using TuneUp v1.0.12 and below, if the export results file is open and user tries to export again, this would crash Dynamo
 -> Connector pin is not placed in the first position yet from clean up node layout function
+>- Removed one xml from Dynamo build to reduce build size. [PR](https://github.com/DynamoDS/Dynamo/pull/15295)
 
 ### 3.2.2
 #### Bug Fixes
