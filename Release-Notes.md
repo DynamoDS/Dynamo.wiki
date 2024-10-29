@@ -9,6 +9,7 @@
 * Fix groups loose associations with notes and nested groups when a custom node is created - Fix crash when undoing a group to group addition. [PR](https://github.com/DynamoDS/Dynamo/pull/14220)
 * Fix bug where Data.OpenXMLImport node is sometimes bringing in Data, sometimes Formulas [PR](https://github.com/DynamoDS/Dynamo/pull/13647)
 * Fix a crash `List.AllIndicesOf` node that used to crash as soon as the checked list has any null entry [PR](https://github.com/DynamoDS/Dynamo/pull/13773)
+* Fix a hang on startup caused by analytics [PR](https://github.com/DynamoDS/Dynamo/pull/15560)
 #### Bug Fixes (part of unreleased 2.16.3)
 * Sign additional dlls. [PR](https://github.com/DynamoDS/Dynamo/pull/15105)
 * Update LaunchDarkly.Logging to fix signature timestamp [PR](https://github.com/DynamoDS/Dynamo/pull/15096)
