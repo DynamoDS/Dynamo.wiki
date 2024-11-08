@@ -8,7 +8,7 @@
 >- Dynamo User can click install and get the version of the package that will work for their environment.
 >- Dynamo user can filter among packages in different compatible states. [PR](https://github.com/DynamoDS/Dynamo/pull/15603)
 
-- As a Dynamo user, I want to use TuneUp OOTB
+- As a Dynamo user, I want to use Dynamo profiler - TuneUp OOTB
 >- TuneUp is available for use OOTB and delivered as part of Dynamo under Dynamo\Built-In Packages\packages [PR](https://github.com/DynamoDS/Dynamo/pull/15526) [PR](https://github.com/DynamoDS/Dynamo/pull/15536)
 >- User using Dynamo 3.4 release would be able to control built-in package loading by leveraging Preferences Panel
 >- TuneUp is set to Show groups of nodes by default
