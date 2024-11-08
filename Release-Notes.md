@@ -3,20 +3,20 @@
 - As a Dynamo user, I want to install a package that I know will work for my specific environment.
 >- Dynamo PackageManager client could display compatibility data defined by package author from PackageManager website and future version of Dynamo
 >- Introduce an optional syntax to allow package authors to specify version compatibly data for their packages.
->- Dynamo Users can see in the package manager search UI or package details panel compatibly info. [PR](https://github.com/DynamoDS/Dynamo/pull/15522) [PR](https://github.com/DynamoDS/Dynamo/pull/15578)
->- Dynamo User can understand if the install button is installing the latest vs a specific version chosen based on compatibility. 
->- Dynamo User can click install and get the version of the package that will work for their environment.
+>- Dynamo users can see in the package manager search UI or package details panel compatibly info. [PR](https://github.com/DynamoDS/Dynamo/pull/15522) [PR](https://github.com/DynamoDS/Dynamo/pull/15578)
+>- Dynamo user can understand if the install button is installing the latest vs a specific version chosen based on compatibility. 
+>- Dynamo user can click install and get the version of the package that will work for their environment.
 >- Dynamo user can filter among packages in different compatible states. [PR](https://github.com/DynamoDS/Dynamo/pull/15603)
 
-- As a Dynamo user, I want to use Dynamo profiler - TuneUp OOTB
+- As a Dynamo user, I want to use Dynamo profiler - TuneUp view extension OOTB
 >- TuneUp is available for use OOTB and delivered as part of Dynamo under Dynamo\Built-In Packages\packages [PR](https://github.com/DynamoDS/Dynamo/pull/15526) [PR](https://github.com/DynamoDS/Dynamo/pull/15536)
->- User using Dynamo 3.4 release would be able to control built-in package loading by leveraging Preferences Panel
+>- Dynamo user using Dynamo 3.4 release would be able to control built-in package loading by leveraging Preferences Panel
 >- TuneUp is set to Show groups of nodes by default
 >- TuneUp would work on Graph set to run in Periodic mode [PR](https://github.com/DynamoDS/TuneUp/pull/73)
 >- TuneUp would work in both DynamoRevit and DynamoC4D context
->- User can distinguish renamed nodes v.s. other nodes and check their original names
->- User can sort nodes by name or execution time
->- User can click on group or node to zoom to fit the selected content [PR](https://github.com/DynamoDS/TuneUp/pull/61/)
+>- Dynamo user can distinguish renamed nodes v.s. other nodes and check their original names
+>- Dynamo user can sort nodes by name or execution time
+>- Dynamo user can click on group or node to zoom to fit the selected content [PR](https://github.com/DynamoDS/TuneUp/pull/61/)
 >- If both the OOTB version and the package version of TuneUp exist,
 > >- the loading sequence is determined by package loading sequence from Preferences
 > >- Downloading the same version or other version of TuneUp on PackageManager will give user proper warning
@@ -30,15 +30,31 @@
 >- Introduce a compatibility syntax to allow package authors to specify version compatibly data for their packages.
 >- Package authors can edit some metadata for existing published packages (ie update the description and compatibility info) on the Package Manager website
 
+- Improved PythonNet 3 backed Python engine
+>- Operator overloading does not function in PythonNet 2.5 but works now in PythonNet 3
+>- PythonInt to BigInt conversion is working now in PythonNet 3 
+>- Python enums returned from a Python node end up as Enums in .Net/Dynamo instead of integers (as they used to) now in PythonNet 3
+>- Reimplement PySeq to .Net List conversion
+>- Reimplement ModuleObject improvements
+>- Reimplement support for calling .net extension methods
+>- Reimplement ModuleObject improvements: Don't stop pre-loading when loading names from a namespace fails
+
+
 - Quality of life improvements
+>- Dynamo user can now enjoy clearer TSpline nodes descriptions
+>- Dynamo user can now enjoy more properly handled infinity value in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15517)
+>- As a Dynamo user, I want to add release notes when publishing my package
+
 
 
 #### Bug Fixes
+>- Fixed a bug where the "Show Connectors" feature fails to register newly placed nodes. If the 'Hide Connectors' feature is enabled, any new node placed must also have their wires turned off. [PR](https://github.com/DynamoDS/Dynamo/pull/13170)
+>- Fixed a bug where turning off "Show Connectors" doesn't keep them off when file is reopened even though setting still says they are off [PR](https://github.com/DynamoDS/Dynamo/pull/15509)
+>- Fixed a bug where number node converts 1 or 2 decimal values to integers when reopening script in Swedish culture computers. [PR](https://github.com/DynamoDS/Dynamo/pull/15587)
 
 #### Stability Fixes
 >- Dynamo crashes when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
->- Turning off "Show Connectors" doesn't keep them off when file is reopened even though setting still says they are off [PR](https://github.com/DynamoDS/Dynamo/pull/15509)
->- Number node converts 1 or 2 decimal values to integers when reopening script in Swedish culture computers. [PR](https://github.com/DynamoDS/Dynamo/pull/15587)
+
 
 
 #### Security Fixes 
