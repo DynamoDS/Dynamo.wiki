@@ -41,9 +41,14 @@
 
 
 - Quality of life improvements
->- Dynamo user can now enjoy clearer TSpline nodes descriptions
+>- Dynamo user can now enjoy clearer TSpline nodes descriptions so that they have better understanding of the purposes of them
 >- Dynamo user can now enjoy more properly handled infinity value in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15517)
 >- As a Dynamo user, I want to add release notes when publishing my package
+>- Dynamo user can now launch Dynamo homepage website from such menu option under Help menu [PR](https://github.com/DynamoDS/Dynamo/pull/15469)
+>- Dynamo Player user selecting a large number of Revit elements can check the list of element ids selected to more clearly match the element count.[PR](https://github.com/DynamoDS/Dynamo/pull/15366) [PR](https://github.com/DynamoDS/DynamoRevit/pull/3080)
+>- Dynamo user can now switch between current workspace and Dynamo home seamlessly [PR](https://github.com/DynamoDS/Dynamo/pull/15541)
+>- Dynamo user can now check Dynamo version and host version mapping clarifications in [Dynamo Primer2](https://primer2.dynamobim.org/a_appendix/host-integration-map)
+
 
 
 
