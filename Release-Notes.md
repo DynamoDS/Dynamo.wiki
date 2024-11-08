@@ -25,6 +25,7 @@
 >- Meshtoolkit nodes are now available to use OOTB and delivered as part of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15586) [PR](https://github.com/DynamoDS/Dynamo/pull/15505)
 >- Icons are available for all mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15498)
 >- Node help documentation files are available for all new mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15588)
+>- Mesh nodes precision message is unclear
 
 - As a Dynamo Package author, I want to update package version information from website
 >- Introduce a compatibility syntax to allow package authors to specify version compatibly data for their packages.
@@ -38,6 +39,7 @@
 >- Reimplement ModuleObject improvements
 >- Reimplement support for calling .net extension methods
 >- Reimplement ModuleObject improvements: Don't stop pre-loading when loading names from a namespace fails
+>- PythonNet 3 engine does not include common Python libraries out-of-the-box
 
 
 - Quality of life improvements
@@ -48,7 +50,13 @@
 >- Dynamo Player user selecting a large number of Revit elements can check the list of element ids selected to more clearly match the element count.[PR](https://github.com/DynamoDS/Dynamo/pull/15366) [PR](https://github.com/DynamoDS/DynamoRevit/pull/3080)
 >- Dynamo user can now switch between current workspace and Dynamo home seamlessly [PR](https://github.com/DynamoDS/Dynamo/pull/15541)
 >- Dynamo user can now check Dynamo version and host version mapping clarifications in [Dynamo Primer2](https://primer2.dynamobim.org/a_appendix/host-integration-map)
-
+>- Dynamo user can now access a drop-down on Dynamo Home page to show Sample Graph folder and Sample Dataset [PR](https://github.com/DynamoDS/Dynamo/pull/15449)
+>- Dynamo user can now add pin to groups so moving group will move pins attached to connectors [PR](https://github.com/DynamoDS/Dynamo/pull/15452) [PR](https://github.com/DynamoDS/Dynamo/pull/15489)[PR](https://github.com/DynamoDS/Dynamo/pull/15534)
+>- Dynamo user can now enjoy improved node and package search in a way that has better results for entries with empty space [PR](https://github.com/DynamoDS/Dynamo/pull/15473)
+>- Dynamo user can now use Dynamo with Autodesk 2026 product family. [PR](https://github.com/DynamoDS/Dynamo/pull/15506)
+>- Dynamo user can now access updated unit node based on Forge Units schema [PR](https://github.com/DynamoDS/Dynamo/pull/15512)
+>- Dynamo user can now preserve information regarding python engine package and version when used in a graph [PR](https://github.com/DynamoDS/Dynamo/pull/15535)
+>- Dynamo user can now access update splash screen image for Dynamo 3.4 release and beyond[PR](https://github.com/DynamoDS/Dynamo/pull/15616)
 
 
 
