@@ -1,3 +1,50 @@
+### 3.4.0(WIP)
+#### User Enhancements
+- As a Dynamo user, I want to install a package that I know will work for my specific environment.
+>- Dynamo PackageManager client could display compatibility data defined by package author from PackageManager website and future version of Dynamo
+>- Introduce an optional syntax to allow package authors to specify version compatibly data for their packages.
+>- Dynamo Users can see in the package manager search UI or package details panel compatibly info. [PR](https://github.com/DynamoDS/Dynamo/pull/15522) [PR](https://github.com/DynamoDS/Dynamo/pull/15578)
+>- Dynamo User can understand if the install button is installing the latest vs a specific version chosen based on compatibility. 
+>- Dynamo User can click install and get the version of the package that will work for their environment.
+>- Dynamo user can filter among packages in different compatible states. [PR](https://github.com/DynamoDS/Dynamo/pull/15603)
+
+- As a Dynamo user, I want to use TuneUp OOTB
+>- TuneUp is available for use OOTB and delivered as part of Dynamo under Dynamo\Built-In Packages\packages [PR](https://github.com/DynamoDS/Dynamo/pull/15526) [PR](https://github.com/DynamoDS/Dynamo/pull/15536)
+>- User using Dynamo 3.4 release would be able to control built-in package loading by leveraging Preferences Panel
+>- TuneUp is set to Show groups of nodes by default
+>- TuneUp would work on Graph set to run in Periodic mode [PR](https://github.com/DynamoDS/TuneUp/pull/73)
+>- TuneUp would work in both DynamoRevit and DynamoC4D context
+>- User can distinguish renamed nodes v.s. other nodes and check their original names
+>- User can sort nodes by name or execution time
+>- User can click on group or node to zoom to fit the selected content [PR](https://github.com/DynamoDS/TuneUp/pull/61/)
+>- If both the OOTB version and the package version of TuneUp exist,
+> >- the loading sequence is determined by package loading sequence from Preferences
+> >- Downloading the same version or other version of TuneUp on PackageManager will give user proper warning
+
+- As a Dynamo user I want to use meshtoolkit functionality OOTB 
+>- Meshtoolkit nodes are now available to use OOTB and delivered as part of Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15586) [PR](https://github.com/DynamoDS/Dynamo/pull/15505)
+>- Icons are available for all mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15498)
+>- Node help documentation files are available for all new mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15588)
+
+- As a Dynamo Package author, I want to update package version information from website
+>- Introduce a compatibility syntax to allow package authors to specify version compatibly data for their packages.
+>- Package authors can edit some metadata for existing published packages (ie update the description and compatibility info) on the Package Manager website
+
+- Quality of life improvements
+
+
+#### Bug Fixes
+
+#### Stability Fixes
+>- Dynamo crashes when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
+>- Turning off "Show Connectors" doesn't keep them off when file is reopened even though setting still says they are off [PR](https://github.com/DynamoDS/Dynamo/pull/15509)
+>- Number node converts 1 or 2 decimal values to integers when reopening script in Swedish culture computers. [PR](https://github.com/DynamoDS/Dynamo/pull/15587)
+
+
+#### Security Fixes 
+
+#### Known Issues
+
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
 * Handle null values in watch node or preview bubbles [PR](https://github.com/DynamoDS/Dynamo/pull/13855)
