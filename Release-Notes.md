@@ -64,10 +64,12 @@
 >- Fixed a bug where the "Show Connectors" feature fails to register newly placed nodes. If the 'Hide Connectors' feature is enabled, any new node placed must also have their wires turned off. [PR](https://github.com/DynamoDS/Dynamo/pull/13170)
 >- Fixed a bug where turning off "Show Connectors" doesn't keep them off when file is reopened even though setting still says they are off [PR](https://github.com/DynamoDS/Dynamo/pull/15509)
 >- Fixed a bug where number node converts 1 or 2 decimal values to integers when reopening script in Swedish culture computers. [PR](https://github.com/DynamoDS/Dynamo/pull/15587)
+>- Fixed a bug where dash in the middle of a sentence in a note popup editor also converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/15583)
+>- Fixed a bug where warning text was not selectable so that user could copy paste content from node states to search for the cause. [PR](https://github.com/DynamoDS/Dynamo/pull/15559)
+
 
 #### Stability Fixes
 >- Dynamo crashes when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
-
 
 
 #### Security Fixes 
