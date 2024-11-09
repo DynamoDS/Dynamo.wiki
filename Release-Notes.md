@@ -26,20 +26,27 @@
 >- Icons are available for all mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15498)
 >- Node help documentation files are available for all new mesh nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15588)
 >- Mesh nodes precision message is unclear
+>- Mesh nodes are available now from ML Autocomplete suggestions
 
 - As a Dynamo Package author, I want to update package version information from website
 >- Introduce a compatibility syntax to allow package authors to specify version compatibly data for their packages.
+>- Package authors can login and check `my packages`
 >- Package authors can edit some metadata for existing published packages (ie update the description and compatibility info) on the Package Manager website
 
 - Improved PythonNet 3 backed Python engine
 >- Operator overloading does not function in PythonNet 2.5 but works now in PythonNet 3
 >- PythonInt to BigInt conversion is working now in PythonNet 3 
 >- Python enums returned from a Python node end up as Enums in .Net/Dynamo instead of integers (as they used to) now in PythonNet 3
+>- Fix Interface method inheritance
 >- Reimplement PySeq to .Net List conversion
 >- Reimplement ModuleObject improvements
 >- Reimplement support for calling .net extension methods
 >- Reimplement ModuleObject improvements: Don't stop pre-loading when loading names from a namespace fails
 >- PythonNet 3 engine does not include common Python libraries out-of-the-box
+>- Fixed a bug where line number of Python errors missing
+>- In PythonNet3, error when .Net property returns None (null)
+>- Fixed a bug where string .Contains .Net method returns 1 instead of true
+>- Fixed a bug where first time running PythonNet3 engine gives warning
 
 
 - Quality of life improvements
@@ -66,10 +73,26 @@
 >- Fixed a bug where number node converts 1 or 2 decimal values to integers when reopening script in Swedish culture computers. [PR](https://github.com/DynamoDS/Dynamo/pull/15587)
 >- Fixed a bug where dash in the middle of a sentence in a note popup editor also converted to bullet [PR](https://github.com/DynamoDS/Dynamo/pull/15583)
 >- Fixed a bug where warning text was not selectable so that user could copy paste content from node states to search for the cause. [PR](https://github.com/DynamoDS/Dynamo/pull/15559)
+>- Fixed a bug where copy-paste text to node library search would copy the currently selected node on canvas as well [PR](https://github.com/DynamoDS/Dynamo/pull/15523)
+>- Fixed a bug where node help example files are missing for several nodes [PR]()
+>- Fixed a bug where some geometry nodes are missing images in node help documentation [PR]()
+>- Fixed a bug where Dynamo crashes upon exporting results if the destination file is open [PR](https://github.com/DynamoDS/Dynamo/pull/15545)
+>- Fixed a bug where search in library gives empty results when searching for nodes with special characters [PR](https://github.com/DynamoDS/Dynamo/pull/15513)
+>- Fixed a bug where user not able to add new lines to package description [PR](https://github.com/DynamoDS/Dynamo/pull/15585)
+>- Fixed a bug where PM web search box is slow in responding keyboard actions [PR]()
+>- Fixed a bug where zero touch and UI nodes from package do not show purple overlay when zoomed out [PR](https://github.com/DynamoDS/Dynamo/pull/15532)
+>- Fixed a bug where scale factor serialized in graph would change when loading in Civil3D [PR](https://github.com/DynamoDS/Dynamo/pull/15589)
+
+
+
+
+
+
 
 
 #### Stability Fixes
->- Dynamo crashes when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
+>- Fixed an issue that Dynamo may crash when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
+>- Fixed an issue that Dynamo may crash during layout cleanup mechanism [PR](https://github.com/DynamoDS/Dynamo/pull/15575)
 
 
 #### Security Fixes 
