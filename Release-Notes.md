@@ -84,12 +84,6 @@
 >- Fixed a bug where scale factor serialized in graph would change when loading in Civil3D [PR](https://github.com/DynamoDS/Dynamo/pull/15589)
 
 
-
-
-
-
-
-
 #### Stability Fixes
 >- Fixed an issue that Dynamo may crash when using Cleanup Node Layout (Ctrl +L) in a graph that has pinned connectors.[PR](https://github.com/DynamoDS/Dynamo/pull/15495)
 >- Fixed an issue that Dynamo may crash during layout cleanup mechanism [PR](https://github.com/DynamoDS/Dynamo/pull/15575)
@@ -98,6 +92,7 @@
 #### Security Fixes 
 
 #### Known Issues
+>- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.4+ because there is API breaking changes for RestSharp in between.
 
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
