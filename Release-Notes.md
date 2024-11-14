@@ -92,6 +92,7 @@
 #### Security Fixes 
 
 #### Known Issues
+>- TuneUp is still missing localization and it will be available in a future release
 >- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.4+ because there is API breaking changes for RestSharp in between.
 - Binary changes
 >- TuneUp profiler under Built-In Packages\packages\TuneUp
