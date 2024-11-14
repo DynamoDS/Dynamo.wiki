@@ -93,6 +93,9 @@
 
 #### Known Issues
 >- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.4+ because there is API breaking changes for RestSharp in between.
+- Binary changes
+>- TuneUp profiler under Built-In Packages\packages\TuneUp
+>- New binaries to support Dynamo with Autodesk 2026 product family under \libg_231_0_0
 
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
