@@ -52,7 +52,6 @@
 - Quality of life improvements
 >- Dynamo user can now enjoy clearer TSpline nodes descriptions so that they have better understanding of the purposes of them
 >- Dynamo user can now enjoy more properly handled infinity value in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15517)
->- As a Dynamo user, I want to add release notes when publishing my package
 >- Dynamo user can now launch Dynamo homepage website from such menu option under Help menu [PR](https://github.com/DynamoDS/Dynamo/pull/15469)
 >- Dynamo Player user selecting a large number of Revit elements can check the list of element ids selected to more clearly match the element count.[PR](https://github.com/DynamoDS/Dynamo/pull/15366) [PR](https://github.com/DynamoDS/DynamoRevit/pull/3080)
 >- Dynamo user can now switch between current workspace and Dynamo home seamlessly [PR](https://github.com/DynamoDS/Dynamo/pull/15541)
@@ -79,7 +78,6 @@
 >- Fixed a bug where Dynamo crashes upon exporting results if the destination file is open [PR](https://github.com/DynamoDS/Dynamo/pull/15545)
 >- Fixed a bug where search in library gives empty results when searching for nodes with special characters [PR](https://github.com/DynamoDS/Dynamo/pull/15513)
 >- Fixed a bug where user not able to add new lines to package description [PR](https://github.com/DynamoDS/Dynamo/pull/15585)
->- Fixed a bug where PM web search box is slow in responding keyboard actions [PR]()
 >- Fixed a bug where zero touch and UI nodes from package do not show purple overlay when zoomed out [PR](https://github.com/DynamoDS/Dynamo/pull/15532)
 >- Fixed a bug where scale factor serialized in graph would change when loading in Civil3D [PR](https://github.com/DynamoDS/Dynamo/pull/15589)
 
