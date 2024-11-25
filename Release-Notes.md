@@ -89,6 +89,7 @@
 #### Security Fixes 
 
 #### Known Issues
+>- Dynamo packages with individual compatible versions set as 3.4 or a range with max set to version 3.4 would show as incompatible, this has been fixed in 3.5 beta builds and may be included in future hotfix release.
 >- TuneUp is still missing localization and it will be available in a future release
 >- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.4+ because there is API breaking changes for RestSharp in between.
 - Binary changes
