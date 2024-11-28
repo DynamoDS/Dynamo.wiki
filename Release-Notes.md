@@ -95,6 +95,7 @@
 - Binary changes
 >- TuneUp profiler under Built-In Packages\packages\TuneUp
 >- New files under `\libg_231_0_0\asm_deps` - these can be safely ignored by dynamo core clients and integrators.
+>- Home icon has the wrong behavior when the library width is reduced
 
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
