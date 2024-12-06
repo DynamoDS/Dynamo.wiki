@@ -3,6 +3,7 @@
 >- Fix a known issue from 3.4.0 release where Dynamo packages with individual compatible versions set as 3.4 or a range with max set to version 3.4 would show as incompatible [PR](https://github.com/DynamoDS/Dynamo/pull/15682)
 >- Fix a known issue from 3.4.0 that Home icon has the wrong behavior when the library width is reduced [PR](https://github.com/DynamoDS/Dynamo/pull/15692)
 >- Fix a known issue from 3.4.0 where removing custom nodes with identical names may cause crash [PR](https://github.com/DynamoDS/Dynamo/pull/15694)
+>- Fix a known issue from 3.4.0 where switching between units on `Convert by Units` node may cause Dynamo to crash [PR](https://github.com/DynamoDS/Dynamo/pull/15707)
 
 ### 3.4.0
 #### User Enhancements
@@ -103,6 +104,7 @@
 >- New files under `\libg_231_0_0\asm_deps` - these can be safely ignored by dynamo core clients and integrators.
 >- removing custom nodes with identical names may cause crash
 >- Home icon has the wrong behavior when the library width is reduced
+>- Switching between units on `Convert by Units` node may cause Dynamo to crash
 
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
