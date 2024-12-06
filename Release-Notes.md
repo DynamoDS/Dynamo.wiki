@@ -1,3 +1,9 @@
+### 3.4.1
+#### Bug Fixes
+>- Fix a known issue from 3.4.0 release where Dynamo packages with individual compatible versions set as 3.4 or a range with max set to version 3.4 would show as incompatible [PR](https://github.com/DynamoDS/Dynamo/pull/15682)
+>- Fix a known issue from 3.4.0 that Home icon has the wrong behavior when the library width is reduced [PR](https://github.com/DynamoDS/Dynamo/pull/15692)
+>- Fix a known issue from 3.4.0 where removing custom nodes with identical names may cause crash [PR](https://github.com/DynamoDS/Dynamo/pull/15694)
+
 ### 3.4.0
 #### User Enhancements
 - As a Dynamo user, I want to install a package that I know will work for my specific environment.
@@ -95,6 +101,7 @@
 - Binary changes
 >- TuneUp profiler under Built-In Packages\packages\TuneUp
 >- New files under `\libg_231_0_0\asm_deps` - these can be safely ignored by dynamo core clients and integrators.
+>- removing custom nodes with identical names may cause crash
 >- Home icon has the wrong behavior when the library width is reduced
 
 ### 2.16.4
@@ -106,7 +113,7 @@
 * Fix crash by adding null check for note view loaded. [PR](https://github.com/DynamoDS/Dynamo/pull/13908)
 * Fix a crash when removing item from package publish list [PR](https://github.com/DynamoDS/Dynamo/pull/14314)
 * Fix groups loose associations with notes and nested groups when a custom node is created - Fix crash when undoing a group to group addition. [PR](https://github.com/DynamoDS/Dynamo/pull/14220)
-* Fix bug where Data.OpenXMLImport node is sometimes bringing in Data, sometimes Formulas [PR](https://github.com/DynamoDS/Dynamo/pull/13647)
+* Fix a bug where Data.OpenXMLImport node is sometimes bringing in Data, sometimes Formulas [PR](https://github.com/DynamoDS/Dynamo/pull/13647)
 * Fix a crash `List.AllIndicesOf` node that used to crash as soon as the checked list has any null entry [PR](https://github.com/DynamoDS/Dynamo/pull/13773)
 * Fix a hang on startup caused by analytics [PR](https://github.com/DynamoDS/Dynamo/pull/15560)
 #### Bug Fixes (part of unreleased 2.16.3)
