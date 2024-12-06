@@ -1,4 +1,4 @@
-### 3.4.0(WIP)
+### 3.4.0
 #### User Enhancements
 - As a Dynamo user, I want to install a package that I know will work for my specific environment.
 >- Dynamo PackageManager client could display compatibility data defined by package author from PackageManager website and future version of Dynamo
