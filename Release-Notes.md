@@ -105,6 +105,7 @@
 >- removing custom nodes with identical names may cause crash
 >- Home icon has the wrong behavior when the library width is reduced
 >- Switching between units on `Convert by Units` node may cause Dynamo to crash
+>- Arrow key navigation for watch node displaying lists are not working in this particular version but fixed in 3.5 daily builds
 
 ### 2.16.4
 #### Bug Fixes (backported from newer versions) [PR](https://github.com/DynamoDS/Dynamo/pull/15499)
