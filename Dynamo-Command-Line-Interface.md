@@ -5,6 +5,8 @@
       -c, -C, --CommandFilePath     Instruct Dynamo to open a command file and run the commands it contains at 
                                     this path, this option is only supported when run from DynamoSandbox                      
 ***
+      -l, -L, --Locale              Running Dynamo under a different locale setting
+***
       -v, -V, --Verbose             Instruct Dynamo to output all evaluations it performs to an XML file at this path
 ***                                        
       -g, -G, --Geometry            Instruct Dynamo to output geometry from all evaluations to a JSON file at this path
