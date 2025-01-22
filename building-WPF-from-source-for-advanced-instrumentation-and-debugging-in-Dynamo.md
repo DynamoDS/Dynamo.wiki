@@ -25,7 +25,7 @@
 To make Dynamo load your newly built WPF binaries the simplest approach I found was to make a few modifications to the `DynamoSandbox.csproj`
 add the following to the bottom of the file.
 
-```
+``` xml
 
 <PropertyGroup>
     <SelfContained>true</SelfContained>
