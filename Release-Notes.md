@@ -1,3 +1,13 @@
+### 3.5.0(draft)
+
+#### Known Issues
+>- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
+- FFITarget.dll, Type: Assembly
+- nunit.engine.api.dll, Type: Assembly
+- nunit.engine.core.dll, Type: Assembly
+- nunit.engine.dll, Type: Assembly
+- nunit.framework.dll, Type: Assembly
+
 ### 3.4.1
 #### Bug Fixes
 >- Fix a known issue from 3.4.0 release where Dynamo packages with individual compatible versions set as 3.4 or a range with max set to version 3.4 would show as incompatible [PR](https://github.com/DynamoDS/Dynamo/pull/15682)
