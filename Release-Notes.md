@@ -1,3 +1,7 @@
+### 3.4.2
+#### Bug Fixes 
+>- Fix a bug where with No-Network Mode enabled some network calls were made to fetch known hosts for Package Manager [PR](https://github.com/DynamoDS/Dynamo/pull/15809)
+
 ### 3.3.1
 #### Security Fixes 
 >- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.3.1+ because there is API breaking changes for RestSharp in between.
