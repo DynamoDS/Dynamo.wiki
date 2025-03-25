@@ -4,7 +4,7 @@
 
 ### 3.3.1
 #### Security Fixes 
->- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency will need to update as well to be compatible with Dynamo 3.3.1+ because there is API breaking changes for RestSharp in between.
+>- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency may want to update as well to be in parity with Dynamo 3.3.1+. However, the update is non-breaking since the signatures are the same, but v110 is not binary compatible with previous versions (For more info [see here](https://restsharp.dev/docs/v110/changelog/)).
 
 ### 3.5.0(draft)
 
