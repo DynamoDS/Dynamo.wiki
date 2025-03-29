@@ -10,11 +10,11 @@
 
 #### Known Issues
 >- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
-- FFITarget.dll, Type: Assembly
-- nunit.engine.api.dll, Type: Assembly
-- nunit.engine.core.dll, Type: Assembly
-- nunit.engine.dll, Type: Assembly
-- nunit.framework.dll, Type: Assembly
+>- FFITarget.dll, Type: Assembly
+>- nunit.engine.api.dll, Type: Assembly
+>- nunit.engine.core.dll, Type: Assembly
+>- nunit.engine.dll, Type: Assembly
+>- nunit.framework.dll, Type: Assembly
 
 ### 3.4.1
 #### Bug Fixes
