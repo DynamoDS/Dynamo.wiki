@@ -9,7 +9,7 @@
 ### 3.5.0(draft)
 
 #### Known Issues
-- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
+>- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
 >- FFITarget.dll, Type: Assembly
 >- nunit.engine.api.dll, Type: Assembly
 >- nunit.engine.core.dll, Type: Assembly
