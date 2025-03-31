@@ -1,12 +1,4 @@
-### 3.4.2
-#### Bug Fixes 
->- Fix a bug where with No-Network Mode enabled some network calls were made to fetch known hosts for Package Manager [PR](https://github.com/DynamoDS/Dynamo/pull/15809)
-
-### 3.3.1
-#### Security Fixes 
->- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency may want to update as well to be in parity with Dynamo 3.3.1+. However, the update is non-breaking since the signatures are the same, but v110 is not binary compatible with previous versions (For more info [see here](https://restsharp.dev/docs/v110/changelog/)).
-
-### 3.5.0(draft)
+### 3.5.0(WIP)
 
 #### Known Issues
 >- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
@@ -15,6 +7,14 @@
 >- nunit.engine.core.dll, Type: Assembly
 >- nunit.engine.dll, Type: Assembly
 >- nunit.framework.dll, Type: Assembly
+
+### 3.4.2
+#### Bug Fixes 
+>- Fix a bug where with No-Network Mode enabled some network calls were made to fetch known hosts for Package Manager [PR](https://github.com/DynamoDS/Dynamo/pull/15809)
+
+### 3.3.1
+#### Security Fixes 
+>- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency may want to update as well to be in parity with Dynamo 3.3.1+. However, the update is non-breaking since the signatures are the same, but v110 is not binary compatible with previous versions (For more info [see here](https://restsharp.dev/docs/v110/changelog/)).
 
 ### 3.4.1
 #### Bug Fixes
