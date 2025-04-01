@@ -75,7 +75,7 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Improved the Dynamo Home sidebar width by limiting its size and preserving it across Dynamo sessions [PR](https://github.com/DynamoDS/Dynamo/pull/15956) [PR](https://github.com/DynamoDS/DynamoHome/pull/42)
 >- Ensured reopening the Python editor will restore the editor window [PR](https://github.com/DynamoDS/Dynamo/pull/15931)
 >- Enabled clipboard copy for preview bubbles and watch nodes [PR](https://github.com/DynamoDS/Dynamo/pull/15844)
->- Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/15952)
+>- Updated LibG package reference [PR](https://github.com/DynamoDS/Dynamo/pull/15952)
 >- Updated the Dynamo Sandbox icon to be higher resolution [PR](https://github.com/DynamoDS/Dynamo/pull/15954)
 >- Added analytics to measure graph execution time [PR](https://github.com/DynamoDS/Dynamo/pull/15902)
 >- Added a preference setting to remove the default group description text [PR](https://github.com/DynamoDS/Dynamo/pull/15885)
