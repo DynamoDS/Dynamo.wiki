@@ -40,7 +40,7 @@ As always, with this release we have multiple fixes to make Dynamo more stable:
 >- Fixed an issue in Dynamo where opening file paths that include archived locations would crash [PR](https://github.com/DynamoDS/Dynamo/pull/15851)
 
 #### Performance
-We have made some improvements to Dynamo performance and much more to come:
+We have made some improvements to Dynamo performance, much more to come:
 >- Introduced a node count threshold to toggle opacity fade animations on zoom [PR](https://github.com/DynamoDS/Dynamo/pull/15764)
 >- Improved graph opening times and reduced reflection calls [PR](https://github.com/DynamoDS/Dynamo/pull/15761)
 >- Improved UI responsiveness to some extent when performing node searches [PR](https://github.com/DynamoDS/Dynamo/pull/15773)
