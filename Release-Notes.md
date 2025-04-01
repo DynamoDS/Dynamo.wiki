@@ -1,7 +1,7 @@
 ### 3.5.0(WIP)
 
 #### New Nodes
-With this version we have added 4 new nodes to support various new use-cases:
+With this release we have added 4 new nodes to support various new use-cases:
 >- Added new `GroupBySimilarity` node along with related help documentation and sample graphs [PR](https://github.com/DynamoDS/Dynamo/pull/16034)
 >   - This node can be used to group a list of items by similarity
 >   - The user can choose to consider adjacency as well as a tolerance level while grouping items
@@ -14,6 +14,7 @@ With this version we have added 4 new nodes to support various new use-cases:
 >   - This node can be used to replace multiple indices in a list with a value
 
 #### Package Manager Improvements
+We have a new package publish experience and multiple improvements for package authors:
 >- Dynamo users can now experience a new & revamped Package Publish workflow in Dynamo, it has now been updated to a wizard style component [PR](https://github.com/DynamoDS/Dynamo/pull/15880)
 >   - Included a step in the wizard to add compatibility information for a package while publishing [PR](https://github.com/DynamoDS/Dynamo/pull/15682)
 >   - Updated the Package Manager documentation to include updated workflows [PR](https://github.com/DynamoDS/Dynamo/pull/15879)
@@ -21,6 +22,7 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Reduced latency between publishing a package and having it available to use inside Dynamo to 1-2 minutes. (down from 15 minutes)
 
 #### Stability Improvements
+As always, with this release we have multiple fixes to make Dynamo more stable:
 >- Fixed an issue in Dynamo where a connector action was causing a crash [PR](https://github.com/DynamoDS/Dynamo/pull/15983)
 >- Fixed an issue in Dynamo where a using First() was causing a crash, replaced it with >- >- FirstOrDefault() [PR](https://github.com/DynamoDS/Dynamo/pull/15958)
 >- Fixed an issue in Dynamo as per the CER crash report by catching the exception from DynamoMessageBox [PR](https://github.com/DynamoDS/Dynamo/pull/15850)
@@ -38,6 +40,7 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Fixed an issue in Dynamo where opening file paths that include archived locations would crash [PR](https://github.com/DynamoDS/Dynamo/pull/15851)
 
 #### Performance
+We have made some improvements to Dynamo performance and much more to come:
 >- Introduced a node count threshold to toggle opacity fade animations on zoom [PR](https://github.com/DynamoDS/Dynamo/pull/15764)
 >- Improved graph opening times and reduced reflection calls [PR](https://github.com/DynamoDS/Dynamo/pull/15761)
 >- Improved UI responsiveness to some extent when performing node searches [PR](https://github.com/DynamoDS/Dynamo/pull/15773)
@@ -46,6 +49,7 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Improved trace reconciliation performance [PR](https://github.com/DynamoDS/Dynamo/pull/15725)
 
 #### Bug Fixes
+A lot of bugs fixed, as we keep fixing more in every release:
 >- Fixed multiple globalization and UI adjustments [PR](https://github.com/DynamoDS/Dynamo/pull/16020)
 >- Fixed a bug where Dynamo window was not visible since it's last saved location was on an external display that is currently not available [PR](https://github.com/DynamoDS/Dynamo/pull/15904)
 >- Fixed a bug where inserting a sample graph from the help documentation created a group with incorrect name [PR](https://github.com/DynamoDS/Dynamo/pull/15939)
@@ -65,8 +69,9 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Fixed a bug with locale CLI argument `-l` locale argument to override user language preferences [PR](https://github.com/DynamoDS/Dynamo/pull/15739)
 >- Fixed a bug where group UI controls become invisible after a certain group colors was applied [PR](https://github.com/DynamoDS/Dynamo/pull/15684)
 
-#### Quality of Life
->- Updated OOTB TuneUp to latest version with mutiple fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15712) [PR](https://github.com/DynamoDS/Dynamo/pull/16026)
+#### Quality of Life Updates
+We have improved and updated multiple components in Dynamo to make our users experience better.
+>- Updated OOTB TuneUp to latest version with multiple fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15712) [PR](https://github.com/DynamoDS/Dynamo/pull/16026)
 >- Added and updated the missing documentation for multiple nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16011)
 >- Added analytics tracking for file operations [PR](https://github.com/DynamoDS/Dynamo/pull/15889)
 >- Added a toast notification when exporting workspace as images [PR](https://github.com/DynamoDS/Dynamo/pull/15981)
