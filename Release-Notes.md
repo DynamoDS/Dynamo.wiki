@@ -66,11 +66,10 @@ With this version we have added 4 new nodes to support various new use-cases:
 >- Fixed a bug where group UI controls become invisible after a certain group colors was applied [PR](https://github.com/DynamoDS/Dynamo/pull/15684)
 
 #### Quality of Life
->- Updated OOTB TuneUp to latest version with mutiple fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15712)
->- Updated the TuneUp built-in package [PR](https://github.com/DynamoDS/Dynamo/pull/16026)
+>- Updated OOTB TuneUp to latest version with mutiple fixes [PR](https://github.com/DynamoDS/Dynamo/pull/15712) [PR](https://github.com/DynamoDS/Dynamo/pull/16026)
 >- Added and updated the missing documentation for multiple nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16011)
 >- Added analytics tracking for file operations [PR](https://github.com/DynamoDS/Dynamo/pull/15889)
->- Added a toast notification for exporting images [PR](https://github.com/DynamoDS/Dynamo/pull/15981)
+>- Added a toast notification when exporting workspace as images [PR](https://github.com/DynamoDS/Dynamo/pull/15981)
 >- Enabled source level localization in Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/15747)
 >- Updated the paneling node icons [PR](https://github.com/DynamoDS/Dynamo/pull/15957)
 >- Improved the Dynamo Home sidebar width by limiting its size and preserving it across Dynamo sessions [PR](https://github.com/DynamoDS/Dynamo/pull/15956) [PR](https://github.com/DynamoDS/DynamoHome/pull/42)
@@ -124,11 +123,11 @@ With this version we have added 4 new nodes to support various new use-cases:
 
 #### Known Issues
 >- Some test binaries are excluded from Dynamo delivery [PR](https://github.com/DynamoDS/Dynamo/pull/15637)
->- FFITarget.dll, Type: Assembly
->- nunit.engine.api.dll, Type: Assembly
->- nunit.engine.core.dll, Type: Assembly
->- nunit.engine.dll, Type: Assembly
->- nunit.framework.dll, Type: Assembly
+>   - FFITarget.dll, Type: Assembly
+>   - nunit.engine.api.dll, Type: Assembly
+>   - nunit.engine.core.dll, Type: Assembly
+>   - nunit.engine.dll, Type: Assembly
+>   - nunit.framework.dll, Type: Assembly
 
 ### 3.4.2
 #### Bug Fixes 
