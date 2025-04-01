@@ -14,7 +14,7 @@ With this release we have added 4 new nodes to support various new use-cases:
 >   - This node can be used to replace multiple indices in a list with a value
 
 #### Package Manager Improvements
-We have a new package publish experience and multiple improvements for package authors:
+We have added new package publish experience and multiple improvements for package authors:
 >- Dynamo users can now experience a new & revamped Package Publish workflow in Dynamo, it has now been updated to a wizard style component [PR](https://github.com/DynamoDS/Dynamo/pull/15880)
 >   - Included a step in the wizard to add compatibility information for a package while publishing [PR](https://github.com/DynamoDS/Dynamo/pull/15682)
 >   - Updated the Package Manager documentation to include updated workflows [PR](https://github.com/DynamoDS/Dynamo/pull/15879)
