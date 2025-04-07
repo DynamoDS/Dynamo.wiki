@@ -133,6 +133,7 @@ We have improved and updated multiple components in Dynamo to make our users exp
 >   - nunit.engine.core.dll, Type: Assembly
 >   - nunit.engine.dll, Type: Assembly
 >   - nunit.framework.dll, Type: Assembly
+>- When adding compatibility info using the new Package Publish Wizard, the sub-menus for versions may render some UI glitch.
 
 ### 3.4.2
 #### Bug Fixes 
