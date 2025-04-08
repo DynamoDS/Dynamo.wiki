@@ -1,4 +1,4 @@
-### 3.5.0(WIP)
+### 3.5.0
 
 #### New Nodes
 With this release we have added 4 new nodes to support various new use-cases:
