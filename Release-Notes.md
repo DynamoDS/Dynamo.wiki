@@ -9,7 +9,7 @@ With this release we have added 4 new nodes to support various new use-cases:
 >   - This node can be used to redistribute a list of numbers along a curve equation.
 >   - The following curve equations are available in the node:
 >       - Linear / Bezier / Sine / Cosine / Parabola / Perlin Noise / Gaussian / Square Root / Power
->- Added new `PanelSurfaceBoundaryCondition` node along with related help documentation and sample graphs [PR](https://github.com/DynamoDS/Dynamo/pull/15276)
+>- Added new Trim `PanelSurfaceBoundaryCondition` node along with related help documentation and sample graphs [PR](https://github.com/DynamoDS/Dynamo/pull/15979)
 >- Added new `ReplaceItemAtIndices` node along with related help documentation and sample graphs [PR](https://github.com/DynamoDS/Dynamo/pull/15805)
 >   - This node can be used to replace multiple indices in a list with a value
 
