@@ -1,3 +1,26 @@
+### 3.5.1
+
+#### Bug Fixes
+>- Fix an assembly load issue for DynamoRevit internal package.
+>- Fixed the problem with the Data.OpenXMLImportExcel node sending the exception "Object reference not set to an instance of an object.".
+>- Fixed some bugs found when using the node Data.OpenXMLExportExcel.
+>- Fixed PolyCurve.ByThickeningCurveNormal for thickness parameter to honor geometry scaling factor.
+
+#### Improvements
+>- Chart nodes are now resizable, with improved cursor behavior and layout adjustments to prevent overlap between the resize thumb and preview icon.
+>- Added a frozen icon to groups with tooltip and click-to-unfreeze functionality, visible when both zoomed-in and zoomed-out.
+
+##### Curvemapper node updates:
+>- Users can now undo changes in the Curve Mapper node.
+>- New info message bubble to inform users if any Y values are outside the domain.
+>- Curve Mapper now generates a consolidated warning message based on its input values.
+>- Allow curve mapper input ports to participate in node type match node autocomplete.
+>- When the user copies the Curve Mapper node, the following state is now correctly preserved:
+>     - The selected curve type
+>     -	The control points for the selected curve
+>     -	The lock state of the node
+>     -	The node size
+
 ### 3.5.0
 
 #### New Nodes
