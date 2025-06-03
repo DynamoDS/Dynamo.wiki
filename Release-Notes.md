@@ -172,6 +172,7 @@ We have improved and updated multiple components in Dynamo to make our users exp
 >- When adding compatibility info using the new Package Publish Wizard, the sub-menus for versions may render some UI glitch.
 >- Package Manager Publish workflow may not correctly populate the node library status when publishing a new version of a package. This can happen in specific edge cases when an assembly that is marked as a node library has a different assembly name from its file name.
 >- Multiple resource binaries (*.resources.dll) which were previously part of the project have been removed since we are now using Source Level Localization.
+>- Curve Mapper node may show all curves as standalone nodes in search
 
 ### 3.4.2
 #### Bug Fixes 
