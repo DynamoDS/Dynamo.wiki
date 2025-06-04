@@ -1,3 +1,8 @@
+### 3.5.2
+
+#### Bug Fixes
+>- Fix a crash that Lucene utility disposal could sometimes crash Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
+
 ### 3.5.1
 
 #### Bug Fixes
