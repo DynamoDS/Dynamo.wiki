@@ -2,6 +2,7 @@
 
 #### Bug Fixes
 >- Fix a crash that Lucene utility disposal could sometimes crash Dynamo [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
+>- Fix an issue that CER reporting from 3.5.1 not reporting the right Dynamo build version.
 
 ### 3.5.1
 
