@@ -1,3 +1,5 @@
+Please check out our [Developer Primer](https://primer2.dynamobim.org/1_developer_primer_intro/3_developing_for_dynamo/8-advanced-dynamo-node-customisation#adding-custom-icons-to-zero-touch-nodes) instead.
+
 Consider the example of loading icon for &&(and).
 
 1) Go to src\Resources\
