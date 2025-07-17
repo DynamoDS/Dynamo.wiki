@@ -6,6 +6,7 @@
 >- Add a new search bar to the group context menu and add nodes directly to the group [PR](https://github.com/DynamoDS/Dynamo/pull/16346)
 >- Add preferences and group UI controls to configure the visibility of optional input and output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16302)
 >- Code block node output ports now show variable names and tooltips [PR](https://github.com/DynamoDS/Dynamo/pull/16300)
+>- Add middle-button handlers in WorkspaceView to toggle pan mode on press and release [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -25,6 +26,9 @@
 #### Performance Enhancements
 >- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
 >- Update default backup interval from 1 minute to 5 minutes [PR](https://github.com/DynamoDS/Dynamo/pull/16358)
+>- Apply low-quality bitmap scaling to default and dynamic node icons to reduce rendering overhead [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
+>- Debounce preview bubble creation on mouse enter and cancel on leave to minimize unnecessary UI instantiation [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
+
 
 #### Bug Fixes
 >- Hide autocomplete marker on far zoom out [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
