@@ -8,7 +8,11 @@
 >- Trigger documentation browser from autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16370)
 >- Optimize graph execution in the context of node autocomplete new experience [PR](https://github.com/DynamoDS/Dynamo/pull/16374)
 >- Reuse node autocomplete window as much as possible in order to improve memory consumption and UI performance [PR](https://github.com/DynamoDS/Dynamo/pull/16359)
-
+>- During new Node Autocomplete operations workspace commands are paused with the Floating Menu and are not recorded for Undo-Redo [PR](https://github.com/DynamoDS/Dynamo/pull/16366)
+>- Add place holders and user messaging in cases of no ML-based recommendations for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16367) and [PR](https://github.com/DynamoDS/Dynamo/pull/16354)
+>- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
+>- Add a new search bar to the group context menu and add Nodes directly to the group [PR](https://github.com/DynamoDS/Dynamo/pull/16346)
+>- 
 
 #### Performance Enhancements
 >- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
@@ -16,6 +20,8 @@
 #### Bug Fixes
 >- Hide autocomplete marker on far zoom out [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
 >- Save operation after Save-As shouldn't revert node GUIDs to original state [PR](https://github.com/DynamoDS/Dynamo/pull/16365)
+>- Disable the "o" hotkey for ungrouping when the group context menu search bar is focused and remove extra right margin causing group names to be cut off in some cases [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
+
 
 ### 3.5.2
 
