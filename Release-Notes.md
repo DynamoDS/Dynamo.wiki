@@ -21,9 +21,11 @@
 >- Add place holders and user messaging in cases of no ML-based recommendations for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16367) and [PR](https://github.com/DynamoDS/Dynamo/pull/16354)
 >- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
 >- Add autofocus and improved dropdown handling to the node autocomplete search bar - auto-select first filtered item [PR](https://github.com/DynamoDS/Dynamo/pull/16336)
->- Autocomplete Clusters entry port connects to correct cluster result node [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
+>- Autocomplete clusters entry port connects to correct cluster result node [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
 >- Implement node search in the new node autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16281)
 >- Add fallback mechanism to look into local node help documentation if ML-based autocomplete results are unavailable [PR](https://github.com/DynamoDS/Dynamo/pull/16299)
+>- Alert users with toast notification for double click on port to use new sparkle icon for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16289)
+>- Introduce toggle for the new Node Autocomplete Flyout in the preferences menu [PR](https://github.com/DynamoDS/Dynamo/pull/16284)
 
 
 #### Performance Enhancements
@@ -42,6 +44,7 @@
 >- Moving wires with connector pins and undoing the move restores the pins [PR](https://github.com/DynamoDS/Dynamo/pull/16331)
 >- Force full recalculation of formulas on loading Excel files using OpenXML nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16352)
 >- Fix to notification popup window focus and mouse hover interaction [PR](https://github.com/DynamoDS/Dynamo/pull/16321)
+>- Fix for all deprecated node warnings to be localized appropriately using `IsObsolete` attribute messages [PR](https://github.com/DynamoDS/Dynamo/pull/16292)
 
 ### 3.5.2
 
