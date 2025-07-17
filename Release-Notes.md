@@ -2043,6 +2043,11 @@ Bug Fixes:
 ### 2.5.1
 * Hotfix release to address an internal issue for AutoCAD vertical integrators
 
+</p>
+</details>
+<details><summary>2.5.0</summary>
+<p>
+
 ### 2.5.0
 https://github.com/DynamoDS/Dynamo/compare/RC2.4.1_master..RC2.5.0_master?expand=1
 
@@ -2100,13 +2105,22 @@ Binary Delivery Changes:
 * `- Microsoft.Office.Interop.Excel.dll`
 * `- LibG_223_0_1 .dlls`
 
-### 2.4.1
+</p>
+</details>
+<details><summary>2.4.1</summary>
+<p>
 
+### 2.4.1
 
 Bug Fixes:
 * Use invariant culture when parsing hardcoded strings [PR](https://github.com/DynamoDS/Dynamo/pull/10006)
 * Dynamo sandbox might not start with NavisWorks Manage 2020 installed [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
 * Dynamo sandbox should report exception when it crashes, not crash silently [PR](https://github.com/DynamoDS/Dynamo/pull/10021)
+
+</p>
+</details>
+<details><summary>2.4.0</summary>
+<p>
 
 ### 2.4.0
 User Enhancements:
@@ -2136,10 +2150,20 @@ Known Issues:
 * Adding or removing nodes does not currently refresh the dependency viewer - you can reopen the graph or reopen the viewer from the view menu to refresh it manually for now.
 * Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
+</p>
+</details>
+<details><summary>2.3.2</summary>
+<p>
+
 ### 2.3.2
 * Hotfix release to address a security issue for D4R.
 * Updated Greg.dll (Package Manager Client) and RestSharp references - verified that downloads from DPM are using TLS 1.2 in Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/12808)
 * Removed Greg and RestSharp references from LibraryViewExtension and ViewExtensionLibraryTests.
+
+</p>
+</details>
+<details><summary>2.3.0</summary>
+<p>
 
 ### 2.3.0
 
@@ -2179,6 +2203,11 @@ Known Issues:
 * `Publish Current Workspace` and `Publish Selected Nodes` menu and context commands do not work - instead use `Publish` and `Publish a Version` commands and manually add the custom nodes you wish to publish. This is fixed in 2.4.
 * Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
+</p>
+</details>
+<details><summary>2.0.3</summary>
+<p>
+
 ### 2.0.3 (hotfix for DynamoRevit 2017 - 2019 users)
 - LibrarieJS crash was fixed when loading packages containing many custom nodes ([PR](https://github.com/DynamoDS/Dynamo/pull/9568))
 - Many language level fixes cherry picked from 2.2 release: ([PR](https://github.com/DynamoDS/Dynamo/pull/9730)) These changes include:
@@ -2198,8 +2227,19 @@ If you need this behavior you can still use `List.FirstItem `or `List.GetItemAtI
 2.0.3 Sandbox will not connect to the package manager after August 3 TLS cut over. Use a newer sandbox available from https://dynamobuilds.com or use Dynamo from an up to date Revit version.
 * Files from Dynamo 2.12 or newer containing selection or dropdown nodes, which are marked `IsInput` fail to open. This will be fixed in a newer version of Dynamo, for other workarounds see this [forum post](https://forum.dynamobim.com/t/faq-my-dyn-dyf-file-from-2-12-2-13-wont-open-in-older-versions-of-dynamo/74049)
 
+</p>
+</details>
+<details><summary>2.2.1</summary>
+<p>
+
 ### 2.2.1
  - LibG managed dlls share versioning scheme with Dynamo - ([PR](https://github.com/DynamoDS/Dynamo/pull/9762))
+
+
+</p>
+</details>
+<details><summary>2.2.0</summary>
+<p>
 
 ### 2.2.0
 User Enhancements:
@@ -2222,6 +2262,11 @@ Bug Fixes:
 - Fixed dropdown nodes failing to load correctly when selected item names contained special characters.([PR](https://github.com/DynamoDS/Dynamo/pull/9447))
 - IronPython auto complete is faster and provides better hints.([PR](https://github.com/DynamoDS/Dynamo/pull/9402))
 - Fix replication over lists where first item is `null` or `empty list` ([PR](https://github.com/DynamoDS/Dynamo/pull/9578)) 
+
+</p>
+</details>
+<details><summary>2.1.0</summary>
+<p>
 
 ### 2.1.0
 
@@ -2273,6 +2318,11 @@ Bug Fixes:
 - Fixed a bug so that node preview of CBN with multi output port will now expand with Dictionary output. ([PR](https://github.com/DynamoDS/Dynamo/pull/9020))
 - Fixed a bug so that Upstream Geometry Preview enable/disable options are removed in right click context menu as well as other places. ([Issue](https://github.com/DynamoDS/Dynamo/issues/8795), [PR](https://github.com/DynamoDS/Dynamo/pull/9294))
 - Fixed a bug so that when Dynamo Player continuously open a graph for edit, view information will stay up-to-date. ([PR](https://github.com/DynamoDS/Dynamo/pull/9443))
+
+</p>
+</details>
+<details><summary>2.0.2</summary>
+<p>
 
 ### 2.0.2
 New Functionality: 
