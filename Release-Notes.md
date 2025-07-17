@@ -8,6 +8,8 @@
 >- Code block node output ports now show variable names and tooltips [PR](https://github.com/DynamoDS/Dynamo/pull/16300)
 >- Add middle-button handlers in WorkspaceView to toggle pan mode on press and release [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
 >- Use autolayout to lay out nodes connected to input and output ports during autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16286)
+>- Enable multi-line input and vertical scrollbar in the Graph Properties Description field [PR](https://github.com/DynamoDS/Dynamo/pull/16317)
+>- Add copy-to-clipboard button for info bubbles on nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -29,7 +31,8 @@
 >- Update default backup interval from 1 minute to 5 minutes [PR](https://github.com/DynamoDS/Dynamo/pull/16358)
 >- Apply low-quality bitmap scaling to default and dynamic node icons to reduce rendering overhead [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
 >- Debounce preview bubble creation on mouse enter and cancel on leave to minimize unnecessary UI instantiation [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
->- Improve rendering performance of large graphs with annotations by approximately 7%
+>- Improve rendering performance of large graphs with annotations by approximately 7% [PR](https://github.com/DynamoDS/Dynamo/pull/16252)
+>- Remove legacy port-hover cursor logic to streamline mouse movement handling and improve performance [PR](https://github.com/DynamoDS/Dynamo/pull/16311)
 
 
 #### Bug Fixes
