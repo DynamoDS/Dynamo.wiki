@@ -1,3 +1,15 @@
+### 3.6.0
+
+#### Features
+>- Updates to connectors between two collapsed groups to remain visible and render correctly under their proxy ports [PR](https://github.com/DynamoDS/Dynamo/pull/16387)
+>- Double-clicking on a group adds a code block node to it [PR](https://github.com/DynamoDS/Dynamo/pull/16383)
+
+#### Performance Enhancements
+>- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
+
+#### Bug Fixes
+>- Hide autocomplete marker on far zoom out [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
+
 ### 3.5.2
 
 #### Bug Fixes
