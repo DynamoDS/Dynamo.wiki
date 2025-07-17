@@ -3,24 +3,32 @@
 #### Features
 >- Updates to connectors between two collapsed groups to remain visible and render correctly under their proxy ports [PR](https://github.com/DynamoDS/Dynamo/pull/16387)
 >- Double-clicking on a group adds a code block node to it [PR](https://github.com/DynamoDS/Dynamo/pull/16383)
+>- Add a new search bar to the group context menu and add nodes directly to the group [PR](https://github.com/DynamoDS/Dynamo/pull/16346)
+>- Add preferences and group UI controls to configure the visibility of optional input and output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16302)
+>- Code block node ouput ports now show variable names and tooltips [PR](https://github.com/DynamoDS/Dynamo/pull/16300)
+
+#### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
 >- Open node autocomplete bar dropdown on first text input hit [PR](https://github.com/DynamoDS/Dynamo/pull/16379)
 >- Trigger documentation browser from autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16370)
->- Optimize graph execution in the context of node autocomplete new experience [PR](https://github.com/DynamoDS/Dynamo/pull/16374)
+>- Optimize graph execution in the context of node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16374)
 >- Reuse node autocomplete window as much as possible in order to improve memory consumption and UI performance [PR](https://github.com/DynamoDS/Dynamo/pull/16359)
 >- During new Node Autocomplete operations workspace commands are paused with the Floating Menu and are not recorded for Undo-Redo [PR](https://github.com/DynamoDS/Dynamo/pull/16366)
 >- Add place holders and user messaging in cases of no ML-based recommendations for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16367) and [PR](https://github.com/DynamoDS/Dynamo/pull/16354)
 >- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
->- Add a new search bar to the group context menu and add Nodes directly to the group [PR](https://github.com/DynamoDS/Dynamo/pull/16346)
->- 
+>- Add autofocus and improved dropdown handling to the node autocomplete search bar - auto-select first filtered item [PR](https://github.com/DynamoDS/Dynamo/pull/16336)
+
 
 #### Performance Enhancements
 >- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
+>- Update default backup interval from 1 minute to 5 minutes [PR](https://github.com/DynamoDS/Dynamo/pull/16358)
 
 #### Bug Fixes
 >- Hide autocomplete marker on far zoom out [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
 >- Save operation after Save-As shouldn't revert node GUIDs to original state [PR](https://github.com/DynamoDS/Dynamo/pull/16365)
 >- Disable the "o" hotkey for ungrouping when the group context menu search bar is focused and remove extra right margin causing group names to be cut off in some cases [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
+>- Moving wires with connector pins and undoing the move restores the pins [PR](https://github.com/DynamoDS/Dynamo/pull/16331)
+>- Force full recalculation of formulas on loading Excel files using OpenXML nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16352)
 
 
 ### 3.5.2
