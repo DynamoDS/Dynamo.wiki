@@ -5,20 +5,21 @@
 >- Double-clicking on a group adds a code block node to it [PR](https://github.com/DynamoDS/Dynamo/pull/16383)
 >- Add a new search bar to the group context menu and add nodes directly to the group [PR](https://github.com/DynamoDS/Dynamo/pull/16346)
 >- Add preferences and group UI controls to configure the visibility of optional input and output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16302)
->- Code block node ouput ports now show variable names and tooltips [PR](https://github.com/DynamoDS/Dynamo/pull/16300)
+>- Code block node output ports now show variable names and tooltips [PR](https://github.com/DynamoDS/Dynamo/pull/16300)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
 >- Open node autocomplete bar dropdown on first text input hit [PR](https://github.com/DynamoDS/Dynamo/pull/16379)
 >- Trigger documentation browser from autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16370)
 >- Optimize graph execution in the context of node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16374)
->- Reuse node autocomplete window as much as possible in order to improve memory consumption and UI performance [PR](https://github.com/DynamoDS/Dynamo/pull/16359)
+>- Reuse node autocomplete window as much as possible to improve memory consumption and UI performance [PR](https://github.com/DynamoDS/Dynamo/pull/16359)
 >- During new Node Autocomplete operations workspace commands are paused with the Floating Menu and are not recorded for Undo-Redo [PR](https://github.com/DynamoDS/Dynamo/pull/16366)
 >- Add place holders and user messaging in cases of no ML-based recommendations for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16367) and [PR](https://github.com/DynamoDS/Dynamo/pull/16354)
 >- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
 >- Add autofocus and improved dropdown handling to the node autocomplete search bar - auto-select first filtered item [PR](https://github.com/DynamoDS/Dynamo/pull/16336)
->- Autocomplete Clusters entry port connects to correct cluster resultnode [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
+>- Autocomplete Clusters entry port connects to correct cluster result node [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
 >- Implement node search in the new node autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16281)
+>- Add fallback mechanism to look into local node help documentation if ML-based autocomplete results are unavailable [PR](https://github.com/DynamoDS/Dynamo/pull/16299)
 
 
 #### Performance Enhancements
