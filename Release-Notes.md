@@ -17,6 +17,8 @@
 >- Add place holders and user messaging in cases of no ML-based recommendations for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16367) and [PR](https://github.com/DynamoDS/Dynamo/pull/16354)
 >- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
 >- Add autofocus and improved dropdown handling to the node autocomplete search bar - auto-select first filtered item [PR](https://github.com/DynamoDS/Dynamo/pull/16336)
+>- Autocomplete Clusters entry port connects to correct cluster resultnode [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
+>- Implement node search in the new node autocomplete flyout [PR]()
 
 
 #### Performance Enhancements
@@ -29,7 +31,7 @@
 >- Disable the "o" hotkey for ungrouping when the group context menu search bar is focused and remove extra right margin causing group names to be cut off in some cases [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
 >- Moving wires with connector pins and undoing the move restores the pins [PR](https://github.com/DynamoDS/Dynamo/pull/16331)
 >- Force full recalculation of formulas on loading Excel files using OpenXML nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16352)
-
+>- Fix to notification popup window focus and mouse hover interaction [PR](https://github.com/DynamoDS/Dynamo/pull/16321)
 
 ### 3.5.2
 
