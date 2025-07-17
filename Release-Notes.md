@@ -18,7 +18,7 @@
 >- When Node Autocomplete is initiated from input ports, the nodes will only be executed upon the acceptance of a solution [PR](https://github.com/DynamoDS/Dynamo/pull/16348)
 >- Add autofocus and improved dropdown handling to the node autocomplete search bar - auto-select first filtered item [PR](https://github.com/DynamoDS/Dynamo/pull/16336)
 >- Autocomplete Clusters entry port connects to correct cluster resultnode [PR](https://github.com/DynamoDS/Dynamo/pull/16326)
->- Implement node search in the new node autocomplete flyout [PR]()
+>- Implement node search in the new node autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16281)
 
 
 #### Performance Enhancements
@@ -2294,6 +2294,11 @@ Enhancements:
 Geometry:
 - Three T-Splines geometry nodes have been deprecated in favor of new ones. Refer to the [Dynamo Node Changes](https://github.com/DynamoDS/Dynamo/wiki/Dynamo-Node-Changes#134--202) Wiki page for details.
 
+</p>
+</details>
+<details><summary>1.3.4</summary>
+<p>
+
 ### 1.3.4
 
 Bug Fixes:
@@ -2308,6 +2313,11 @@ Geometry:
 Known Issues:
 - Green Cloud update won't work for 1.3.4 as we already have a version (2.0.1) that's higher than this version. Please go to dynamobuilds.com to download and install 1.3.4 
 
+</p>
+</details>
+<details><summary>2.0.1</summary>
+<p>
+
 ### 2.0.1 ###
 Bug Fixes: 
 - Library search works when special characters are used.
@@ -2320,6 +2330,11 @@ Bug Fixes:
 Known Issues:
 - pyRevit installs can conflict with ICSharpCode.AvalonEdit.dll in Dynamo 2.0 and cause python nodes to fail. Workaround: Remove pyRevit or update to the latest pyRevit version (4.5) on your machine to make python nodes work again.
 - Reverting to Dynamo 2.0 requires registry updates. Please follow the same update instructions found here: http://dynamobim.org/working-with-dynamo-in-revit-2016-and-revit-2019-simultaneously/ 
+
+</p>
+</details>
+<details><summary>2.0</summary>
+<p>
 
 ### 2.0 ###
 New Functionality: 
