@@ -11,6 +11,7 @@
 >- Enable multi-line input and vertical scrollbar in the Graph Properties Description field [PR](https://github.com/DynamoDS/Dynamo/pull/16317)
 >- Add copy-to-clipboard button for info bubbles on nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
 >- Resize collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
+>- Disable Package Manager requests when Dynamo is in no-network mode [PR](https://github.com/DynamoDS/Dynamo/pull/16238)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -28,6 +29,11 @@
 >- Alert users with toast notification for double click on port to use new sparkle icon for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16289)
 >- Introduce toggle for the new Node Autocomplete Flyout in the preferences menu [PR](https://github.com/DynamoDS/Dynamo/pull/16284)
 >- Introduce a new transient state for connectors to support preview functionality during node auto-complete and clustering operations [PR](https://github.com/DynamoDS/Dynamo/pull/16247)
+>- Move the ML autocomplete call to a background thread and add a loading state flag to toggle between a spinner stripe and the search results UI [PR](https://github.com/DynamoDS/Dynamo/pull/16265)
+>- Add an inline search box to the autocomplete combo UI [PR](https://github.com/DynamoDS/Dynamo/pull/16256)
+>- Enable cluster autocomplete functionality for output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16240)
+>- Add keyboard navigation in the new Node AutoComplete bar [PR](https://github.com/DynamoDS/Dynamo/pull/16237)
+>- Reconfigure preference settings for new node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16230)
 
 
 #### Performance Enhancements
@@ -37,6 +43,8 @@
 >- Debounce preview bubble creation on mouse enter and cancel on leave to minimize unnecessary UI instantiation [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
 >- Improve rendering performance of large graphs with annotations by approximately 7% [PR](https://github.com/DynamoDS/Dynamo/pull/16252)
 >- Remove legacy port-hover cursor logic to streamline mouse movement handling and improve performance [PR](https://github.com/DynamoDS/Dynamo/pull/16311)
+>- Convert the Dynamo NodeView and Port controls to code-only implementations to improve loading performance and reduce memory usage [PR](https://github.com/DynamoDS/Dynamo/pull/16188)
+>- Address workspace closing optimizations to reduce resource leakage and improve load times [PR](https://github.com/DynamoDS/Dynamo/pull/16201)
 
 
 #### Bug Fixes
@@ -49,6 +57,7 @@
 >- Fix for all deprecated node warnings to be localized appropriately using `IsObsolete` attribute messages [PR](https://github.com/DynamoDS/Dynamo/pull/16292)
 >- Fix pop-up placement for input/output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16147)
 >- Fix inaccurate popup placement for input nodes in collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
+>- Fix for workspace appearing to become dirty when opening large graphs [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
 
 ### 3.5.2
 
