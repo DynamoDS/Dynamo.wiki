@@ -35,6 +35,7 @@
 >- Add keyboard navigation in the new Node AutoComplete bar [PR](https://github.com/DynamoDS/Dynamo/pull/16237)
 >- Reconfigure preference settings for new node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16230)
 >- Consolidate undo operations for cluster additions by combining node and connector creation commands into a single undo step [PR](https://github.com/DynamoDS/Dynamo/pull/16196)
+>- Add toggle switch in Dynamo Preferences to switch between single node autocomplete and cluster autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16180)
 
 
 #### Performance Enhancements
@@ -48,6 +49,8 @@
 >- Address workspace closing optimizations to reduce resource leakage and improve load times [PR](https://github.com/DynamoDS/Dynamo/pull/16201)
 >- Optimize the way recent files are managed in Dynamo by reducing unnecessary full list refreshes [PR](https://github.com/DynamoDS/Dynamo/pull/16197)
 >- Memory leak fixes in connectors and node views [PR](https://github.com/DynamoDS/Dynamo/pull/16198)
+>- Limit dynamic port size calculations only for Code Block Nodes - improved general node load times by 16% on average [PR](https://github.com/DynamoDS/Dynamo/pull/16184)
+>- Replace all node views with rendered bitmaps for over 150 nodes on canvas and a fixed zoom scale to improve graph rendering performance [PR](https://github.com/DynamoDS/Dynamo/pull/16174)
 
 
 #### Bug Fixes
@@ -63,6 +66,18 @@
 >- Fix for workspace appearing to become dirty when opening large graphs [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
 >- Fix bugs with `Data.OpenXMLExportExcel` node [PR](https://github.com/DynamoDS/Dynamo/pull/16206)
 >- Change autocomplete popup to a window to avoid popup from staying on top of other windows [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
+>- Users can now undo changes in the Curve Mapper node [PR](https://github.com/DynamoDS/Dynamo/pull/16173)
+>- Curve Mapper node state is preserved on copy [PR](https://github.com/DynamoDS/Dynamo/pull/16163)
+>- Fix to `PolyCurve.ByThickeningCurveNormal` for thickness parameter in the node to account for the geometry scale setting
+>- Custom Selection node now carries over both the content and the selected item when copied [PR](https://github.com/DynamoDS/Dynamo/pull/16202)
+>- Fix bug with `Data.OpenXMLImportExcel` node when there are empty rows [PR](https://github.com/DynamoDS/Dynamo/pull/16185)
+> Handle crash when hovering over incanvas search results while typing [PR](https://github.com/DynamoDS/Dynamo/pull/16177)
+>- Handle crash when closing splash screen before it loads DynamoView [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
+>- Fix bug resolving dependencies while loading libraries [PR](https://github.com/DynamoDS/Dynamo/pull/16179)
+
+#### Node Changes
+>- `Mesh.ByVerticesAndIndices` is deprecated and renamed to `Mesh.ByPointsIndices`
+>- `Mesh.ByPointsFaceIndices` is deprecated and renamed to `Mesh.ByPointsIndexGroups`
 
 ### 3.5.2
 
