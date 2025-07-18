@@ -34,6 +34,7 @@
 >- Enable cluster autocomplete functionality for output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16240)
 >- Add keyboard navigation in the new Node AutoComplete bar [PR](https://github.com/DynamoDS/Dynamo/pull/16237)
 >- Reconfigure preference settings for new node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16230)
+>- Consolidate undo operations for cluster additions by combining node and connector creation commands into a single undo step [PR](https://github.com/DynamoDS/Dynamo/pull/16196)
 
 
 #### Performance Enhancements
@@ -45,6 +46,7 @@
 >- Remove legacy port-hover cursor logic to streamline mouse movement handling and improve performance [PR](https://github.com/DynamoDS/Dynamo/pull/16311)
 >- Convert the Dynamo NodeView and Port controls to code-only implementations to improve loading performance and reduce memory usage [PR](https://github.com/DynamoDS/Dynamo/pull/16188)
 >- Address workspace closing optimizations to reduce resource leakage and improve load times [PR](https://github.com/DynamoDS/Dynamo/pull/16201)
+>- Optimize the way recent files are managed in Dynamo by reducing unnecessary full list refreshes [PR](https://github.com/DynamoDS/Dynamo/pull/16197)
 
 
 #### Bug Fixes
@@ -58,6 +60,8 @@
 >- Fix pop-up placement for input/output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16147)
 >- Fix inaccurate popup placement for input nodes in collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
 >- Fix for workspace appearing to become dirty when opening large graphs [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
+>- Fix bugs with `Data.OpenXMLExportExcel` node [PR](https://github.com/DynamoDS/Dynamo/pull/16206)
+>- Change autocomplete popup to a Window to avoid popup from staying on top of other windows [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
 
 ### 3.5.2
 
