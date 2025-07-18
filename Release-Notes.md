@@ -12,6 +12,8 @@
 >- Add copy-to-clipboard button for info bubbles on nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
 >- Resize collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
 >- Disable Package Manager requests when Dynamo is in no-network mode [PR](https://github.com/DynamoDS/Dynamo/pull/16238)
+>- Add frozen icon to groups and click-to-unfreeze functionality [PR](https://github.com/DynamoDS/Dynamo/pull/16158)
+>- Update documentation for Curve Mapper node [PR](https://github.com/DynamoDS/Dynamo/pull/16102)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -38,6 +40,8 @@
 >- Add toggle switch in Dynamo Preferences to switch between single node autocomplete and cluster autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16180)
 >- Add transient node type to display autocomplete node/cluster previews before committing result [PR](https://github.com/DynamoDS/Dynamo/pull/16168)
 >- Ghost connectors while cluster prediction is in progress [PR](https://github.com/DynamoDS/Dynamo/pull/16165)
+>- Block Undo/Redo operations during cluster prediction [PR](https://github.com/DynamoDS/Dynamo/pull/16157)
+>- Enable dock button for autocomplete flyout [PR](https://github.com/DynamoDS/Dynamo/pull/16159)
 
 #### Performance Enhancements
 >- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
@@ -52,6 +56,7 @@
 >- Memory leak fixes in connectors and node views [PR](https://github.com/DynamoDS/Dynamo/pull/16198)
 >- Limit dynamic port size calculations only for Code Block Nodes - improved general node load times by 16% on average [PR](https://github.com/DynamoDS/Dynamo/pull/16184)
 >- Replace all node views with rendered bitmaps for over 150 nodes on canvas and a fixed zoom scale to improve graph rendering performance [PR](https://github.com/DynamoDS/Dynamo/pull/16174)
+>- Improve graph load time by 20-25% in headless contexts by caching node category names [PR](https://github.com/DynamoDS/Dynamo/pull/16151)
 
 
 #### Bug Fixes
@@ -76,10 +81,15 @@
 >- Handle crash when closing splash screen before it loads DynamoView [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
 >- Fix bug resolving dependencies while loading libraries [PR](https://github.com/DynamoDS/Dynamo/pull/16179)
 >- Fix bug with chart nodes where the Resize handle and Preview icon were overlapping [PR](https://github.com/DynamoDS/Dynamo/pull/16142)
+>- Curve Mapper now generates a consolidated warning message based on its input values [PR](https://github.com/DynamoDS/Dynamo/pull/16141)
 
-#### Node Changes
+#### Node and API Changes
 >- `Mesh.ByVerticesAndIndices` is deprecated and renamed to `Mesh.ByPointsIndices`
 >- `Mesh.ByPointsFaceIndices` is deprecated and renamed to `Mesh.ByPointsIndexGroups`
+>- Node autocomplete APIs deprecated in favor of node autocomplete move to new extension [PR](https://github.com/DynamoDS/Dynamo/pull/16123)
+  - NodeAutoCompleteSearchControl 
+  - NodeAutoCompleteSearchViewModel 
+  - NodeSearchElementViewModel.CreateAndConnectCommand
 
 ### 3.5.2
 
