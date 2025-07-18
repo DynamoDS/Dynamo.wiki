@@ -87,9 +87,9 @@
 >- `Mesh.ByVerticesAndIndices` is deprecated and renamed to `Mesh.ByPointsIndices`
 >- `Mesh.ByPointsFaceIndices` is deprecated and renamed to `Mesh.ByPointsIndexGroups`
 >- Node autocomplete APIs deprecated in favor of node autocomplete move to new extension [PR](https://github.com/DynamoDS/Dynamo/pull/16123)
-  - NodeAutoCompleteSearchControl 
-  - NodeAutoCompleteSearchViewModel 
-  - NodeSearchElementViewModel.CreateAndConnectCommand
+> >- NodeAutoCompleteSearchControl 
+> >- NodeAutoCompleteSearchViewModel 
+> >- NodeSearchElementViewModel.CreateAndConnectCommand
 
 ### 3.5.2
 
