@@ -36,7 +36,8 @@
 >- Reconfigure preference settings for new node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16230)
 >- Consolidate undo operations for cluster additions by combining node and connector creation commands into a single undo step [PR](https://github.com/DynamoDS/Dynamo/pull/16196)
 >- Add toggle switch in Dynamo Preferences to switch between single node autocomplete and cluster autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16180)
-
+>- Add transient node type to display autocomplete node/cluster previews before committing result [PR](https://github.com/DynamoDS/Dynamo/pull/16168)
+>- Ghost connectors while cluster prediction is in progress [PR](https://github.com/DynamoDS/Dynamo/pull/16165)
 
 #### Performance Enhancements
 >- Enhance custom node loading performance by caching custom node metadata. Simplified JSON parsing logic of DYFs. 2x faster custom node package load times measured on average [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
@@ -74,6 +75,7 @@
 > Handle crash when hovering over incanvas search results while typing [PR](https://github.com/DynamoDS/Dynamo/pull/16177)
 >- Handle crash when closing splash screen before it loads DynamoView [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
 >- Fix bug resolving dependencies while loading libraries [PR](https://github.com/DynamoDS/Dynamo/pull/16179)
+>- Fix bug with chart nodes where the Resize handle and Preview icon were overlapping [PR](https://github.com/DynamoDS/Dynamo/pull/16142)
 
 #### Node Changes
 >- `Mesh.ByVerticesAndIndices` is deprecated and renamed to `Mesh.ByPointsIndices`
