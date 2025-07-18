@@ -47,6 +47,7 @@
 >- Convert the Dynamo NodeView and Port controls to code-only implementations to improve loading performance and reduce memory usage [PR](https://github.com/DynamoDS/Dynamo/pull/16188)
 >- Address workspace closing optimizations to reduce resource leakage and improve load times [PR](https://github.com/DynamoDS/Dynamo/pull/16201)
 >- Optimize the way recent files are managed in Dynamo by reducing unnecessary full list refreshes [PR](https://github.com/DynamoDS/Dynamo/pull/16197)
+>- Memory leak fixes in connectors and node views [PR](https://github.com/DynamoDS/Dynamo/pull/16198)
 
 
 #### Bug Fixes
@@ -61,7 +62,7 @@
 >- Fix inaccurate popup placement for input nodes in collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
 >- Fix for workspace appearing to become dirty when opening large graphs [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
 >- Fix bugs with `Data.OpenXMLExportExcel` node [PR](https://github.com/DynamoDS/Dynamo/pull/16206)
->- Change autocomplete popup to a Window to avoid popup from staying on top of other windows [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
+>- Change autocomplete popup to a window to avoid popup from staying on top of other windows [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
 
 ### 3.5.2
 
