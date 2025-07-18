@@ -27,6 +27,7 @@
 >- Add fallback mechanism to look into local node help documentation if ML-based autocomplete results are unavailable [PR](https://github.com/DynamoDS/Dynamo/pull/16299)
 >- Alert users with toast notification for double click on port to use new sparkle icon for node autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16289)
 >- Introduce toggle for the new Node Autocomplete Flyout in the preferences menu [PR](https://github.com/DynamoDS/Dynamo/pull/16284)
+>- Introduce a new transient state for connectors to support preview functionality during node auto-complete and clustering operations [PR](https://github.com/DynamoDS/Dynamo/pull/16247)
 
 
 #### Performance Enhancements
