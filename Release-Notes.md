@@ -10,6 +10,7 @@
 >- Use autolayout to lay out nodes connected to input and output ports during autocomplete [PR](https://github.com/DynamoDS/Dynamo/pull/16286)
 >- Enable multi-line input and vertical scrollbar in the Graph Properties Description field [PR](https://github.com/DynamoDS/Dynamo/pull/16317)
 >- Add copy-to-clipboard button for info bubbles on nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
+>- Resize collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
 
 #### Node Autocomplete New Experience
 >- Close the node autocomplete bar when commands like create node, connect node, or delete node(s) are invoked [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -43,8 +44,10 @@
 >- Disable the "o" hotkey for ungrouping when the group context menu search bar is focused and remove extra right margin causing group names to be cut off in some cases [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
 >- Moving wires with connector pins and undoing the move restores the pins [PR](https://github.com/DynamoDS/Dynamo/pull/16331)
 >- Force full recalculation of formulas on loading Excel files using OpenXML nodes [PR](https://github.com/DynamoDS/Dynamo/pull/16352)
->- Fix to notification popup window focus and mouse hover interaction [PR](https://github.com/DynamoDS/Dynamo/pull/16321)
+>- Fix notification popup window focus and mouse hover interaction [PR](https://github.com/DynamoDS/Dynamo/pull/16321)
 >- Fix for all deprecated node warnings to be localized appropriately using `IsObsolete` attribute messages [PR](https://github.com/DynamoDS/Dynamo/pull/16292)
+>- Fix pop-up placement for input/output ports [PR](https://github.com/DynamoDS/Dynamo/pull/16147)
+>- Fix inaccurate popup placement for input nodes in collapsed groups [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
 
 ### 3.5.2
 
