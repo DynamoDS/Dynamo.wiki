@@ -56,7 +56,7 @@
 >- Fixed memory leaks in connectors and node views. [PR](https://github.com/DynamoDS/Dynamo/pull/16198)
 >- Limited dynamic port size calculations to Code Block nodes, improving general node load times by an average of 16%. [PR](https://github.com/DynamoDS/Dynamo/pull/16184)
 >- Replaced all node views with rendered bitmaps for over 150 nodes on the canvas and applied a fixed zoom scale to improve graph rendering performance. [PR](https://github.com/DynamoDS/Dynamo/pull/16174)
->- Improved graph load time by 20–25% in headless contexts  by caching node category names. [PR](https://github.com/DynamoDS/Dynamo/pull/16151)
+>- Improved graph load time by 20–25% in headless contexts, such as Dynamo Player, DynamoCLI, and Dynamo as a Service, by caching node category names. [PR](https://github.com/DynamoDS/Dynamo/pull/16151)
 
 
 #### Bug Fixes
