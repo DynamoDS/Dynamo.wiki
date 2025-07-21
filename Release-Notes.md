@@ -47,7 +47,7 @@
 >- Enhanced custom node loading performance by caching custom node metadata and simplifying JSON parsing logic for DYFs, resulting in 2x faster custom node package load times on average. [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
 >- Updated the default backup interval from 1 minute to 5 minutes. [PR](https://github.com/DynamoDS/Dynamo/pull/16358)
 >- Applied low-quality bitmap scaling to default and dynamic node icons to reduce rendering overhead. [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
->- Debounced preview bubble creation on mouse enter and canceled it on mouse leave to minimize unnecessary UI instantiation. [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
+>- Delayed creation of preview bubbles on mouse enter and canceled it on mouse leave to minimize unnecessary triggering of preview bubbles. [PR](https://github.com/DynamoDS/Dynamo/pull/16285)
 >- Improved rendering performance of large graphs with annotations by approximately 7%. [PR](https://github.com/DynamoDS/Dynamo/pull/16252)
 >- Removed legacy port-hover cursor logic to streamline mouse movement handling and improve performance. [PR](https://github.com/DynamoDS/Dynamo/pull/16311)
 >- Converted the Dynamo NodeView and Port controls to code-only implementations to improve loading performance and reduce memory usage. [PR](https://github.com/DynamoDS/Dynamo/pull/16188)
