@@ -60,7 +60,7 @@
 
 
 #### Bug Fixes
->- Hid the Node Autocomplete marker when zoomed out significantly. [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
+>- Hide the Node Autocomplete marker when zoomed out significantly. [PR](https://github.com/DynamoDS/Dynamo/pull/16382)
 >- Fixed an issue where the Save operation after Save-As reverted node GUIDs to their original state. [PR](https://github.com/DynamoDS/Dynamo/pull/16365)
 >- Disabled the "o" hotkey for ungrouping when the group context menu search bar is focused. [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
 >- Removed an extra right margin that caused group names to be cut off. [PR](https://github.com/DynamoDS/Dynamo/pull/16369)
