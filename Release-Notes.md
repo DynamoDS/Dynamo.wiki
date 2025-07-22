@@ -71,13 +71,10 @@
 >- Fixed inaccurate pop-up placement for input nodes within collapsed groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
 >- Fixed an issue where the workspace appeared to enter an unsaved state when opening large graphs. [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
 >- Changed the Node Autocomplete popup to a window to prevent it from staying on top of other windows. [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
->- Enabled undo functionality for changes made in the Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16173)
->- Enabled preservation of the state of the Curve Mapper node when copied. [PR](https://github.com/DynamoDS/Dynamo/pull/16163)
 >- Ensured that the Custom Selection node retains both content and selected item when copied. [PR](https://github.com/DynamoDS/Dynamo/pull/16202)
 >- Fixed an issue in the Data.OpenXMLImportExcel node that caused issues when empty rows were present. [PR](https://github.com/DynamoDS/Dynamo/pull/16185)
 >- Handled a crash that occurred when hovering over in-canvas search results while typing. [PR](https://github.com/DynamoDS/Dynamo/pull/16177)
 >- Fixed an issue in chart nodes where the Resize handle overlapped with the Preview icon. [PR](https://github.com/DynamoDS/Dynamo/pull/16142)
->- Updated the Curve Mapper node to generate a single consolidated warning message based on input values. [PR](https://github.com/DynamoDS/Dynamo/pull/16141)
 >- Fixed a bug where in case when max recent files was reached, removing the last item would throw an error. [PR](https://github.com/DynamoDS/Dynamo/pull/16412)
 >- Fixed a bug where Python engine references in workspace references were lost on restarting Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16390)
 
