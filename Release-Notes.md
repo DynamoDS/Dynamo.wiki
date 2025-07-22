@@ -12,10 +12,7 @@
 >- Added a copy-to-clipboard button for info bubbles on nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
 >- Enabled resizing of collapsed groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
 >- Disabled Package Manager requests when Dynamo is in no-network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16238)
->- Added a frozen icon to groups and a click-to-unfreeze functionality. [PR](https://github.com/DynamoDS/Dynamo/pull/16158)
 >- Updated documentation for the Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16102)
->- Added node autocomplete support for list and array types using node type match. [PR](https://github.com/DynamoDS/Dynamo/pull/16209)
->- Improved node autocomplete support for Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16209)
 
 #### Node Autocomplete New Experience
 >- Implemented closing of the node autocomplete bar when commands such as create node, connect node, or delete node(s) are invoked. [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
@@ -73,18 +70,16 @@
 >- Fixed incorrect pop-up placement for input and output ports. [PR](https://github.com/DynamoDS/Dynamo/pull/16147)
 >- Fixed inaccurate pop-up placement for input nodes within collapsed groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16263)
 >- Fixed an issue where the workspace appeared to enter an unsaved state when opening large graphs. [PR](https://github.com/DynamoDS/Dynamo/pull/16262)
->- Fixed issues related to the Data.OpenXMLExportExcel node. [PR](https://github.com/DynamoDS/Dynamo/pull/16206)
 >- Changed the Node Autocomplete popup to a window to prevent it from staying on top of other windows. [PR](https://github.com/DynamoDS/Dynamo/pull/16208)
 >- Enabled undo functionality for changes made in the Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16173)
 >- Enabled preservation of the state of the Curve Mapper node when copied. [PR](https://github.com/DynamoDS/Dynamo/pull/16163)
->- Fixed the PolyCurve.ByThickeningCurveNormal node to ensure the thickness parameter respects the geometry scale setting.
 >- Ensured that the Custom Selection node retains both content and selected item when copied. [PR](https://github.com/DynamoDS/Dynamo/pull/16202)
 >- Fixed an issue in the Data.OpenXMLImportExcel node that caused issues when empty rows were present. [PR](https://github.com/DynamoDS/Dynamo/pull/16185)
 >- Handled a crash that occurred when hovering over in-canvas search results while typing. [PR](https://github.com/DynamoDS/Dynamo/pull/16177)
->- Handled a crash that occurred when the splash screen was closed before DynamoView finished loading. [PR](https://github.com/DynamoDS/Dynamo/pull/16175)
->- Fixed an issue with resolving dependencies while loading libraries. [PR](https://github.com/DynamoDS/Dynamo/pull/16179)
 >- Fixed an issue in chart nodes where the Resize handle overlapped with the Preview icon. [PR](https://github.com/DynamoDS/Dynamo/pull/16142)
 >- Updated the Curve Mapper node to generate a single consolidated warning message based on input values. [PR](https://github.com/DynamoDS/Dynamo/pull/16141)
+>- Fixed a bug where in case when max recent files was reached, removing the last item would throw an error. [PR](https://github.com/DynamoDS/Dynamo/pull/16412)
+>- Fixed a bug where Python engine references in workspace references were lost on restarting Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16390)
 
 #### Node and API Changes
 >- Deprecated `Mesh.ByVerticesAndIndices` and renamed to `Mesh.ByPointsIndices`
