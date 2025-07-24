@@ -77,6 +77,7 @@
 >- Fixed an issue in chart nodes where the Resize handle overlapped with the Preview icon. [PR](https://github.com/DynamoDS/Dynamo/pull/16142)
 >- Fixed a bug where in case when max recent files was reached, removing the last item would throw an error. [PR](https://github.com/DynamoDS/Dynamo/pull/16412)
 >- Fixed a bug where Python engine references in workspace references were lost on restarting Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16390)
+>- Fixed an issue with the `with` statement in Python to enable disposing .NET `IDisposable` types similar to .NET `using` statements.
 
 #### Node and API Changes
 >- Deprecated `Mesh.ByVerticesAndIndices` and renamed to `Mesh.ByPointsIndices`
