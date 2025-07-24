@@ -13,6 +13,7 @@
 >- Enabled resizing of collapsed groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
 >- Disabled Package Manager requests when Dynamo is in no-network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16238)
 >- Updated documentation for the Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16102)
+>- Prevented adding null nodes and transient nodes into groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16408)
 
 #### Node Autocomplete New Experience
 >- Implemented closing of the node autocomplete bar when commands such as create node, connect node, or delete node(s) are invoked. [PR](https://github.com/DynamoDS/Dynamo/pull/16384)
