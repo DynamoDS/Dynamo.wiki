@@ -10,7 +10,6 @@
 >- Implemented autolayout to arrange nodes connected to input and output ports during Node Autocomplete. [PR](https://github.com/DynamoDS/Dynamo/pull/16286)
 >- Enabled multi-line input and a vertical scrollbar in the Graph Properties Description field. [PR](https://github.com/DynamoDS/Dynamo/pull/16317)
 >- Added a copy-to-clipboard button for info bubbles on nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16304)
->- Enabled resizing of collapsed groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16203)
 >- Disabled Package Manager requests when Dynamo is in no-network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16238)
 >- Updated documentation for the Curve Mapper node. [PR](https://github.com/DynamoDS/Dynamo/pull/16102)
 >- Prevented adding null nodes and transient nodes into groups. [PR](https://github.com/DynamoDS/Dynamo/pull/16408)
