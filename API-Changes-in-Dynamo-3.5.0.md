@@ -14,6 +14,6 @@ Following APIs have been Obsoleted:
 - AddExcelWorksheetToWorkbook(WorkBook, String)
 - GetWorksheetsFromExcelWorkbook(WorkBook)
 
-Please use OpenExcel nodes instead of these API.
+Please use OpenXML nodes instead of these API.
 
 
