@@ -35,7 +35,6 @@
 >- Added keyboard navigation in the new Node AutoComplete bar. [PR](https://github.com/DynamoDS/Dynamo/pull/16237)
 >- Reconfigured preference settings for the new Node Autocomplete. [PR](https://github.com/DynamoDS/Dynamo/pull/16230)
 >- Added a transient node type to display Node Autocomplete node previews before committing a result. [PR](https://github.com/DynamoDS/Dynamo/pull/16168) and [PR](https://github.com/DynamoDS/Dynamo/pull/16182)
->- Enabled a dock button for the Node Autocomplete flyout. [PR](https://github.com/DynamoDS/Dynamo/pull/16159)
 
 #### Performance Enhancements
 >- Enhanced custom node loading performance by caching custom node metadata and simplifying JSON parsing logic for DYFs, resulting in 2x faster custom node package load times on average. [PR](https://github.com/DynamoDS/Dynamo/pull/16273)
