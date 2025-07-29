@@ -1,5 +1,6 @@
 This document is an index to the changes done to the Dynamo API in different releases. If a release is not listed here you can assume there are no API changes in that release.
 
+- [API Changes in Dynamo 3.6.0](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.6.0)
 - [API Changes in Dynamo 3.5.0](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.5.0)
 - [API Changes in Dynamo 3.0](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-3.0)
 - [API Changes in Dynamo 2.16](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-2.16.0)
