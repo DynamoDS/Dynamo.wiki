@@ -72,6 +72,13 @@
 >- Fixed a bug where Python engine references in workspace references were lost on restarting Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16390)
 >- Fixed an issue with the `with` statement in Python to enable disposing .NET `IDisposable` types similar to .NET `using` statements.
 
+#### Shipped File Changes
+>- Removed geometry library (LibG) localization files, `libg.po` and `libg.mo`:
+In the new Dynamo Core package, these are present only in the `en-US` folder. 
+>- Removed `InPorts.xaml` and `OutPorts.xaml` files from the folder in `...\UI\Themes\Modern` and from the DynamoCore package in `lib\net8.0\UI\Themes\Modern\`
+>- Added new DLLs: 
+13 new DynamoServices.resources.dll files added for the following languages: `cs-CZ`, `de-DE`, `en-US`, `es-ES`, `fr-FR`, `it-IT`, `ja-JP`, `ko-KR`, `pl-PL`, `pt-BR`, `ru-RU`, `zh-CN`, `zh-TW`.
+
 #### Node and API Changes
 >- Deprecated `Mesh.ByVerticesAndIndices` and renamed to `Mesh.ByPointsIndices`
 >- Deprecated `Mesh.ByPointsFaceIndices` and renamed to `Mesh.ByPointsIndexGroups`
