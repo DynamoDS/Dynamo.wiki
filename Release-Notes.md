@@ -140,7 +140,10 @@ Updated SkiaSharp binary versions and the ABOUT.txt file for dependency tracking
 
 Fixed ASC schema detection in Dynamo Revit by verifying if DynamoInstallDetective.dll was already loaded before attempting to load it. [PR](https://github.com/DynamoDS/Dynamo/pull/16651) 
 
-
+### 3.6.1
+#### Bug Fixes
+>- Fixed an issue in the ColorRange node that caused incorrect parameter ordering when creating Color objects. The update ensures the Alpha channel is correctly passed first to the Color.ByARGB method. [PR](https://github.com/DynamoDS/Dynamo/pull/16481)
+>- Fixed an issue with Node Autocomplete by updating method calls to include the DynamoViewModel parameter, ensuring the correct UI dispatcher is used during node auto-layout. [PR](https://github.com/DynamoDS/Dynamo/pull/16474)
 
 ### 3.6.0
 
