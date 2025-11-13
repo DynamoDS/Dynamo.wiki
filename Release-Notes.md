@@ -1,144 +1,91 @@
 ### 4.0 (WIP)
 
-Prevented Dynamo from loading packages from ProgramData when outdated settings were present. [PR](https://github.com/DynamoDS/Dynamo/pull/16492) 
-
-Added a workflow to automatically sync documentation HTML changes to the src folder. [PR](https://github.com/DynamoDS/Dynamo/pull/16504) 
-
-Created a test pull request for the new HTML auto-replace workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16509) 
-
-Replaced CodeDom-based string escaping with DesignScript-specific logic and added corresponding tests. [PR](https://github.com/DynamoDS/Dynamo/pull/16501) 
-
-Added global.json to pin the .NET SDK version and updated build scripts and workflows. [PR](https://github.com/DynamoDS/Dynamo/pull/16517) 
-
-Prepared overflow tests for Math.Floor and Math.Ceiling to align with .NET 10 integer casting behavior. [PR](https://github.com/DynamoDS/Dynamo/pull/16521) 
-
-Migrated NuGet package configuration and build targets to .NET 10.0. [PR](https://github.com/DynamoDS/Dynamo/pull/16508) 
-
-Fixed the secret token used by the Autoreplace HTML GitHub Action to ensure correct permissions. [PR](https://github.com/DynamoDS/Dynamo/pull/16511) 
-
-Updated libg with performance enhancements and fixes for curve splitting. [PR](https://github.com/DynamoDS/Dynamo/pull/16524) 
-
-Fixed the HTML documentation update workflow to correctly set the remote URL with a token for branch pushes. [PR](https://github.com/DynamoDS/Dynamo/pull/16533) 
-
-Resolved long resource file path issues caused by .NET 10 migration by implementing hash-based renaming. [PR](https://github.com/DynamoDS/Dynamo/pull/16520) 
-
-Fixed an issue where the connection was aborted when panning with the middle mouse wheel. [PR](https://github.com/DynamoDS/Dynamo/pull/16519) 
-
-Fixed the ColorRange node color rendering issue. [PR](https://github.com/DynamoDS/Dynamo/pull/16532) 
-
-Styled the DNA tooltip using the GenericToolTipLight style. [PR](https://github.com/DynamoDS/Dynamo/pull/16549) 
-
-Updated the TuneUp built-in package to version 2.0.7. [PR](https://github.com/DynamoDS/Dynamo/pull/16547) 
-
-Disabled sign-in functionality when operating in no network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16550) 
-
-Disabled data collection agreements when operating in no network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16534) 
-
-Updated Dynamo for LibG to support ASM232. [PR](https://github.com/DynamoDS/Dynamo/pull/16557) 
-
-Updated the IDSDK client to version 1.2.5, including IDSDK 1.15.3. [PR](https://github.com/DynamoDS/Dynamo/pull/16555) 
-
-Fixed the pan tool to remain active until manually deactivated by the user. [PR](https://github.com/DynamoDS/Dynamo/pull/16559) 
-
-Enhanced DynamoUnits to automatically discover and use Autodesk Shared Components schemas. [PR](https://github.com/DynamoDS/Dynamo/pull/16529) 
-
-Removed Panel nodes from experimental status, making them permanently available. [PR](https://github.com/DynamoDS/Dynamo/pull/16518) 
-
-Fixed a bug in local package initialization when no internet connection is available. [PR](https://github.com/DynamoDS/Dynamo/pull/16564) 
-
-Updated the LibrarieJS package to version 1.0.7 in LibraryViewExtensionWebView2.csproj. [PR](https://github.com/DynamoDS/Dynamo/pull/16563) 
-
-Fixed Forge unit type tests to support cross-version schema compatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/16571) 
-
-Updated PackageManagerWizard to version 0.0.23 in DynamoCoreWpf. [PR](https://github.com/DynamoDS/Dynamo/pull/16562) 
-
-Updated protogeometry.config and ASM file mask to support ASM 232 and One ASM changes. [PR](https://github.com/DynamoDS/Dynamo/pull/16569) 
-
-Updated Magick.NET packages to version 14.8.2. [PR](https://github.com/DynamoDS/Dynamo/pull/16544) 
-
-Fixed duplication of custom group styles in the Revit host environment. [PR](https://github.com/DynamoDS/Dynamo/pull/16558) 
-
-Updated the analytics package to version 4.2.2.10064 with ADP SDK 6.1.4. [PR](https://github.com/DynamoDS/Dynamo/pull/16572) 
-
-Centered the Package Manager Terms of Use window relative to the Dynamo window. [PR](https://github.com/DynamoDS/Dynamo/pull/16560) 
-
-Prevented the notification toast from appearing on double-click. [PR](https://github.com/DynamoDS/Dynamo/pull/16580) 
-
-Updated PackageManagerWizard to version 0.0.23 in DynamoCoreWpf.csproj. [PR](https://github.com/DynamoDS/Dynamo/pull/16581) 
-
-Downgraded to .NET 10.0 Preview 5 in global.json to improve stability. [PR](https://github.com/DynamoDS/Dynamo/pull/16566) 
-
-Aligned dotnet-version between buildcurrent and buildmaster in the binary diff workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16583) 
-
-Ensured that DNA inside a group correctly adds the node to the group. [PR](https://github.com/DynamoDS/Dynamo/pull/16577) 
-
-Added support for view extensions to inject menu items into the File menu and updated the Graph Metadata extension. [PR](https://github.com/DynamoDS/Dynamo/pull/16476) 
-
-Updated the default Samples folder path for DynamoSandbox and ensured sample files are copied during build. [PR](https://github.com/DynamoDS/Dynamo/pull/16578) 
-
-Updated libg to improve performance in PolySurface, PolyCurve, and Boolean nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16590) 
-
-Improved handling of large package uploads by adding asynchronous processing and UI progress feedback. [PR](https://github.com/DynamoDS/Dynamo/pull/16375) 
-
-Optimized IsAssignableFromDictionary logic to improve virtual machine execution speed. [PR](https://github.com/DynamoDS/Dynamo/pull/16593) 
-
-Updated the splash screen package version and background image. [PR](https://github.com/DynamoDS/Dynamo/pull/16596) 
-
-Fixed inconsistent behavior with replication guides and default arguments. [PR](https://github.com/DynamoDS/Dynamo/pull/16594) 
-
-Corrected file information handling during package publishing for custom node workspaces. [PR](https://github.com/DynamoDS/Dynamo/pull/16603) 
-
-Updated the analytics package to version 4.2.2.10200. [PR](https://github.com/DynamoDS/Dynamo/pull/16605) 
-
-Fixed a race condition in the package publishing UI to ensure success messages are displayed correctly. [PR](https://github.com/DynamoDS/Dynamo/pull/16601) 
-
-Fixed package installation to use the correct DynamoRevit version path for storing packages. [PR](https://github.com/DynamoDS/Dynamo/pull/16528) 
-
-Ensured the Python migration toast notification closes when the graph is closed. [PR](https://github.com/DynamoDS/Dynamo/pull/16599) 
-
-Fixed a memory leak and prevented process hanging in an alternate pull request. [PR](https://github.com/DynamoDS/Dynamo/pull/16606) 
-
-Added analytics support for external components using a category-based TrackEvent overload. [PR](https://github.com/DynamoDS/Dynamo/pull/16597) 
-
-Fixed the build for PythonMigrationViewExtension by exposing an internal method. [PR](https://github.com/DynamoDS/Dynamo/pull/16610) 
-
-Modified the Wix installer project to include the samples folder in the release. [PR](https://github.com/DynamoDS/Dynamo/pull/16611) 
-
-Removed purple syntax highlighting from Python nodes to reserve the color for future AI features. [PR](https://github.com/DynamoDS/Dynamo/pull/16615) 
-
-Handled PhoneticRun elements in Excel nodes to prevent them from displaying in the OpenXMLImportExcel node. [PR](https://github.com/DynamoDS/Dynamo/pull/16607) 
-
-Automatically reverted to ObjectType matching when the machine learning autocomplete agreement was unchecked. [PR](https://github.com/DynamoDS/Dynamo/pull/16616) 
-
-Fixed blank quantity dropdowns in unit conversion nodes when opening version 1 schema graphs on ASC 2026 and later. [PR](https://github.com/DynamoDS/Dynamo/pull/16621) 
-
-Removed use of LINQ in the hot path for DEP_Handler calls to improve virtual machine performance. [PR](https://github.com/DynamoDS/Dynamo/pull/16592) 
-
-Added analytics tracking for user interactions with the autocomplete agreement checkbox. [PR](https://github.com/DynamoDS/Dynamo/pull/16623) 
-
-Updated pacman (PackageManagerWizard)  to version 0.0.24. [PR](https://github.com/DynamoDS/Dynamo/pull/16622) 
-
-Fixed a crash related to DynamoSettings.xml path logic on first run by differentiating between Sandbox and host environments. [PR](https://github.com/DynamoDS/Dynamo/pull/16614) 
-
-Fixed a crash that occurred when the C:\ProgramData\Dynamo folder was missing by checking for directory existence. [PR](https://github.com/DynamoDS/Dynamo/pull/16633) 
-
-Fixed frontend notification behavior when cancelling the folder selection dialog during package publishing. [PR](https://github.com/DynamoDS/Dynamo/pull/16631) 
-
-Updated LibG to target .NET Standard 2.1 and improved geometry performance for ClosestPointTo and DistanceTo methods. [PR](https://github.com/DynamoDS/Dynamo/pull/16632) 
-
-Added analytics to track machine learning Terms of Use acceptance on shutdown (auto-cherry-picked for version 4.0). [PR](https://github.com/DynamoDS/Dynamo/pull/16628) 
-
-Prevented a crash in Revit caused by PathManager initialization when opening, closing, and reopening Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16642) 
-
-Added a checkmark to the File > Show Graph Properties > General menu item and enabled panel toggling on click. [PR](https://github.com/DynamoDS/Dynamo/pull/16608) 
-
-Updated the Autodesk Identity Manager link in the MessageBox to provide easier access to the installer. [PR](https://github.com/DynamoDS/Dynamo/pull/16645) 
-
-Updated NuGet packaging to include .NET 8.0 and adjusted nuspec and csproj files. [PR](https://github.com/DynamoDS/Dynamo/pull/16525) 
-
-Updated SkiaSharp binary versions and the ABOUT.txt file for dependency tracking. [PR](https://github.com/DynamoDS/Dynamo/pull/16640) 
-
-Fixed ASC schema detection in Dynamo Revit by verifying if DynamoInstallDetective.dll was already loaded before attempting to load it. [PR](https://github.com/DynamoDS/Dynamo/pull/16651) 
+#### Features
+
+> * Added a workflow to automatically sync documentation HTML changes to the src folder. [PR](https://github.com/DynamoDS/Dynamo/pull/16504)
+> * Created a test pull request for the new HTML auto-replace workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16509)
+> * Replaced CodeDom-based string escaping with DesignScript-specific logic and added corresponding tests. [PR](https://github.com/DynamoDS/Dynamo/pull/16501)
+> * Added global.json to pin the .NET SDK version and updated build scripts and workflows. [PR](https://github.com/DynamoDS/Dynamo/pull/16517)
+> * Added support for view extensions to inject menu items into the File menu and updated the Graph Metadata extension. [PR](https://github.com/DynamoDS/Dynamo/pull/16476)
+> * Updated the default Samples folder path for DynamoSandbox and ensured sample files are copied during build. [PR](https://github.com/DynamoDS/Dynamo/pull/16578)
+> * Improved handling of large package uploads by adding asynchronous processing and UI progress feedback. [PR](https://github.com/DynamoDS/Dynamo/pull/16375)
+> * Added analytics support for external components using a category-based TrackEvent overload. [PR](https://github.com/DynamoDS/Dynamo/pull/16597)
+> * Modified the Wix installer project to include the samples folder in the release. [PR](https://github.com/DynamoDS/Dynamo/pull/16611)
+> * Automatically reverted to ObjectType matching when the machine learning autocomplete agreement was unchecked. [PR](https://github.com/DynamoDS/Dynamo/pull/16616)
+> * Added analytics tracking for user interactions with the autocomplete agreement checkbox. [PR](https://github.com/DynamoDS/Dynamo/pull/16623)
+> * Added analytics to track machine learning Terms of Use acceptance on shutdown (auto-cherry-picked for version 4.0). [PR](https://github.com/DynamoDS/Dynamo/pull/16628)
+> * Added a checkmark to the File > Show Graph Properties > General menu item and enabled panel toggling on click. [PR](https://github.com/DynamoDS/Dynamo/pull/16608)
+
+#### Bug Fixes
+
+> * Prevented Dynamo from loading packages from ProgramData when outdated settings were present. [PR](https://github.com/DynamoDS/Dynamo/pull/16492)
+> * Fixed the secret token used by the Autoreplace HTML GitHub Action to ensure correct permissions. [PR](https://github.com/DynamoDS/Dynamo/pull/16511)
+> * Fixed the HTML documentation update workflow to correctly set the remote URL with a token for branch pushes. [PR](https://github.com/DynamoDS/Dynamo/pull/16533)
+> * Fixed an issue where the connection was aborted when panning with the middle mouse wheel. [PR](https://github.com/DynamoDS/Dynamo/pull/16519)
+> * Fixed the ColorRange node color rendering issue. [PR](https://github.com/DynamoDS/Dynamo/pull/16532)
+> * Fixed a bug in local package initialization when no internet connection is available. [PR](https://github.com/DynamoDS/Dynamo/pull/16564)
+> * Fixed Forge unit type tests to support cross-version schema compatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/16571)
+> * Fixed duplication of custom group styles in the Revit host environment. [PR](https://github.com/DynamoDS/Dynamo/pull/16558)
+> * Prevented the notification toast from appearing on double-click. [PR](https://github.com/DynamoDS/Dynamo/pull/16580)
+> * Fixed inconsistent behavior with replication guides and default arguments. [PR](https://github.com/DynamoDS/Dynamo/pull/16594)
+> * Corrected file information handling during package publishing for custom node workspaces. [PR](https://github.com/DynamoDS/Dynamo/pull/16603)
+> * Fixed a race condition in the package publishing UI to ensure success messages are displayed correctly. [PR](https://github.com/DynamoDS/Dynamo/pull/16601)
+> * Ensured the Python migration toast notification closes when the graph is closed. [PR](https://github.com/DynamoDS/Dynamo/pull/16599)
+> * Fixed package installation to use the correct DynamoRevit version path for storing packages. [PR](https://github.com/DynamoDS/Dynamo/pull/16528)
+> * Fixed a memory leak and prevented process hanging in an alternate pull request. [PR](https://github.com/DynamoDS/Dynamo/pull/16606)
+> * Fixed the build for PythonMigrationViewExtension by exposing an internal method. [PR](https://github.com/DynamoDS/Dynamo/pull/16610)
+> * Handled PhoneticRun elements in Excel nodes to prevent them from displaying in the OpenXMLImportExcel node. [PR](https://github.com/DynamoDS/Dynamo/pull/16607)
+> * Fixed blank quantity dropdowns in unit conversion nodes when opening version 1 schema graphs on ASC 2026+. [PR](https://github.com/DynamoDS/Dynamo/pull/16621)
+> * Fixed a crash related to DynamoSettings.xml path logic on first run by distinguishing Sandbox vs host environments. [PR](https://github.com/DynamoDS/Dynamo/pull/16614)
+> * Fixed a crash when C:\ProgramData\Dynamo was missing by checking directory existence. [PR](https://github.com/DynamoDS/Dynamo/pull/16633)
+> * Fixed frontend notification behavior when cancelling folder selection during package publishing. [PR](https://github.com/DynamoDS/Dynamo/pull/16631)
+> * Prevented a crash in Revit caused by PathManager initialization during repeated open/close cycles. [PR](https://github.com/DynamoDS/Dynamo/pull/16642)
+> * Updated the Autodesk Identity Manager link in the MessageBox to provide easier installer access. [PR](https://github.com/DynamoDS/Dynamo/pull/16645)
+> * Fixed ASC schema detection in Dynamo Revit by checking if DynamoInstallDetective.dll was already loaded. [PR](https://github.com/DynamoDS/Dynamo/pull/16651)
+> * Ensured that DNA inside a group correctly adds the node to the group. [PR](https://github.com/DynamoDS/Dynamo/pull/16577)
+> * Fixed the pan tool to remain active until manually deactivated. [PR](https://github.com/DynamoDS/Dynamo/pull/16559)
+
+#### PythonNet3
+
+TBD
+
+#### .Net10 Update
+
+> * Prepared overflow tests for Math.Floor and Math.Ceiling for .NET 10 integer casting behavior. [PR](https://github.com/DynamoDS/Dynamo/pull/16521)
+> * Migrated NuGet package configuration and build targets to .NET 10.0. [PR](https://github.com/DynamoDS/Dynamo/pull/16508)
+> * Resolved long resource file path issues caused by .NET 10 migration via hash-based renaming. [PR](https://github.com/DynamoDS/Dynamo/pull/16520)
+> * Downgraded to .NET 10.0 Preview 5 in global.json for improved stability. [PR](https://github.com/DynamoDS/Dynamo/pull/16566)
+> * Aligned dotnet-version between buildcurrent and buildmaster in binary diff workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16583)
+> * Updated NuGet packaging to include .NET 8.0 and modified nuspec/csproj files. [PR](https://github.com/DynamoDS/Dynamo/pull/16525)
+
+#### Geometry Performance Improvements
+
+> * Updated libg with performance enhancements and fixes for curve splitting. [PR](https://github.com/DynamoDS/Dynamo/pull/16524)
+> * Updated Dynamo for LibG to support ASM232. [PR](https://github.com/DynamoDS/Dynamo/pull/16557)
+> * Updated protogeometry.config and ASM file mask to support ASM 232 and One ASM changes. [PR](https://github.com/DynamoDS/Dynamo/pull/16569)
+> * Updated libg to improve performance in PolySurface, PolyCurve, and Boolean nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16590)
+> * Updated LibG to target .NET Standard 2.1 and improved geometry performance for ClosestPointTo and DistanceTo. [PR](https://github.com/DynamoDS/Dynamo/pull/16632)
+
+#### QoL
+
+> * Styled the DNA tooltip using the GenericToolTipLight style. [PR](https://github.com/DynamoDS/Dynamo/pull/16549)
+> * Updated the TuneUp built-in package to version 2.0.7. [PR](https://github.com/DynamoDS/Dynamo/pull/16547)
+> * Disabled sign-in functionality in no network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16550)
+> * Disabled data collection agreements in no network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/16534)
+> * Enhanced DynamoUnits to automatically discover and use ASC schemas. [PR](https://github.com/DynamoDS/Dynamo/pull/16529)
+> * Removed Panel nodes from experimental, making them permanently available. [PR](https://github.com/DynamoDS/Dynamo/pull/16518)
+> * Updated LibrarieJS to version 1.0.7. [PR](https://github.com/DynamoDS/Dynamo/pull/16563)
+> * Updated PackageManagerWizard to version 0.0.23. [PR](https://github.com/DynamoDS/Dynamo/pull/16562)
+> * Updated Magick.NET packages to version 14.8.2. [PR](https://github.com/DynamoDS/Dynamo/pull/16544)
+> * Updated the analytics package to version 4.2.2.10064 with ADP SDK 6.1.4. [PR](https://github.com/DynamoDS/Dynamo/pull/16572)
+> * Updated PackageManagerWizard to version 0.0.23 in DynamoCoreWpf.csproj. [PR](https://github.com/DynamoDS/Dynamo/pull/16581)
+> * Updated the splash screen package version and background image. [PR](https://github.com/DynamoDS/Dynamo/pull/16596)
+> * Updated the analytics package to version 4.2.2.10200. [PR](https://github.com/DynamoDS/Dynamo/pull/16605)
+> * Updated pacman (PackageManagerWizard) to version 0.0.24. [PR](https://github.com/DynamoDS/Dynamo/pull/16622)
+> * Updated SkiaSharp binary versions and ABOUT.txt. [PR](https://github.com/DynamoDS/Dynamo/pull/16640)
+> * Centered the Package Manager Terms of Use window relative to Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/16560)
+> * Prevented toast from appearing on double-click. [PR](https://github.com/DynamoDS/Dynamo/pull/16580)
+> * Removed purple syntax highlighting from Python nodes to reserve color for future AI features. [PR](https://github.com/DynamoDS/Dynamo/pull/16615)
 
 ### 3.6.1
 #### Bug Fixes
