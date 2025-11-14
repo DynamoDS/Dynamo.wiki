@@ -93,8 +93,10 @@ Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python
 > * Removed purple syntax highlighting from Python nodes to reserve color for future AI features. [PR](https://github.com/DynamoDS/Dynamo/pull/16615)
 > * Updated the IDSDK client to version 1.2.5, including IDSDK 1.15.3. [PR](https://github.com/DynamoDS/Dynamo/pull/16555)
 
-> * We have removed multiple obsoleted APIs in this major release. See [here](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-4.0.0) to read more about what has been removed. 
 #### API Changes
+
+> * We have removed multiple obsoleted APIs in this major release. See [here](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-4.0.0) to read more about what has been removed. 
+
 
 ### 3.6.1
 #### Bug Fixes
