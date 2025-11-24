@@ -104,6 +104,16 @@ Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python
 
 > * When Instancing is enabled in Preferences, primitive geometry types (Circles, Ellipses, Coordinate Systems, Cuboids, and Spheres) scaled using `Geometry.Scale` nodes display at twice their actual scaled size in the background preview.
 Workaround: Disable Instancing in Preferences to display these geometries at their correct size.
+> * Dynamo Splash Screen is not sensitive to Windows Accessibility Text Size
+> * Py Editor 2=>3 hover bubble is confusing when converting to IronPy3
+> * With 2 connected nodes undo "Select Connected" can remove a third node
+> * "Select Connected" from the connector context menu fails to Undo
+> * Collapsed groups do not include Notes as part of the child component counter
+> * Dynamo trusted folder popup notification is delayed with larger graphs
+> * List.sort node reports that it returns indices, but it returns list values
+> * Splashscreen specified profile inhibits Data Collection screen
+> * Splashscreen specified profile requires second launch of Dynamo for localization
+> * Dynamo client PM Publish Wizard lacks Reset button for Steps 2 and 3
 
 ### 3.6.1
 #### Bug Fixes
