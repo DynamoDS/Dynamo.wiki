@@ -114,6 +114,7 @@ Workaround: Disable Instancing in Preferences to display these geometries at the
 > * Splashscreen specified profile inhibits Data Collection screen
 > * Splashscreen specified profile requires second launch of Dynamo for localization
 > * Dynamo client PM Publish Wizard lacks Reset button for Steps 2 and 3
+> * String.Concat does not support list at level
 
 ### 3.6.1
 #### Bug Fixes
