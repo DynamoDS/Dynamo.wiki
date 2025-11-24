@@ -100,6 +100,10 @@ Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python
 
 > * We have removed multiple obsoleted APIs in this major release. See [here](https://github.com/DynamoDS/Dynamo/wiki/API-Changes-in-Dynamo-4.0.0) to read more about what has been removed. 
 
+#### Known Issues
+
+> * When Instancing is enabled in Preferences, primitive geometry types (Circles, Ellipses, Coordinate Systems, Cuboids, and Spheres) scaled using `Geometry.Scale` nodes display at twice their actual scaled size in the background preview.
+Workaround: Disable Instancing in Preferences to display these geometries at their correct size.
 
 ### 3.6.1
 #### Bug Fixes
