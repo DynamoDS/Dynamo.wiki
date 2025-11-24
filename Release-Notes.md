@@ -16,8 +16,8 @@
 > * Added analytics to track machine learning Terms of Use acceptance on shutdown (auto-cherry-picked for version 4.0). [PR](https://github.com/DynamoDS/Dynamo/pull/16628)
 > * Added a checkmark to the File > Show Graph Properties > General menu item and enabled panel toggling on click. [PR](https://github.com/DynamoDS/Dynamo/pull/16608)
 > * Updated PackageManagerWizard to version 0.0.24. [PR](https://github.com/DynamoDS/Dynamo/pull/16622)
->    * This includes the updated wizard that can handle large number of file uploads into a package.
->    * Shows a progress bar to track upload progress
+> * This includes the updated wizard that can handle a large number of file uploads into a package.
+> * Shows a progress bar to track upload progress
 
 #### Bug Fixes
 
@@ -50,7 +50,7 @@
 
 #### PythonNet3
 
-> * Made PythonNet3 as the new default engine for Python nodes, replacing CPython3. [PR](https://github.com/DynamoDS/Dynamo/pull/16692)
+> * Made PythonNet3 the new default engine for Python nodes, replacing CPython3. [PR](https://github.com/DynamoDS/Dynamo/pull/16692)
 Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python-to-fix-everything/)
 
 #### .Net10 Update
@@ -64,11 +64,14 @@ Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python
 
 #### Geometry Performance Improvements
 
-> * Updated libg with performance enhancements and fixes for curve splitting. [PR](https://github.com/DynamoDS/Dynamo/pull/16524)
-> * Updated Dynamo for LibG to support ASM232. [PR](https://github.com/DynamoDS/Dynamo/pull/16557)
+> * Geometry performance enhancements and fixes for curve splitting. [PR](https://github.com/DynamoDS/Dynamo/pull/16524)
+> * Updated Dynamo geometry library to support ASM232. [PR](https://github.com/DynamoDS/Dynamo/pull/16557)
 > * Updated protogeometry.config and ASM file mask to support ASM 232 and One ASM changes. [PR](https://github.com/DynamoDS/Dynamo/pull/16569)
-> * Updated libg to improve performance in PolySurface, PolyCurve, and Boolean nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16590)
-> * Updated LibG to target .NET Standard 2.1 and improved geometry performance for ClosestPointTo and DistanceTo. [PR](https://github.com/DynamoDS/Dynamo/pull/16632)
+> * Geometry performance improvements in PolySurface, PolyCurve, and Boolean nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16590)
+> * Updated geometry library to target .NET Standard 2.1 and improved geometry performance for ClosestPointTo and DistanceTo. [PR](https://github.com/DynamoDS/Dynamo/pull/16632)
+
+#### Engine Performance Improvements
+
 > * Optimized IsAssignableFromDictionary logic to improve virtual machine execution speed. [PR](https://github.com/DynamoDS/Dynamo/pull/16593)
 > * Removed use of LINQ in the hot path for DEP_Handler calls to improve virtual machine performance. [PR](https://github.com/DynamoDS/Dynamo/pull/16592)
 
