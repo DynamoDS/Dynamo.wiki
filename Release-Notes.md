@@ -18,6 +18,7 @@
 > * Updated PackageManagerWizard to version 0.0.24. [PR](https://github.com/DynamoDS/Dynamo/pull/16622)
 > * This includes the updated wizard that can handle a large number of file uploads into a package.
 > * Shows a progress bar to track upload progress
+> * PolyCurve direction is now consistently determined by the direction of the first curve from the input curves array that belongs to it. This may lead to breaking behavior in old graphs in favor of consistency and predictability. “DefaultEnableLegacyPolyCurveBehavior” can be set to “true” in your DynamoPreferences.xml, the previous default, if old behavior is desired. 
 
 #### Bug Fixes
 
