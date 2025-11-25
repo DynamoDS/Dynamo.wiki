@@ -105,11 +105,6 @@ Read more about this [here](https://dynamobim.org/pythonnet3-a-new-dynamo-python
 > * When Instancing is enabled in Preferences, primitive geometry types (Circles, Ellipses, Coordinate Systems, Cuboids, and Spheres) scaled using `Geometry.Scale` nodes display at twice their actual scaled size in the background preview.
 Workaround: Disable Instancing in Preferences to display these geometries at their correct size.
 > * Dynamo Splash Screen is not sensitive to Windows Accessibility Text Size
-> * List.sort node reports that it returns indices, but it returns list values, will be fixed soon
-> * Splashscreen specified profile inhibits Data Collection screen
-> * Splashscreen specified settings requires second launch of Dynamo for localization
-> * String.Concat does not support list at level yet
-> * Voronoi and Delaunay nodes are incorrect, but we are working on fixing them
 
 ### 3.6.1
 #### Bug Fixes
