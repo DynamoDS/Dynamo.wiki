@@ -1,3 +1,25 @@
+### 4.0.1
+
+> * Fixed an issue with Geometry.DistanceTo with points.
+
+> * This fixes a bug, where Dynamo could skip PythonNet3 auto-migration in an edge case: two consecutively opened graphs can share the same workspace GUID, causing CPython nodes in the second graph to be left on CPython3.
+
+> * Prevents creation of new backups when the current graph is itself a CPython backup file. Disables the tooltip for the 2→3 migration assistant when the button is not available.
+
+> * Corrected the spelling of 'Downstream' in the Connector Context Menu
+
+> * Adding scrollbar in the GraphProperties (this change will make to disappear the scrollbar in the CustomProperties section).
+
+> * Remove revit samples from other locales
+
+> * SplashScreen crashing when having opened DynamoPlayer
+
+> * Bug fix where the CPython > PythonNet3 auto-migration failed for custom nodes containing multiple nested levels.
+
+> * Removed mention of IronPython from the help doc content.
+
+> * Bug fix where the CPython > PythonNet3 auto-migration failed for custom nodes containing multiple nested levels.
+
 ### 4.0.0
 
 #### Features
