@@ -1,3 +1,14 @@
+### 4.0.2
+> * Revised Sample File Directory Traversal [PR](https://github.com/DynamoDS/Dynamo/pull/16823)
+
+> * Added an Untrusted Paths Notifications in console and in notifications when a 'ProgramData' path is detected in preferences [PR](https://github.com/DynamoDS/Dynamo/pull/16833)
+
+> * Updated WebView2 Cache Folder location [PR](https://github.com/DynamoDS/Dynamo/pull/16835)
+
+> * Updated PythonNet3 engine package to version 1.4.8, fixed an issue with the engine returns interface type instead of concrete type for IDisposable objects [PR](https://github.com/DynamoDS/Dynamo/pull/16843)
+
+
+
 ### 4.0.1
 
 > * Fixed an issue with Geometry.DistanceTo with points.
