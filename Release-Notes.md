@@ -1,3 +1,7 @@
+### 3.6.2
+#### Bug Fixes
+> * Fixed two distinct crashes reported together because both manifest during rapid pan/zoom + editing workflows on large graphs.. [PR](https://github.com/DynamoDS/Dynamo/pull/16891)
+
 ### 4.0.2
 > * Revised Sample File Directory Traversal [PR](https://github.com/DynamoDS/Dynamo/pull/16823)
 
