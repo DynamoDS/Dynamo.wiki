@@ -1,6 +1,11 @@
+### 3.7.0 (WIP)
+> * Backported .NET 10 framework support from RC4.0.x branches. Migrates from .NET 8.0 → .NET 10.0.100 (LTS, final release). Framework changes only—PythonNet3 features excluded.
+
+
 ### 3.6.2
 #### Bug Fixes
 > * Fixed two distinct crashes reported together because both manifest during rapid pan/zoom + editing workflows on large graphs.. [PR](https://github.com/DynamoDS/Dynamo/pull/16891)
+
 
 ### 4.0.2
 > * Revised Sample File Directory Traversal [PR](https://github.com/DynamoDS/Dynamo/pull/16823)
@@ -10,7 +15,6 @@
 > * Updated WebView2 Cache Folder location [PR](https://github.com/DynamoDS/Dynamo/pull/16835)
 
 > * Updated PythonNet3 engine package to version 1.4.8, fixed an issue with the engine returns interface type instead of concrete type for IDisposable objects [PR](https://github.com/DynamoDS/Dynamo/pull/16843)
-
 
 
 ### 4.0.1
