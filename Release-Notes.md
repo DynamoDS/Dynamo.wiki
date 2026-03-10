@@ -1,4 +1,4 @@
-### 3.7.0 (WIP)
+### 3.7.0
 > * Backported .NET 10 framework support from RC4.0.x branches. Migrates from .NET 8.0 → .NET 10.0.100 (LTS, final release). Framework changes only—PythonNet3 features excluded.
 
 
