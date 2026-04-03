@@ -1,3 +1,6 @@
+### 3.3.2
+> * Backported .NET 10 framework support from RC4.0.x branches. Migrates from .NET 8.0 → .NET 10.0.100 (LTS, final release).
+
 ### 3.7.0
 > * Backported .NET 10 framework support from RC4.0.x branches. Migrates from .NET 8.0 → .NET 10.0.100 (LTS, final release). Framework changes only—PythonNet3 features excluded.
 
@@ -428,7 +431,7 @@ We have improved and updated multiple components in Dynamo to make our users exp
 #### Bug Fixes 
 >- Fix a bug where with No-Network Mode enabled some network calls were made to fetch known hosts for Package Manager [PR](https://github.com/DynamoDS/Dynamo/pull/15809)
 
-### 3.3.1
+### 3.3.1 [Obsolete]
 #### Security Fixes 
 >- Updated RestSharp as a dependency to Dynamo from v108 to v112. Any package sharing the same dependency may want to update as well to be in parity with Dynamo 3.3.1+. However, the update is non-breaking since the signatures are the same, but v110 is not binary compatible with previous versions (For more info [see here](https://restsharp.dev/docs/v110/changelog/)).
 
