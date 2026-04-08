@@ -1,3 +1,135 @@
+### 4.1.0 (WIP)
+
+#### Features
+
+> * Users can now edit, remove, and reset default node group styles from Preferences. [PR](https://github.com/DynamoDS/Dynamo/pull/16969)
+> * Added Home and End keyboard shortcuts to navigate to the leftmost and rightmost nodes on the canvas. [PR](https://github.com/DynamoDS/Dynamo/pull/16873)
+> * Activating an extension while the Extensions panel is minimized now auto-expands it to the default width. [PR](https://github.com/DynamoDS/Dynamo/pull/16897)
+> * Clicking the Sidebar button when the Extensions panel is minimized now expands it to the default width. [PR](https://github.com/DynamoDS/Dynamo/pull/16858)
+> * Added an Autodesk badge next to DynamoTeam-maintained packages in Package Manager. [PR](https://github.com/DynamoDS/Dynamo/pull/16830)
+> * Deleting an inline Watch node now preserves upstream and downstream port connections by rewiring connectors. [PR](https://github.com/DynamoDS/Dynamo/pull/16884)
+> * Added a new "AutoSync" setting for the Documentation Browser to automatically follow the currently selected node. [PR](https://github.com/DynamoDS/Dynamo/pull/16887)
+> * Added an online status indicator (globe icon with LED light) in the bottom status bar. [PR](https://github.com/DynamoDS/Dynamo/pull/16629)
+> * Extensions menu now appears alongside other menus at the top of the home screen. [PR](https://github.com/DynamoDS/Dynamo/pull/16771)
+> * Added a flag to enable or disable notifications for unsafe paths. [PR](https://github.com/DynamoDS/Dynamo/pull/16882)
+> * All view extensions from the right side panel are now closed when the Interactive Tour starts. [PR](https://github.com/DynamoDS/Dynamo/pull/16883)
+> * Added a splash-screen message prompting users to restart Dynamo after importing settings, with an option to reset. [PR](https://github.com/DynamoDS/Dynamo/pull/16878)
+> * Added support for detecting and logging the loaded ASM (ShapeManager) version and path to the console. [PR](https://github.com/DynamoDS/Dynamo/pull/16892)
+> * Added a comprehensive Dynamo graph file specification as JSON Schema and Markdown documentation. [PR](https://github.com/DynamoDS/Dynamo/pull/16919)
+> * Type-forwarded `NodeCategoryAttribute` to DynamoServices so external node libraries can control Create/Actions/Query grouping without referencing DynamoCore. [PR](https://github.com/DynamoDS/Dynamo/pull/16914)
+> * Made `ActionGroupDisposable` nestable to support easily groupable undo-redo actions. [PR](https://github.com/DynamoDS/Dynamo/pull/16923)
+> * Added icons for NurbsCurve.PeriodicKnots and NurbsCurve.PeriodicControlPoints nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16931)
+> * Added documentation and UI assets for the Geometry.ProjectMany node. [PR](https://github.com/DynamoDS/Dynamo/pull/16865)
+> * Added node documentation for NurbsCurve.PeriodicKnots and NurbsCurve.PeriodicControlPoints. [PR](https://github.com/DynamoDS/Dynamo/pull/16905)
+> * Embedded 32×32 and 128×128 PNG icons into Units, Symbols, Quantity, and Utilities assemblies. [PR](https://github.com/DynamoDS/Dynamo/pull/16829)
+> * Standardized WebView2 security settings and disabled browser accelerator keys across all WebView2 instances. [PR](https://github.com/DynamoDS/Dynamo/pull/16854)
+
+#### Templates
+
+> * Added backend support for template files on the Dynamo home screen, enabling templates to be opened in a new editable workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/16932)
+> * Template files on the start page now display thumbnail preview images. [PR](https://github.com/DynamoDS/Dynamo/pull/16981)
+> * Replaced hard-to-read template thumbnails with placeholder images. [PR](https://github.com/DynamoDS/Dynamo/pull/16935)
+> * Renamed template display names from internal identifiers to human-readable titles ahead of localization. [PR](https://github.com/DynamoDS/Dynamo/pull/16934)
+> * Updated the File → Open → Template dialog to only allow template files, disallowing DYF files. [PR](https://github.com/DynamoDS/Dynamo/pull/16954)
+> * Updated DynamoHome to v1.0.27, introducing placeholder icons for graphs and templates without custom thumbnails. [PR](https://github.com/DynamoDS/Dynamo/pull/16984)
+> * Updated ContinuousLocalization.yml with file rules for newly added templates. [PR](https://github.com/DynamoDS/Dynamo/pull/16929)
+
+#### Bug Fixes
+
+> * Fixed wrong AppData version directory (`10.0` instead of `4.1`) caused by `TraverseForExecutableAssembly` picking up .NET runtime assemblies in Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/17018)
+> * Fixed crash when closing the node autocomplete window with Alt+F4. [PR](https://github.com/DynamoDS/Dynamo/pull/17016)
+> * Fixed crash when simultaneously moving and deleting a node with the Node AutoComplete bar open. [PR](https://github.com/DynamoDS/Dynamo/pull/16958)
+> * Fixed a bug where deleting a node with a pinned note left the note orphaned in the workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/16982)
+> * Fixed a bug where pins shifted upward after saving and reloading a graph. [PR](https://github.com/DynamoDS/Dynamo/pull/16950)
+> * Fixed a bug where connector pins were lost when using Save As on a graph. [PR](https://github.com/DynamoDS/Dynamo/pull/16945)
+> * Fixed a bug where copying and pasting a selection with pins did not include the pins. [PR](https://github.com/DynamoDS/Dynamo/pull/16944)
+> * Improved connector reconnection so pins are preserved through drag operations using transient pins, with added safety hardening. [PR](https://github.com/DynamoDS/Dynamo/pull/16909)
+> * Fixed a bug where pinning or unpinning a note could not be undone with Ctrl+Z and repeated undo produced unpredictable behavior. [PR](https://github.com/DynamoDS/Dynamo/pull/16942)
+> * Fixed selection state not clearing when unpinning a note from a node; also fixed undo of pin/unpin for notes loaded from file. [PR](https://github.com/DynamoDS/Dynamo/pull/16953)
+> * Unified undo behavior to correctly restore both nodes and their pinned notes. [PR](https://github.com/DynamoDS/Dynamo/pull/16920)
+> * Fixed connector-change leaks and redundant disposals on workspace close. [PR](https://github.com/DynamoDS/Dynamo/pull/16946)
+> * Fixed a bug where Info and Warning bubbles could not coexist on non-chart nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16955)
+> * Fixed info bubbles not rendering above nodes and notes when visible. [PR](https://github.com/DynamoDS/Dynamo/pull/16893)
+> * Fixed node info messages to show or hide according to the Dynamo version in which the graph was created. [PR](https://github.com/DynamoDS/Dynamo/pull/16924)
+> * Fixed custom graph property value text field not wrapping properly. [PR](https://github.com/DynamoDS/Dynamo/pull/16941)
+> * Fixed text wrapping for custom property values in the Graph Properties panel so action buttons remain visible at narrow widths. [PR](https://github.com/DynamoDS/Dynamo/pull/16847)
+> * Fixed Graph Properties panel refresh and ExtensionData persistence. [PR](https://github.com/DynamoDS/Dynamo/pull/16855)
+> * Fixed two pan/zoom crashes: shared BitmapCache on the WPF rendering thread and a related rapid-editing issue on large graphs. [PR](https://github.com/DynamoDS/Dynamo/pull/16891)
+> * Fixed gizmo redraw failure during drag and camera drift when zoomed in close. [PR](https://github.com/DynamoDS/Dynamo/pull/16852)
+> * Fixed the port context menu remaining open when the Dynamo window loses focus. [PR](https://github.com/DynamoDS/Dynamo/pull/16763)
+> * Fixed missing group styles lookup to use `FirstOrDefault` and only apply an updated style if a match was found. [PR](https://github.com/DynamoDS/Dynamo/pull/16985)
+> * Fixed the open-containing-folder action on sample files always opening the `en-US` directory regardless of the user's locale. [PR](https://github.com/DynamoDS/Dynamo/pull/16871)
+> * Fixed premature garbage collection of geometry objects stored inside CLR containers when a downstream node's output type changes. [PR](https://github.com/DynamoDS/Dynamo/pull/16821)
+> * Fixed the C3D AppData extra version folder issue by validating assembly versions and creating only the host version folder. [PR](https://github.com/DynamoDS/Dynamo/pull/16951)
+> * Fixed handling of invalid input values pushed by the AI Assistant (e.g., Revit categories). [PR](https://github.com/DynamoDS/Dynamo/pull/16728)
+> * Fixed `PhoneticRun` elements displaying in the OpenXMLImportExcel node. [PR](https://github.com/DynamoDS/Dynamo/pull/16607)
+> * Updated the splash screen restart message after settings import to reflect the actual required workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16916)
+
+#### Geometry & LibG Updates
+
+> * Updated LibG NuGet for geometry transform bug fixes. [PR](https://github.com/DynamoDS/Dynamo/pull/17019)
+> * Improved Voronoi and Delaunay surface tessellation with a relative edge-length filter and UV clamping for out-of-range input. [PR](https://github.com/DynamoDS/Dynamo/pull/16957)
+> * Fixed Voronoi diagram and Delaunay triangulation and updated the MIConvexHull package. [PR](https://github.com/DynamoDS/Dynamo/pull/16862)
+> * Unified `PolyCurve.ByPoints` and `Polygon.ByPoints` behavior; `Curve.PullOntoPlane`/`PullOntoSurface` now return concrete curve types with performance improvements. [PR](https://github.com/DynamoDS/Dynamo/pull/16908)
+> * Added periodic NURBS curve APIs (`PeriodicControlPoints`, `PeriodicKnots`) and scale-adaptive tolerance for surface stitching. [PR](https://github.com/DynamoDS/Dynamo/pull/16896)
+> * Updated LibG NuGet packages to 4.0.0.4313. [PR](https://github.com/DynamoDS/Dynamo/pull/16949)
+> * `PolyCurve.ByGroupedCurves` and `Arc.ByStartEndAndTangencies` are now grouped under creation nodes in the library. [PR](https://github.com/DynamoDS/Dynamo/pull/16926)
+> * Updated LibG NuGet packages to 4.0.0.3915. [PR](https://github.com/DynamoDS/Dynamo/pull/16856)
+> * Updated DynamoCore.csproj for the correct version of the `LibG_ASM231` NuGet package. [PR](https://github.com/DynamoDS/Dynamo/pull/16868)
+
+#### Performance Improvements
+
+> * Improved UI responsiveness by deferring expensive operations to the Dispatcher and adding null-safety and caching in view models. [PR](https://github.com/DynamoDS/Dynamo/pull/16947)
+> * Fixed severe performance degradation when marshaling large numbers of geometry objects by using identity-based hash codes to eliminate hash collisions. [PR](https://github.com/DynamoDS/Dynamo/pull/16754)
+
+#### Package Manager
+
+> * Installed packages in the Search tab now display which version is currently installed. [PR](https://github.com/DynamoDS/Dynamo/pull/16853)
+> * Added a button to copy compatibility info from a previous package version. [PR](https://github.com/DynamoDS/Dynamo/pull/16831)
+> * Updated PackageManagerWizard version to reflect latest changes. [PR](https://github.com/DynamoDS/Dynamo/pull/16869)
+> * Fixed Home and End keys to work correctly within the Package Manager publish form. [PR](https://github.com/DynamoDS/Dynamo/pull/16886)
+
+#### PythonNet3
+
+> * Updated Python samples to use PythonNet3. [PR](https://github.com/DynamoDS/Dynamo/pull/16600)
+> * Removed purple syntax highlighting from Python nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/16615)
+
+#### Build & Infrastructure
+
+> * Bumped master branch version to 4.2.0 following the creation of the RC4.1.0 release candidate. [PR](https://github.com/DynamoDS/Dynamo/pull/16996)
+> * Upgraded performance tests to .NET 10. [PR](https://github.com/DynamoDS/Dynamo/pull/16848)
+> * Improved npm registry reachability check by replacing `Invoke-WebRequest` with a `WebClient`-based function. [PR](https://github.com/DynamoDS/Dynamo/pull/16834)
+> * Allowed .NET 10 SDK patch version roll-forward by changing the `rollForward` policy in `global.json` from `disable` to `patch`. [PR](https://github.com/DynamoDS/Dynamo/pull/16815)
+> * Marked the `ResetCypythonLogsToConsoleAfterRun` test as a known failure to prevent CI blocking. [PR](https://github.com/DynamoDS/Dynamo/pull/16822)
+> * Excluded a failing test on master to unblock builds while investigating. [PR](https://github.com/DynamoDS/Dynamo/pull/16797)
+> * Fixed a stale submenu state in the group style customization test by opening the menu through the real right-click event path. [PR](https://github.com/DynamoDS/Dynamo/pull/16983)
+> * Updated the `setnpmreg` script. [PR](https://github.com/DynamoDS/Dynamo/pull/16713) [PR](https://github.com/DynamoDS/Dynamo/pull/16706) [PR](https://github.com/DynamoDS/Dynamo/pull/16523)
+> * Updated the .NET SDK version. [PR](https://github.com/DynamoDS/Dynamo/pull/16662)
+
+#### AI Agent Skills & Tooling
+
+> * Canonicalized agent skills under `.agents/skills` and added wrapper regeneration for cross-IDE syncing (VSCode, Cursor, Claude Code). [PR](https://github.com/DynamoDS/Dynamo/pull/16977)
+> * Improved cross-tool agent skill consistency with canonical `.agents/` directory, Copilot wrapper sync, and CI drift checks. [PR](https://github.com/DynamoDS/Dynamo/pull/16962)
+> * Refactored the `dynamo-dotnet-expert` agent skill into a lean navigation hub with extracted asset files. [PR](https://github.com/DynamoDS/Dynamo/pull/16970)
+> * Added the `dynamo-unit-testing` agent skill. [PR](https://github.com/DynamoDS/Dynamo/pull/16960)
+> * Added the `validate-skills` CI workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/16961)
+> * Added three experimental architecture agents: Codebase Patterns, Ecosystem Reviewer, and a modular skill writer. [PR](https://github.com/DynamoDS/Dynamo/pull/16943)
+> * Added AI agent skills, rules, and IDE configuration for Dynamo development. [PR](https://github.com/DynamoDS/Dynamo/pull/16952)
+> * Improved the Content Designer agent with hallucination guardrails and PR-based node descriptions. [PR](https://github.com/DynamoDS/Dynamo/pull/16912)
+> * Added a UX Designer agent skill aligned to the Autodesk Weave Design System. [PR](https://github.com/DynamoDS/Dynamo/pull/16911)
+> * Injected the Content Designer agent skill into the main repo. [PR](https://github.com/DynamoDS/Dynamo/pull/16898)
+> * Flattened agent skills directory structure for GitHub compatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/16899)
+> * Added a C# Janitor agent for automated code cleanup. [PR](https://github.com/DynamoDS/Dynamo/pull/16877)
+> * Expanded `.github/copilot-instructions.md` with comprehensive repository context and build commands. [PR](https://github.com/DynamoDS/Dynamo/pull/16828)
+> * Moved markdown comment to the bottom of PR templates. [PR](https://github.com/DynamoDS/Dynamo/pull/16966)
+
+#### QoL & Dependency Updates
+
+> * Bumped `@dynamods/dynamo-home` npm package from 1.0.27 to 1.0.28. [PR](https://github.com/DynamoDS/Dynamo/pull/17004)
+> * Updated `DynamoVisualProgramming.Analytics` to 4.2.4.11548 for .NET 10 compatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/16940)
+> * Updated `DynamoVisualProgramming.Analytics` from 4.2.3.10496 to 4.2.4.11175. [PR](https://github.com/DynamoDS/Dynamo/pull/16845)
+
+
 ### 3.3.2
 > * Backported .NET 10 framework support from RC4.0.x branches. Migrates from .NET 8.0 → .NET 10.0.100 (LTS, final release).
 
