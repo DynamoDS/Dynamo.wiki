@@ -27,7 +27,6 @@
 #### Templates
 
 > * Template files on the start page now display thumbnail preview images. [PR](https://github.com/DynamoDS/Dynamo/pull/16981)
-> * Replaced hard-to-read template thumbnails with placeholder images. [PR](https://github.com/DynamoDS/Dynamo/pull/16935)
 > * Renamed template display names from internal identifiers to human-readable titles ahead of localization. [PR](https://github.com/DynamoDS/Dynamo/pull/16934)
 > * Updated the File → Open → Template dialog to only allow template files, disallowing DYF files. [PR](https://github.com/DynamoDS/Dynamo/pull/16954)
 > * Updated DynamoHome to v1.0.27, introducing placeholder icons for graphs and templates without custom thumbnails. [PR](https://github.com/DynamoDS/Dynamo/pull/16984)
