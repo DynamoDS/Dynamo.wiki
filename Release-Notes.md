@@ -26,7 +26,6 @@
 
 #### Templates
 
-> * Added backend support for template files on the Dynamo home screen, enabling templates to be opened in a new editable workspace. [PR](https://github.com/DynamoDS/Dynamo/pull/16932)
 > * Template files on the start page now display thumbnail preview images. [PR](https://github.com/DynamoDS/Dynamo/pull/16981)
 > * Replaced hard-to-read template thumbnails with placeholder images. [PR](https://github.com/DynamoDS/Dynamo/pull/16935)
 > * Renamed template display names from internal identifiers to human-readable titles ahead of localization. [PR](https://github.com/DynamoDS/Dynamo/pull/16934)
