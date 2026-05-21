@@ -7,7 +7,7 @@
 > * Fix PathManager version resolution for host integrations and Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/17083)
 > * Fix issue with the engine returns interface type instead of concrete type for IDisposable objects. [PR](https://github.com/DynamoDS/Dynamo/pull/17092)
 > * Fix Crash (SynchronizationLockException in WPF's CommandManager) that occurred in Dynamo for Civil 3D after performing a Save As to a new file while running in Automatic evaluation mode. [PR](https://github.com/DynamoDS/Dynamo/pull/17071)
-> * Fix Fix Crash when launching "Getting Started" guide [PR](https://github.com/DynamoDS/Dynamo/pull/17111)
+> * Fix Crash when launching "Getting Started" guide [PR](https://github.com/DynamoDS/Dynamo/pull/17111)
 
 
 ### 4.1.0
