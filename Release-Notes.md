@@ -1,3 +1,15 @@
+### 4.1.1
+
+#### Bug Fixes
+
+> * Fix incorrect UV scaling normalization for surfaces with degenerate boundary isolines (sphere poles, cone apex), restoring correct Delaunay/Voronoi tessellation on those surfaces. [PR](https://github.com/DynamoDS/Dynamo/pull/17077)
+> * Fix Satellite assemblies leaking into pt-BR build output. [PR](https://github.com/DynamoDS/Dynamo/pull/17082)
+> * Fix PathManager version resolution for host integrations and Sandbox. [PR](https://github.com/DynamoDS/Dynamo/pull/17083)
+> * Fix issue with the engine returns interface type instead of concrete type for IDisposable objects. [PR](https://github.com/DynamoDS/Dynamo/pull/17092)
+> * Fix Crash (SynchronizationLockException in WPF's CommandManager) that occurred in Dynamo for Civil 3D after performing a Save As to a new file while running in Automatic evaluation mode. [PR](https://github.com/DynamoDS/Dynamo/pull/17071)
+> * Fix Fix Crash when launching "Getting Started" guide [PR](https://github.com/DynamoDS/Dynamo/pull/17111)
+
+
 ### 4.1.0
 
 #### Features
