@@ -6,7 +6,7 @@
 > * Fixed pop-up menus and toast notifications (including the element-binding message and the "Modify list @ level" menu) that would appear for a split second and then disappear. [PR](https://github.com/DynamoDS/Dynamo/pull/17174)
 
 #### Security Fixes
-> * Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/17174) to deliver signed LibG binaries: 
+> * Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/17175) to deliver signed LibG binaries: 
 - `bin\x64\Release\en-GB\ProtoGeometry.resources.dll`
 - `bin\x64\Release\en-GB\LibG.ProtoInterface.resources.dll`
 
