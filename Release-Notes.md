@@ -7,8 +7,8 @@
 
 #### Security Fixes
 > * Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/17175) to deliver signed LibG binaries: 
-- `bin\x64\Release\en-GB\ProtoGeometry.resources.dll`
-- `bin\x64\Release\en-GB\LibG.ProtoInterface.resources.dll`
+- `en-GB\ProtoGeometry.resources.dll`
+- `en-GB\LibG.ProtoInterface.resources.dll`
 
 
 ### 4.1.1
