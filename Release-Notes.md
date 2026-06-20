@@ -3,13 +3,15 @@
 
 #### Bug Fixes
 
-> * Fixed pop-up menus and toast notifications (including the element-binding message and the "Modify list @ level" menu) that would appear for a split second and then disappear. [PR](https://github.com/DynamoDS/Dynamo/pull/17174)
+> * Fixed pop-up menus and toast notifications (including the element-binding message and the "Modify list @ level" menu) that would appear for a split second and then disappear. [PR](https://github.com/DynamoDS/Dynamo/pull/17179)
 
 #### Security Fixes
-> * Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/17175) to deliver signed LibG binaries: 
+> * Updated LibG version [PR](https://github.com/DynamoDS/Dynamo/pull/17178) to deliver signed LibG binaries: 
 - `en-GB\ProtoGeometry.resources.dll`
 - `en-GB\LibG.ProtoInterface.resources.dll`
 
+#### Enhancements
+> * Added Locale property to ExtensionStartupParams to pass the active UI locale to extension applications such as LibG at startup. [PR](https://github.com/DynamoDS/Dynamo/pull/17182) This change is required to support the new LibG version.
 
 ### 4.1.1
 
