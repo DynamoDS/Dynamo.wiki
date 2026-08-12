@@ -1,4 +1,52 @@
 
+### 4.2.0
+
+#### Features
+> * Added Autodesk Assistant as a new built-in package in Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/17187)
+> * Added DynamoMCP as a new built-in package in Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/17165)
+> * Enabled templates to open as a new editable workspace from File > New > From Template, replacing the previous File > Open > Template workflow. [PR](https://github.com/DynamoDS/Dynamo/pull/17098), [PR](https://github.com/DynamoDS/Dynamo/pull/17107)
+> * Added Curve_Validate as a shipped custom node definition, available under Add-ons and for use with the Make a Custom Node template. [PR](https://github.com/DynamoDS/Dynamo/pull/17201)
+> * Added a public interface exposing type information for Define Data nodes, so automation tools can read a graph's expected data shape without opening it in Dynamo. [PR](https://github.com/DynamoDS/Dynamo/pull/17040)
+
+#### Enhancements
+> * Extended no-network mode enforcement to WebView2-based surfaces such as the splash screen, closing a gap where those surfaces could bypass no-network restrictions. [PR](https://github.com/DynamoDS/Dynamo/pull/17232)
+> * Disabled the Publish Online button in Package Manager for users who are not the package owner or maintainer. [PR](https://github.com/DynamoDS/Dynamo/pull/17200)
+> * Enabled group style lists to scroll instead of being cut off when there are many styles. [PR](https://github.com/DynamoDS/Dynamo/pull/17205)
+> * Updated context menu items with submenus to show a white chevron when hovered or expanded, matching the menu label. [PR](https://github.com/DynamoDS/Dynamo/pull/17124)
+> * Improved template save validation so Dynamo no longer allows saving graphs inside the shipped Templates folder tree. [PR](https://github.com/DynamoDS/Dynamo/pull/17190)
+> * Updated the Home screen so Recent Files and Templates refresh automatically, and improved the warning shown when a Home file has been deleted or moved. [PR](https://github.com/DynamoDS/Dynamo/pull/17161), [PR](https://github.com/DynamoDS/Dynamo/pull/17169)
+> * Extended the Home and End keyboard shortcuts so notes are included when navigating to the leftmost or rightmost item on the canvas. [PR](https://github.com/DynamoDS/Dynamo/pull/17148)
+> * Added tooltips explaining why Package Manager and custom-node Publish menu entries are disabled while Dynamo is running in no-network mode. [PR](https://github.com/DynamoDS/Dynamo/pull/17149), [PR](https://github.com/DynamoDS/Dynamo/pull/17217)
+> * Added keyboard shortcuts to toggle the Library and Extensions sidebars. [PR](https://github.com/DynamoDS/Dynamo/pull/17033)
+> * Updated the shipped en-US template graphs (Create a Graph, Import and Export Workflow, Make a Custom Node, and Curve_Validate) for 4.2.0, improving group organization and removing unused sample data files. [PR](https://github.com/DynamoDS/Dynamo/pull/17250)
+> * Renamed the DynamoMCP tool getInstallationInfo to get_installation_info for consistency with standard naming conventions. This is a breaking change for any automation calling the tool by its old name (DYN-10703).
+
+#### Bug Fixes
+> * Fixed a random crash that could occur when node info or warning messages updated while a graph was re-evaluating. [PR](https://github.com/DynamoDS/Dynamo/pull/17262)
+> * Fixed the Dynamo Player sample file incorrectly appearing under Revit sample files. [PR](https://github.com/DynamoDS/Dynamo/pull/17280)
+> * Fixed a legacy warning message that could disappear too early when opening graphs containing pre-3.0 SOAP-formatted trace data. [PR](https://github.com/DynamoDS/Dynamo/pull/17219)
+> * Fixed missing input and output data types in the Documentation Browser for variadic nodes such as String.Concat, String.Join, and Curve Mapper. [PR](https://github.com/DynamoDS/Dynamo/pull/17208), [PR](https://github.com/DynamoDS/Dynamo/pull/17141)
+> * Fixed an issue where migrating a Python node to a newer engine left custom node definitions marked as unsaved, preventing the containing package from being published in the same session. [PR](https://github.com/DynamoDS/Dynamo/pull/17185)
+> * Fixed incorrect package compatibility warnings shown during installation when a package was already marked compatible by the compatibility matrix. [PR](https://github.com/DynamoDS/Dynamo/pull/17173)
+> * Fixed variadic nodes (such as String.Concat, String.Join, and List.Join) so each input port's Use Levels setting applies independently, instead of one port's setting affecting the others. [PR](https://github.com/DynamoDS/Dynamo/pull/17176), [PR](https://github.com/DynamoDS/Dynamo/pull/17147)
+> * Fixed the port context menu closing immediately after opening with a left-click. [PR](https://github.com/DynamoDS/Dynamo/pull/17183)
+> * Fixed a crash exporting a very large workspace as an image; the export now fails gracefully with a message instead. [PR](https://github.com/DynamoDS/Dynamo/pull/17194)
+> * Fixed nodes executing twice after reconnecting a wire. [PR](https://github.com/DynamoDS/Dynamo/pull/17095)
+> * Fixed the orbit wheel indicator persisting in the 3D preview after releasing ESC in the middle of an orbit. [PR](https://github.com/DynamoDS/Dynamo/pull/17096)
+> * Fixed an issue where declining a package install that conflicted with an already-installed package could still copy the new package's files into the packages folder. [PR](https://github.com/DynamoDS/Dynamo/pull/17099)
+> * Fixed opening legacy XML-format template files. [PR](https://github.com/DynamoDS/Dynamo/pull/17102)
+> * Fixed the Watch node showing empty or truncated labels for dictionary keys that contain colons. [PR](https://github.com/DynamoDS/Dynamo/pull/17080)
+> * Fixed extrusion of open PolyCurves producing incorrect mesh geometry. [PR](https://github.com/DynamoDS/Dynamo/pull/17079)
+> * Fixed leftover frozen geometry not being cleaned up when its parent node is deleted. [PR](https://github.com/DynamoDS/Dynamo/pull/17069)
+> * Fixed a breadcrumb display collision in the Documentation Browser for the String node. [PR](https://github.com/DynamoDS/Dynamo/pull/17067)
+> * Fixed a crash exporting Graph Node Manager data to CSV on empty or new workspaces. [PR](https://github.com/DynamoDS/Dynamo/pull/17054)
+> * Fixed non-uniform scaling not being applied correctly to certain geometry transforms. [PR](https://github.com/DynamoDS/Dynamo/pull/17042)
+> * Fixed Curve.Project adding extra unnecessary knots when projecting onto a plane. [PR](https://github.com/DynamoDS/Dynamo/pull/17051)
+> * Fixed unpinning a note inside a group causing the note to be ejected from the group. [PR](https://github.com/DynamoDS/Dynamo/pull/17043)
+> * Fixed a splash screen crash caused by closing the splash window while a WebView2 callback was still in progress. [PR](https://github.com/DynamoDS/Dynamo/pull/17038)
+> * Fixed Define Data so a Player-provided value is honored even when the node's own input connection is empty. [PR](https://github.com/DynamoDS/Dynamo/pull/17154)
+> * Fixed Define Data rejecting valid JSON list values (such as [0.0, 1.0, 2.0]) provided through Player for list-typed inputs. [PR](https://github.com/DynamoDS/Dynamo/pull/17242)
+
 ### 4.1.2
 
 #### Bug Fixes
