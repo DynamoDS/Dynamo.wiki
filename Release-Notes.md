@@ -1,4 +1,16 @@
 
+### 4.2.1
+
+#### Enhancements
+> * Enabled host applications that run their own Autodesk Assistant to register the DynamoMCP server on their own schedule, instead of only while Dynamo itself is open. [PR](https://github.com/DynamoDS/Dynamo/pull/17301)
+
+#### Bug Fixes
+> * Fixed the Autodesk Assistant panel not resizing when the extensions sidebar was resized, maximized, or dragged with the splitter. [PR](https://github.com/DynamoDS/Dynamo/pull/17301)
+
+#### Security Fixes
+> * Updated the Autodesk Assistant package to 0.3.8 to deliver a signed satellite resource assembly [PR](https://github.com/DynamoDS/Dynamo/pull/17301):
+- `en-US\AutodeskAssistantViewExtension.resources.dll`
+
 ### 4.2.0
 
 #### Features
