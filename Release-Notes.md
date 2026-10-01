@@ -1,4 +1,32 @@
 
+### 4.2.2
+
+#### Enhancements
+> * Updated the built-in DynamoMCP package from 0.5.6 to 0.6.2. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Added API methods to collapse and expand node groups programmatically, with the canvas updating to match. [PR](https://github.com/DynamoDS/Dynamo/pull/17351)
+> * Improved how quickly Autodesk Assistant builds graphs by running the graph once per batch of edits instead of once per edit. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Enabled the DynamoMCP server to start in headless Dynamo sessions, such as DynamoCLI. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Enabled Autodesk Assistant to work with Dynamo in Civil 3D by validating access tokens when the host application cannot validate them itself. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Made access token validation more reliable by loading the identity library from a fixed location, retrying temporary errors, and checking at startup that validation works. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Added a comment identifying Autodesk Assistant as the author at the start of Python and Code Block scripts it writes. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Improved Autodesk Assistant so it changes existing nodes in place instead of rebuilding them. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+
+#### Features
+> * Added DynamoMCP tools that let Autodesk Assistant export canvas screenshots and node help documents, cancel a graph run, find nodes, add nodes to groups, collapse groups, switch the run mode, read node values, and read recent Dynamo log lines. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+
+#### Bug Fixes
+> * Fixed cancelling a graph run so it stops the evaluation in progress instead of starting a new run. [PR](https://github.com/DynamoDS/Dynamo/pull/17350)
+> * Fixed graphs saved by Autodesk Assistant losing node positions, groups, notes, and renamed nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed Autodesk Assistant connecting Code Block inputs to the wrong port. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed Code Block inputs created by Autodesk Assistant not matching the type of the connected node. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed Autodesk Assistant being unable to select an item in dropdown nodes. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed graphs saved through an Autodesk Assistant prompt not appearing in Recent Files. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed transform gizmos being left in the 3D background preview after Autodesk Assistant edits. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+> * Fixed errors when an undo group was closed from a background thread. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+
+#### Security Fixes
+> * Removed a developer-only access token validation bypass from shipped DynamoMCP builds. [PR](https://github.com/DynamoDS/Dynamo/pull/17352)
+
 ### 4.2.1
 
 #### Enhancements
