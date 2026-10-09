@@ -87,6 +87,13 @@
 > * Fixed Define Data so a Player-provided value is honored even when the node's own input connection is empty. [PR](https://github.com/DynamoDS/Dynamo/pull/17154)
 > * Fixed Define Data rejecting valid JSON list values (such as [0.0, 1.0, 2.0]) provided through Player for list-typed inputs. [PR](https://github.com/DynamoDS/Dynamo/pull/17242)
 
+### 4.1.3
+
+#### Bug Fixes
+
+> * Fixed a geometry intersection regression that produced incorrect geometry in Civil 3D, by updating to LibG 4.0.0.6445/6446. [PR](https://github.com/DynamoDS/Dynamo/pull/17376)
+> * Fixed the process `PATH` growing every time Dynamo looked up the Autodesk Shared Components install location. [PR](https://github.com/DynamoDS/Dynamo/pull/17377)
+
 ### 4.1.2
 
 #### Bug Fixes
