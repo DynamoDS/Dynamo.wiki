@@ -1,4 +1,54 @@
 
+### 4.3.0
+
+#### Features
+> * Added a review window for Autodesk Assistant changes to Python Script nodes, showing the script before and after the change so it can be accepted or rejected, and kept the Python editor in sync with assistant edits. [PR](https://github.com/DynamoDS/Dynamo/pull/17373), [PR](https://github.com/DynamoDS/Dynamo/pull/17392)
+> * Added a DynamoMCP tool that lets Autodesk Assistant move nodes to specific positions on the canvas. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Added a DynamoMCP tool that lets Autodesk Assistant read the current graph as JSON. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Added a DynamoMCP tool that lets Autodesk Assistant switch the Python engine, with validation of the engine name. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Added a DynamoMCP tool that lets Autodesk Assistant reject its own edit to a Python Script node by restoring the previous script. [PR](https://github.com/DynamoDS/Dynamo/pull/17392)
+
+#### Enhancements
+> * Updated Dynamo to use ASM 233 for geometry operations while retaining ASM 232 compatibility. [PR](https://github.com/DynamoDS/Dynamo/pull/17343)
+> * Updated the built-in DynamoMCP package from 0.6.2 to 0.6.6. [PR](https://github.com/DynamoDS/Dynamo/pull/17366), [PR](https://github.com/DynamoDS/Dynamo/pull/17392), [PR](https://github.com/DynamoDS/Dynamo/pull/17399), [PR](https://github.com/DynamoDS/Dynamo/pull/17403)
+> * Improved Autodesk Assistant so it asks a short clarifying question instead of guessing when a request is ambiguous. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Improved Autodesk Assistant so it edits an existing Code Block in place when its inputs change, instead of recreating it. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Changed the Autodesk Assistant authorship comment in Python and Code Block scripts to show only the localized date. [PR](https://github.com/DynamoDS/Dynamo/pull/17366)
+> * Improved Autodesk Assistant so graphs stay in Manual run mode while it builds them and then return to the run mode the user had. [PR](https://github.com/DynamoDS/Dynamo/pull/17403)
+> * Updated the built-in Autodesk Assistant package from 0.3.8 to 0.4.0 and the ADP Desktop SDK wrapper to 7.0.14, and registered Dynamo's tools with the Autodesk Assistant in Civil 3D. [PR](https://github.com/DynamoDS/Dynamo/pull/17348), [PR](https://github.com/DynamoDS/Dynamo/pull/17390)
+> * Hid the Autodesk Assistant and DynamoMCP panels when the Autodesk ADP Desktop SDK is not installed, instead of opening panels where every request failed. [PR](https://github.com/DynamoDS/Dynamo/pull/17310)
+> * Updated the bundled Autodesk identity component (AdskIdentitySDK) to version 1.19.2. [PR](https://github.com/DynamoDS/Dynamo/pull/17362)
+> * Changed File > Open so it opens a file directly instead of showing a submenu, and restored its label to Open... [PR](https://github.com/DynamoDS/Dynamo/pull/17346), [PR](https://github.com/DynamoDS/Dynamo/pull/17356)
+> * Updated the Number, Number Slider, Integer Slider, and DateTime nodes to show an error and keep the last valid value when invalid input is typed. [PR](https://github.com/DynamoDS/Dynamo/pull/17281)
+> * Stopped showing the Remove Port confirmation when removing a Python Script input port that has no custom name or description. [PR](https://github.com/DynamoDS/Dynamo/pull/17313)
+> * Updated Package Manager to return to Installed Packages after publishing a new version of an existing package. [PR](https://github.com/DynamoDS/Dynamo/pull/17317), [PR](https://github.com/DynamoDS/Dynamo/pull/17381)
+> * Added a workspace API that groups several changes into a single undo step, so all edits from one Autodesk Assistant prompt undo together. [PR](https://github.com/DynamoDS/Dynamo/pull/17327)
+> * Added an option for callers such as DynamoMCP to add nodes to a group by its ID without selecting the group. [PR](https://github.com/DynamoDS/Dynamo/pull/17339)
+> * Removed unused libraries from the Dynamo Core runtime package, including the test-only Moq.dll. [PR](https://github.com/DynamoDS/Dynamo/pull/17394), [PR](https://github.com/DynamoDS/Dynamo/pull/17396)
+
+#### Bug Fixes
+> * Fixed the Dynamo window opening off-screen when the monitor it was last used on is disconnected or rearranged. [PR](https://github.com/DynamoDS/Dynamo/pull/17321)
+> * Fixed the run status showing a stale Run completed message after graph edits in Manual run mode; it now shows Ready to run. [PR](https://github.com/DynamoDS/Dynamo/pull/17398)
+> * Fixed undoing a change to a Python Script node's code so the next run uses the restored code instead of the result of the undone code. [PR](https://github.com/DynamoDS/Dynamo/pull/17365)
+> * Fixed Autodesk Assistant edits to a Python Script node being overwritten by a later save while the Python editor was open. [PR](https://github.com/DynamoDS/Dynamo/pull/17392)
+> * Fixed Autodesk Assistant asking whether to run a graph it had already run, and reporting work as finished before it had run. [PR](https://github.com/DynamoDS/Dynamo/pull/17403)
+> * Fixed Autodesk Assistant going blank in Revit after Dynamo was closed, when the Assistant had been opened while Dynamo was running. [PR](https://github.com/DynamoDS/Dynamo/pull/17359)
+> * Fixed PolyCurve intersections with surfaces and across the PolyCurve seam returning incorrect results, and corrected the Solid.ThinShell input port tooltip. [PR](https://github.com/DynamoDS/Dynamo/pull/17388)
+> * Fixed the Save and Save As menu items being disabled when they should have been available. [PR](https://github.com/DynamoDS/Dynamo/pull/17255)
+> * Fixed Code Block nodes silently returning null when a function body calls a function that does not exist; they now show a function not found warning. [PR](https://github.com/DynamoDS/Dynamo/pull/17224)
+> * Fixed the Code Block node Method not found warning disappearing after the node was edited and the graph ran again. [PR](https://github.com/DynamoDS/Dynamo/pull/17267)
+> * Fixed the Custom Selection node losing its items and selection after deleting the node and undoing the delete. [PR](https://github.com/DynamoDS/Dynamo/pull/17320)
+> * Fixed new Code Block nodes being added into a collapsed group when double-clicking the group. [PR](https://github.com/DynamoDS/Dynamo/pull/17282)
+> * Fixed Home screen templates and File > New > From Template being empty or pointing to the wrong folder after Dynamo was moved or upgraded with a stale template path in settings. [PR](https://github.com/DynamoDS/Dynamo/pull/17309)
+> * Fixed Dynamo failing to save a graph, or no longer protecting the templates folder, when the configured template location was unavailable. [PR](https://github.com/DynamoDS/Dynamo/pull/17254)
+> * Fixed misleading console messages when a save into the protected templates folder was blocked. [PR](https://github.com/DynamoDS/Dynamo/pull/17315), [PR](https://github.com/DynamoDS/Dynamo/pull/17318)
+> * Fixed the node autocomplete marker being clipped on ports at some display scale factors. [PR](https://github.com/DynamoDS/Dynamo/pull/17336)
+
+#### Security Fixes
+> * Shipped Autodesk-signed copies of the libiconv.dll and libintl.dll libraries used by the geometry library. [PR](https://github.com/DynamoDS/Dynamo/pull/17402)
+> * Updated third-party components, including HtmlSanitizer, System.Drawing.Common, Magick.NET, Newtonsoft.Json, and RestSharp, to versions with no known security advisories. [PR](https://github.com/DynamoDS/Dynamo/pull/17383)
+> * Updated the splash screen, Home screen, Package Publish Wizard, Notification Center, and Library components to releases with updated third-party libraries. [PR](https://github.com/DynamoDS/Dynamo/pull/17382)
+
 ### 4.2.2
 
 #### Enhancements
