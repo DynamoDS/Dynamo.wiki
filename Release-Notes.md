@@ -49,6 +49,14 @@
 > * Updated third-party components, including HtmlSanitizer, System.Drawing.Common, Magick.NET, Newtonsoft.Json, and RestSharp, to versions with no known security advisories. [PR](https://github.com/DynamoDS/Dynamo/pull/17383)
 > * Updated the splash screen, Home screen, Package Publish Wizard, Notification Center, and Library components to releases with updated third-party libraries. [PR](https://github.com/DynamoDS/Dynamo/pull/17382)
 
+### 4.2.3
+
+#### Enhancements
+> * Updated the built-in DynamoMCP package from 0.6.2 to 0.6.7. [PR](https://github.com/DynamoDS/Dynamo/pull/17429)
+
+#### Bug Fixes
+> * Fixed Autodesk Assistant access token validation on hosts with ADP Desktop SDK 7.0.4 and later by validating tokens through the Identity SDK directly, so the device session check is enforced. [PR](https://github.com/DynamoDS/Dynamo/pull/17429)
+
 ### 4.2.2
 
 #### Enhancements
