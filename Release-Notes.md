@@ -1,4 +1,34 @@
 
+### 4.4.0
+
+#### Features
+> * Added highlights for nodes the Autodesk Assistant places, changes or moves. Changed nodes glow and pulse briefly, then keep an AI badge until you acknowledge them (Esc while hovering, dragging or editing the node). Moved nodes get a fainter glow and no badge. The glow starts when the node comes into view, pauses while hovered, and composes with frozen, preview-off, error and warning states. [PR](https://github.com/DynamoDS/Dynamo/pull/17415), [PR](https://github.com/DynamoDS/Dynamo/pull/17422), [PR](https://github.com/DynamoDS/Dynamo/pull/17434), [PR](https://github.com/DynamoDS/Dynamo/pull/17437), [PR](https://github.com/DynamoDS/Dynamo/pull/17442), [PR](https://github.com/DynamoDS/Dynamo/pull/17427), [PR](https://github.com/DynamoDS/Dynamo/pull/17423), [PR](https://github.com/DynamoDS/Dynamo/pull/17443)
+> * Added a summary chip on the canvas after each Autodesk Assistant turn, showing how many nodes it added, changed and deleted. Show zooms to those nodes and replays their highlight; Dismiss clears the highlights without changing the graph. [PR](https://github.com/DynamoDS/Dynamo/pull/17461)
+> * Added a read-only preview with the trust prompt when opening a graph from an untrusted location, so large graphs no longer load before you can decline. [PR](https://github.com/DynamoDS/Dynamo/pull/17431)
+> * Made the Autodesk Assistant panel available when Dynamo is launched from Alias. [PR](https://github.com/DynamoDS/Dynamo/pull/17416)
+
+#### Enhancements
+> * Updated the built-in DynamoMCP package from 0.6.6 to 0.8.4. The MCP server now listens on port 3962 by default instead of 8080 (set `DYNAMO_MCP_PORT` or `--dynamo-mcp-port` to change it), so existing MCP client configurations must be updated. It validates the Assistant's connection through the Identity SDK, rejects cross-origin web page calls, and writes an MCP activity log with credentials redacted. In Revit and Civil 3D it stops its localhost HTTP listener once the Assistant connects in-process. A new profiling tool lets the Autodesk Assistant report per-node execution times for the current graph. [PR](https://github.com/DynamoDS/Dynamo/pull/17413), [PR](https://github.com/DynamoDS/Dynamo/pull/17425), [PR](https://github.com/DynamoDS/Dynamo/pull/17428), [PR](https://github.com/DynamoDS/Dynamo/pull/17438), [PR](https://github.com/DynamoDS/Dynamo/pull/17456), [PR](https://github.com/DynamoDS/Dynamo/pull/17470)
+> * Updated the built-in Autodesk Assistant package from 0.4.0 to 0.4.3. In Revit and Civil 3D, Dynamo's tools register with the host's Assistant in-process when the host supports it, and Alt, X, A opens the Assistant from the keyboard. [PR](https://github.com/DynamoDS/Dynamo/pull/17416), [PR](https://github.com/DynamoDS/Dynamo/pull/17457), [PR](https://github.com/DynamoDS/Dynamo/pull/17470)
+> * Made Autodesk Assistant tools work in more hosts, including sessions without the Dynamo UI. Headless DynamoWPFCLI sessions start the MCP server only when launched with the new enable flag. [PR](https://github.com/DynamoDS/Dynamo/pull/17456)
+> * Made the Autodesk Assistant panel follow the language set in Dynamo's preferences instead of the operating system language. [PR](https://github.com/DynamoDS/Dynamo/pull/17453)
+> * Updated the built-in TuneUp extension to 2.0.9: table cells are read-only, rows can be copied with Ctrl+C or right-click Copy, copies and CSV exports include node IDs, and the TuneUp menu item has an access key. [PR](https://github.com/DynamoDS/Dynamo/pull/17447)
+> * Added `EngineController.IsProfilingEnabled`, so extensions can check whether execution profiling is on before reading timing data or turning it off. [PR](https://github.com/DynamoDS/Dynamo/pull/17445)
+> * Updated the geometry library to ASM 233.0.1. [PR](https://github.com/DynamoDS/Dynamo/pull/17441)
+> * Updated the Autodesk Identity SDK (AdskIdentitySDK) to 1.21.1 to match Revit 2028. [PR](https://github.com/DynamoDS/Dynamo/pull/17411), [PR](https://github.com/DynamoDS/Dynamo/pull/17424)
+> * Made Home screen templates and File > New > From Template follow the selected Dynamo language. [PR](https://github.com/DynamoDS/Dynamo/pull/17451)
+> * Showed the default group style names in the current Dynamo language. [PR](https://github.com/DynamoDS/Dynamo/pull/17446)
+> * Updated the FileSystem.MoveFile tooltip, search tags and help to explain that the node can also rename a file. [PR](https://github.com/DynamoDS/Dynamo/pull/17409)
+
+#### Bug Fixes
+> * Fixed profiling (TuneUp) crediting a node's execution time to other nodes after the graph had already run without profiling. [PR](https://github.com/DynamoDS/Dynamo/pull/17464)
+> * Fixed the previous version's settings overwriting an existing settings file on first run, and kept a backup of a settings file that cannot be read. [PR](https://github.com/DynamoDS/Dynamo/pull/17417)
+> * Fixed graph keyboard shortcuts firing while a Code Block was being edited. [PR](https://github.com/DynamoDS/Dynamo/pull/17450)
+> * Corrected the Color.Multiply and Color.Divide node descriptions, which stated the opposite of the actual brightness result. [PR](https://github.com/DynamoDS/Dynamo/pull/17432)
+
+#### Known Issues
+> * Undoing a graph change made by the Autodesk Assistant (for example, asking it to "undo" after it creates a sphere or cuboid) removes the nodes but can leave their geometry displayed in the background 3D preview. Undoing from the canvas (Ctrl+Z) clears both. This will be fixed in a future release.
+
 ### 4.3.0
 
 #### Features
