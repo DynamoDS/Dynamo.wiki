@@ -1,4 +1,16 @@
 
+### 4.4.1
+
+#### Enhancements
+> * Updated the built-in DynamoMCP package from 0.8.4 to 0.8.5. Autodesk Assistant edits can now be undone one change at a time or a whole turn at once. [PR](https://github.com/DynamoDS/Dynamo/pull/17495)
+
+#### Bug Fixes
+> * Fixed saving a graph from Revit failing after Autodesk Assistant edits (DynamoMCP 0.8.5). [PR](https://github.com/DynamoDS/Dynamo/pull/17495)
+> * Fixed Dynamo for Revit dropping missing nodes when saving a graph, and `Data.StringifyJSON` failing on Color and Location, when the host loads an older Newtonsoft.Json. [PR](https://github.com/DynamoDS/Dynamo/pull/17491)
+> * Fixed profiling a graph after it has run, which made Revit create new elements instead of updating existing ones. [PR](https://github.com/DynamoDS/Dynamo/pull/17485)
+> * Restored the pre-4.3.0 Escape behavior in Code Blocks: pressing Escape while editing a code block finishes the edit and saves the code. [PR](https://github.com/DynamoDS/Dynamo/pull/17489)
+> * Fixed Dynamo started with `--NoNetworkMode` making outbound connections from the Home page training videos. [PR](https://github.com/DynamoDS/Dynamo/pull/17484)
+
 ### 4.4.0
 
 #### Features
